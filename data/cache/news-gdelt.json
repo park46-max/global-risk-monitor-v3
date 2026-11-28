@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T16:10:28.379Z",
- "checkedAt": "2026-11-28T16:10:28.379Z",
- "lastSuccessAt": "2026-11-28T16:10:28.379Z",
+ "generatedAt": "2026-11-28T19:20:54.609Z",
+ "checkedAt": "2026-11-28T19:20:54.609Z",
+ "lastSuccessAt": "2026-11-28T19:20:54.609Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 34,
-  "filteredOffTopic": 10,
-  "groupedDuplicates": 9,
-  "incidentalMentions": 10,
-  "sensationalStyle": 5,
+  "filteredOffTopic": 13,
+  "groupedDuplicates": 20,
+  "incidentalMentions": 9,
+  "sensationalStyle": 11,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,27 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-11-28T16:10:28.379Z",
-   "lastSuccessAt": "2026-11-28T16:10:28.379Z",
+   "checkedAt": "2026-11-28T19:20:54.609Z",
+   "lastSuccessAt": "2026-11-28T19:20:54.609Z",
    "error": null,
-   "latestFile": "20261128161500",
-   "warning": "4 of 11 files could not be read this run"
+   "latestFile": "20261128193000"
   }
  },
  "files": {
-  "20261124161500": "missing",
-  "20261124163000": "ok",
-  "20261124164500": "ok",
-  "20261124170000": "ok",
-  "20261124171500": "ok",
-  "20261124173000": "ok",
-  "20261124174500": "ok",
-  "20261124180000": "ok",
-  "20261124181500": "ok",
-  "20261124183000": "ok",
-  "20261124184500": "ok",
-  "20261124190000": "missing",
-  "20261124191500": "missing",
   "20261124193000": "missing",
   "20261124194500": "ok",
   "20261124200000": "ok",
@@ -476,7 +462,19 @@
   "20261128153000": "missing",
   "20261128154500": "missing",
   "20261128160000": "missing",
-  "20261128161500": "missing"
+  "20261128161500": "missing",
+  "20261128164500": "ok",
+  "20261128170000": "ok",
+  "20261128171500": "ok",
+  "20261128173000": "ok",
+  "20261128174500": "ok",
+  "20261128180000": "ok",
+  "20261128181500": "ok",
+  "20261128183000": "ok",
+  "20261128184500": "ok",
+  "20261128190000": "ok",
+  "20261128191500": "ok",
+  "20261128193000": "ok"
  },
  "items": [
   {
@@ -647,6 +645,57 @@
     }
    ],
    "variantsTotal": 2,
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Chips and rare earth elements keep the US-China truce fragile",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/29/2003868570",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T17:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earth"
+      ]
+     }
+    ]
+   },
    "source": {
     "tier": "established"
    }
@@ -911,138 +960,6 @@
    }
   },
   {
-   "title": "US targets India, six other economies with tariffs of up to 25% in fresh trade offensive",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-targets-india-six-other-economies-with-proposed-tariffs-of-up-to-25-in-fresh-trade-offensive-report/articleshow/136163453.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-25T14:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-25T16:31:13.165Z",
-   "lastSeenAt": "2026-11-25T16:31:13.165Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "offensive"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "New Trump tariff shock on 14 countries under Section 301 - China, Europe, Japan, and India on the front line",
-   "url": "https://www.bankingnews.gr/diethni/articles/913212/new-trump-tariff-shock-on-14-countries-under-section-301-china-europe-japan-and-india-on-the-front-line%20title=",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-25T15:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-25T16:31:13.165Z",
-   "lastSeenAt": "2026-11-25T16:31:13.165Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "front line"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "New U.S. tariffs don't include Canada as negotiations drag",
-   "url": "https://www.cp24.com/news/world/2026/11/25/us-trade-deal-must-accommodate-canada-says-trumps-representative/",
-   "publisher": "cp24.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-25T15:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-25T16:31:13.165Z",
-   "lastSeenAt": "2026-11-25T19:21:25.022Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "negotiations"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Proposed US tariff gives India slight edge over Asian competitors if trade pact is sealed: Think-tank GTRI",
    "url": "https://www.tribuneindia.com/news/business/proposed-us-tariff-gives-india-slight-edge-over-asian-competitors-if-trade-pact-is-sealed-think-tank-gtri/",
    "publisher": "tribuneindia.com",
@@ -1078,57 +995,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "White House tariffs announced on China, Vietnam, as inflation data comes back hot",
-   "url": "https://fortune.com/2026/11/25/white-house-new-tariffs-inflation-data-expectations-fed/",
-   "publisher": "fortune.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-25T17:06:00.000Z",
-   "seenByGdelt": "2026-11-25T20:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-25T22:18:34.902Z",
-   "lastSeenAt": "2026-11-25T22:18:34.902Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "inflation"
       ]
      }
     ]
@@ -2964,48 +2830,59 @@
    }
   },
   {
-   "title": "West Asia conflict triggered 64% crude oil price surge, compared with 29% during Ukraine war: RBI study",
-   "url": "https://www.moneycontrol.com/news/business/banks/west-asia-conflict-triggered-64-crude-oil-price-surge-compared-with-29-during-ukraine-war-rbi-study-14089043.html",
-   "publisher": "moneycontrol.com",
+   "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions, Blockade Weigh",
+   "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+   "publisher": "aawsat.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-25T15:45:00.000Z",
+   "published": "2026-11-28T17:02:00.000Z",
+   "seenByGdelt": "2026-11-28T17:45:00.000Z",
    "matches": {
-    "UKR": {
+    "USA": {
      "level": "country",
      "terms": [
-      "Ukraine"
+      "US"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-25T16:31:13.165Z",
-   "lastSeenAt": "2026-11-25T16:31:13.165Z",
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "war"
+       "blockade"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "oil price"
+       "sanctions"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "arabnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
+     "published": "2026-11-28T17:14:00.000Z",
+     "seenByGdelt": "2026-11-28T17:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Regional administrations, Kyiv City Military Administration to assess protection of employees, visitors at businesses during air raid alerts by March 4 – Economy Ministry",
@@ -3218,50 +3095,6 @@
     }
    ],
    "variantsTotal": 2
-  },
-  {
-   "title": "US Marine missile range boost faces reality check on Taiwan",
-   "url": "https://article.wn.com/view/2026/11/25/US_Marine_missile_range_boost_faces_reality_check_on_Taiwan/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-25T14:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-25T16:31:13.165Z",
-   "lastSeenAt": "2026-11-25T16:31:13.165Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Australia news LIVE: Leah Blyth joins One Nation; US tariffs hiked on products from EU, Japan, Taiwan and more; stagflation warning for Australia",
@@ -4358,50 +4191,6 @@
    }
   },
   {
-   "title": "Russia Accuses Latvia of Obstructing Grain Transit, Aiding Ukrainian Drone Attacks",
-   "url": "https://www.themoscowtimes.com/2026/11/27/russia-accuses-latvia-of-obstructing-grain-transit-aiding-ukrainian-drone-a812399",
-   "publisher": "themoscowtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T16:33:00.000Z",
-   "seenByGdelt": "2026-11-27T18:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T19:13:25.044Z",
-   "lastSeenAt": "2026-11-27T19:13:25.044Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attacks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "LIVE: Russia launches drone attack on Ukraine as casualties reported in strikes",
    "url": "https://news.az/news/live-russia-launches-drone-attack-on-ukraine-as-casualties-reported-in-strikes",
    "publisher": "news.az",
@@ -4443,7 +4232,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "en.apa.az",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://en.apa.az/europe/russia-launches-drone-attack-on-kyiv-casualties-reported-539127",
+     "published": null,
+     "seenByGdelt": "2026-11-28T17:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Nvidia stock Blackwell chips Shanghai data center: Why are NVDA shares under pressure? Nvidia stock falls as Blackwell AI chips surface at Shanghai data center linked to Alice Huang, reviving US-China export control concerns",
@@ -6281,6 +6081,183 @@
    }
   },
   {
+   "title": "China-sanctioned candidate fails to win Taipei mayoral race",
+   "url": "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+   "publisher": "smh.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-28T18:00:00.000Z",
+   "seenByGdelt": "2026-11-28T19:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctioned"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian drone strike kills woman, injures several in Kyiv",
+   "url": "https://news.az/news/russian-drone-strike-kills-woman-injures-several-in-kyiv",
+   "publisher": "news.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone strike"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. STRIKE: American Forces Disable Chinese-Owned Cargo Ship Attempting To Break Iran Naval Blockade",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2629449/u-s-strike-american-forces-disable-chinese-owned-cargo-ship-attempting-to-break-iran-naval-blockade.html",
+   "publisher": "theyeshivaworld.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T19:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "blockade",
+       "naval"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Italy-Ukraine relations grow tense over attack on Russian warship in Libya",
+   "url": "https://www.thenationalnews.com/news/mena/2026/11/28/italy-ukraine-relations-grow-tense-over-attack-on-russian-warship-in-libya/",
+   "publisher": "thenationalnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T19:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "warship"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan confident of keeping 15% tariffs under Trump's new proposal",
    "url": "https://focustaiwan.tw/politics/202611260008",
    "publisher": "focustaiwan.tw",
@@ -7034,15 +7011,22 @@
    }
   },
   {
-   "title": "Taiwan awaits local election results as China watches – KTBB News, Weather, Talk",
-   "url": "https://ktbb.com/post/?p=1564979",
-   "publisher": "ktbb.com",
+   "title": "US report flags China's use of AI personas in Taiwan's local elections",
+   "url": "http://www.taiwansun.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
+   "publisher": "taiwansun.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-28T15:00:00.000Z",
+   "seenByGdelt": "2026-11-28T18:00:00.000Z",
    "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
     "CHN": {
      "level": "country",
      "terms": [
@@ -7058,8 +7042,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-28T16:10:28.379Z",
-   "lastSeenAt": "2026-11-28T16:10:28.379Z",
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7070,25 +7054,32 @@
    }
   },
   {
-   "title": "Local Election Results: Chiang Wan-an wins re-election in Taipei",
-   "url": "https://www.el-balad.com/17070688",
-   "publisher": "el-balad.com",
+   "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat",
+   "url": "http://www.taiwansun.com/news/279470934/taiwan-mayoral-candidate-criticised-by-beijing-concedes-defeat",
+   "publisher": "taiwansun.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-28T15:15:00.000Z",
+   "seenByGdelt": "2026-11-28T19:00:00.000Z",
    "matches": {
-    "TWN": {
+    "CHN": {
      "level": "institution",
      "terms": [
-      "Taipei"
+      "Beijing"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-28T16:10:28.379Z",
-   "lastSeenAt": "2026-11-28T16:10:28.379Z",
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7096,6 +7087,113 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Is that really Angelababy? Chinese actress's latest appearance sparks heated debate four years after Huang Xiaoming divorce",
+   "url": "https://www.indiatimes.com/trending/is-that-really-angelababy-chinese-actresss-latest-appearance-sparks-heated-debate-four-years-after-huang-xiaoming-divorce/articleshow/136247042.html",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T18:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "actress"
+    ]
+   }
+  },
+  {
+   "title": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+   "publisher": "livemint.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-28T19:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "'Hunger Games' Crosses $200 Million in U.S. as 'Hexed' Struggles at Thanksgiving Box Office",
+   "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/",
+   "publisher": "thewrap.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-28T17:40:00.000Z",
+   "seenByGdelt": "2026-11-28T19:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-28T19:20:54.609Z",
+   "lastSeenAt": "2026-11-28T19:20:54.609Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "box office"
+    ]
    }
   },
   {
@@ -8054,114 +8152,6 @@
     "terms": [
      "net asset value"
     ]
-   }
-  },
-  {
-   "title": "Taipei Fashion Week SS27 Draws Over 29,000 Visits, Sets New Records as Global Business Engagement Expands",
-   "url": "https://www.prnewswire.com/news-releases/taipei-fashion-week-ss27-draws-over-29-000-visits-sets-new-records-as-global-business-engagement-expands-302951611.html",
-   "publisher": "prnewswire.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T08:06:00.000Z",
-   "seenByGdelt": "2026-11-27T08:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T08:37:51.924Z",
-   "lastSeenAt": "2026-11-27T10:26:58.789Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "fashion week"
-    ]
-   }
-  },
-  {
-   "title": "From Los Angeles gang member to Ryan Wedding's partner in crime: The rise of Roberto Gómez | U.S.",
-   "url": "https://english.elpais.com/usa/2026-11-26/from-los-angeles-gang-member-to-ryan-weddings-partner-in-crime-the-rise-of-roberto-gomez.html",
-   "publisher": "elpais.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-26T18:04:00.000Z",
-   "seenByGdelt": "2026-11-27T14:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T16:26:58.518Z",
-   "lastSeenAt": "2026-11-27T16:26:58.518Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "wedding"
-    ]
-   }
-  },
-  {
-   "title": "Vanguard U.S. Multifactor ETF (VFMF) Stock Price, News & Analysis",
-   "url": "https://247wallst.com/companies/vfmf/",
-   "publisher": "247wallst.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-26T16:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-26T16:27:22.008Z",
-   "lastSeenAt": "2026-11-26T16:27:22.008Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "ETF",
-     "stock price"
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   }
  ]
