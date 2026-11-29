@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T04:24:07.858Z",
- "checkedAt": "2026-11-29T04:24:07.858Z",
- "lastSuccessAt": "2026-11-29T04:24:07.858Z",
+ "generatedAt": "2026-11-29T07:41:08.119Z",
+ "checkedAt": "2026-11-29T07:41:08.119Z",
+ "lastSuccessAt": "2026-11-29T07:41:08.119Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 31,
-  "filteredOffTopic": 13,
-  "groupedDuplicates": 23,
-  "incidentalMentions": 23,
-  "sensationalStyle": 2,
+  "filteredOffTopic": 14,
+  "groupedDuplicates": 27,
+  "incidentalMentions": 26,
+  "sensationalStyle": 1,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-11-29T04:24:07.858Z",
-   "lastSuccessAt": "2026-11-29T04:24:07.858Z",
+   "checkedAt": "2026-11-29T07:41:08.119Z",
+   "lastSuccessAt": "2026-11-29T07:41:08.119Z",
    "error": null,
-   "latestFile": "20261129043000"
+   "latestFile": "20261129074500",
+   "warning": "2 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261125043000": "ok",
-  "20261125051500": "ok",
-  "20261125053000": "ok",
-  "20261125054500": "ok",
-  "20261125060000": "ok",
-  "20261125061500": "ok",
-  "20261125063000": "ok",
-  "20261125064500": "ok",
-  "20261125070000": "ok",
-  "20261125071500": "ok",
-  "20261125073000": "ok",
   "20261125074500": "ok",
   "20261125080000": "ok",
   "20261125081500": "ok",
@@ -474,7 +464,19 @@
   "20261129034500": "ok",
   "20261129040000": "ok",
   "20261129041500": "ok",
-  "20261129043000": "ok"
+  "20261129043000": "ok",
+  "20261129050000": "ok",
+  "20261129051500": "ok",
+  "20261129053000": "ok",
+  "20261129054500": "ok",
+  "20261129060000": "ok",
+  "20261129061500": "ok",
+  "20261129063000": "ok",
+  "20261129064500": "ok",
+  "20261129070000": "ok",
+  "20261129071500": "ok",
+  "20261129073000": "missing",
+  "20261129074500": "missing"
  },
  "items": [
   {
@@ -960,50 +962,6 @@
    }
   },
   {
-   "title": "Trump's tariff war gets a second act, with India, China and Europe in the firing line",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/us-proposes-tariffs-on-14-trade-partners-over-excess-industrial-capacity-china-eu-others-in-radar/articleshow/136175571.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-26T02:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-26T04:28:27.892Z",
-   "lastSeenAt": "2026-11-26T04:28:27.892Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "More Chinese vessels spotted in West Philippine Sea after ASEAN Summit: Philippine armed forces",
    "url": "https://asianews.network/more-chinese-vessels-spotted-in-west-philippine-sea-after-asean-summit-philippine-armed-forces/",
    "publisher": "asianews.network",
@@ -1039,51 +997,6 @@
       "label": "Diplomacy",
       "terms": [
        "summit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine Invasion Day 1,736: RU demands UKR cede Donbas as a precondition of ceasefire negotiations",
-   "url": "https://www.dailykos.com/stories/2026/11/25/800134195/community/1736/",
-   "publisher": "dailykos.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-26T05:19:00.000Z",
-   "seenByGdelt": "2026-11-26T05:45:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-26T07:49:16.689Z",
-   "lastSeenAt": "2026-11-26T07:49:16.689Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "invasion"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "negotiations"
       ]
      }
     ]
@@ -1173,50 +1086,6 @@
       "label": "Diplomacy",
       "terms": [
        "diplomatic"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "ICC judge Kimberly Prost tries war crimes. She's a target of US sanctions - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
-   "url": "https://dominicanrepublicpost.com/icc-judge-kimberly-prost-tries-war-crimes-shes-a-target-of-us-sanctions/",
-   "publisher": "dominicanrepublicpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-26T07:16:00.000Z",
-   "seenByGdelt": "2026-11-26T08:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-26T10:28:35.298Z",
-   "lastSeenAt": "2026-11-26T10:28:35.298Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
       ]
      }
     ]
@@ -2751,47 +2620,47 @@
    }
   },
   {
-   "title": "US tariff proposal would place Taiwan equal to FTA partners: official",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/11/26/2003868438",
-   "publisher": "taipeitimes.com",
+   "title": "US Black Friday Sales Hit Record High Despite Inflation and Iran War Impact",
+   "url": "https://gulfnews.com/world/americas/black-friday-shopping-us-shoppers-face-higher-prices-as-iran-war-hits-economy-1.500764710",
+   "publisher": "gulfnews.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-26T04:30:00.000Z",
+   "seenByGdelt": "2026-11-29T05:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
       "US"
      ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-26T04:28:27.892Z",
-   "lastSeenAt": "2026-11-26T04:28:27.892Z",
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
-    "score": 4,
+    "score": 6,
     "tier": "high",
     "topics": [
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "tariff"
+       "war"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "inflation"
       ]
      }
     ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
@@ -2899,94 +2768,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Taiwan says it is confident of keeping previously agreed tariffs with US",
-   "url": "https://www.businesstimes.com.sg/international/taiwan-says-it-confident-keeping-previously-agreed-tariffs-us",
-   "publisher": "businesstimes.com.sg",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-26T03:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-26T04:28:27.892Z",
-   "lastSeenAt": "2026-11-26T04:28:27.892Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Vice premier outlines tariffs, support for U.S. investments by Taiwan firms",
-   "url": "https://focustaiwan.tw/politics/202611260010",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-26T06:45:00.000Z",
-   "seenByGdelt": "2026-11-26T11:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-26T13:44:25.762Z",
-   "lastSeenAt": "2026-11-26T13:44:25.762Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -5929,19 +5710,19 @@
    }
   },
   {
-   "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-   "url": "https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
-   "publisher": "koreatimes.co.kr",
+   "title": "Chips, China, espionage: Nvidia boss to face scrutiny from U.S. Congress",
+   "url": "https://www.digitaljournal.com/article/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-u-s-congress/",
+   "publisher": "digitaljournal.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-11-29T01:50:00.000Z",
-   "seenByGdelt": "2026-11-29T03:15:00.000Z",
+   "published": "2026-11-29T01:25:00.000Z",
+   "seenByGdelt": "2026-11-29T07:15:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
-      "US"
+      "U.S."
      ],
      "role": "shared"
     },
@@ -5953,8 +5734,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-29T04:24:07.858Z",
-   "lastSeenAt": "2026-11-29T04:24:07.858Z",
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5973,6 +5754,14 @@
    },
    "variants": [
     {
+     "publisher": "koreatimes.co.kr",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+     "published": "2026-11-29T01:50:00.000Z",
+     "seenByGdelt": "2026-11-29T03:15:00.000Z"
+    },
+    {
      "publisher": "indiatimes.com",
      "publisherId": "gdelt",
      "tier": "unassessed",
@@ -5987,9 +5776,25 @@
      "url": "https://www.arabnews.com/world/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress-3014446",
      "published": "2026-11-29T03:15:00.000Z",
      "seenByGdelt": "2026-11-29T03:45:00.000Z"
+    },
+    {
+     "publisher": "moneycontrol.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.moneycontrol.com/world/chips-china-espionage-nvidia-boss-jensen-huang-to-face-scrutiny-from-us-congress-article-14091046.html",
+     "published": null,
+     "seenByGdelt": "2026-11-29T05:00:00.000Z"
+    },
+    {
+     "publisher": "thestar.com.my",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/not-a-happy-return---chips-china-espionage-nvidia-boss-jenson-huang-to-face-scrutiny-from-us-congress",
+     "published": null,
+     "seenByGdelt": "2026-11-29T05:30:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 5
   },
   {
    "title": "China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper",
@@ -6017,7 +5822,7 @@
     }
    },
    "firstSeenAt": "2026-11-29T04:24:07.858Z",
-   "lastSeenAt": "2026-11-29T04:24:07.858Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6036,27 +5841,34 @@
    }
   },
   {
-   "title": "Taiwan confident of keeping 15% tariffs under Trump's new proposal",
-   "url": "https://focustaiwan.tw/politics/202611260008",
-   "publisher": "focustaiwan.tw",
+   "title": "Analysis: Implementation of zero tariffs on US cars face hurdles in Taiwan",
+   "url": "https://www.digitimes.com/news/a20261127PD214/taiwan-investigation-2027-government-market.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-11-26T05:58:00.000Z",
-   "seenByGdelt": "2026-11-26T07:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-11-29T05:00:00.000Z",
    "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
     "TWN": {
      "level": "country",
      "terms": [
       "Taiwan"
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-26T07:49:16.689Z",
-   "lastSeenAt": "2026-11-26T07:49:16.689Z",
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
-    "score": 3,
+    "score": 4,
     "tier": "high",
     "topics": [
      {
@@ -6064,6 +5876,50 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia gains an edge? How Elon Musk's Starlink's is complicating Ukraine's drone war",
+   "url": "https://timesofindia.indiatimes.com/world/europe/russia-gains-an-edge-how-elon-musks-starlinks-is-complicating-ukraines-drone-war/articleshow/136259607.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-29T05:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
       ]
      }
     ]
@@ -6593,6 +6449,99 @@
    }
   },
   {
+   "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
+   "url": "http://www.leadertelegram.com/news/world/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/article_45bbd5a3-48b3-5ec2-9ac2-8062b6ca86ad.html",
+   "publisher": "leadertelegram.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-29T04:13:00.000Z",
+   "seenByGdelt": "2026-11-29T05:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "winnipegfreepress.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.winnipegfreepress.com/arts-and-life/life/greenpage/2026/11/28/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use",
+     "published": "2026-11-29T04:17:00.000Z",
+     "seenByGdelt": "2026-11-29T05:15:00.000Z"
+    },
+    {
+     "publisher": "thehindu.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece",
+     "published": "2026-11-29T05:47:00.000Z",
+     "seenByGdelt": "2026-11-29T07:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
+   "title": "Philippines' Department of National Defence hits China over criticism of Japan's military aid to nation",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/philippines039-department-of-national-defence-hits-china-over-criticism-of-japans-military-aid-to-nation",
+   "publisher": "thestar.com.my",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-29T05:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan raises 2026 GDP growth projection to 13.28% on strong AI demand",
    "url": "https://cedarnews.net/newstasks/1203125/taiwan-raises-2026-gdp-growth-projection-13/",
    "publisher": "cedarnews.net",
@@ -6900,14 +6849,14 @@
    }
   },
   {
-   "title": "South Korea spy agency denies offering China intel on Taiwan",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/south-korea-spy-agency-denies-offering-china-intel-on-taiwan/articleshow/136258486.cms",
+   "title": "South Korea denies Taiwan intelligence bargain with China over detained agents",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-korea-denies-taiwan-intelligence-bargain-with-china-over-detained-agents/articleshow/136259812.cms",
    "publisher": "indiatimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-29T03:30:00.000Z",
+   "seenByGdelt": "2026-11-29T05:15:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -6924,8 +6873,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-29T04:24:07.858Z",
-   "lastSeenAt": "2026-11-29T04:24:07.858Z",
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6936,14 +6885,14 @@
    }
   },
   {
-   "title": "China responds to Taiwan election with new call for 'reunification'; ruling DPP gains key cities",
-   "url": "https://www.businesstimes.com.sg/international/china-responds-taiwan-election-new-call-reunification-ruling-dpp-gains-key-cities",
-   "publisher": "businesstimes.com.sg",
+   "title": "China insists on 'reunification' after Taiwan governing party's poll gains - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
+   "url": "https://dominicanrepublicpost.com/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains/",
+   "publisher": "dominicanrepublicpost.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T04:00:00.000Z",
+   "published": "2026-11-29T05:25:00.000Z",
+   "seenByGdelt": "2026-11-29T06:30:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -6960,8 +6909,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-29T04:24:07.858Z",
-   "lastSeenAt": "2026-11-29T04:24:07.858Z",
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6969,6 +6918,114 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan's ruling DPP wins 6 local seats; analyst flags KMT chair's pro-China stance: Report",
+   "url": "https://aninews.in/news/world/asia/taiwans-ruling-dpp-wins-6-local-seats-analyst-flags-kmt-chairs-pro-china-stance-report20261129064858/",
+   "publisher": "aninews.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-29T05:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Why Taiwan's election results have drawn a response from Beijing",
+   "url": "https://news.az/news/why-taiwans-election-results-have-drawn-a-response-from-beijing",
+   "publisher": "news.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-29T07:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Mike Love, co-founder of Beach Boys and lead singer of 'California Girls,' has died at 85 | U.S.",
+   "url": "https://www.gjsentinel.com/news/us/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died/article_61ee1cb1-6b44-5717-b618-fc1e3b466452.html",
+   "publisher": "gjsentinel.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-29T05:00:00.000Z",
+   "seenByGdelt": "2026-11-29T06:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-29T07:41:08.119Z",
+   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "singer"
+    ]
    }
   },
   {
@@ -8008,41 +8065,6 @@
     "kind": "financial-product",
     "terms": [
      "dividend"
-    ]
-   }
-  },
-  {
-   "title": "SpaceX Shares Rise 6% as U.S. Trading Resumes After Thanksgiving",
-   "url": "https://econotimes.com/SpaceX-Shares-Rise-6-as-U-S-Trading-Resumes-After-Thanksgiving-1781067",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T10:50:00.000Z",
-   "seenByGdelt": "2026-11-27T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T13:42:10.738Z",
-   "lastSeenAt": "2026-11-27T13:42:10.738Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares rise"
     ]
    }
   }
