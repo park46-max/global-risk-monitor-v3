@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T01:49:01.681Z",
- "checkedAt": "2026-11-30T01:49:01.681Z",
- "lastSuccessAt": "2026-11-30T01:49:01.681Z",
+ "generatedAt": "2026-11-30T04:42:16.935Z",
+ "checkedAt": "2026-11-30T04:42:16.935Z",
+ "lastSuccessAt": "2026-11-30T04:42:16.935Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -80,9 +80,9 @@
   "droppedNoMatch": 0,
   "filteredNotices": 30,
   "filteredOffTopic": 17,
-  "groupedDuplicates": 14,
-  "incidentalMentions": 22,
-  "sensationalStyle": 2,
+  "groupedDuplicates": 29,
+  "incidentalMentions": 36,
+  "sensationalStyle": 0,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-11-30T01:49:01.681Z",
-   "lastSuccessAt": "2026-11-30T01:49:01.681Z",
+   "checkedAt": "2026-11-30T04:42:16.935Z",
+   "lastSuccessAt": "2026-11-30T04:42:16.935Z",
    "error": null,
-   "latestFile": "20261130014500",
-   "warning": "2 of 12 files could not be read this run"
+   "latestFile": "20261130044500",
+   "warning": "4 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261126020000": "ok",
-  "20261126021500": "ok",
-  "20261126023000": "ok",
-  "20261126024500": "ok",
-  "20261126030000": "ok",
-  "20261126031500": "ok",
-  "20261126033000": "ok",
-  "20261126034500": "ok",
-  "20261126040000": "ok",
-  "20261126041500": "ok",
-  "20261126043000": "ok",
   "20261126050000": "ok",
   "20261126051500": "ok",
   "20261126053000": "ok",
@@ -474,7 +463,19 @@
   "20261130010000": "ok",
   "20261130011500": "ok",
   "20261130013000": "missing",
-  "20261130014500": "missing"
+  "20261130014500": "missing",
+  "20261130020000": "ok",
+  "20261130021500": "ok",
+  "20261130023000": "ok",
+  "20261130024500": "ok",
+  "20261130030000": "ok",
+  "20261130031500": "ok",
+  "20261130033000": "ok",
+  "20261130034500": "ok",
+  "20261130040000": "missing",
+  "20261130041500": "missing",
+  "20261130043000": "missing",
+  "20261130044500": "missing"
  },
  "items": [
   {
@@ -2030,6 +2031,50 @@
    }
   },
   {
+   "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
+   "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T02:12:00.000Z",
+   "seenByGdelt": "2026-11-30T03:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Taiwan machinery makers see limited impact from proposed U.S. tariffs",
    "url": "https://focustaiwan.tw/business/202611270007",
    "publisher": "focustaiwan.tw",
@@ -2197,50 +2242,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China says tariff and trade wars serve no one's interests amid fresh US tariff plans",
-   "url": "https://www.newdelhitimes.com/china-says-tariff-and-trade-wars-serve-no-ones-interests-amid-fresh-us-tariff-plans/",
-   "publisher": "newdelhitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T07:39:00.000Z",
-   "seenByGdelt": "2026-11-27T12:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T13:42:10.738Z",
-   "lastSeenAt": "2026-11-27T13:42:10.738Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
       ]
      }
     ]
@@ -3050,94 +3051,6 @@
    }
   },
   {
-   "title": "Key Putin ally questions Ukraine war logic: 'Give Russia back to Mongolia?'",
-   "url": "https://www.moneycontrol.com/world/key-putin-ally-questions-ukraine-war-logic-give-russia-back-to-mongolia-article-14090573.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T02:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T04:23:29.381Z",
-   "lastSeenAt": "2026-11-28T04:23:29.381Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine…Russia War… Evening Number 1,739…Ukraine IS fighting More than Russia….",
-   "url": "https://politicaldog101.com/2026/11/ukrainerussia-war-evening-number-1739-ukraine-is-fighting-more-than-russia/",
-   "publisher": "politicaldog101.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T03:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T04:23:29.381Z",
-   "lastSeenAt": "2026-11-28T04:23:29.381Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "US targets China, EU with new tariffs, citing overcapacity",
    "url": "https://www.fultonsun.com/news/2026/nov/28/us-targets-china-eu-with-new-tariffs-citing/",
    "publisher": "fultonsun.com",
@@ -3226,50 +3139,6 @@
    }
   },
   {
-   "title": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks",
-   "url": "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926",
-   "publisher": "latintimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-28T05:11:00.000Z",
-   "seenByGdelt": "2026-11-28T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Kremlin"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "US steps up economic war against China",
    "url": "https://www.wsws.org/en/articles/2026/11/28/ojpy-n28.html",
    "publisher": "wsws.org",
@@ -3305,95 +3174,6 @@
       "label": "Security",
       "terms": [
        "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia's Hidden War Toll: Leaked Data Reveals Staggering Military Deaths in Ukraine",
-   "url": "https://openthemagazine.com/world/the-globetrotter-are-russias-dead-betraying-putin",
-   "publisher": "openthemagazine.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T06:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T07:39:48.020Z",
-   "lastSeenAt": "2026-11-28T07:39:48.020Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
-   "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
-   "publisher": "themoscowtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-28T09:21:00.000Z",
-   "seenByGdelt": "2026-11-28T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "army"
       ]
      }
     ]
@@ -4301,7 +4081,7 @@
      "seenByGdelt": "2026-11-29T12:00:00.000Z"
     }
    ],
-   "variantsTotal": 10
+   "variantsTotal": 11
   },
   {
    "title": "China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper",
@@ -5423,6 +5203,95 @@
    }
   },
   {
+   "title": "Ukraine War Crossroads: Trump's Warns Both Russia And Ukraine, And NATO's Dilemma - OpEd",
+   "url": "https://www.eurasiareview.com/30112026-ukraine-war-crossroads-trumps-warns-both-russia-and-ukraine-and-natos-dilemma-oped/",
+   "publisher": "eurasiareview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T00:55:00.000Z",
+   "seenByGdelt": "2026-11-30T03:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "As many as 38,000 children taken from Ukraine to Russia during war, report finds",
+   "url": "https://abc17news.com/news/top-stories/2026/11/29/as-many-as-38000-children-taken-from-ukraine-to-russia-during-war-report-finds/",
+   "publisher": "abc17news.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T01:01:00.000Z",
+   "seenByGdelt": "2026-11-30T03:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge",
    "url": "https://maritime-executive.com/editorials/us-cant-destroy-irans-missiles-chinas-will-be-a-far-greater-challenge",
    "publisher": "maritime-executive.com",
@@ -5458,6 +5327,138 @@
       "label": "Security",
       "terms": [
        "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Lavrov: Presence of NATO forces in Ukraine will increase risk of conflict with Russia",
+   "url": "https://en.apa.az/cis-countries/lavrov-presence-of-nato-forces-in-ukraine-will-increase-risk-of-conflict-with-russia-539223",
+   "publisher": "en.apa.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T02:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia is buying inflatable fighter jets and tanks from Chinese factories for a few hundred dollars — and they're built to fool far more than human eyes",
+   "url": "https://www.techradar.com/pro/russia-is-turning-to-chinese-made-inflatable-tanks-jets-and-fake-airfields-to-put-off-ukrainian-attacks",
+   "publisher": "techradar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T02:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "fighter jets"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kremlin Says European Push To Deploy Troops to Ukraine Is Hindering Peace Efforts",
+   "url": "https://news.antiwar.com/2026/11/29/kremlin-says-european-push-to-deploy-troops-to-ukraine-is-hindering-peace-efforts/",
+   "publisher": "antiwar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T03:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "institution",
+     "terms": [
+      "Kremlin"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
       ]
      }
     ]
@@ -5569,82 +5570,6 @@
     }
    ],
    "variantsTotal": 10
-  },
-  {
-   "title": "Hackers target Taiwan's semiconductor supply chain, fishing and food sectors",
-   "url": "https://www.digitimes.com/news/a20261126PD211/taiwan-automation-cybersecurity-government.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T02:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T04:30:07.072Z",
-   "lastSeenAt": "2026-11-27T04:30:07.072Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor",
-       "supply chain"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
-   "url": "https://www.digitimes.com/news/a20261126PD234/taiwan-investigation-overcapacity-2026-investment.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T02:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T04:30:07.072Z",
-   "lastSeenAt": "2026-11-27T04:30:07.072Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor",
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "From lab to fab: Taiwan's supply chain holds key to mass-producing silicon photonics and CPO",
@@ -6456,32 +6381,126 @@
    }
   },
   {
-   "title": "Ocean-inspired - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868636",
-   "publisher": "taipeitimes.com",
+   "title": "Taiwan shares open higher - Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611300001",
+   "publisher": "focustaiwan.tw",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T21:15:00.000Z",
+   "published": "2026-11-30T01:11:00.000Z",
+   "seenByGdelt": "2026-11-30T02:15:00.000Z",
    "matches": {
     "TWN": {
-     "level": "institution",
+     "level": "country",
      "terms": [
-      "Taipei"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-29T22:11:08.507Z",
-   "lastSeenAt": "2026-11-29T22:11:08.507Z",
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Distorted 'facts', personal attacks – how Taiwan's CTi News spreads falsehoods about Singapore",
+   "url": "https://www.channelnewsasia.com/singapore/cti-news-taiwan-falsehoods-lawrence-wong-6587296",
+   "publisher": "channelnewsasia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T02:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "4 Taiwan Candidates Facing China-Related Criminal Charges Lose Elections, a 5th Wins",
+   "url": "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T02:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Somalia: Somaliland Firefighters Join Disaster Response Training in Taiwan",
+   "url": "https://allafrica.com/stories/202611300067.html",
+   "publisher": "allafrica.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T03:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T04:42:16.935Z",
+   "lastSeenAt": "2026-11-30T04:42:16.935Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
    }
   },
   {
