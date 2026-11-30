@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T22:11:08.507Z",
- "checkedAt": "2026-11-29T22:11:08.507Z",
- "lastSuccessAt": "2026-11-29T22:11:08.507Z",
+ "generatedAt": "2026-11-30T01:49:01.681Z",
+ "checkedAt": "2026-11-30T01:49:01.681Z",
+ "lastSuccessAt": "2026-11-30T01:49:01.681Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 31,
-  "filteredOffTopic": 18,
-  "groupedDuplicates": 15,
-  "incidentalMentions": 20,
-  "sensationalStyle": 0,
+  "filteredNotices": 30,
+  "filteredOffTopic": 17,
+  "groupedDuplicates": 14,
+  "incidentalMentions": 22,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,26 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-11-29T22:11:08.507Z",
-   "lastSuccessAt": "2026-11-29T22:11:08.507Z",
+   "checkedAt": "2026-11-30T01:49:01.681Z",
+   "lastSuccessAt": "2026-11-30T01:49:01.681Z",
    "error": null,
-   "latestFile": "20261129221500"
+   "latestFile": "20261130014500",
+   "warning": "2 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261125221500": "ok",
-  "20261125230000": "ok",
-  "20261125231500": "ok",
-  "20261125233000": "ok",
-  "20261125234500": "ok",
-  "20261126000000": "ok",
-  "20261126001500": "ok",
-  "20261126003000": "ok",
-  "20261126004500": "ok",
-  "20261126010000": "ok",
-  "20261126011500": "missing",
-  "20261126013000": "ok",
-  "20261126014500": "ok",
   "20261126020000": "ok",
   "20261126021500": "ok",
   "20261126023000": "ok",
@@ -474,7 +462,19 @@
   "20261129213000": "ok",
   "20261129214500": "ok",
   "20261129220000": "ok",
-  "20261129221500": "ok"
+  "20261129221500": "ok",
+  "20261129230000": "ok",
+  "20261129231500": "ok",
+  "20261129233000": "ok",
+  "20261129234500": "ok",
+  "20261130000000": "ok",
+  "20261130001500": "ok",
+  "20261130003000": "ok",
+  "20261130004500": "ok",
+  "20261130010000": "ok",
+  "20261130011500": "ok",
+  "20261130013000": "missing",
+  "20261130014500": "missing"
  },
  "items": [
   {
@@ -725,96 +725,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian foreign minister says military action was never directed against Libya",
-   "url": "https://www.straitstimes.com/world/europe/ukrainian-foreign-minister-says-military-action-was-never-directed-against-libya",
-   "publisher": "straitstimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T00:00:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T01:46:08.190Z",
-   "lastSeenAt": "2026-11-27T01:46:08.190Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "foreign minister"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Russian Diplomat Warns Nuclear War 'Inching Closer' With NATO",
-   "url": "https://www.newsweek.com/putin-russia-nuclear-war-inching-closer-nato-12772118",
-   "publisher": "newsweek.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T00:00:00.000Z",
-   "seenByGdelt": "2026-11-27T01:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T01:46:08.190Z",
-   "lastSeenAt": "2026-11-27T01:46:08.190Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "NATO",
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomat"
       ]
      }
     ]
@@ -2076,88 +1986,47 @@
    }
   },
   {
-   "title": "Meet the rising Taipei mayoral candidate who's also sanctioned by China",
-   "url": "http://www.wdtimes.com/news/world/meet-the-rising-taipei-mayoral-candidate-whos-also-sanctioned-by-china/article_505643f1-6f28-5b3e-bae1-942a3a3bd594.html",
-   "publisher": "wdtimes.com",
+   "title": "8 takeaways on Ukraine's stolen children as war with Russia nears its 5th year",
+   "url": "https://www.cbsnews.com/news/ukraine-stolen-children-indoctrination-russia-60-minutes/",
+   "publisher": "cbsnews.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-11-27T01:00:00.000Z",
-   "seenByGdelt": "2026-11-27T02:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-11-30T00:45:00.000Z",
    "matches": {
-    "CHN": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "China"
+      "Russia"
      ],
      "role": "shared"
     },
-    "TWN": {
-     "level": "institution",
+    "UKR": {
+     "level": "country",
      "terms": [
-      "Taipei"
+      "Ukraine"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-27T04:30:07.072Z",
-   "lastSeenAt": "2026-11-27T04:30:07.072Z",
+   "firstSeenAt": "2026-11-30T01:49:01.681Z",
+   "lastSeenAt": "2026-11-30T01:49:01.681Z",
    "relevance": {
     "score": 4,
     "tier": "high",
     "topics": [
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "sanctioned"
+       "war"
       ]
      }
     ]
    },
-   "variants": [
-    {
-     "publisher": "the-messenger.com",
-     "publisherId": "gdelt",
-     "url": "https://www.the-messenger.com/news/world/article_7774ed6f-b924-5489-ac78-9ca65b3ef584.html",
-     "published": "2026-11-27T01:18:00.000Z",
-     "seenByGdelt": "2026-11-27T02:45:00.000Z"
-    },
-    {
-     "publisher": "dailyadvance.com",
-     "publisherId": "gdelt",
-     "url": "http://www.dailyadvance.com/news/world/meet-the-rising-mayoral-candidate-in-taiwan-whos-also-sanctioned-by-china/article_14572ba9-4849-543b-bfec-b942e41fbf7f.html",
-     "published": "2026-11-27T01:18:00.000Z",
-     "seenByGdelt": "2026-11-27T05:00:00.000Z"
-    },
-    {
-     "publisher": "hindustantimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.hindustantimes.com/world-news/puma-shen-taiwans-rising-taepei-mayoral-candidate-who-is-also-sanctioned-by-china-101795742729439.html",
-     "published": "2026-11-27T01:55:00.000Z",
-     "seenByGdelt": "2026-11-27T02:15:00.000Z"
-    },
-    {
-     "publisher": "idahopress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.idahopress.com/news/world/meet-the-rising-mayoral-candidate-in-taiwan-whos-also-sanctioned-by-china/article_755aca76-3093-5cd9-ba07-87aafb661ccc.html",
-     "published": "2026-11-27T08:29:00.000Z",
-     "seenByGdelt": "2026-11-27T09:30:00.000Z"
-    },
-    {
-     "publisher": "dailyexcelsior.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.dailyexcelsior.com/meet-the-rising-mayoral-candidate-in-taiwan-whos-also-sanctioned-by-china/",
-     "published": null,
-     "seenByGdelt": "2026-11-27T13:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 5,
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -2249,50 +2118,6 @@
    }
   },
   {
-   "title": "US unveils new tariffs of up to 40% on China, EU and 12 others",
-   "url": "http://www.bignewsnetwork.com/news/279454307/us-unveils-new-tariffs-of-up-to-40-on-china-eu-and-12-others",
-   "publisher": "bignewsnetwork.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T06:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T07:47:17.748Z",
-   "lastSeenAt": "2026-11-27T07:47:17.748Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan seeks to lock in 15% US tariff to shield AI server and chip exports",
    "url": "https://www.digitimes.com/news/a20261126PD232/taiwan-exports-2026-taipei-investigation.html",
    "publisher": "digitimes.com",
@@ -2357,50 +2182,6 @@
      "level": "country",
      "terms": [
       "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T07:47:17.748Z",
-   "lastSeenAt": "2026-11-27T07:47:17.748Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US tariffs: India gets an edge over China, Vietnam, Bangladesh—but what must New Delhi do to secure it?",
-   "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
-   "publisher": "livemint.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T06:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
      ],
      "role": "shared"
     }
@@ -2903,50 +2684,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "Regulators Move Two Uranium Plants Forward That Could Loosen Russia's Grip On US Nuclear Fuel",
-   "url": "https://dailycaller.com/2026/11/27/nrc-uranium-enrichment-general-matter-paducah-orano-oak-ridge-russia/",
-   "publisher": "dailycaller.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T19:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T19:23:40.744Z",
-   "lastSeenAt": "2026-11-27T19:23:40.744Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Nuclear arsenals of Russia, the USA and China: how many warheads do the three powers have",
    "url": "https://www.odnako.org/nuclear-arsenals-of-russia-the-usa-and-china-how-many-warheads-do-the-three-powers-have/",
    "publisher": "odnako.org",
@@ -3128,94 +2865,6 @@
       "label": "Security",
       "terms": [
        "nuclear"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Flotilla Turns Back After Ukraine Sinks Warship",
-   "url": "https://www.kyivpost.com/post/91458",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T23:46:00.000Z",
-   "seenByGdelt": "2026-11-28T00:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T01:44:19.379Z",
-   "lastSeenAt": "2026-11-28T01:44:19.379Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "warship"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine corn prices hit lowest since Russia's 2022 invasion | Hellenic Shipping News Worldwide",
-   "url": "https://www.hellenicshippingnews.com/ukraine-corn-prices-hit-lowest-since-russias-2022-invasion/",
-   "publisher": "hellenicshippingnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T00:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T01:44:19.379Z",
-   "lastSeenAt": "2026-11-28T01:44:19.379Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
       ]
      }
     ]
@@ -5642,6 +5291,182 @@
    }
   },
   {
+   "title": "Libyan summons ambassador to Ukraine over attacks on Russian vessels in Benghazi-Xinhua",
+   "url": "https://english.news.cn/africa/20261130/038330ace2d949eaa98d830d51eafff4/c.html",
+   "publisher": "english.news.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T00:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T01:49:01.681Z",
+   "lastSeenAt": "2026-11-30T01:49:01.681Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summons ambassador"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia's Chinese Competitors",
+   "url": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/",
+   "publisher": "247wallst.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T00:34:00.000Z",
+   "seenByGdelt": "2026-11-30T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T01:49:01.681Z",
+   "lastSeenAt": "2026-11-30T01:49:01.681Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine Vows No War in Libya, As Sybiha Clarifies Targeted Actions Against Russian Assets in Benghazi – NaturalNews.com",
+   "url": "https://www.naturalnews.com/2026-11-29-ukraine-no-war-libya-sybiha-clarifies-actions.html",
+   "publisher": "naturalnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T00:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T01:49:01.681Z",
+   "lastSeenAt": "2026-11-30T01:49:01.681Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge",
+   "url": "https://maritime-executive.com/editorials/us-cant-destroy-irans-missiles-chinas-will-be-a-far-greater-challenge",
+   "publisher": "maritime-executive.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T01:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T01:49:01.681Z",
+   "lastSeenAt": "2026-11-30T01:49:01.681Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power",
    "url": "https://www.nbcnews.com/world/taiwan/taiwan-votes-end-nuclear-free-homeland-policy-nuclear-power-rcna611757",
    "publisher": "nbcnews.com",
@@ -5743,7 +5568,7 @@
      "seenByGdelt": "2026-11-29T18:00:00.000Z"
     }
    ],
-   "variantsTotal": 9
+   "variantsTotal": 10
   },
   {
    "title": "Hackers target Taiwan's semiconductor supply chain, fishing and food sectors",
