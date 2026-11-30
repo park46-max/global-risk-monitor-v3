@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T08:04:40.489Z",
- "checkedAt": "2026-11-30T08:04:40.489Z",
- "lastSuccessAt": "2026-11-30T08:04:40.489Z",
+ "generatedAt": "2026-11-30T10:43:31.262Z",
+ "checkedAt": "2026-11-30T10:43:31.262Z",
+ "lastSuccessAt": "2026-11-30T10:43:31.262Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 33,
-  "filteredOffTopic": 19,
-  "groupedDuplicates": 47,
-  "incidentalMentions": 40,
-  "sensationalStyle": 3,
+  "filteredNotices": 35,
+  "filteredOffTopic": 20,
+  "groupedDuplicates": 28,
+  "incidentalMentions": 33,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-11-30T08:04:40.489Z",
-   "lastSuccessAt": "2026-11-30T08:04:40.489Z",
+   "checkedAt": "2026-11-30T10:43:31.262Z",
+   "lastSuccessAt": "2026-11-30T10:43:31.262Z",
    "error": null,
-   "latestFile": "20261130080000"
+   "latestFile": "20261130104500",
+   "warning": "2 of 11 files could not be read this run"
   }
  },
  "files": {
-  "20261126081500": "ok",
-  "20261126083000": "ok",
-  "20261126084500": "ok",
-  "20261126090000": "ok",
-  "20261126091500": "ok",
-  "20261126093000": "ok",
-  "20261126094500": "ok",
-  "20261126100000": "ok",
-  "20261126101500": "ok",
-  "20261126103000": "ok",
   "20261126110000": "ok",
   "20261126111500": "ok",
   "20261126113000": "ok",
@@ -473,61 +464,20 @@
   "20261130071500": "ok",
   "20261130073000": "ok",
   "20261130074500": "ok",
-  "20261130080000": "ok"
+  "20261130080000": "ok",
+  "20261130081500": "ok",
+  "20261130083000": "ok",
+  "20261130084500": "ok",
+  "20261130090000": "ok",
+  "20261130091500": "ok",
+  "20261130093000": "ok",
+  "20261130094500": "ok",
+  "20261130100000": "ok",
+  "20261130101500": "ok",
+  "20261130103000": "missing",
+  "20261130104500": "missing"
  },
  "items": [
-  {
-   "title": "EU envoy backs India's diplomatic efforts for Ukraine truce, extends solidarity to safeguard energy security",
-   "url": "https://aninews.in/news/world/asia/eu-envoy-backs-indias-diplomatic-efforts-for-ukraine-truce-extends-solidarity-to-safeguard-energy-security20261127140546/",
-   "publisher": "aninews.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T09:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T10:26:58.789Z",
-   "lastSeenAt": "2026-11-27T13:42:10.738Z",
-   "relevance": {
-    "score": 9,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomatic",
-       "envoy"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "energy security"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
   {
    "title": "Chips and rare earth elements keep the US-China truce fragile",
    "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/29/2003868570",
@@ -731,113 +681,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "Kim Jong-un suspends military aid to Russia after diplomatic row over South Korea",
-   "url": "https://londonlovesbusiness.com/kim-jong-un-suspends-military-aid-to-russia-after-diplomatic-row-over-south-korea/",
-   "publisher": "londonlovesbusiness.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T08:37:00.000Z",
-   "seenByGdelt": "2026-11-27T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T10:26:58.789Z",
-   "lastSeenAt": "2026-11-27T10:26:58.789Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomatic"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "EU envoy Jean-Eric Paquet calls new US tariff basis \"not very convincing\", says India-EU FTA is rather \"long-term framework\"",
-   "url": "https://aninews.in/news/world/asia/eu-envoy-jean-eric-paquet-calls-new-us-tariff-basis-not-very-convincing-says-india-eu-fta-is-rather-long-term-framework20261127135416/",
-   "publisher": "aninews.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T09:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T10:26:58.789Z",
-   "lastSeenAt": "2026-11-27T10:26:58.789Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "bignewsnetwork.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.bignewsnetwork.com/news/279465595/eu-envoy-jean-eric-paquet-calls-new-us-tariff-basis-not-very-convincing-says-india-eu-fta-is-rather-long-term-framework",
-     "published": null,
-     "seenByGdelt": "2026-11-27T09:45:00.000Z"
-    },
-    {
-     "publisher": "heraldglobe.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.heraldglobe.com/news/279465595/eu-envoy-jean-eric-paquet-calls-new-us-tariff-basis-not-very-convincing-says-india-eu-fta-is-rather-long-term-framework",
-     "published": null,
-     "seenByGdelt": "2026-11-27T11:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
   },
   {
    "title": "Dutch PM to discuss US MATCH Act chipmaking export controls with Trump at G20",
@@ -1690,6 +1533,50 @@
    }
   },
   {
+   "title": "Nearly half of Poles Back Cutting Diplomatic Ties with Russia After Missile Incursions",
+   "url": "https://www.kyivpost.com/post/91557",
+   "publisher": "kyivpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T06:21:00.000Z",
+   "seenByGdelt": "2026-11-30T09:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomatic"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "US trade delegation meets Commerce Secretary Rajesh Agrawal as talks begin to finalise bilateral trade deal",
    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526309.html",
    "publisher": "webindia123.com",
@@ -1708,7 +1595,7 @@
     }
    },
    "firstSeenAt": "2026-11-30T08:04:40.489Z",
-   "lastSeenAt": "2026-11-30T08:04:40.489Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -1725,6 +1612,95 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US trade negotiators in Delhi as 25% tariff threat puts deal in focus",
+   "url": "https://www.moneycontrol.com/news/business/us-trade-negotiators-in-delhi-as-25-tariff-threat-puts-deal-in-focus-14091706.html",
+   "publisher": "moneycontrol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T08:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "negotiators"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "tariff"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US and India Advance Bilateral Trade Pact Talks Amid Tariff Proposals",
+   "url": "https://dailypioneer.com/business/us-team-in-india-for-trade-pact-talks-official",
+   "publisher": "dailypioneer.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T10:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "bilateral",
+       "pact"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "tariff"
       ]
      }
     ]
@@ -1997,77 +1973,6 @@
    "source": {
     "tier": "established"
    }
-  },
-  {
-   "title": "Chinese business community urges US to withdraw proposed Section 301 tariff hikes: CCPIT",
-   "url": "https://www.globaltimes.cn/page/202611/1375183.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T10:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-27T10:26:58.789Z",
-   "lastSeenAt": "2026-11-27T10:26:58.789Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   },
-   "variants": [
-    {
-     "publisher": "english.news.cn",
-     "publisherId": "gdelt",
-     "tier": "state",
-     "url": "https://english.news.cn/20261127/b348331c56ab4f0e8e4a0dd256058e53/c.html",
-     "published": null,
-     "seenByGdelt": "2026-11-27T13:15:00.000Z"
-    },
-    {
-     "publisher": "pakistantoday.com.pk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.pakistantoday.com.pk/2026/11/27/chinese-business-community-urges-us-to-withdraw-proposed-section-301-tariff-hikes-ccpit",
-     "published": "2026-11-27T16:09:00.000Z",
-     "seenByGdelt": "2026-11-27T20:15:00.000Z"
-    },
-    {
-     "publisher": "en.people.cn",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://en.people.cn/n3/2026/1128/c90000-20524132.html",
-     "published": null,
-     "seenByGdelt": "2026-11-28T02:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 3
   },
   {
    "title": "From declaration to feasibility: America, China, Russia and the future of nuclear talks – European Council on Foreign Relations",
@@ -2931,161 +2836,6 @@
    }
   },
   {
-   "title": "Ukrainian forces capture two Georgians fighting for Russian army, project says",
-   "url": "https://news.az/news/ukrainian-forces-capture-two-georgians-fighting-for-russian-army-project-says",
-   "publisher": "news.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "army"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Forces Inflict Heavy Losses on Ukrainian Troops Across Front Line – MoD",
-   "url": "https://sputnikglobe.com/20261128/russian-forces-inflict-heavy-losses-on-ukrainian-troops-across-front-line--mod-1125155328.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T10:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "front line",
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   },
-   "variants": [
-    {
-     "publisher": "sputnikglobe.com",
-     "publisherId": "gdelt",
-     "tier": "state",
-     "url": "https://sputnikglobe.com/20261129/russian-forces-inflict-heavy-losses-on-ukrainian-troops-along-front-line--mod-1125159123.html",
-     "published": null,
-     "seenByGdelt": "2026-11-29T12:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Russian, Ukrainian drone attacks injure at least 16, officials say",
-   "url": "https://aa.com.tr/en/eurasia/russian-ukrainian-drone-attacks-injure-at-least-16-officials-say/4141176",
-   "publisher": "aa.com.tr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T11:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T13:27:15.217Z",
-   "lastSeenAt": "2026-11-28T13:27:15.217Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attacks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "wn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://article.wn.com/view/2026/11/28/Russia_Ukraine_drone_attacks_injure_at_least_16_people/",
-     "published": null,
-     "seenByGdelt": "2026-11-28T13:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "Ukraine Sank A Russian Warship On Italy's Doorstep... Now Rome Is Turning On Zelensky",
    "url": "http://www.zerohedge.com/geopolitical/ukraine-sank-russian-warship-italys-doorstep-now-rome-turning-zelensky",
    "publisher": "zerohedge.com",
@@ -3785,7 +3535,7 @@
      "seenByGdelt": "2026-11-29T12:00:00.000Z"
     }
    ],
-   "variantsTotal": 11
+   "variantsTotal": 12
   },
   {
    "title": "China Is Winning The Open-Weight AI War As US Firms Flock To Models Up To 30x Cheaper",
@@ -5183,6 +4933,50 @@
    }
   },
   {
+   "title": "Ukraine War, Day 1,740: 6+ Civilians Murdered, Dozens Wounded by Russia",
+   "url": "https://eaworldview.com/2026/11/ukraine-war-russia-murders-5-civilians-wounds-dozens/",
+   "publisher": "eaworldview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T07:06:00.000Z",
+   "seenByGdelt": "2026-11-30T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Ukraine…Russia War… Evening Number 1,741…Putin = Hitler…..Zelensky…..",
    "url": "https://politicaldog101.com/2026/11/ukrainerussia-war-evening-number-1741-putin-hitler-zelensky/",
    "publisher": "politicaldog101.com",
@@ -5218,6 +5012,183 @@
       "label": "Security",
       "terms": [
        "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US lawmakers to question Nvidia's Huang over China espionage fears",
+   "url": "https://www.business-standard.com/world-news/us-lawmakers-to-question-nvidia-s-huang-over-chip-sales-to-china-spying-126113000192_1.html",
+   "publisher": "business-standard.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T08:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "espionage"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine's Strike on Russian Warship in Libya Raises Fears of Wider International Confrontation",
+   "url": "https://article.wn.com/view/2026/11/30/Ukraine_s_Strike_on_Russian_Warship_in_Libya_Raises_Fears_of/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T08:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "warship"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Angry intervention by Russia: Are you crazy at NATO - What is happening: Ukraine asks for a truce, turmoil in Romania",
+   "url": "https://www.bankingnews.gr/diethni/articles/914008/angry-intervention-by-russia-are-you-crazy-at-nato-what-is-happening-ukraine-asks-for-a-truce-turmoil-in-romania",
+   "publisher": "bankingnews.gr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T09:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce",
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Lavrov has warned about the possible increase in the risks of a direct clash between Russia and NATO in Ukraine",
+   "url": "https://nt.am/en/news/364079/",
+   "publisher": "nt.am",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
       ]
      }
     ]
@@ -5812,43 +5783,6 @@
    }
   },
   {
-   "title": "Taiwan raises 2026 GDP growth projection to 13.28% on strong AI demand",
-   "url": "https://cedarnews.net/newstasks/1203125/taiwan-raises-2026-gdp-growth-projection-13/",
-   "publisher": "cedarnews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T09:01:00.000Z",
-   "seenByGdelt": "2026-11-27T09:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T10:26:58.789Z",
-   "lastSeenAt": "2026-11-27T13:42:10.738Z",
-   "relevance": {
-    "score": 2,
-    "tier": "medium",
-    "topics": [
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "GDP"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan's Economy Expected to Grow at its Fastest Rate in Nearly 50 Years",
    "url": "https://cedarnews.net/newstasks/1203693/taiwans-economy-expected-grow-fastest-rate-nearly/",
    "publisher": "cedarnews.net",
@@ -6119,111 +6053,6 @@
    }
   },
   {
-   "title": "Somalia: Somaliland Firefighters Join Disaster Response Training in Taiwan",
-   "url": "https://allafrica.com/stories/202611300067.html",
-   "publisher": "allafrica.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T03:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T04:42:16.935Z",
-   "lastSeenAt": "2026-11-30T04:42:16.935Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan manufacturing conditions improve in October on AI demand: TIER",
-   "url": "https://focustaiwan.tw/business/202611300006",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T04:44:00.000Z",
-   "seenByGdelt": "2026-11-30T07:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T08:04:40.489Z",
-   "lastSeenAt": "2026-11-30T08:04:40.489Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Gigabyte Technology: Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T05:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-30T08:04:40.489Z",
-   "lastSeenAt": "2026-11-30T08:04:40.489Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "thehindu.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
-     "published": "2026-11-30T06:45:00.000Z",
-     "seenByGdelt": "2026-11-30T08:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "PNG leader says he closed Taiwan office to win China's UN backing - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
    "url": "https://dominicanrepublicpost.com/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing/",
    "publisher": "dominicanrepublicpost.com",
@@ -6285,7 +6114,7 @@
     }
    },
    "firstSeenAt": "2026-11-30T08:04:40.489Z",
-   "lastSeenAt": "2026-11-30T08:04:40.489Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6383,6 +6212,35 @@
    }
   },
   {
+   "title": "Taipei election result reflects desire for political balance: Scholar",
+   "url": "https://focustaiwan.tw/politics/202611300009",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T07:34:00.000Z",
+   "seenByGdelt": "2026-11-30T10:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "fake Facebook accounts: Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts/articleshow/136282470.cms",
    "publisher": "indiatimes.com",
@@ -6455,6 +6313,266 @@
    }
   },
   {
+   "title": "Taiwan's Gigabyte probes reports about Nvidia server found in China",
+   "url": "https://www.philstar.com/business/technology/2026/11/30/2573698/taiwans-gigabyte-probes-reports-about-nvidia-server-found-china",
+   "publisher": "philstar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T08:09:00.000Z",
+   "seenByGdelt": "2026-11-30T09:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "indiatimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://economictimes.indiatimes.com/tech/technology/taiwans-gigabyte-probes-reports-about-nvidia-server-found-in-china/articleshow/136288776.cms",
+     "published": null,
+     "seenByGdelt": "2026-11-30T09:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "U.S. dollar closes higher on Taipei forex market",
+   "url": "https://focustaiwan.tw/business/202611300011",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T08:17:00.000Z",
+   "seenByGdelt": "2026-11-30T10:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Do Taiwan's local elections have broader implications for relations with China? – The Irish Times",
+   "url": "https://www.irishtimes.com/world/2026/11/30/do-taiwans-local-elections-have-broader-implications-for-relations-with-china/",
+   "publisher": "irishtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T10:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Hunger Games: Sunrise on the Reaping beats Focker In-Law and Hexed at US, Canada box office. Earns $83.5 million in 5 days",
+   "url": "https://economictimes.indiatimes.com/magazines/panache/hunger-games-sunrise-on-the-reaping-beats-focker-in-law-and-hexed-at-us-canada-box-office-earns-83-5-million-in-5-days/articleshow/136286415.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-11-30T08:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "box office"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core US Treasury Bond UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70257613-amundi-core-us-treasury-bond-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T09:09:00.000Z",
+   "seenByGdelt": "2026-11-30T09:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US TIPS Ultrashort UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70257611-amundi-us-tips-ultrashort-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T09:09:00.000Z",
+   "seenByGdelt": "2026-11-30T09:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi MSCI USA ESG Broad Transition UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70257204-amundi-msci-usa-esg-broad-transition-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T08:39:00.000Z",
+   "seenByGdelt": "2026-11-30T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
    "title": "China Box Office: Disney's 'Hexed' Conjures Top Spot",
    "url": "https://variety.com/2026/film/box-office/china-box-office-hexed-clayface-1236960644/",
    "publisher": "variety.com",
@@ -6487,6 +6605,42 @@
     "group": "entertainment",
     "terms": [
      "box office"
+    ]
+   }
+  },
+  {
+   "title": "Dad's haunting last photo before teen daughter and boyfriend stabbed him to death | US | News",
+   "url": "https://www.express.co.uk/news/us/2269277/dads-chilling-last-photo-teen",
+   "publisher": "express.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-11-30T07:00:00.000Z",
+   "seenByGdelt": "2026-11-30T09:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-11-30T10:43:31.262Z",
+   "lastSeenAt": "2026-11-30T10:43:31.262Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "stabbed"
     ]
    }
   },
@@ -7354,183 +7508,6 @@
     "kind": "financial-product",
     "terms": [
      "ETF"
-    ]
-   }
-  },
-  {
-   "title": "Vale Shares Jump 4.69% as China Steel Stays Weak",
-   "url": "https://www.riotimesonline.com/iron-ore-markets-latam-friday-november-27-2026/",
-   "publisher": "riotimesonline.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-28T01:01:00.000Z",
-   "seenByGdelt": "2026-11-28T01:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-28T01:44:19.379Z",
-   "lastSeenAt": "2026-11-28T01:44:19.379Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares jump"
-    ]
-   }
-  },
-  {
-   "title": "arena Welcomes NCAA Champion And U.S. National Champion Maximus Williamson To Its Roster",
-   "url": "https://swimswam.com/arena-welcomes-ncaa-champion-and-u-s-national-champion-maximus-williamson-to-its-roster/",
-   "publisher": "swimswam.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-27T20:42:00.000Z",
-   "seenByGdelt": "2026-11-28T01:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-28T01:44:19.379Z",
-   "lastSeenAt": "2026-11-28T01:44:19.379Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NCAA"
-    ]
-   }
-  },
-  {
-   "title": "Stock market news: U.S. shares rise Friday",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-rise-and-keep-wall-street-on-track-to-close-out-an-erratic-week-with-big-gains/",
-   "publisher": "bnnbloomberg.ca",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T19:23:40.744Z",
-   "lastSeenAt": "2026-11-27T19:23:40.744Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares rise"
-    ]
-   }
-  },
-  {
-   "title": "Stock market news: U.S. shares jump to close out an erratic week",
-   "url": "https://www.cp24.com/news/money/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/",
-   "publisher": "cp24.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T19:23:40.744Z",
-   "lastSeenAt": "2026-11-27T19:23:40.744Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares jump"
-    ]
-   }
-  },
-  {
-   "title": "Ukrainian govt authorizes PlayCity to conduct scheduled inspections of lottery operators",
-   "url": "https://en.interfax.com.ua/news/telecom/1243783.html",
-   "publisher": "interfax.com.ua",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-27T19:30:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-27T19:23:40.744Z",
-   "lastSeenAt": "2026-11-27T19:23:40.744Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "lottery"
     ]
    }
   }
