@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T05:30:04.746Z",
- "checkedAt": "2026-12-01T05:30:04.746Z",
- "lastSuccessAt": "2026-12-01T05:30:04.746Z",
+ "generatedAt": "2026-12-01T08:55:36.259Z",
+ "checkedAt": "2026-12-01T08:55:36.259Z",
+ "lastSuccessAt": "2026-12-01T08:55:36.259Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 37,
-  "filteredOffTopic": 35,
+  "filteredNotices": 40,
+  "filteredOffTopic": 34,
   "groupedDuplicates": 42,
-  "incidentalMentions": 23,
-  "sensationalStyle": 2,
+  "incidentalMentions": 38,
+  "sensationalStyle": 6,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,26 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-01T05:30:04.746Z",
-   "lastSuccessAt": "2026-12-01T05:30:04.746Z",
+   "checkedAt": "2026-12-01T08:55:36.259Z",
+   "lastSuccessAt": "2026-12-01T08:55:36.259Z",
    "error": null,
-   "latestFile": "20261201053000"
+   "latestFile": "20261201090000",
+   "warning": "2 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261127054500": "ok",
-  "20261127060000": "ok",
-  "20261127061500": "ok",
-  "20261127063000": "ok",
-  "20261127064500": "ok",
-  "20261127070000": "ok",
-  "20261127071500": "ok",
-  "20261127073000": "ok",
-  "20261127074500": "ok",
-  "20261127080000": "ok",
-  "20261127081500": "ok",
-  "20261127083000": "missing",
-  "20261127084500": "ok",
   "20261127090000": "ok",
   "20261127091500": "ok",
   "20261127093000": "ok",
@@ -473,7 +461,19 @@
   "20261201044500": "ok",
   "20261201050000": "ok",
   "20261201051500": "ok",
-  "20261201053000": "ok"
+  "20261201053000": "ok",
+  "20261201061500": "ok",
+  "20261201063000": "ok",
+  "20261201064500": "ok",
+  "20261201070000": "ok",
+  "20261201071500": "ok",
+  "20261201073000": "ok",
+  "20261201074500": "ok",
+  "20261201080000": "ok",
+  "20261201081500": "missing",
+  "20261201083000": "ok",
+  "20261201084500": "missing",
+  "20261201090000": "ok"
  },
  "items": [
   {
@@ -672,139 +672,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "New Us Tariff Proposal Puts the Fragile Washington-Beijing Trade Truce Under Pressure Before January 10",
-   "url": "https://www.latintimes.com/us-proposes-tariffs-chinese-imports-trade-truce-601887",
-   "publisher": "latintimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-28T05:35:00.000Z",
-   "seenByGdelt": "2026-11-28T09:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "institution",
-     "terms": [
-      "Beijing"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine ready for Black Sea ceasefire, Foreign Minister says",
-   "url": "https://www.azernews.az/region/268259.html",
-   "publisher": "azernews.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-28T06:29:00.000Z",
-   "seenByGdelt": "2026-11-28T08:30:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-28T10:13:35.983Z",
-   "lastSeenAt": "2026-11-28T10:13:35.983Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "foreign minister"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Nuclear Weapons in Space: What the Outer Space Treaty Says as Russia Faces Fresh Satellite Allegation",
-   "url": "https://www.rozanaspokesman.com/news/world/281126/nuclear-armed-satellite-allegation-why-verifying-what-is-on-board-is.html",
-   "publisher": "rozanaspokesman.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T06:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-28T07:39:48.020Z",
-   "lastSeenAt": "2026-11-28T07:39:48.020Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "weapons"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "treaty"
       ]
      }
     ]
@@ -1877,6 +1744,230 @@
    }
   },
   {
+   "title": "India-US trade deal may be concluded by December 15; G20 Summit announcement likely",
+   "url": "https://www.thehindubusinessline.com/news/india-us-trade-deal-may-be-substantially-concluded-by-december-15-says-former-ustr-official/article71763962.ece",
+   "publisher": "thehindubusinessline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:07:00.000Z",
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US trade deal may see announcement at G20 summit on December 14-15: US-India forum advisor",
+   "url": "http://www.bignewsnetwork.com/news/279476475/india-us-trade-deal-may-see-announcement-at-g20-summit-on-december-14-15-us-india-forum-advisor",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T06:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India US trade deal: BTA may be announced at upcoming G20 summit, says US India forum advisor",
+   "url": "https://www.businesstoday.in/latest/economy/story/india-us-trade-deal-bta-may-be-announced-at-upcoming-g20-summit-says-us-india-forum-advisor-570446-2026-12-01",
+   "publisher": "businesstoday.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:48:00.000Z",
+   "seenByGdelt": "2026-12-01T07:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Pakistan Army Chief Urges Diplomacy to Resolve US-Iran Conflict",
+   "url": "https://www.khaama.com/pakistan-army-chief-us-iran-diplomacy-russia-mediation/",
+   "publisher": "khaama.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T07:19:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomacy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US trade deal announcement likely during G20 summit",
+   "url": "https://www.siasat.com/india-us-trade-deal-announcement-likely-during-g20-summit-3590862/",
+   "publisher": "siasat.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "US Black Friday Sales Hit Record High Despite Inflation and Iran War Impact",
    "url": "https://gulfnews.com/world/americas/black-friday-shopping-us-shoppers-face-higher-prices-as-iran-war-hits-economy-1.500764710",
    "publisher": "gulfnews.com",
@@ -2293,50 +2384,6 @@
    }
   },
   {
-   "title": "US steps up economic war against China",
-   "url": "https://www.wsws.org/en/articles/2026/11/28/ojpy-n28.html",
-   "publisher": "wsws.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-28T06:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-28T07:39:48.020Z",
-   "lastSeenAt": "2026-11-28T07:39:48.020Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan elections in focus: How China's alleged AI campaign and military pressure are shaping the stakes",
    "url": "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
    "publisher": "moneycontrol.com",
@@ -2680,61 +2727,6 @@
    }
   },
   {
-   "title": "RIGHT SPEAK: 115 Combat Clashes (10 Kostiantynivka, 8 Pokrovsk, 4 Lyman); UKR Launches Massive Attack on Moscow Obl; UKR Plans to Destroy Putin's Bridge ENTIRELY; UKR Wants Kushner Off Peace Talks; Starlink Forces UKR to Fight With Brakes On; WAPO: Iran Used Starlink Against US Forces; RU Hits Office, Kindergarten (Deaths/Injuries); UKR HITS: 3 Oil Sites, Export Hub, LIVE UPDATES, DETAILS & MORE",
-   "url": "http://www.rightspeak.net/2026/11/115-combat-clashes-10-kostiantynivka-8.html",
-   "publisher": "rightspeak.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Moscow"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-29T10:14:03.392Z",
-   "lastSeenAt": "2026-11-29T10:14:03.392Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "investmentwatchblog.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.investmentwatchblog.com/iran-used-starlink-to-attack-u-s-forces/",
-     "published": "2026-11-29T14:56:00.000Z",
-     "seenByGdelt": "2026-11-29T17:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "Chinese embassy rebukes US pressure over Dominican telecom project; expert warns against political meddling for geopolitical purposes",
    "url": "https://www.globaltimes.cn/page/202611/1375262.shtml",
    "publisher": "globaltimes.cn",
@@ -2776,57 +2768,6 @@
    },
    "source": {
     "tier": "state"
-   }
-  },
-  {
-   "title": "Zelensky rejects US-mediated peace deal with Russia that 'makes Ukraine pay'",
-   "url": "https://article.wn.com/view/2026/11/29/zelensky_rejects_usmediated_peace_deal_with_russia_that_8216/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T17:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-29T19:22:19.610Z",
-   "lastSeenAt": "2026-11-29T19:22:19.610Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -3149,50 +3090,6 @@
    }
   },
   {
-   "title": "Lavrov: Presence of NATO forces in Ukraine will increase risk of conflict with Russia",
-   "url": "https://en.apa.az/cis-countries/lavrov-presence-of-nato-forces-in-ukraine-will-increase-risk-of-conflict-with-russia-539223",
-   "publisher": "en.apa.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T02:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-30T04:42:16.935Z",
-   "lastSeenAt": "2026-11-30T04:42:16.935Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Russia is buying inflatable fighter jets and tanks from Chinese factories for a few hundred dollars — and they're built to fool far more than human eyes",
    "url": "https://www.techradar.com/pro/russia-is-turning-to-chinese-made-inflatable-tanks-jets-and-fake-airfields-to-put-off-ukrainian-attacks",
    "publisher": "techradar.com",
@@ -3228,50 +3125,6 @@
       "label": "Security",
       "terms": [
        "fighter jets"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kremlin Says European Push To Deploy Troops to Ukraine Is Hindering Peace Efforts",
-   "url": "https://news.antiwar.com/2026/11/29/kremlin-says-european-push-to-deploy-troops-to-ukraine-is-hindering-peace-efforts/",
-   "publisher": "antiwar.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T03:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Kremlin"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-30T04:42:16.935Z",
-   "lastSeenAt": "2026-11-30T04:42:16.935Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "troops"
       ]
      }
     ]
@@ -3925,7 +3778,7 @@
     }
    },
    "firstSeenAt": "2026-11-30T16:26:33.331Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -4834,6 +4687,61 @@
    },
    "source": {
     "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "business-standard.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.business-standard.com/world-news/trump-admin-warns-on-rising-risks-as-china-rules-target-supply-chains-126120100131_1.html",
+     "published": null,
+     "seenByGdelt": "2026-12-01T06:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russia turns to fuel imports as Ukrainian drone strikes deepen refinery shortages",
+   "url": "https://theheraldghana.com/russia-turns-to-fuel-imports-as-ukrainian-drone-strikes-deepen-refinery-shortages/",
+   "publisher": "theheraldghana.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T01:37:00.000Z",
+   "seenByGdelt": "2026-12-01T06:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone strikes"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
    }
   },
   {
@@ -4882,6 +4790,50 @@
    }
   },
   {
+   "title": "Russia and Ukraine: Two Nights, 1,000+ Drones, Six Dead as Peace Talks Press On",
+   "url": "https://www.latintimes.com/russia-ukraine-drone-attacks-winter-power-grid-602012",
+   "publisher": "latintimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T02:58:00.000Z",
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "peace talks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "US, Ukraine bring security issue positions closer in overall settlement — US envoy",
    "url": "https://en.apa.az/america/us-ukraine-bring-security-issue-positions-closer-in-overall-settlement-us-envoy-539449",
    "publisher": "en.apa.az",
@@ -4917,6 +4869,103 @@
       "label": "Diplomacy",
       "terms": [
        "envoy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Europe's predicament, caught between the United States, Ukraine and Russia « nuclear-news",
+   "url": "https://nuclear-news.net/2026/12/01/5-a-europes-predicament-caught-between-the-united-states-ukraine-and-russia/",
+   "publisher": "nuclear-news.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T05:24:00.000Z",
+   "seenByGdelt": "2026-12-01T07:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "United States"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1,742…Breaking….Kos Reports Russian's are WITHDRAWING from some frontline positions….",
+   "url": "https://politicaldog101.com/2026/11/ukrainerussia-war-evening-number-1742-breaking-kos-reports-russians-are-withdrawing-from-some-frontline-positions/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia",
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "frontline",
+       "war"
       ]
      }
     ]
@@ -5375,128 +5424,6 @@
    }
   },
   {
-   "title": "Kim Jong Un departs North Korea by train for state visit to China",
-   "url": "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/",
-   "publisher": "nknews.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:59:00.000Z",
-   "seenByGdelt": "2026-12-01T03:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "state visit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "themunicheye.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://themunicheye.com/breaking-news/kim-jong-un-departs-for-state-visit-to-china-1135",
-     "published": null,
-     "seenByGdelt": "2026-12-01T04:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "China's Robot Invasion – Sri Lanka Guardian",
-   "url": "https://slguardian.org/chinas-robot-invasion/",
-   "publisher": "slguardian.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T22:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "N. Korea's Kim Departs for State Visit to China via Private Train",
-   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205928",
-   "publisher": "kbs.co.kr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T00:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "state visit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
    "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-tsm-is-officially-the-6-stock-among-hedge-funds-1872165/",
    "publisher": "insidermonkey.com",
@@ -5534,14 +5461,51 @@
    }
   },
   {
-   "title": "China imposes export controls on certain robots and related technology",
-   "url": "https://www.asiaone.com/china/china-imposes-export-controls-certain-robots-and-related-technology",
-   "publisher": "asiaone.com",
+   "title": "Arab News | North Korea's Kim Jong Un arrives in Beijing for state visit with Xi",
+   "url": "https://www.arabnews.com/world/north-koreas-kim-jong-un-arrives-in-beijing-for-state-visit-with-xi-3014690",
+   "publisher": "arabnews.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-01T02:09:00.000Z",
-   "seenByGdelt": "2026-12-01T03:45:00.000Z",
+   "published": "2026-12-01T04:46:00.000Z",
+   "seenByGdelt": "2026-12-01T09:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kim Jong Un Heads To Beijing On First North Korean State Visit Since 1982, Seeking Deeper China Ties",
+   "url": "https://www.i24news.tv/en/news/international/asia-pacific/artc-kim-jong-un-heads-to-beijing-on-first-north-korean-state-visit-since-1982-seeking-deeper-china-ties",
+   "publisher": "i24news.tv",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T04:58:00.000Z",
+   "seenByGdelt": "2026-12-01T09:00:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -5551,17 +5515,17 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 3,
     "tier": "high",
     "topics": [
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "export controls"
+       "state visit"
       ]
      }
     ]
@@ -5571,208 +5535,15 @@
    },
    "variants": [
     {
-     "publisher": "en.ce.cn",
+     "publisher": "internazionale.it",
      "publisherId": "gdelt",
      "tier": "unassessed",
-     "url": "http://en.ce.cn/main/latest/202612/t20261201_3315891.shtml",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/north-korea-s-kim-jong-un-leaves-for-china-visit-kcna-reports",
      "published": null,
-     "seenByGdelt": "2026-12-01T02:45:00.000Z"
-    },
-    {
-     "publisher": "freemalaysiatoday.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/china-imposes-export-controls-on-certain-robots",
-     "published": "2026-12-01T03:41:00.000Z",
-     "seenByGdelt": "2026-12-01T04:45:00.000Z"
+     "seenByGdelt": "2026-12-01T05:30:00.000Z"
     }
    ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Splitting the BBNJ Secretariat falls short of the treaty's own tests--China Economic Net",
-   "url": "http://en.ce.cn/main/latest/202612/t20261201_3315931.shtml",
-   "publisher": "en.ce.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T02:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "treaty"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China calls for genuine, lasting Gaza ceasefire-Xinhua",
-   "url": "https://english.news.cn/20261201/ce58a93c9aab4ee08ee351706a02e200/c.html",
-   "publisher": "english.news.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T03:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Will China roll out the red carpet for Kim Jong-un on his first state visit?",
-   "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289924.html",
-   "publisher": "hani.co.kr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T03:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "state visit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kim Jong Un heads to China by armoured train for state visit with Xi",
-   "url": "https://article.wn.com/view/2026/12/01/Kim_Jong_Un_heads_to_China_by_armoured_train_for_state_visit/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T04:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "state visit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China supports impartial investigations into Pahalgam terrorist attack: Foreign ministry",
-   "url": "http://www.china.org.cn/2026-12/01/content_118795724.shtml",
-   "publisher": "china.org.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T04:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "foreign ministry"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
+   "variantsTotal": 1
   },
   {
    "title": "China ready to work with Spain to promote steady development of bilateral ties: spokesperson",
@@ -5924,14 +5695,14 @@
    }
   },
   {
-   "title": "North Korea's Kim heads to Beijing for state visit, seeking deeper China ties",
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/north-korea-s-kim-jong-un-leaves-for-china-visit-kcna-reports",
-   "publisher": "internazionale.it",
+   "title": "North Korea's Kim Jong Un travels to China for first state visit - Grenada Chronicle – Daily Grenada And Caribbean News",
+   "url": "https://grenadachronicle.com/north-koreas-kim-jong-un-travels-to-china-for-first-state-visit/",
+   "publisher": "grenadachronicle.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T05:30:00.000Z",
+   "published": "2026-12-01T05:50:00.000Z",
+   "seenByGdelt": "2026-12-01T06:15:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -5941,8 +5712,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-01T05:30:04.746Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -5961,101 +5732,14 @@
    }
   },
   {
-   "title": "CHPT to expand on chip test demand - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868648",
-   "publisher": "taipeitimes.com",
+   "title": "North Korea's Kim Jong Un travels to China for first state visit - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
+   "url": "https://dominicanrepublicpost.com/north-koreas-kim-jong-un-travels-to-china-for-first-state-visit/",
+   "publisher": "dominicanrepublicpost.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Shen's campaign offers new model - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/01/2003868656",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Unthinking loyalty is formidable - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/01/2003868657",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "PNG closed Taiwan office to get China's UN support: Marape",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868668",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
+   "published": "2026-12-01T06:13:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -6063,94 +5747,419 @@
       "China"
      ],
      "role": "shared"
-    },
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kim Jong Un Visits China on Special Train to Strengthen Bilateral Ties",
+   "url": "https://dailypioneer.com/world/kim-jong-un-china-visit-special-train-state-visit",
+   "publisher": "dailypioneer.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T06:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "bilateral"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "khaama.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.khaama.com/kim-jong-un-china-state-visit-xi-jinping/",
+     "published": "2026-12-01T05:57:00.000Z",
+     "seenByGdelt": "2026-12-01T06:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Cyberattacks on Greek Ministries Leave Early Clues Pointing to China",
+   "url": "https://www.iefimerida.gr/english/cyberattacks-greek-ministries-leave-early-clues-pointing-china",
+   "publisher": "iefimerida.gr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:18:00.000Z",
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattacks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+   "url": "http://www.thegazette.com/news/world/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to/article_e70fa84a-58af-5629-8635-a3e5274321a9.html",
+   "publisher": "thegazette.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:29:00.000Z",
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "brandonsun.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.brandonsun.com/world/2026/12/01/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china",
+     "published": "2026-12-01T06:31:00.000Z",
+     "seenByGdelt": "2026-12-01T07:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "[BREAKING] Kim Jong-un arrives in Beijing for 1st state visit to China",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china",
+   "publisher": "koreatimes.co.kr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:34:00.000Z",
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain",
+   "url": "https://www.digitimes.com/news/a20261201PD212/rapidus-investment-development-taiwan-supply-chain-industrial.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
     "TWN": {
      "level": "country",
      "terms": [
       "Taiwan"
      ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "semiconductor",
+       "supply chain"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Xi-Kim summit: China stands to gain leverage in role as Trump-Kim intermediary",
+   "url": "https://asianews.network/xi-kim-summit-china-stands-to-gain-leverage-in-role-as-trump-kim-intermediary/",
+   "publisher": "asianews.network",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T07:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "North Korea's Kim Jong Un arrives in Beijing for his first state visit to China | East London and West Essex Guardian Series",
+   "url": "https://www.guardian-series.co.uk/news/national/26776502.north-koreas-kim-jong-un-arrives-beijing-first-state-visit-china/",
+   "publisher": "guardian-series.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T07:21:00.000Z",
+   "seenByGdelt": "2026-12-01T07:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
-   "title": "CEC explains voting issues - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868681",
-   "publisher": "taipeitimes.com",
+   "title": "Kim Jong-un in Beijing for Summit Talks with Xi",
+   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205944",
+   "publisher": "kbs.co.kr",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
+   "seenByGdelt": "2026-12-01T07:30:00.000Z",
    "matches": {
-    "TWN": {
+    "CHN": {
      "level": "institution",
      "terms": [
-      "Taipei"
+      "Beijing"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
-   "title": "EVA launches Taipei-New Delhi direct flights",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868683",
-   "publisher": "taipeitimes.com",
+   "title": "Kim Jong Un arrives in China for first state visit since 2011, set to hold talks with Xi Jinping",
+   "url": "https://www.hindustantimes.com/world-news/kim-jong-un-arrives-in-china-for-first-state-visit-since-2011-set-to-hold-talks-with-xi-jinping-101796107639914.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T07:31:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "state visit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Resumption of direct Delhi–Taipei flights will boost tourism, trade, and people-to-people ties: Taiwan Envoy Mumin Chen",
+   "url": "https://aninews.in/news/world/asia/resumption-of-direct-delhi8211taipei-flights-will-boost-tourism-trade-and-people-to-people-ties-taiwan-envoy-mumin-chen20261201122102/",
+   "publisher": "aninews.in",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-30T17:45:00.000Z",
+   "seenByGdelt": "2026-12-01T07:45:00.000Z",
    "matches": {
     "TWN": {
-     "level": "institution",
+     "level": "country",
      "terms": [
-      "Taipei"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "envoy"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "bignewsnetwork.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.bignewsnetwork.com/news/279476403/direct-taipei-new-delhi-flights-resume-after-six-years-as-eva-air-non-stop-launches-service",
-     "published": null,
-     "seenByGdelt": "2026-12-01T05:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
+    "tier": "unassessed"
+   }
   },
   {
    "title": "The mane event - Taipei Times",
@@ -6211,14 +6220,14 @@
    }
   },
   {
-   "title": "Sea of flowers - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868688",
+   "title": "Three workers die in New Taipei construction site collapse",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868696",
    "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-30T20:30:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "institution",
@@ -6228,8 +6237,8 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6240,72 +6249,14 @@
    }
   },
   {
-   "title": "Festive season - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868689",
+   "title": "Temperature differences of more than 10°C forecast for western Taiwan",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868697",
    "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-30T20:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "World News Quick Take - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868695",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-30T20:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Papua New Guinea shuts down Taiwan office",
-   "url": "https://www.manilatimes.net/2026/12/01/world/asia-oceania/papua-new-guinea-shuts-down-taiwan-office/2479979",
-   "publisher": "manilatimes.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T16:07:00.000Z",
-   "seenByGdelt": "2026-11-30T16:45:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -6315,31 +6266,31 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Taiwan says Chinese app Xiaohongshu to remain blocked over fraud",
-   "url": "https://article.wn.com/view/2026/11/30/Taiwan_says_Chinese_app_Xiaohongshu_to_remain_blocked_over_f_g/",
-   "publisher": "wn.com",
+   "title": "Taiwan rejects being bargaining chip in PNG's dealings with China",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868700",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-30T17:15:00.000Z",
+   "seenByGdelt": "2026-12-01T08:00:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
      "terms": [
-      "Chinese"
+      "China"
      ],
      "role": "shared"
     },
@@ -6351,51 +6302,15 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-30T19:30:33.161Z",
-   "lastSeenAt": "2026-11-30T19:30:33.161Z",
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Sen. John Curtis again reemphasizes the importance of U.S. commitment to Taiwan",
-   "url": "https://www.cachevalleydaily.com/news/sen-john-curtis-again-reemphasizes-the-importance-of-u-s-commitment-to-taiwan/article_c9597bc3-870e-4407-b90f-cfd0dd4c87cc.html",
-   "publisher": "cachevalleydaily.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T18:44:00.000Z",
-   "seenByGdelt": "2026-11-30T19:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -6461,42 +6376,6 @@
    },
    "firstSeenAt": "2026-11-30T22:28:19.708Z",
    "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
-   "publisher": "internazionale.it",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T23:48:00.000Z",
-   "seenByGdelt": "2026-12-01T00:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T05:30:04.746Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6608,6 +6487,100 @@
    }
   },
   {
+   "title": "China hosts Taiwan's opposition, repeats call for 'reunification'",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T04:11:00.000Z",
+   "seenByGdelt": "2026-12-01T06:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan and Fiji boost climate-resilient tomato farming",
+   "url": "https://islandsbusiness.com/news-break/taiwan-and-fiji-boost-climate-resilient-tomato-farming/",
+   "publisher": "islandsbusiness.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T04:20:00.000Z",
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Exhibit highlights women's experiences during Taiwan's White Terror era",
+   "url": "https://focustaiwan.tw/culture/202612010004",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T04:29:00.000Z",
+   "seenByGdelt": "2026-12-01T06:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Mainland's top Taiwan affairs official meets KMT vice chairman",
    "url": "http://www.china.org.cn/2026-12/01/content_118795731.shtml",
    "publisher": "china.org.cn",
@@ -6634,6 +6607,428 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan train services to increase during New Year holiday",
+   "url": "https://focustaiwan.tw/society/202612010007",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T05:50:00.000Z",
+   "seenByGdelt": "2026-12-01T06:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan left out of Interpol annual meeting again: MOFA",
+   "url": "https://focustaiwan.tw/politics/202612010008",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T05:58:00.000Z",
+   "seenByGdelt": "2026-12-01T06:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan-India direct flights resume after six years; EVA Air launches Delhi service",
+   "url": "https://economictimes.indiatimes.com/nri/visit/taiwan-india-direct-flights-resume-after-six-years-eva-air-launches-delhi-service/articleshow/136314309.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "AI fuels healthcare investment boom, Taiwan startups aim for recovery",
+   "url": "https://www.digitimes.com/news/a20261130PD237/healthcare-taiwan-investment-market-hardware.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan exports may rise further in 2027 as AI spreads",
+   "url": "https://www.digitimes.com/news/a20261201PD205/taiwan-exports-2027-demand-manufacturing.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Direct flights between Taipei, New Delhi resume after six years",
+   "url": "https://ianslive.in/direct-flights-between-taipei-new-delhi-resume-after-six-years--20261201120738",
+   "publisher": "ianslive.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-01T08:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond Long Dated UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70269195-amundi-us-treasury-bond-long-dated-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T08:39:00.000Z",
+   "seenByGdelt": "2026-12-01T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core US Treasury Bond UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70269194-amundi-core-us-treasury-bond-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T08:39:00.000Z",
+   "seenByGdelt": "2026-12-01T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond 1-3Y UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70269197-amundi-us-treasury-bond-1-3y-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T08:39:00.000Z",
+   "seenByGdelt": "2026-12-01T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Weeks after ghosting Trump, North Korea's Kim gets the red carpet treatment in China. Here's why that matters",
+   "url": "https://cyprusnews.eu/cnn-kosmos/weeks-after-ghosting-trump-north-koreas-kim-gets-the-red-carpet-treatment-in-china-heres-why-that-matters-2/",
+   "publisher": "cyprusnews.eu",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T07:09:00.000Z",
+   "seenByGdelt": "2026-12-01T08:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "red carpet"
+    ]
+   }
+  },
+  {
+   "title": "'Love and Fear Clouded My Vision': Former Actress Jailed for Helping Fraudster Boyfriend Flee US",
+   "url": "https://www.ibtimes.co.uk/former-actress-sentenced-helping-fraudster-flee-mexico-1835862",
+   "publisher": "ibtimes.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:53:00.000Z",
+   "seenByGdelt": "2026-12-01T07:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "actress"
+    ]
+   }
+  },
+  {
+   "title": "Cape Mount Citizens Demand Shares of US$5.68B Bea Mountain Deal",
+   "url": "https://www.liberianobserver.com/news/cape-mount-citizens-demand-shares-of-us-5-68b-bea-mountain-deal/article_c072fdfd-b559-4d9f-a1d0-da2b2b93d11b.html",
+   "publisher": "liberianobserver.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T06:49:00.000Z",
+   "seenByGdelt": "2026-12-01T08:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "shares of"
+    ]
+   }
+  },
+  {
+   "title": "[INTERVIEW] Influencer marketing emerges as key driver of K-beauty's US expansion",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261201/influencer-marketing-emerges-as-key-driver-of-k-beautys-us-expansion",
+   "publisher": "koreatimes.co.kr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T05:41:00.000Z",
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "influencer"
+    ]
    }
   },
   {
@@ -6714,6 +7109,42 @@
    }
   },
   {
+   "title": "From election parties to a soaring soccer fan, AP photos captured the many sides of US life in 2026",
+   "url": "https://www.yankton.net/news/national_ap/article_f7f9e85f-0a39-5f2f-972d-c58ffd54ae6d.html",
+   "publisher": "yankton.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T05:22:00.000Z",
+   "seenByGdelt": "2026-12-01T07:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "soccer"
+    ]
+   }
+  },
+  {
    "title": "Nvidia Events Overlap With Tech Earnings Ahead of U.S. Jobs Report",
    "url": "https://econotimes.com/Nvidia-Events-Overlap-With-Tech-Earnings-Ahead-of-U-S-Jobs-Report-1781975",
    "publisher": "econotimes.com",
@@ -6781,6 +7212,42 @@
     "group": "sport",
     "terms": [
      "NHL"
+    ]
+   }
+  },
+  {
+   "title": "List of NBA Championship Teams That Skipped Trump White House Visit",
+   "url": "https://www.newsweek.com/list-of-nba-championship-teams-that-skipped-trump-white-house-visit-12780852",
+   "publisher": "newsweek.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-01T02:31:00.000Z",
+   "seenByGdelt": "2026-12-01T06:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "White House"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-01T08:55:36.259Z",
+   "lastSeenAt": "2026-12-01T08:55:36.259Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
     ]
    }
   },
@@ -7379,330 +7846,6 @@
    },
    "firstSeenAt": "2026-11-30T22:28:19.708Z",
    "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – The Fort Morgan Times",
-   "url": "https://www.fortmorgantimes.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "fortmorgantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T22:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Sun Sentinel",
-   "url": "https://www.sun-sentinel.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "sun-sentinel.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T22:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Longmont Times-Call",
-   "url": "https://www.timescall.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "timescall.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T22:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-30T22:28:19.708Z",
-   "lastSeenAt": "2026-11-30T22:28:19.708Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Sterling Journal-Advocate",
-   "url": "https://www.journal-advocate.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "journal-advocate.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Lake County Record-Bee",
-   "url": "https://www.record-bee.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "record-bee.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Fort Bragg Advocate-News",
-   "url": "https://www.advocate-news.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "advocate-news.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Sentinel and Enterprise",
-   "url": "https://www.sentinelandenterprise.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "sentinelandenterprise.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Oneida Dispatch",
-   "url": "https://www.oneidadispatch.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "oneidadispatch.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-11-30T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "New York Knicks reportedly will not visit the White House to celebrate last season's NBA championship – Daily Press",
-   "url": "https://www.dailypress.com/2026/11/30/knicks-reportedly-skipping-white-house-visit-5-things-to-know/",
-   "publisher": "dailypress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-30T21:32:00.000Z",
-   "seenByGdelt": "2026-12-01T00:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T02:24:47.272Z",
-   "lastSeenAt": "2026-12-01T02:24:47.272Z",
    "relevance": {
     "score": 0,
     "tier": "other",
