@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T14:43:51.705Z",
- "checkedAt": "2026-12-02T14:43:51.705Z",
- "lastSuccessAt": "2026-12-02T14:43:51.705Z",
+ "generatedAt": "2026-12-02T17:21:23.880Z",
+ "checkedAt": "2026-12-02T17:21:23.880Z",
+ "lastSuccessAt": "2026-12-02T17:21:23.880Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 35,
+  "filteredNotices": 34,
   "filteredOffTopic": 13,
-  "groupedDuplicates": 56,
-  "incidentalMentions": 40,
-  "sensationalStyle": 9,
+  "groupedDuplicates": 60,
+  "incidentalMentions": 29,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-02T14:43:51.705Z",
-   "lastSuccessAt": "2026-12-02T14:43:51.705Z",
+   "checkedAt": "2026-12-02T17:21:23.880Z",
+   "lastSuccessAt": "2026-12-02T17:21:23.880Z",
    "error": null,
-   "latestFile": "20261202144500"
+   "latestFile": "20261202173000",
+   "warning": "3 of 11 files could not be read this run"
   }
  },
  "files": {
-  "20261128144500": "ok",
-  "20261128150000": "ok",
-  "20261128151500": "ok",
-  "20261128153000": "missing",
-  "20261128154500": "missing",
-  "20261128160000": "missing",
-  "20261128161500": "missing",
-  "20261128164500": "ok",
-  "20261128170000": "ok",
-  "20261128171500": "ok",
   "20261128173000": "ok",
   "20261128174500": "ok",
   "20261128180000": "ok",
@@ -471,9 +462,71 @@
   "20261202140000": "ok",
   "20261202141500": "ok",
   "20261202143000": "ok",
-  "20261202144500": "ok"
+  "20261202144500": "ok",
+  "20261202150000": "ok",
+  "20261202151500": "ok",
+  "20261202153000": "ok",
+  "20261202154500": "ok",
+  "20261202160000": "ok",
+  "20261202161500": "ok",
+  "20261202163000": "ok",
+  "20261202164500": "ok",
+  "20261202170000": "missing",
+  "20261202171500": "missing",
+  "20261202173000": "missing"
  },
  "items": [
+  {
+   "title": "Ed Miliband arrives in Brussels for NATO meeting as UK becomes first member of the alliance to sanction Russia's answer to Starlink, Rassvet",
+   "url": "https://www.dailymail.com/news/article-16339049/ed-miliband-sanction-russia-rassvet-starlink.html",
+   "publisher": "dailymail.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T16:09:00.000Z",
+   "seenByGdelt": "2026-12-02T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 10,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "alliance"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanction"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
   {
    "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
    "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
@@ -567,57 +620,6 @@
     }
    ],
    "variantsTotal": 5
-  },
-  {
-   "title": "Could potential US tariffs put the US-China trade truce at risk?",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/could-potential-us-tariffs-put-the-us-china-trade-truce-at-risk",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T13:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-29T16:09:04.897Z",
-   "lastSeenAt": "2026-11-29T16:09:04.897Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Witkoff, Kushner to hold closed-door briefing for US senators on negotiations to end Russia's war against Ukraine",
@@ -898,6 +900,108 @@
    }
   },
   {
+   "title": "Beijing Dismisses U.S. Warning Over Six Decrees Threatening American Firms and Supply Chains Ahead of G20 Talks",
+   "url": "https://www.latintimes.com/china-rejects-us-advisory-business-risks-602069",
+   "publisher": "latintimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:42:00.000Z",
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "supply chains"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Moscow Summons Albanian and Libyan Ambassadors Over Ukrainian Attack on Warship in Benghazi",
+   "url": "https://www.themoscowtimes.com/2026/12/02/moscow-summons-albanian-and-libyan-ambassadors-over-ukrainian-attack-on-warship-a812431",
+   "publisher": "themoscowtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T15:40:00.000Z",
+   "seenByGdelt": "2026-12-02T16:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "institution",
+     "terms": [
+      "Moscow"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "warship"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassadors"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "China rolls out red carpet for Kim Jong Un state visit as North Korea cements its status as a nuclear power",
    "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
    "publisher": "cbsnews.com",
@@ -972,53 +1076,17 @@
      "url": "https://www.surinametimes.com/artikel/north-koreas-kim-meets-xi-on-china-state-visit",
      "published": null,
      "seenByGdelt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "publisher": "garoweonline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://garoweonline.com/en/news/somalia/north-koreas-kim-jong-un-in-china-for-state-visit-with-xi",
+     "published": "2026-12-01T06:09:00.000Z",
+     "seenByGdelt": "2026-12-02T16:00:00.000Z"
     }
    ],
-   "variantsTotal": 4
-  },
-  {
-   "title": "Trump's tariff war escalates as China, EU and allies push back – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
-   "publisher": "naturalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T15:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-11-29T16:09:04.897Z",
-   "lastSeenAt": "2026-11-29T16:09:04.897Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
+   "variantsTotal": 5
   },
   {
    "title": "Ukraine Economy Headed for Recession Because of Russian Blockade",
@@ -3471,6 +3539,50 @@
    }
   },
   {
+   "title": "Milei sends US trade deal to Congress to cement strategic alliance with Trump",
+   "url": "https://buenosairesherald.com/world/international-relations/milei-sends-us-trade-deal-to-congress-to-cement-strategic-alliance-with-trump",
+   "publisher": "buenosairesherald.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T13:39:00.000Z",
+   "seenByGdelt": "2026-12-02T15:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "alliance"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "German foreign minister urges NATO allies to boost Ukraine's air defenses",
    "url": "https://aa.com.tr/en/world/german-foreign-minister-urges-nato-allies-to-boost-ukraines-air-defenses/4145312",
    "publisher": "aa.com.tr",
@@ -3513,6 +3625,62 @@
    "source": {
     "tier": "unassessed"
    }
+  },
+  {
+   "title": "WW3 fears soar as Russian launches horror bombing just yards from NATO country's Embassy",
+   "url": "https://www.aol.co.uk/articles/ww3-fears-soar-russian-launches-145600000.html",
+   "publisher": "aol.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:56:00.000Z",
+   "seenByGdelt": "2026-12-02T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "bombing",
+       "NATO"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "embassy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "express.co.uk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.express.co.uk/news/world/2271146/ww3-fears-soar-russia-german-embassy",
+     "published": "2026-12-02T14:56:00.000Z",
+     "seenByGdelt": "2026-12-02T16:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "INSS report warns US BDS movement could lead to sanctions on Israeli economy",
@@ -3843,6 +4011,52 @@
    }
   },
   {
+   "title": "U.S. warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+   "url": "https://www.nbcnews.com/world/europe/poland-urges-nato-destroy-russian-missiles-drones-land-europe-rcna612328",
+   "publisher": "nbcnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T11:02:00.000Z",
+   "seenByGdelt": "2026-12-02T15:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile",
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Russia's war against Ukraine could spread across the globe, US warns | Nato",
    "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
    "publisher": "theguardian.com",
@@ -3903,50 +4117,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "Jensen Huang to face US Congress over China espionage row",
-   "url": "https://punchng.com/nvidia-boss-to-face-us-congress-over-alleged-china-espionage-scandal/",
-   "publisher": "punchng.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-11-29T17:19:00.000Z",
-   "seenByGdelt": "2026-11-29T17:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-29T19:22:19.610Z",
-   "lastSeenAt": "2026-11-29T19:22:19.610Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "espionage"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships",
@@ -5006,245 +5176,14 @@
    }
   },
   {
-   "title": "The United States is concerned that the war in Ukraine could expand, Rubio said.",
-   "url": "https://nt.am/en/news/364218/",
-   "publisher": "nt.am",
+   "title": "US says China has been conducting weapons tests in space",
+   "url": "https://www.independent.co.uk/asia/china/china-space-weapons-test-trump-pentagon-b3095085.html",
+   "publisher": "independent.co.uk",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T07:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "United States"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T08:57:00.075Z",
-   "lastSeenAt": "2026-12-02T08:57:00.075Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Cambodia vows help for citizens forced to fight in Russia's Ukraine war",
-   "url": "https://www.hindustantimes.com/world-news/cambodia-vows-help-for-citizens-forced-to-fight-in-russia-ukraine-war-101796198985230.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T08:14:00.000Z",
-   "seenByGdelt": "2026-12-02T09:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "manilatimes.net",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.manilatimes.net/2026/12/02/world/cambodia-vows-help-for-citizens-forced-to-fight-in-ukraine/2481874",
-     "published": "2026-12-02T10:15:00.000Z",
-     "seenByGdelt": "2026-12-02T11:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Russia Took 80% of Black Sea Fleet After USSR Collapsed – Ukraine's Ex-Navy Chief",
-   "url": "https://www.kyivpost.com/post/91830",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T09:25:00.000Z",
-   "seenByGdelt": "2026-12-02T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "navy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Putin launches Mediterranean manhunt for Ukraine's mystery sea-drone ship after Russian warship is sunk - London Business News",
-   "url": "https://londonlovesbusiness.com/putin-launches-mediterranean-manhunt-for-ukraines-mystery-sea-drone-ship-after-russian-warship-is-sunk/",
-   "publisher": "londonlovesbusiness.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T09:26:00.000Z",
-   "seenByGdelt": "2026-12-02T10:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "warship"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian petrol output plunges 24% after Ukrainian drone attacks",
-   "url": "https://cyprus-mail.com/2026/12/02/exclusive-ukrainian-drone-attacks-slash-russian-petrol-production-by-24",
-   "publisher": "cyprus-mail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T09:49:00.000Z",
-   "seenByGdelt": "2026-12-02T11:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attacks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US 'very concerned' about risk of Russia-Ukraine war spreading to other countries: Rubio",
-   "url": "https://aa.com.tr/en/americas/us-very-concerned-about-risk-of-russia-ukraine-war-spreading-to-other-countries-rubio/4145032",
-   "publisher": "aa.com.tr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T10:00:00.000Z",
+   "published": "2026-12-02T07:56:00.000Z",
+   "seenByGdelt": "2026-12-02T15:15:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -5253,23 +5192,16 @@
      ],
      "role": "shared"
     },
-    "RUS": {
+    "CHN": {
      "level": "country",
      "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
+      "China"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5278,245 +5210,13 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "war"
+       "weapons"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
-   }
-  },
-  {
-   "title": "When Russia invaded Crimea, some Ukrainian children lost their identities",
-   "url": "http://www.russiaherald.com/news/279477640/when-russia-invaded-crimea-some-ukrainian-children-lost-their-identities",
-   "publisher": "russiaherald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T10:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invaded"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian drone strike on bus station in Ukraine kills several, mayor says – KTBB News, Weather, Talk",
-   "url": "https://ktbb.com/post/?p=1565985",
-   "publisher": "ktbb.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T10:36:00.000Z",
-   "seenByGdelt": "2026-12-02T13:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone strike"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "abcnews.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://abcnews.com/International/russian-drone-strike-bus-station-ukraine-kills-mayor/story?id=138591460",
-     "published": null,
-     "seenByGdelt": "2026-12-02T14:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-   "url": "https://www.aol.co.uk/articles/germany-rejects-call-nato-shoot-104046000.html",
-   "publisher": "aol.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T10:40:00.000Z",
-   "seenByGdelt": "2026-12-02T11:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "British Personnel Complicit in Ukraine's Terrorist Attacks Against Russia – Russian Foreign Ministry",
-   "url": "https://sputnikglobe.com/20261202/british-personnel-complicit-in-ukraines-terrorist-attacks-against-russia--russian-foreign-ministry-1125178173.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T10:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia",
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "foreign ministry"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Russian Forces Demolish Ukraine's Military Infrastructure",
-   "url": "https://sputnikglobe.com/20261202/russian-forces-demolish-ukraines-military-infrastructure-1125178014.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T10:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
    }
   },
   {
@@ -5589,7 +5289,7 @@
     }
    },
    "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5605,7 +5305,50 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "irishexaminer.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.irishexaminer.com/world/arid-41945397.html",
+     "published": "2026-12-02T13:31:00.000Z",
+     "seenByGdelt": "2026-12-02T15:45:00.000Z"
+    },
+    {
+     "publisher": "taipeitimes.com",
+     "publisherId": "gdelt",
+     "tier": "established",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/03/2003868811",
+     "published": null,
+     "seenByGdelt": "2026-12-02T16:45:00.000Z"
+    },
+    {
+     "publisher": "localnews8.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/02/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading/",
+     "published": "2026-12-02T14:58:00.000Z",
+     "seenByGdelt": "2026-12-02T16:00:00.000Z"
+    },
+    {
+     "publisher": "kimt.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.kimt.com/news/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading/article_a74ac4fa-d26f-595f-a7a9-aecda60a3390.html",
+     "published": "2026-12-02T14:58:00.000Z",
+     "seenByGdelt": "2026-12-02T16:45:00.000Z"
+    },
+    {
+     "publisher": "cyprusnews.eu",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://cyprusnews.eu/cnn-kosmos/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading/",
+     "published": "2026-12-02T15:06:00.000Z",
+     "seenByGdelt": "2026-12-02T15:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 5
   },
   {
    "title": "Sybiha, NATO allies discuss stronger air defense, pressure on Russia at NATO-Ukraine Council",
@@ -5686,51 +5429,6 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Video. 'Russia is already at war with all of us' says former US Army general",
-   "url": "https://www.euronews.com/video/2026/12/02/russia-already-at-war-with-all-of-us-says-general-ben-hodges-former-us-army-europe-command",
-   "publisher": "euronews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "army",
        "war"
       ]
      }
@@ -5830,32 +5528,32 @@
    }
   },
   {
-   "title": "Trump Says Turkey Will Drop Russian Missile System To Get U.S. F-35 Fighter Jets",
-   "url": "https://www.ibtimes.com/trump-turkey-s400-f35-agreement-3810374",
-   "publisher": "ibtimes.com",
+   "title": "US warns of Ukraine war 'metastasizing' into NATO territory",
+   "url": "https://www.yahoo.com/news/us/articles/us-warns-ukraine-war-metastasizing-114839316.html",
+   "publisher": "yahoo.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-02T11:49:00.000Z",
-   "seenByGdelt": "2026-12-02T12:30:00.000Z",
+   "published": "2026-12-02T11:48:00.000Z",
+   "seenByGdelt": "2026-12-02T15:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
-      "U.S."
+      "US"
      ],
      "role": "shared"
     },
-    "RUS": {
+    "UKR": {
      "level": "country",
      "terms": [
-      "Russian"
+      "Ukraine"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5864,8 +5562,8 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "fighter jets",
-       "missile"
+       "NATO",
+       "war"
       ]
      }
     ]
@@ -6057,6 +5755,61 @@
      "url": "https://timesofmalta.com/article/pentagon-says-china-conducted-space-weapon-test.1137980",
      "published": "2026-12-02T10:34:00.000Z",
      "seenByGdelt": "2026-12-02T13:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Pentagon: China has tested weapons in space",
+   "url": "https://bnn-news.com/world/pentagon-china-has-tested-weapons-in-space-g8e3b7g",
+   "publisher": "bnn-news.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T12:32:00.000Z",
+   "seenByGdelt": "2026-12-02T16:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "Pentagon"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "weapons"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "wqad.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.wqad.com/article/news/nation-world/pentagon-china-tested-space-weapon/507-cb0f5da4-f112-4134-ab45-a68703d3cce8",
+     "published": "2026-12-02T13:30:00.000Z",
+     "seenByGdelt": "2026-12-02T15:00:00.000Z"
     }
    ],
    "variantsTotal": 1
@@ -6422,14 +6175,14 @@
    }
   },
   {
-   "title": "Rubio warns of growing threat of Russia-Ukraine war spilling over",
-   "url": "https://www.channelnewsasia.com/world/rubio-warn-russia-ukraine-war-widen-risks-6599431",
-   "publisher": "channelnewsasia.com",
+   "title": "Rubio warns of growing Russia-Ukraine war spillover threats - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
+   "url": "https://dominicanrepublicpost.com/rubio-warns-of-growing-russia-ukraine-war-spillover-threats/",
+   "publisher": "dominicanrepublicpost.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T14:00:00.000Z",
+   "published": "2026-12-02T13:44:00.000Z",
+   "seenByGdelt": "2026-12-02T15:00:00.000Z",
    "matches": {
     "RUS": {
      "level": "country",
@@ -6446,8 +6199,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6466,15 +6219,119 @@
    },
    "variants": [
     {
+     "publisher": "channelnewsasia.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.channelnewsasia.com/world/rubio-warn-russia-ukraine-war-widen-risks-6599431",
+     "published": null,
+     "seenByGdelt": "2026-12-02T14:00:00.000Z"
+    },
+    {
      "publisher": "hurriyetdailynews.com",
      "publisherId": "gdelt",
      "tier": "unassessed",
      "url": "https://www.hurriyetdailynews.com/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over-230080",
      "published": "2026-12-02T10:38:00.000Z",
      "seenByGdelt": "2026-12-02T12:00:00.000Z"
+    },
+    {
+     "publisher": "yahoo.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://sg.news.yahoo.com/rubio-warns-growing-threat-ukraine-120206146.html",
+     "published": "2026-12-02T12:02:00.000Z",
+     "seenByGdelt": "2026-12-02T15:00:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 3
+  },
+  {
+   "title": "Russia's Refining Collapses To Three-Decade Low As Rubio Warns War Spillover Risks Spread Beyond Ukraine",
+   "url": "http://www.zerohedge.com/geopolitical/russias-refining-collapses-three-decade-low-rubio-warns-war-spillover-risks-spread",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:10:00.000Z",
+   "seenByGdelt": "2026-12-02T15:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio issues stark warning about possible expansion of Russia-Ukraine war",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-02-rubio-issues-stark-warning-about-possible-expansion-of-russia-ukraine-war/",
+   "publisher": "timeslive.co.za",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:13:00.000Z",
+   "seenByGdelt": "2026-12-02T15:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "Ukraine news: Poland urges NATO to destroy Russia's missiles",
@@ -6513,6 +6370,50 @@
       "terms": [
        "missiles",
        "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Nine dead in Russian strikes across Ukraine as Kremlin denies targeting UK ambassador's Kyiv residence",
+   "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
+   "publisher": "abc.net.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:17:00.000Z",
+   "seenByGdelt": "2026-12-02T15:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
       ]
      }
     ]
@@ -6680,7 +6581,7 @@
     }
    },
    "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6705,45 +6606,365 @@
      "url": "https://wmanfm.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
      "published": null,
      "seenByGdelt": "2026-12-02T14:45:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://wbex.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:00:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://1019bigwaax.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:15:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://knrs.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:15:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://kxic.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:15:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://newstalk1400online.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:15:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://wtam.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:15:00.000Z"
+    },
+    {
+     "publisher": "iheart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://600wmtradio.iheart.com/content/2026-12-02-rubio-warns-of-russia-ukraine-war-spreading/",
+     "published": null,
+     "seenByGdelt": "2026-12-02T15:30:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 22
   },
   {
-   "title": "Taiwan Has Voted to Bring Nuclear Power Back. Here's Why It Matters",
-   "url": "https://idrw.org/taiwan-has-voted-to-bring-nuclear-power-back-heres-why-it-matters/",
-   "publisher": "idrw.org",
+   "title": "US Secretary of State: Expansion of war in Ukraine could bring unimaginable consequences",
+   "url": "https://bnn-news.com/world/us-secretary-of-state-expansion-of-war-in-ukraine-could-bring-unimaginable-consequences-dgue4ma",
+   "publisher": "bnn-news.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-11-29T16:30:00.000Z",
-   "seenByGdelt": "2026-11-29T17:15:00.000Z",
+   "published": "2026-12-02T14:59:00.000Z",
+   "seenByGdelt": "2026-12-02T16:00:00.000Z",
    "matches": {
-    "TWN": {
+    "USA": {
      "level": "country",
      "terms": [
-      "Taiwan"
+      "US"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-11-29T19:22:19.610Z",
-   "lastSeenAt": "2026-11-29T19:22:19.610Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
-    "score": 3,
+    "score": 4,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "nuclear"
+       "war"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Xi Reaffirms China's Support for Kim as NATO Warns of Russia's 'Quartet'",
+   "url": "https://www.latintimes.com/xi-assures-kim-china-support-north-korea-ties-602103",
+   "publisher": "latintimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T15:01:00.000Z",
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Zelenskiy, visiting troops, says Ukraine halted Russian advance on Zaporizhzhia",
+   "url": "https://whbl.com/2026/12/02/zelenskiy-visiting-troops-says-ukraine-halted-russian-advance-on-zaporizhzhia/",
+   "publisher": "whbl.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T15:22:00.000Z",
+   "seenByGdelt": "2026-12-02T16:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
+   "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine",
+   "publisher": "euronews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T15:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian forces attack Kyiv region: high-rise buildings on fire in Vyshneve and Fastiv district – Regional Military Administration",
+   "url": "https://en.interfax.com.ua/news/general/1245986.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian attack on Kyiv kills at least eight, wounds 27 and damages German embassy",
+   "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house",
+   "publisher": "euronews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "embassy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Koichi Ito named Japan's leading diplomat in Taiwan",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868798",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomat"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
    }
   },
   {
@@ -7215,6 +7436,43 @@
    }
   },
   {
+   "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use « nuclear-news",
+   "url": "https://nuclear-news.net/2026/12/02/1-b-taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/",
+   "publisher": "nuclear-news.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:04:00.000Z",
+   "seenByGdelt": "2026-12-02T15:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Spain Elects Pro-Reactor Government As Taiwan Ditches 'Nuclear-Free Homeland'",
    "url": "https://www.zerohedge.com/energy/taiwan-ditches-nuclear-free-homeland-spain-elects-pro-reactor-government",
    "publisher": "zerohedge.com",
@@ -7289,63 +7547,25 @@
    }
   },
   {
-   "title": "Chinese military says air patrols over East China Sea response to Japanese provocations-Xinhua",
-   "url": "https://english.news.cn/20261202/3e9ed2c092854ac7bd83d35886773bf7/c.html",
-   "publisher": "english.news.cn",
+   "title": "PLA Navy showcases Z-20F anti-submarine helicopter at Zhuhai Airshow",
+   "url": "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16503478.html",
+   "publisher": "chinamil.com.cn",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-02T13:45:00.000Z",
+   "seenByGdelt": "2026-12-02T15:30:00.000Z",
    "matches": {
     "CHN": {
-     "level": "country",
+     "level": "institution",
      "terms": [
-      "China",
-      "Chinese"
+      "PLA"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Navy ready to counter any Chinese threat in Indian Ocean: Navy Chief",
-   "url": "https://www.thehindu.com/news/national/navy-ready-to-counter-any-chinese-threat-in-indian-ocean-navy-chief/article71769590.ece",
-   "publisher": "thehindu.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T14:18:00.000Z",
-   "seenByGdelt": "2026-12-02T14:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -7364,34 +7584,34 @@
    }
   },
   {
-   "title": "Beijing Welcomes Kim Jong Un as North Korea Gains Greater Diplomatic Weight – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-02-beijing-welcomes-kim-north-korea-diplomatic-weight.html",
-   "publisher": "naturalnews.com",
+   "title": "Chinese, Cambodian troops for \"Golden Dragon-2026\" conduct adaptive training",
+   "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16503450.html",
+   "publisher": "chinamil.com.cn",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-02T14:45:00.000Z",
+   "seenByGdelt": "2026-12-02T15:30:00.000Z",
    "matches": {
     "CHN": {
-     "level": "institution",
+     "level": "country",
      "terms": [
-      "Beijing"
+      "Chinese"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 3,
     "tier": "high",
     "topics": [
      {
-      "id": "diplomacy",
-      "label": "Diplomacy",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "diplomatic"
+       "troops"
       ]
      }
     ]
@@ -7401,14 +7621,72 @@
    }
   },
   {
-   "title": "US congratulates Taiwan on elections, denies interference",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868756",
+   "title": "Taiwan and the AI empire battle - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/03/2003868779",
    "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Notes from Central Taiwan: Aging population is keeping the KMT alive",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/03/2003868784",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "US urges China to end Taiwan coercion",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -7417,148 +7695,10 @@
      ],
      "role": "shared"
     },
-    "TWN": {
+    "CHN": {
      "level": "country",
      "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T08:57:00.075Z",
-   "lastSeenAt": "2026-12-02T08:57:00.075Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "focustaiwan.tw",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://focustaiwan.tw/politics/202612020004",
-     "published": "2026-12-02T03:06:00.000Z",
-     "seenByGdelt": "2026-12-02T03:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Taipei corrects polling station error that showed zero votes for Chiang",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868758",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T06:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T08:57:00.075Z",
-   "lastSeenAt": "2026-12-02T08:57:00.075Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "focustaiwan.tw",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://focustaiwan.tw/politics/202612020007",
-     "published": "2026-12-02T04:06:00.000Z",
-     "seenByGdelt": "2026-12-02T07:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Taiwan condemns museum bomb threat over Canadian visit",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868759",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T06:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T08:57:00.075Z",
-   "lastSeenAt": "2026-12-02T08:57:00.075Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "3 Malaysians face 15 years' jail in Taiwan over heroin smuggling bid",
-   "url": "https://www.asiaone.com/malaysia/3-malaysians-face-15-years-jail-taiwan-over-heroin-smuggling-bid",
-   "publisher": "asiaone.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T06:30:00.000Z",
-   "seenByGdelt": "2026-12-02T09:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Mainland spokesperson calls Puma Shen a 'pawn' planted in Taiwan by external forces, citing reports of massive US funding",
-   "url": "https://www.globaltimes.cn/page/202612/1375477.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T07:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
+      "China"
      ],
      "role": "shared"
     },
@@ -7570,62 +7710,26 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-02T08:57:00.075Z",
-   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "state"
+    "tier": "established"
    }
   },
   {
-   "title": "U.S. dollar closes higher on Taipei forex market",
-   "url": "https://focustaiwan.tw/business/202612020015",
-   "publisher": "focustaiwan.tw",
+   "title": "Taiwan records 43% rise in mpox cases this year",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868790",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-02T08:13:00.000Z",
-   "seenByGdelt": "2026-12-02T11:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan shares end lower on profit-taking after recent rally",
-   "url": "https://focustaiwan.tw/business/202612020017",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T08:59:00.000Z",
-   "seenByGdelt": "2026-12-02T11:45:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -7635,15 +7739,15 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-02T11:37:51.307Z",
-   "lastSeenAt": "2026-12-02T11:37:51.307Z",
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -7824,7 +7928,7 @@
     }
    },
    "firstSeenAt": "2026-12-02T14:43:51.705Z",
-   "lastSeenAt": "2026-12-02T14:43:51.705Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -8012,6 +8116,171 @@
    }
   },
   {
+   "title": "Book of the Week with Waterstones of King's Lynn is 'Taiwan Travelogue' by Yáng Shuāng-zi",
+   "url": "https://www.lynnnews.co.uk/whats-on/waterstones-book-of-the-week-combines-sensual-food-writing-w-9493874/",
+   "publisher": "lynnnews.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Thousands Introduced to SVG at Taiwan International Travel Fair",
+   "url": "https://www.gov.vc/index.php/media-center/4535-thousands-introduced-to-svg-at-taiwan-international-travel-fair",
+   "publisher": "gov.vc",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "From market dividends to innovation dividends: sharing 'China Opportunity 2.0'",
+   "url": "https://www.baltictimes.com/from_market_dividends_to_innovation_dividends__sharing__china_opportunity_2_0_/",
+   "publisher": "baltictimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T16:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "dividends"
+    ]
+   }
+  },
+  {
+   "title": "Recipe: Braised Chinese shiitake mushrooms with baby bok choy",
+   "url": "https://www.reporterherald.com/2026/12/02/recipe-braised-chinese-shiitake-mushrooms-with-baby-bok-choy/",
+   "publisher": "reporterherald.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T15:30:00.000Z",
+   "seenByGdelt": "2026-12-02T16:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "recipe"
+    ]
+   }
+  },
+  {
+   "title": "Two children and police officer shot dead in US before gunman killed in shootout",
+   "url": "https://www.aol.co.uk/articles/breaking-two-children-police-officer-144534000.html",
+   "publisher": "aol.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T14:45:00.000Z",
+   "seenByGdelt": "2026-12-02T15:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "shot dead"
+    ]
+   }
+  },
+  {
    "title": "DeFi Technologies Provides November Corporate Update: Valour Posts Approximately $9.5 Million in Preliminary Inflows as US Spot Bitcoin ETFs See Record Monthly Outflows",
    "url": "https://www.prnewswire.com/news-releases/defi-technologies-provides-november-corporate-update-valour-posts-approximately-9-5-million-in-preliminary-inflows-as-us-spot-bitcoin-etfs-see-record-monthly-outflows-302955189.html",
    "publisher": "prnewswire.com",
@@ -8184,6 +8453,42 @@
     "group": "entertainment",
     "terms": [
      "horoscope"
+    ]
+   }
+  },
+  {
+   "title": "New Evidence Shows Donald Trump Jr.'s Wedding Benefactor Works Closely With Russia's Security Services",
+   "url": "https://talkingpointsmemo.com/news/donald-trump-jr-wedding-umar-kremlev-putin-connections",
+   "publisher": "talkingpointsmemo.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T12:00:00.000Z",
+   "seenByGdelt": "2026-12-02T15:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T17:21:23.880Z",
+   "lastSeenAt": "2026-12-02T17:21:23.880Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "wedding"
     ]
    }
   },
@@ -8927,147 +9232,6 @@
     "group": "entertainment",
     "terms": [
      "wedding"
-    ]
-   }
-  },
-  {
-   "title": "Janus Henderson Favors Dividends and Non-U.S. Equities in 2027 Outlook",
-   "url": "https://econotimes.com/Janus-Henderson-Favors-Dividends-and-Non-U-S-Equities-in-2027-Outlook-1782351",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T21:58:00.000Z",
-   "seenByGdelt": "2026-12-01T22:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T23:02:15.635Z",
-   "lastSeenAt": "2026-12-01T23:02:15.635Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "dividends"
-    ]
-   }
-  },
-  {
-   "title": "The White House Wants a Stake in NVIDIA",
-   "url": "https://townhall.com/news/dmitri-bolt/2026/12/01/us-government-seeking-stake-in-nvidia-n2687298",
-   "publisher": "townhall.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T21:15:00.000Z",
-   "seenByGdelt": "2026-12-01T22:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T23:02:15.635Z",
-   "lastSeenAt": "2026-12-02T02:43:42.450Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stake in"
-    ]
-   }
-  },
-  {
-   "title": "Kennedy High School junior selected to represent Iowa in U.S. Senate Youth Program",
-   "url": "https://cbs2iowa.com/news/local/kennedy-high-school-junior-selected-to-represent-iowa-in-us-senate-youth-program",
-   "publisher": "cbs2iowa.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T21:00:00.000Z",
-   "seenByGdelt": "2026-12-02T00:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T02:43:42.450Z",
-   "lastSeenAt": "2026-12-02T02:43:42.450Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "high school"
-    ]
-   }
-  },
-  {
-   "title": "US fund raids shares of Australian gas giant Santos",
-   "url": "https://www.theage.com.au/business/companies/us-fund-raids-shares-of-australian-gas-giant-santos-20261202-p61iy9.html",
-   "publisher": "theage.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T20:40:00.000Z",
-   "seenByGdelt": "2026-12-01T21:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T23:02:15.635Z",
-   "lastSeenAt": "2026-12-01T23:02:15.635Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares of"
     ]
    }
   }
