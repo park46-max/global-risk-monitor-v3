@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T05:33:17.727Z",
- "checkedAt": "2026-12-02T05:33:17.727Z",
- "lastSuccessAt": "2026-12-02T05:33:17.727Z",
+ "generatedAt": "2026-12-02T08:57:00.075Z",
+ "checkedAt": "2026-12-02T08:57:00.075Z",
+ "lastSuccessAt": "2026-12-02T08:57:00.075Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 31,
-  "filteredOffTopic": 23,
-  "groupedDuplicates": 51,
-  "incidentalMentions": 30,
-  "sensationalStyle": 5,
+  "filteredNotices": 38,
+  "filteredOffTopic": 24,
+  "groupedDuplicates": 41,
+  "incidentalMentions": 34,
+  "sensationalStyle": 7,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,26 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-02T05:33:17.727Z",
-   "lastSuccessAt": "2026-12-02T05:33:17.727Z",
+   "checkedAt": "2026-12-02T08:57:00.075Z",
+   "lastSuccessAt": "2026-12-02T08:57:00.075Z",
    "error": null,
-   "latestFile": "20261202053000"
+   "latestFile": "20261202090000",
+   "warning": "2 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261128054500": "ok",
-  "20261128060000": "ok",
-  "20261128061500": "ok",
-  "20261128063000": "ok",
-  "20261128064500": "ok",
-  "20261128070000": "ok",
-  "20261128071500": "missing",
-  "20261128073000": "missing",
-  "20261128074500": "missing",
-  "20261128080000": "ok",
-  "20261128081500": "ok",
-  "20261128083000": "ok",
-  "20261128084500": "ok",
   "20261128090000": "ok",
   "20261128091500": "ok",
   "20261128093000": "ok",
@@ -471,7 +459,19 @@
   "20261202044500": "ok",
   "20261202050000": "ok",
   "20261202051500": "ok",
-  "20261202053000": "ok"
+  "20261202053000": "ok",
+  "20261202061500": "ok",
+  "20261202063000": "ok",
+  "20261202064500": "ok",
+  "20261202070000": "ok",
+  "20261202071500": "ok",
+  "20261202073000": "ok",
+  "20261202074500": "ok",
+  "20261202080000": "ok",
+  "20261202081500": "ok",
+  "20261202083000": "missing",
+  "20261202084500": "missing",
+  "20261202090000": "ok"
  },
  "items": [
   {
@@ -3342,14 +3342,14 @@
    }
   },
   {
-   "title": "US Black Friday Sales Hit Record High Despite Inflation and Iran War Impact",
-   "url": "https://gulfnews.com/world/americas/black-friday-shopping-us-shoppers-face-higher-prices-as-iran-war-hits-economy-1.500764710",
-   "publisher": "gulfnews.com",
+   "title": "Sybiha, US ambassador to NATO Whitaker discuss PURL development",
+   "url": "https://en.interfax.com.ua/news/general/1245674.html",
+   "publisher": "interfax.com.ua",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-11-29T05:00:00.000Z",
+   "seenByGdelt": "2026-12-02T08:15:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -3359,24 +3359,24 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-11-29T07:41:08.119Z",
-   "lastSeenAt": "2026-11-29T07:41:08.119Z",
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "war"
+       "NATO"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "inflation"
+       "ambassador"
       ]
      }
     ]
@@ -3670,50 +3670,6 @@
    }
   },
   {
-   "title": "Melania Trump's Ukraine Ceasefire Was a Trap by Russia",
-   "url": "https://foreignpolicy.com/2026/12/01/melania-trump-was-played-by-russia/?tpcc=recirc_trending062921",
-   "publisher": "foreignpolicy.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T14:19:00.000Z",
-   "seenByGdelt": "2026-12-01T18:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T23:02:15.635Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Naga Munchetty - Kyiv under Russian attack as UK envoy's residence hit",
    "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pqt7by",
    "publisher": "bbc.co.uk",
@@ -3855,50 +3811,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "Analysis: Implementation of zero tariffs on US cars face hurdles in Taiwan",
-   "url": "https://www.digitimes.com/news/a20261127PD214/taiwan-investigation-2027-government-market.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-11-29T05:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-11-29T07:41:08.119Z",
-   "lastSeenAt": "2026-11-29T07:41:08.119Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Chinese embassy rebukes US pressure over Dominican telecom project; expert warns against political meddling for geopolitical purposes",
@@ -4635,273 +4547,6 @@
    }
   },
   {
-   "title": "Russia seeks local truce with Ukraine to fix nuclear plant power line",
-   "url": "https://www.manilatimes.net/2026/12/01/world/americas-emea/russia-seeks-local-truce-with-ukraine-to-fix-nuclear-plant-power-line/2481337",
-   "publisher": "manilatimes.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T14:45:00.000Z",
-   "seenByGdelt": "2026-12-01T16:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian drones kill civilian in frontline Russian region",
-   "url": "http://www.bignewsnetwork.com/news/279477466/ukrainian-drones-kill-civilian-in-frontline-russian-region-governor-photos",
-   "publisher": "bignewsnetwork.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T15:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "frontline"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Oligarch Who Helped Fund Trump Jr.'s Wedding Received Secret Military Medal for Role in Invasion of Ukraine",
-   "url": "https://www.ibtimes.co.uk/trump-jr-wedding-benefactor-crimea-medal-investigation-1836062",
-   "publisher": "ibtimes.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:16:00.000Z",
-   "seenByGdelt": "2026-12-01T15:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion",
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian shrapnel hits UK embassy in Kyiv, as Russia suffers its potentially worst-yet fuel crisis (Ukraine Battlefield update, Day 1,741)",
-   "url": "https://euobserver.com/252783/russian-shrapnel-hits-uk-embassy-in-kyiv-as-russia-suffers-its-potentially-worst-yet-fuel-crisis-ukraine-battlefield-update-day-1741/",
-   "publisher": "euobserver.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:35:00.000Z",
-   "seenByGdelt": "2026-12-01T16:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia",
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "embassy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "AFP warns Filipinos against recruitment into Russia-Ukraine war",
-   "url": "https://tribune.net.ph/2026/12/01/afp-warns-filipinos-against-recruitment-into-russia-ukraine-war",
-   "publisher": "tribune.net.ph",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T16:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia attacks Ukraine with four ballistic missiles, 36 cruise missiles and nearly 100 drones – Zelenskyy",
-   "url": "https://en.interfax.com.ua/news/general/1245189.html",
-   "publisher": "interfax.com.ua",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T16:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan",
    "url": "https://www.moneycontrol.com/world/chinese-ai-company-simulates-48-hour-attack-on-taiwan-maps-military-targets-and-blockade-plan-article-14093267.html",
    "publisher": "moneycontrol.com",
@@ -4988,102 +4633,6 @@
    },
    "source": {
     "tier": "state"
-   }
-  },
-  {
-   "title": "Russia's new budget allocates record military spending for war in Ukraine",
-   "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
-   "publisher": "euronews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Official Says US Discussing Polish Proposal To Shoot Down Russian Missiles Over Ukraine",
-   "url": "https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html",
-   "publisher": "rferl.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T17:09:00.000Z",
-   "seenByGdelt": "2026-12-01T19:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -6228,6 +5777,50 @@
    }
   },
   {
+   "title": "Three Zimbabweans plead guilty to Russia-Ukraine war recruitment",
+   "url": "https://www.newzimbabwe.com/three-zimbabweans-plead-guilty-to-russia-ukraine-war-recruitment/",
+   "publisher": "newzimbabwe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T04:02:00.000Z",
+   "seenByGdelt": "2026-12-02T06:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Russian oligarch who bankrolled Don Jr and Bettina's wedding was given secret military medal for Ukraine invasion",
    "url": "https://www.dailymail.com/news/article-16337407/Russian-Don-Jr-Trump-military-medal-Ukraine.html",
    "publisher": "dailymail.com",
@@ -6299,6 +5892,362 @@
    },
    "firstSeenAt": "2026-12-02T05:33:17.727Z",
    "lastSeenAt": "2026-12-02T05:33:17.727Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+   "url": "https://tribune.com.pk/story/2643476/rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
+   "publisher": "tribune.com.pk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:07:00.000Z",
+   "seenByGdelt": "2026-12-02T06:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "NATO remains divided over intercepting Russian drones and missiles above Ukraine",
+   "url": "https://cphpost.dk/2026-12-02/global/nato-remains-divided-over-intercepting-russian-drones-and-missiles-above-ukraine/",
+   "publisher": "cphpost.dk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:33:00.000Z",
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles",
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio to stand in front of NATO amid Ukraine- Russia concerns",
+   "url": "https://www.thenews.com.pk/latest/1426020-rubio-to-stand-in-front-of-nato-amid-ukraine-russia-concerns",
+   "publisher": "thenews.com.pk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T06:08:00.000Z",
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1,743….The NATO Question?",
+   "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1743-the-nato-question/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T06:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1743",
+   "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1743/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T06:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war",
+   "url": "https://www.arabnews.com/world/rubio-attends-nato-meeting-amid-rising-frustration-over-us-handling-of-ukraine-war-3014856",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T07:05:00.000Z",
+   "seenByGdelt": "2026-12-02T08:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine's fifth war winter: Occupation, resistance and Europe without the US",
+   "url": "https://links.org.au/ukraines-fifth-war-winter-occupation-resistance-and-europe-without-us",
+   "publisher": "links.org.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T07:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "The United States is concerned that the war in Ukraine could expand, Rubio said.",
+   "url": "https://nt.am/en/news/364218/",
+   "publisher": "nt.am",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T07:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "United States"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6889,228 +6838,6 @@
    }
   },
   {
-   "title": "Australia and China Renew Antarctic Logistics Support Pact",
-   "url": "https://maritime-executive.com/article/australia-and-china-renew-antarctic-logistics-support-pact",
-   "publisher": "maritime-executive.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T02:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T02:43:42.450Z",
-   "lastSeenAt": "2026-12-02T02:43:42.450Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chinese embassy donates children's picture books to Myanmar",
-   "url": "https://www.globaltimes.cn/page/202612/1375462.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T02:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T02:43:42.450Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "embassy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "MP, Former Diplomat Say Canada's Response to Beijing's Police Stations, Interference Attempts So Far Ineffective",
-   "url": "https://www.theepochtimes.com/world/mp-former-diplomat-say-canadas-response-to-beijings-police-stations-interference-attempts-so-far-ineffective-6131644",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T03:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "institution",
-     "terms": [
-      "Beijing"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomat"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kim Jong-un says China ties are top foreign policy priority",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/kim-jong-un-says-china-ties-are-top-foreign-policy-priority",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T04:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "foreign policy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "UK summons China envoy for 'unacceptable' arms incident",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/uk-summons-china-envoy-for-039unacceptable039-arms-incident",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T04:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kim Jong Un meets Xi as he begins first state visit to China",
-   "url": "https://www.cp24.com/news/world/2026/12/01/xi-gives-north-koreas-kim-a-lavish-welcome-in-beijing-pledges-closer-economic-ties/",
-   "publisher": "cp24.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-02T04:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "state visit"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan's LOT Industry Alliance Partners With LOT Network on Patent Defense",
    "url": "https://www.prnewswire.com/news-releases/taiwans-lot-industry-alliance-partners-with-lot-network-on-patent-defense-302954796.html",
    "publisher": "prnewswire.com",
@@ -7148,101 +6875,51 @@
    }
   },
   {
-   "title": "《TAIPEI TIMES》2026 Elections: Courts order recounts in close local election races in Hualien and Yunlin - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5660010",
-   "publisher": "ltn.com.tw",
+   "title": "India aware of China's increasing presence in Indian Ocean, says navy chief",
+   "url": "https://www.hindustantimes.com/india-news/navy-aware-of-china-increasing-presence-in-indian-ocean-chief-of-the-naval-staff-101796194618427.html",
+   "publisher": "hindustantimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T19:30:00.000Z",
+   "published": "2026-12-02T07:03:00.000Z",
+   "seenByGdelt": "2026-12-02T07:45:00.000Z",
    "matches": {
-    "TWN": {
-     "level": "institution",
+    "CHN": {
+     "level": "country",
      "terms": [
-      "Taipei"
+      "China"
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "navy"
+      ]
+     }
+    ]
    },
    "source": {
     "tier": "unassessed"
    }
   },
   {
-   "title": "《TAIPEI TIMES》CTi acknowledges lapses in reporting on Singapore - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5660013",
-   "publisher": "ltn.com.tw",
+   "title": "Russia's GDP grows 0.8 pct in first 9 months of 2026: Putin--China Economic Net",
+   "url": "http://en.ce.cn/main/latest/202612/t20261202_3317308.shtml",
+   "publisher": "en.ce.cn",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-01T19:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》Nearly 300,000 gain access to health tokens - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5660015",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T19:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》MAC urges caution after KMT's Chen visits China - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5660028",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-01T19:30:00.000Z",
+   "seenByGdelt": "2026-12-02T07:15:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -7251,52 +6928,296 @@
      ],
      "role": "shared"
     },
-    "TWN": {
-     "level": "institution",
+    "RUS": {
+     "level": "country",
      "terms": [
-      "Taipei"
+      "Russia"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "GDP"
+      ]
+     }
+    ]
    },
    "source": {
     "tier": "unassessed"
    }
   },
   {
-   "title": "Kirby Joy Con: Taiwanese document points to Game-Key Card",
-   "url": "https://www.el-balad.com/17071547",
-   "publisher": "el-balad.com",
+   "title": "Xi Lauds Enhanced China-N. Korea Ties after Summit with Kim",
+   "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205975",
+   "publisher": "kbs.co.kr",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-01T19:30:00.000Z",
+   "seenByGdelt": "2026-12-02T07:30:00.000Z",
    "matches": {
-    "TWN": {
+    "CHN": {
      "level": "country",
      "terms": [
-      "Taiwanese"
+      "China"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Indian Navy to become a 230 ship, 500 aircraft force: Navy chief gives update on plans for third aircraft carrier, says China not a threat",
+   "url": "https://economictimes.indiatimes.com/news/defence/indian-navy-to-become-a-230-ship-500-aircraft-force-navy-chief-gives-update-on-plans-for-third-aircraft-carrier-says-china-not-a-threat/articleshow/136363847.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T08:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "navy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China's Air Force aircraft arrive for Airshow China 2026",
+   "url": "http://www.bignewsnetwork.com/news/279478987/china-air-force-aircraft-arrive-for-airshow-china-2026",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T08:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China hasn't posed naval threat to India so far, ready to 'act resolutely' if national interests threatened: Navy Chief",
+   "url": "http://www.calcuttanews.net/news/279479001/china-hasnt-posed-naval-threat-to-india-so-far-ready-to-act-resolutely-if-national-interests-threatened-navy-chief",
+   "publisher": "calcuttanews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T09:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "naval",
+       "navy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US congratulates Taiwan on elections, denies interference",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868756",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "focustaiwan.tw",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://focustaiwan.tw/politics/202612020004",
+     "published": "2026-12-02T03:06:00.000Z",
+     "seenByGdelt": "2026-12-02T03:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Taipei corrects polling station error that showed zero votes for Chiang",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868758",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "focustaiwan.tw",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://focustaiwan.tw/politics/202612020007",
+     "published": "2026-12-02T04:06:00.000Z",
+     "seenByGdelt": "2026-12-02T07:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Taiwan condemns museum bomb threat over Canadian visit",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868759",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
    }
   },
   {
@@ -7618,42 +7539,6 @@
    }
   },
   {
-   "title": "U.S. congratulates Taiwan on successful local elections, denies interference",
-   "url": "https://focustaiwan.tw/politics/202612020004",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-02T03:06:00.000Z",
-   "seenByGdelt": "2026-12-02T03:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "EVA Air sees full bookings on first three Taipei-Delhi flights as direct air links resume after 6 years",
    "url": "https://aninews.in/news/world/asia/eva-air-sees-full-bookings-on-first-three-taipei-delhi-flights-as-direct-air-links-resume-after-6-years20261202090306/",
    "publisher": "aninews.in",
@@ -7672,7 +7557,50 @@
     }
    },
    "firstSeenAt": "2026-12-02T05:33:17.727Z",
-   "lastSeenAt": "2026-12-02T05:33:17.727Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US says Taiwan must exercise democratic rights free from Chinese intimidation",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/02/us-says-taiwan-must-exercise-democratic-rights-free-from-chinese-intimidation",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T04:31:00.000Z",
+   "seenByGdelt": "2026-12-02T06:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7712,6 +7640,291 @@
    }
   },
   {
+   "title": "Taiwan pledges support for Ukraine's postwar recovery",
+   "url": "https://focustaiwan.tw/politics/202612020010",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:53:00.000Z",
+   "seenByGdelt": "2026-12-02T07:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Reaffirms Taiwan Reunification Goal, Cites WWII-Era Declarations To Assert One-China Principle",
+   "url": "https://www.freepressjournal.in/world/china-reaffirms-taiwan-reunification-goal-cites-wwii-era-declarations-to-assert-one-china-principle",
+   "publisher": "freepressjournal.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:54:00.000Z",
+   "seenByGdelt": "2026-12-02T06:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Mainland spokesperson calls Puma Shen a 'pawn' planted in Taiwan by external forces, citing reports of massive US funding",
+   "url": "https://www.globaltimes.cn/page/202612/1375477.shtml",
+   "publisher": "globaltimes.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T07:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "Xi has rolled out the red carpet for Kim Jong-un. It's a signal to both Trump and Putin | China",
+   "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-02T08:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "red carpet"
+    ]
+   }
+  },
+  {
+   "title": "US entrepreneur and friend shot dead at Panama farm, police suspect targeted killing: 'It was an execution'",
+   "url": "https://www.hindustantimes.com/trending/us/us-entrepreneur-and-friend-shot-dead-at-panama-farm-police-suspect-targeted-killing-it-was-an-execution-101796200169700.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T08:41:00.000Z",
+   "seenByGdelt": "2026-12-02T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "shot dead"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond 1-3Y UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70281608-amundi-us-treasury-bond-1-3y-ucits-etf-gbp-hedged-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T08:39:00.000Z",
+   "seenByGdelt": "2026-12-02T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US TIPS UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70281611-amundi-us-tips-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T08:39:00.000Z",
+   "seenByGdelt": "2026-12-02T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond Long Dated UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70281604-amundi-us-treasury-bond-long-dated-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T08:39:00.000Z",
+   "seenByGdelt": "2026-12-02T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
    "title": "US man arrested for brutal 13-minute attack on elderly Sikh worker at gas station",
    "url": "https://article.wn.com/view/2026/12/02/US_man_arrested_for_brutal_13minute_attack_on_elderly_Sikh_w/",
    "publisher": "wn.com",
@@ -7744,6 +7957,111 @@
     "group": "local",
     "terms": [
      "arrested for"
+    ]
+   }
+  },
+  {
+   "title": "BlackRock's iShares Bitcoin Trust Leads 10th Straight U.S. Spot Bitcoin ETF Outflow Session",
+   "url": "https://econotimes.com/BlackRock-s-iShares-Bitcoin-Trust-Leads-10th-Straight-U-S-Spot-Bitcoin-ETF-Outflow-Session-1782449",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:31:00.000Z",
+   "seenByGdelt": "2026-12-02T06:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "iShares"
+    ]
+   }
+  },
+  {
+   "title": "Two top execs leave Vedanta's US company CopperTech after IPO delay",
+   "url": "https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html",
+   "publisher": "livemint.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T05:29:00.000Z",
+   "seenByGdelt": "2026-12-02T08:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "IPO"
+    ]
+   }
+  },
+  {
+   "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+   "url": "https://www.fool.com/investing/2026/12/01/is-nvidia-stock-a-buy-as-the-white-house-reportedly-eyes-a-stake-in-the-company/?source=iedfolrf0000001",
+   "publisher": "fool.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-02T04:47:00.000Z",
+   "seenByGdelt": "2026-12-02T06:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "White House"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-02T08:57:00.075Z",
+   "lastSeenAt": "2026-12-02T08:57:00.075Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stake in"
     ]
    }
   },
@@ -8479,294 +8797,6 @@
    },
    "firstSeenAt": "2026-12-01T17:11:03.196Z",
    "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – News-Herald",
-   "url": "https://www.news-herald.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "news-herald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T16:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – The Times Herald",
-   "url": "https://www.timesherald.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "timesherald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T16:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – Pottsville Republican Herald",
-   "url": "https://www.republicanherald.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "republicanherald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T16:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – Morning Journal",
-   "url": "https://www.morningjournal.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "morningjournal.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T16:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – Daily Herald",
-   "url": "https://www.dailyherald.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "dailyherald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T16:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – Reading Eagle",
-   "url": "https://www.readingeagle.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "readingeagle.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T17:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T17:11:03.196Z",
-   "lastSeenAt": "2026-12-01T17:11:03.196Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – The Fort Morgan Times",
-   "url": "https://www.fortmorgantimes.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "fortmorgantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Recipe: Taiwanese dan bing (egg pancake) from 99 Ranch Market's cookbook – Troy Record",
-   "url": "https://www.troyrecord.com/2026/12/01/recipe-taiwanese-dan-bing-egg-pancake-from-99-ranch-markets-cookbook/",
-   "publisher": "troyrecord.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-01T15:30:00.000Z",
-   "seenByGdelt": "2026-12-01T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-01T20:29:49.070Z",
-   "lastSeenAt": "2026-12-01T20:29:49.070Z",
    "relevance": {
     "score": 0,
     "tier": "other",
