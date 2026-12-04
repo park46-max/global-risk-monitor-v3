@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-04T07:43:21.528Z",
+  "checkedAt": "2026-12-04T13:37:57.716Z",
   "lastSuccessAt": "2026-12-04T07:47:07.828Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-04T02:38:39.015Z",
-      "checkedAt": "2026-12-04T07:48:37.885Z",
+      "checkedAt": "2026-12-04T13:40:40.628Z",
       "articles": [
         {
           "title": "DOJ prosecutor painted into a corner as his team turns on him under oath : legal expert",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-04T07:44:56.859Z",
-      "checkedAt": "2026-12-04T07:44:56.859Z",
+      "checkedAt": "2026-12-04T13:40:40.628Z",
       "articles": [
         {
           "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
@@ -348,11 +348,11 @@
     },
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-04T07:47:07.828Z",
-      "checkedAt": "2026-12-04T07:47:07.828Z",
+      "checkedAt": "2026-12-04T13:40:40.628Z",
       "articles": [
         {
           "title": "Denmark , France Sign Framework on Nuclear Deterrence",
@@ -518,11 +518,11 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-04T07:44:04.762Z",
-      "checkedAt": "2026-12-04T07:44:04.762Z",
+      "checkedAt": "2026-12-04T13:40:40.628Z",
       "articles": [
         {
           "title": "Denmark , France Sign Framework on Nuclear Deterrence",
@@ -692,7 +692,7 @@
       "attempted": true,
       "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-03T08:57:18.790Z",
-      "checkedAt": "2026-12-04T07:46:22.507Z",
+      "checkedAt": "2026-12-04T13:39:10.210Z",
       "articles": [
         {
           "title": "US rate hike expectations push Taiwanese firms to turn cautious on AI investment momentum",
