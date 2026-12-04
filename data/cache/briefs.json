@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-04T16:26:36.127Z",
- "lastSuccessAt": "2026-12-04T16:26:36.127Z",
- "checkedAt": "2026-12-04T16:26:36.127Z",
+ "generatedAt": "2026-12-04T19:33:54.736Z",
+ "lastSuccessAt": "2026-12-04T19:33:54.736Z",
+ "checkedAt": "2026-12-04T19:33:54.736Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 186,
-   "lastSuccessAt": "2026-12-04T16:26:14.531Z",
-   "checkedAt": "2026-12-04T16:26:14.531Z",
+   "items": 188,
+   "lastSuccessAt": "2026-12-04T19:33:31.961Z",
+   "checkedAt": "2026-12-04T19:33:31.961Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 186,
+  "read": 188,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 2,
+  "outsideWindow": 5,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 4,
+  "offTopic": 8,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-04T16:26:36.127Z",
+   "generatedAt": "2026-12-04T19:33:54.736Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T16:26:36.127Z",
-    "to": "2026-12-04T16:26:36.127Z"
+    "from": "2026-12-01T19:33:54.736Z",
+    "to": "2026-12-04T19:33:54.736Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 65,
+   "reportsFound": 63,
    "overview": {
     "kind": "fact",
-    "text": "65 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 16:45 UTC to 2026-12-04 12:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 8, sanctions and trade 6.",
+    "text": "63 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 12:15 UTC and come from 18 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 8, sanctions and trade 6.",
     "evidence": [
      1,
      2,
@@ -57,8 +57,8 @@
      8,
      9,
      10,
-     16,
-     17
+     17,
+     18
     ]
    },
    "developments": [
@@ -176,10 +176,10 @@
       7,
       8,
       9,
-      16,
-      17
+      17,
+      18
      ],
-     "text": "10 of the 12 listed reports use diplomacy wording (BRICS, diplomatic, foreign minister, G20) [1][2][3][4][6][7][8][9][16][17]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use diplomacy wording (BRICS, diplomatic, foreign minister, G20) [1][2][3][4][6][7][8][9][17][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -191,10 +191,10 @@
       5,
       6,
       7,
-      8,
+      9,
       10
      ],
-     "text": "8 of the 12 listed reports use security wording (warship, war, military, NATO) [1][2][3][5][6][7][8][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use security wording (warship, war, military, NATO) [1][2][3][5][6][7][9][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -202,12 +202,12 @@
      "evidence": [
       4,
       5,
-      9,
+      8,
       10,
-      16,
-      17
+      17,
+      18
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, sanctions, trade talks) [4][5][9][10][16][17]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, sanctions, trade talks) [4][5][8][10][17][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -218,10 +218,9 @@
       3,
       4,
       5,
-      6,
-      7
+      6
      ],
-     "text": "7 listed reports with topic keywords also name China, Russia, Taiwan and Ukraine [1][2][3][4][5][6][7]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name China, Russia, Taiwan and Ukraine [1][2][3][4][5][6]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -232,7 +231,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
      ],
      "text": "1 listed headline was carried by more than one outlet [10]. The same headline appearing in several places is not independent verification."
     }
@@ -300,16 +300,6 @@
     },
     {
      "n": 7,
-     "title": "Witkoff, Kushner to hold closed-door briefing for US senators on negotiations to end Russia's war against Ukraine",
-     "publisher": "interfax.com.ua",
-     "url": "https://en.interfax.com.ua/news/general/1245450.html",
-     "time": "2026-12-01T16:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 8,
      "title": "Iran hackers claim US systems were breached as peace talks falter and war fears rise",
      "publisher": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/middle-east/iran-handala-hackers-us-jails-b3096812.html",
@@ -319,11 +309,21 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 8,
      "title": "Iran hosts trade summit as it struggles under US sanctions",
      "publisher": "wgauradio.com",
      "url": "https://www.wgauradio.com/news/business/iran-courts-its/4LY2E7XPLU3N3E74DWXF6MEXSY/",
      "time": "2026-12-04T05:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 9,
+     "title": "U.S. Army Set to Deploy 500 Troops to Gaza as Part of Trump's \"Peace Plan\"",
+     "publisher": "democracynow.org",
+     "url": "https://www.democracynow.org/2026/12/4/headlines/us_army_set_to_deploy_500_troops_to_gaza_as_part_of_trumps_peace_plan",
+     "time": "2026-12-04T00:00:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -390,6 +390,16 @@
     },
     {
      "n": 16,
+     "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+     "publisher": "bostonglobe.com",
+     "url": "https://www.bostonglobe.com/2026/12/04/business/iran-us-blockade-sanctions/",
+     "time": "2026-12-04T14:29:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 10
+    },
+    {
+     "n": 17,
      "title": "India and US hold talks to advance Bilateral Trade talks – The Indian Awaaz",
      "publisher": "theindianawaaz.com",
      "url": "https://theindianawaaz.com/india-and-us-hold-talks-to-advance-bilateral-trade-talks/",
@@ -399,7 +409,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 18,
      "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
      "publisher": "indiatimes.com",
      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
@@ -415,18 +425,18 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-04T16:26:36.127Z",
+   "generatedAt": "2026-12-04T19:33:54.736Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T16:26:36.127Z",
-    "to": "2026-12-04T16:26:36.127Z"
+    "from": "2026-12-01T19:33:54.736Z",
+    "to": "2026-12-04T19:33:54.736Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 45,
    "overview": {
     "kind": "fact",
-    "text": "45 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:30 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 7, sanctions and trade 4.",
+    "text": "45 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 18:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 7, sanctions and trade 4, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -555,11 +565,11 @@
       5,
       6,
       7,
-      9,
       10,
+      11,
       12
      ],
-     "text": "9 of the 12 listed reports use security wording (warship, war, military, nuclear) [1][2][4][5][6][7][9][10][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (warship, war, military, nuclear) [1][2][4][5][6][7][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -582,9 +592,9 @@
       3,
       4,
       8,
-      11
+      9
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, tariff, export controls) [3][4][8][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, tariff) [3][4][8][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -595,12 +605,11 @@
       3,
       4,
       5,
-      9,
       10,
       11,
       12
      ],
-     "text": "9 listed reports with topic keywords also name the United States, Russia and Taiwan [1][2][3][4][5][9][10][11][12]. A headline that names two countries does not show how they are connected."
+     "text": "8 listed reports with topic keywords also name the United States, Russia and Taiwan [1][2][3][4][5][10][11][12]. A headline that names two countries does not show how they are connected."
     }
    ],
    "sources": [
@@ -686,6 +695,36 @@
     },
     {
      "n": 9,
+     "title": "How China and Trump's tariffs are fuelling record-setting auto subsidies in Canada",
+     "publisher": "driving.ca",
+     "url": "https://driving.ca/news/canadian-politics/how-china-and-trumps-tariffs-are-fuelling-record-setting-auto-subsidies-in-canada/wcm/c2a7cc82-ff38-4d00-b13d-382ef918fecb",
+     "time": "2026-12-04T18:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 10,
+     "title": "China space weapons test alarms US officials",
+     "publisher": "straitstimes.com",
+     "url": "https://www.straitstimes.com/asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+     "time": "2026-12-04T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 11,
+     "title": "China closes military gap with US, reshaping balance of power in Asia",
+     "publisher": "straitstimes.com",
+     "url": "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety",
+     "time": "2026-12-04T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 12,
      "title": "China's military equipment spending surges past Pentagon's, new report says",
      "publisher": "cbsnews.com",
      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
@@ -693,56 +732,26 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "established"
-    },
-    {
-     "n": 10,
-     "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
-     "publisher": "defensenews.com",
-     "url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-     "time": "2026-12-03T17:16:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 11,
-     "title": "China's new robotics export controls will harm US innovation, analysts warn",
-     "publisher": "thestar.com.my",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-     "time": "2026-12-04T15:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "SECURITY SCANDAL: Nvidia CEO's Clearance To Access U.S. Nuclear Secrets Reportedly Revoked Amid Chinese Espionage Concerns – The Yeshiva World",
-     "publisher": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/general/2632468/security-scandal-nvidia-ceos-clearance-to-access-u-s-nuclear-secrets-reportedly-revoked-amid-chinese-espionage-concerns.html",
-     "time": "2026-12-04T12:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "9 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "8 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-04T16:26:36.127Z",
+   "generatedAt": "2026-12-04T19:33:54.736Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T16:26:36.127Z",
-    "to": "2026-12-04T16:26:36.127Z"
+    "from": "2026-12-01T19:33:54.736Z",
+    "to": "2026-12-04T19:33:54.736Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 50,
+   "reportsFound": 52,
    "overview": {
     "kind": "fact",
-    "text": "50 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12, sanctions and trade 1.",
+    "text": "52 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12, sanctions and trade 1.",
     "evidence": [
      1,
      2,
@@ -1142,18 +1151,18 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-04T16:26:36.127Z",
+   "generatedAt": "2026-12-04T19:33:54.736Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T16:26:36.127Z",
-    "to": "2026-12-04T16:26:36.127Z"
+    "from": "2026-12-01T19:33:54.736Z",
+    "to": "2026-12-04T19:33:54.736Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 41,
+   "reportsFound": 39,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12.",
+    "text": "39 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12.",
     "evidence": [
      1,
      3,
@@ -1553,18 +1562,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-04T16:26:36.127Z",
+   "generatedAt": "2026-12-04T19:33:54.736Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T16:26:36.127Z",
-    "to": "2026-12-04T16:26:36.127Z"
+    "from": "2026-12-01T19:33:54.736Z",
+    "to": "2026-12-04T19:33:54.736Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 39,
    "overview": {
     "kind": "fact",
-    "text": "39 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 21:49 UTC to 2026-12-04 15:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, diplomacy 4, security 3.",
+    "text": "39 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 21:49 UTC to 2026-12-04 16:00 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): sanctions and trade 5, diplomacy 4, security 4.",
     "evidence": [
      1,
      2,
@@ -1684,13 +1693,12 @@
      "kind": "analysis",
      "evidence": [
       4,
-      6,
       7,
       8,
-      11,
+      9,
       12
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (semiconductor, supply chain) [4][6][7][8][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "5 of the 12 listed reports use sanctions and trade wording (semiconductor, supply chain) [4][7][8][9][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -1699,9 +1707,9 @@
       1,
       2,
       5,
-      9
+      10
      ],
-     "text": "4 of the 12 listed reports use diplomacy wording (diplomatic, diplomat) [1][2][5][9]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use diplomacy wording (diplomatic, diplomat) [1][2][5][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -1709,9 +1717,10 @@
      "evidence": [
       1,
       3,
-      10
+      6,
+      11
      ],
-     "text": "3 of the 12 listed reports use security wording (military, espionage) [1][3][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use security wording (military, espionage, war) [1][3][6][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1778,6 +1787,16 @@
     },
     {
      "n": 6,
+     "title": "A war over Taiwan: Is the Philippines prepared?",
+     "publisher": "philstar.com",
+     "url": "https://www.philstar.com/opinion/2026/12/05/2574655/war-over-taiwan-philippines-prepared",
+     "time": "2026-12-04T16:00:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 7,
      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy.",
      "publisher": "fool.com",
      "url": "https://www.fool.com/investing/2026/12/04/taiwan-semiconductor-vs-asml-the-ai-revolution-is-big-enough-for-both-heres-the-better-buy/?source=iedfolrf0000001",
@@ -1787,7 +1806,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks",
      "publisher": "247wallst.com",
      "url": "https://247wallst.com/investing/2026/12/04/trump-heads-to-tsmcs-arizona-plant-today-taiwan-semiconductor-slides-3-as-a-report-on-openais-revenue-rattles-chip-stocks/",
@@ -1797,7 +1816,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Taiwan supply chain faces three tests as physical AI moves toward real-world use",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261204PD205/physical-ai-automotive-commercial-robotics-taiwan-supply-chain.html",
@@ -1807,7 +1826,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "Lai Ching-te visited Eswatini: It's time for Palau to change its diplomatic relations with Taiwan.",
      "publisher": "solomonstarnews.com",
      "url": "http://www.solomonstarnews.com/lai-ching-te-visited-eswatini-its-time-for-palau-to-change-its-diplomatic-relations-with-taiwan/",
@@ -1817,7 +1836,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "RCP Podcast: Losing Trust in the Military? Bernie's AI Emergency, Bipartisan Support For Taiwan",
      "publisher": "realclearpolitics.com",
      "url": "https://www.realclearpolitics.com/foreign-policy-national-security/podcasts/r-2026-12-03",
@@ -1827,22 +1846,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
      "publisher": "aol.com",
      "url": "https://www.aol.com/articles/prediction-taiwan-semiconductors-stock-price-113502000.html",
      "time": "2026-12-03T11:35:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over the next decade",
-     "publisher": "digitimes.com",
-     "url": "https://www.digitimes.com/news/a20261203PD213/taiwan-supply-chain-demand-infrastructure-industrial.html",
-     "time": "2026-12-03T05:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
