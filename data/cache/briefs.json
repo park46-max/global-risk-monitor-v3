@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-04T22:15:01.001Z",
- "lastSuccessAt": "2026-12-04T22:15:01.001Z",
- "checkedAt": "2026-12-04T22:15:01.001Z",
+ "generatedAt": "2026-12-05T01:54:02.277Z",
+ "lastSuccessAt": "2026-12-05T01:54:02.277Z",
+ "checkedAt": "2026-12-05T01:54:02.277Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 184,
-   "lastSuccessAt": "2026-12-04T22:14:40.865Z",
-   "checkedAt": "2026-12-04T22:14:40.865Z",
+   "items": 183,
+   "lastSuccessAt": "2026-12-05T01:53:40.324Z",
+   "checkedAt": "2026-12-05T01:53:40.324Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 184,
+  "read": 183,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 1,
+  "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 9,
+  "offTopic": 10,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-04T22:15:01.001Z",
+   "generatedAt": "2026-12-05T01:54:02.277Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T22:15:01.001Z",
-    "to": "2026-12-04T22:15:01.001Z"
+    "from": "2026-12-02T01:54:02.277Z",
+    "to": "2026-12-05T01:54:02.277Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 59,
    "overview": {
     "kind": "fact",
-    "text": "59 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 15:16 UTC and come from 19 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 9, sanctions and trade 5.",
+    "text": "59 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-02 14:22 UTC to 2026-12-04 15:16 UTC and come from 19 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 8, sanctions and trade 6.",
     "evidence": [
      1,
      2,
@@ -57,7 +57,7 @@
      8,
      9,
      10,
-     11,
+     18,
      19
     ]
    },
@@ -176,10 +176,10 @@
       7,
       8,
       9,
-      10,
+      18,
       19
      ],
-     "text": "10 of the 12 listed reports use diplomacy wording (ambassador, BRICS, diplomatic, foreign minister) [1][2][3][4][5][7][8][9][10][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use diplomacy wording (ambassador, BRICS, diplomatic, foreign minister) [1][2][3][4][5][7][8][9][18][19]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -191,11 +191,10 @@
       4,
       6,
       7,
-      8,
-      10,
-      11
+      9,
+      10
      ],
-     "text": "9 of the 12 listed reports use security wording (NATO, warship, war, military) [1][2][3][4][6][7][8][10][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use security wording (NATO, warship, war, military) [1][2][3][4][6][7][9][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -203,11 +202,12 @@
      "evidence": [
       5,
       6,
-      9,
-      11,
+      8,
+      10,
+      18,
       19
      ],
-     "text": "5 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, sanctions, trade talks) [5][6][9][11][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, sanctions, trade talks) [5][6][8][10][18][19]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -218,25 +218,24 @@
       3,
       4,
       5,
-      6,
-      7
+      6
      ],
-     "text": "7 listed reports with topic keywords also name Russia, China, Taiwan and Ukraine [1][2][3][4][5][6][7]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name Russia, China, Taiwan and Ukraine [1][2][3][4][5][6]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
+      10,
       11,
       12,
       13,
       14,
       15,
       16,
-      17,
-      18
+      17
      ],
-     "text": "1 listed headline was carried by more than one outlet [11]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -302,16 +301,6 @@
     },
     {
      "n": 7,
-     "title": "Trump accused of aiding China's military by former top US diplomat",
-     "publisher": "alternet.org",
-     "url": "https://www.alternet.org/trump-china-2678587312/",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 8,
      "title": "Iran hackers claim US systems were breached as peace talks falter and war fears rise",
      "publisher": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/middle-east/iran-handala-hackers-us-jails-b3096812.html",
@@ -321,7 +310,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 8,
      "title": "Iran hosts trade summit as it struggles under US sanctions",
      "publisher": "wgauradio.com",
      "url": "https://www.wgauradio.com/news/business/iran-courts-its/4LY2E7XPLU3N3E74DWXF6MEXSY/",
@@ -331,7 +320,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 9,
      "title": "U.S. Army Set to Deploy 500 Troops to Gaza as Part of Trump's \"Peace Plan\"",
      "publisher": "democracynow.org",
      "url": "https://www.democracynow.org/2026/12/4/headlines/us_army_set_to_deploy_500_troops_to_gaza_as_part_of_trumps_peace_plan",
@@ -341,7 +330,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 10,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "kens5.com",
      "url": "https://www.kens5.com/article/syndication/associatedpress/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/616-b23e0063-855e-463a-aef1-c8a46d10c345",
@@ -351,81 +340,91 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 11,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "winnipegfreepress.com",
      "url": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
      "time": "2026-12-04T05:02:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 13,
+     "n": 12,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "thegazette.com",
      "url": "http://www.thegazette.com/news/world/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions/article_1c0c80fc-7ee6-577b-8168-a6d58cc6bc97.html",
      "time": "2026-12-04T05:08:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 14,
+     "n": 13,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/middle-east/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions-3015160",
      "time": "2026-12-04T05:13:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 15,
+     "n": 14,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "asiaone.com",
      "url": "https://www.asiaone.com/asia/iran-courts-its-neighbours-it-seeks-relief-us-blockade-and-sanctions",
      "time": "2026-12-04T07:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 16,
+     "n": 15,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "dailyexcelsior.com",
      "url": "https://www.dailyexcelsior.com/iran-courts-its-neighbours-as-it-seeks-relief-from-the-us-blockade-sanctions/",
      "time": "2026-12-04T08:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 17,
+     "n": 16,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "bostonglobe.com",
      "url": "https://www.bostonglobe.com/2026/12/04/business/iran-us-blockade-sanctions/",
      "time": "2026-12-04T14:29:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 18,
+     "n": 17,
      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/05/2003868939",
      "time": "2026-12-04T20:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "established",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 19,
+     "n": 18,
      "title": "India and US hold talks to advance Bilateral Trade talks – The Indian Awaaz",
      "publisher": "theindianawaaz.com",
      "url": "https://theindianawaaz.com/india-and-us-hold-talks-to-advance-bilateral-trade-talks/",
      "time": "2026-12-03T20:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 19,
+     "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
+     "publisher": "indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
+     "time": "2026-12-03T19:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -437,18 +436,18 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-04T22:15:01.001Z",
+   "generatedAt": "2026-12-05T01:54:02.277Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T22:15:01.001Z",
-    "to": "2026-12-04T22:15:01.001Z"
+    "from": "2026-12-02T01:54:02.277Z",
+    "to": "2026-12-05T01:54:02.277Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 41,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 20:45 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 8, security 8, sanctions and trade 4, economic policy 1.",
+    "text": "41 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-02 14:22 UTC to 2026-12-04 20:45 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 8, diplomacy 7, sanctions and trade 4, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -459,7 +458,7 @@
      7,
      8,
      9,
-     10,
+     12,
      13,
      14
     ]
@@ -548,15 +547,15 @@
     {
      "kind": "reporting",
      "n": 5,
-     "headline": "Trump accused of aiding China's military by former top US diplomat",
-     "publisher": "alternet.org",
-     "url": "https://www.alternet.org/trump-china-2678587312/",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "Chinese Embassy reiterates support for Nuclear Non-Proliferation Treaty regarding North Korea",
+     "publisher": "koreatimes.co.kr",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/chinese-embassy-reiterates-support-for-nuclear-non-proliferation-treaty-regarding-north-korea",
+     "time": "2026-12-04T02:48:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
-       "China"
+       "Chinese"
       ]
      },
      "topics": [
@@ -568,6 +567,21 @@
    ],
    "why": [
     {
+     "rule": "topic:security",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      12,
+      13,
+      14
+     ],
+     "text": "8 of the 12 listed reports use security wording (warship, war, military, nuclear) [1][2][4][5][6][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
@@ -577,25 +591,9 @@
       5,
       6,
       7,
-      8,
-      10
+      9
      ],
-     "text": "8 of the 12 listed reports use diplomacy wording (BRICS, diplomatic, G20, diplomat) [1][2][3][5][6][7][8][10]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:security",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      7,
-      13,
-      14
-     ],
-     "text": "8 of the 12 listed reports use security wording (warship, war, military, nuclear) [1][2][4][5][6][7][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use diplomacy wording (BRICS, diplomatic, G20, embassy) [1][2][3][5][6][7][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -603,10 +601,10 @@
      "evidence": [
       3,
       4,
-      8,
-      9
+      7,
+      8
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, tariff) [3][4][8][9]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chains, tariffs, tariff) [3][4][7][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -616,22 +614,22 @@
       2,
       3,
       4,
-      5,
-      10,
+      9,
+      12,
       13,
       14
      ],
-     "text": "8 listed reports with topic keywords also name the United States, Russia and Taiwan [1][2][3][4][5][10][13][14]. A headline that names two countries does not show how they are connected."
+     "text": "8 listed reports with topic keywords also name the United States, Russia and Taiwan [1][2][3][4][9][12][13][14]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
+      9,
       10,
-      11,
-      12
+      11
      ],
-     "text": "1 listed headline was carried by more than one outlet [10]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [9]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -677,16 +675,6 @@
     },
     {
      "n": 5,
-     "title": "Trump accused of aiding China's military by former top US diplomat",
-     "publisher": "alternet.org",
-     "url": "https://www.alternet.org/trump-china-2678587312/",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 6,
      "title": "Chinese Embassy reiterates support for Nuclear Non-Proliferation Treaty regarding North Korea",
      "publisher": "koreatimes.co.kr",
      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261204/chinese-embassy-reiterates-support-for-nuclear-non-proliferation-treaty-regarding-north-korea",
@@ -696,7 +684,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 6,
      "title": "South Korea says China is unlikely to have accepted North Korea's nuclear status after summit: Yonhap",
      "publisher": "asiaone.com",
      "url": "https://www.asiaone.com/asia/south-korea-says-china-unlikely-have-accepted-north-koreas-nuclear-status-after-summit-yonhap",
@@ -706,7 +694,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 7,
      "title": "GraphicAnalysis: China-ASEAN free trade pact enters new phase through shared rules, not just tariff cuts",
      "publisher": "globaltimes.cn",
      "url": "https://www.globaltimes.cn/page/202612/1375507.shtml",
@@ -716,7 +704,7 @@
      "sourceLabel": "state"
     },
     {
-     "n": 9,
+     "n": 8,
      "title": "How China and Trump's tariffs are fuelling record-setting auto subsidies in Canada",
      "publisher": "driving.ca",
      "url": "https://driving.ca/news/canadian-politics/how-china-and-trumps-tariffs-are-fuelling-record-setting-auto-subsidies-in-canada/wcm/c2a7cc82-ff38-4d00-b13d-382ef918fecb",
@@ -726,7 +714,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 9,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
@@ -736,27 +724,27 @@
      "sourceLabel": "established"
     },
     {
-     "n": 11,
+     "n": 10,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "indiatimes.com",
      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says/articleshow/136437648.cms",
      "time": "2026-12-04T09:57:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 9
     },
     {
-     "n": 12,
+     "n": 11,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "ltn.com.tw",
      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663520",
      "time": "2026-12-04T20:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 9
     },
     {
-     "n": 13,
+     "n": 12,
      "title": "China space weapons test alarms US officials",
      "publisher": "straitstimes.com",
      "url": "https://www.straitstimes.com/asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
@@ -766,7 +754,7 @@
      "sourceLabel": "established"
     },
     {
-     "n": 14,
+     "n": 13,
      "title": "China closes military gap with US, reshaping balance of power in Asia",
      "publisher": "straitstimes.com",
      "url": "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety",
@@ -774,39 +762,49 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "established"
+    },
+    {
+     "n": 14,
+     "title": "China's military equipment spending surges past Pentagon's, new report says",
+     "publisher": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/china-military-spending-report/",
+     "time": "2026-12-04T16:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "8 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "7 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-04T22:15:01.001Z",
+   "generatedAt": "2026-12-05T01:54:02.277Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T22:15:01.001Z",
-    "to": "2026-12-04T22:15:01.001Z"
+    "from": "2026-12-02T01:54:02.277Z",
+    "to": "2026-12-05T01:54:02.277Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 55,
    "overview": {
     "kind": "fact",
-    "text": "55 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12, sanctions and trade 1.",
+    "text": "55 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-02 16:09 UTC to 2026-12-04 16:15 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12, sanctions and trade 1.",
     "evidence": [
      1,
      2,
      4,
+     5,
+     6,
+     7,
+     8,
+     9,
      10,
      11,
      12,
-     13,
-     14,
-     15,
-     16,
-     17,
-     18
+     13
     ]
    },
    "developments": [
@@ -856,32 +854,6 @@
     {
      "kind": "reporting",
      "n": 4,
-     "headline": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russia"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 10,
      "headline": "Russia Summons British, French Ambassadors Over Disputed Ukraine War Transcript",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/world/russia-summons-british-french-ambassadors-over-disputed-ukraine-war-transcript-6132863",
@@ -901,7 +873,7 @@
     },
     {
      "kind": "reporting",
-     "n": 11,
+     "n": 5,
      "headline": "US ambassador to NATO dismisses Russian claims of threats to Kaliningrad as 'nonsense'",
      "publisher": "lrt.lt",
      "url": "https://www.lrt.lt/en/news-in-english/19/3134349/us-ambassador-to-nato-dismisses-russian-claims-of-threats-to-kaliningrad-as-nonsense",
@@ -911,6 +883,26 @@
       "level": "country",
       "terms": [
        "Russian"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 6,
+     "headline": "Russia says no need for Ukraine negotiators seeking to prolong war until 2029",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/eurasia/russia-says-no-need-for-ukraine-negotiators-seeking-to-prolong-war-until-2029/4147749",
+     "time": "2026-12-04T15:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Russia"
       ]
      },
      "topics": [
@@ -928,17 +920,17 @@
       1,
       2,
       4,
+      5,
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      13
      ],
-     "text": "12 of the 12 listed reports use diplomacy wording (alliance, embassy, ambassador, ambassadors) [1][2][4][10][11][12][13][14][15][16][17][18]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use diplomacy wording (alliance, embassy, ambassadors, ambassador) [1][2][4][5][6][7][8][9][10][11][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -947,17 +939,17 @@
       1,
       2,
       4,
+      5,
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      13
      ],
-     "text": "12 of the 12 listed reports use security wording (NATO, drone attacks, missiles, war) [1][2][4][10][11][12][13][14][15][16][17][18]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (NATO, drone attacks, war, warship) [1][2][4][5][6][7][8][9][10][11][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -965,17 +957,17 @@
      "evidence": [
       2,
       4,
+      5,
+      6,
+      7,
+      8,
+      9,
       10,
       11,
       12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
+      13
      ],
-     "text": "11 listed reports with topic keywords also name Ukraine, the United States and China [2][4][10][11][12][13][14][15][16][17][18]. A headline that names two countries does not show how they are connected."
+     "text": "11 listed reports with topic keywords also name Ukraine, the United States and China [2][4][5][6][7][8][9][10][11][12][13]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -983,14 +975,10 @@
      "evidence": [
       2,
       3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
+      13,
+      14
      ],
-     "text": "2 listed headlines were carried by more than one outlet [2][4]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [2][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1026,66 +1014,6 @@
     },
     {
      "n": 4,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 5,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "2news.com",
-     "url": "https://www.2news.com/news/world/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/article_60a1e7ac-390c-5c6c-8c2b-0940a0a612d4.html",
-     "time": "2026-12-01T14:01:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 6,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "bostonglobe.com",
-     "url": "https://www.bostonglobe.com/2026/12/01/world/russia-ukraine-war/",
-     "time": "2026-12-01T14:13:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 7,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "japantoday.com",
-     "url": "https://japantoday.com/category/world/russia-fires-drones-at-ukraine-as-zelenskyy-warns-of-a-possible-ballistic-missile-attack",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 8,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "thehindu.com",
-     "url": "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
-     "time": "2026-12-02T00:42:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 9,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "decaturdaily.com",
-     "url": "https://www.decaturdaily.com/news/other_news/international/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/article_f68e3561-b79d-4d5d-b5b2-abce5e9dbac0.html",
-     "time": "2026-12-02T06:00:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 10,
      "title": "Russia Summons British, French Ambassadors Over Disputed Ukraine War Transcript",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/world/russia-summons-british-french-ambassadors-over-disputed-ukraine-war-transcript-6132863",
@@ -1095,7 +1023,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 5,
      "title": "US ambassador to NATO dismisses Russian claims of threats to Kaliningrad as 'nonsense'",
      "publisher": "lrt.lt",
      "url": "https://www.lrt.lt/en/news-in-english/19/3134349/us-ambassador-to-nato-dismisses-russian-claims-of-threats-to-kaliningrad-as-nonsense",
@@ -1105,7 +1033,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 6,
      "title": "Russia says no need for Ukraine negotiators seeking to prolong war until 2029",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/eurasia/russia-says-no-need-for-ukraine-negotiators-seeking-to-prolong-war-until-2029/4147749",
@@ -1115,7 +1043,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 7,
      "title": "Russia-Ukraine war latest: UK ambassador summoned in Moscow over alleged Burnham-Macron 'transcript'",
      "publisher": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-peace-deal-map-b3096610.html",
@@ -1125,7 +1053,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 8,
      "title": "What if BRICS went to war with America? Netflix's 'Trinity' has India sinking a US warship and acting as China-Russia proxy",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/what-if-brics-went-to-war-with-america-netflix-s-trinity-has-india-sinking-a-us-warship-and-acting-as-china-russia-proxy-article-14096272.html",
@@ -1135,7 +1063,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 9,
      "title": "Türkiye's deputy foreign minister says there is no winner in Russia-Ukraine war",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/turkiye/turkiyes-deputy-foreign-minister-says-there-is-no-winner-in-russia-ukraine-war/4147654",
@@ -1145,7 +1073,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 16,
+     "n": 10,
      "title": "Following a drone strike near the German Embassy in Kiev: German government escalates confrontation with Russia",
      "publisher": "wsws.org",
      "url": "https://www.wsws.org/en/articles/2026/12/04/zdqi-d04.html",
@@ -1155,7 +1083,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 11,
      "title": "Fake phone call, real diplomatic fallout: Russia accuses UK, France of prolonging Ukraine war, summons envoys",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/fake-phone-call-real-diplomatic-fallout-russia-accuses-uk-france-of-prolonging-ukraine-war-summons-envoys-article-14096009.html",
@@ -1165,7 +1093,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 18,
+     "n": 12,
      "title": "Russia Accuses UK and France of Plotting 'Nuclear War' as Fake Call Fuels Ukraine Peace Talks Row",
      "publisher": "ibtimes.co.uk",
      "url": "https://www.ibtimes.co.uk/russia-uk-france-disputed-macron-burnham-transcript-1836618",
@@ -1173,39 +1101,59 @@
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "Rubio Tells NATO Russia Is Not Serious About Ukraine Peace Talks",
+     "publisher": "worthynews.com",
+     "url": "https://www.worthynews.com/119588-rubio-nato-russia-ukraine-peace-talks",
+     "time": "2026-12-04T01:08:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
+     "title": "Rubio Tells NATO Russia Is Not Serious About Ukraine Peace Talks",
+     "publisher": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/rubio-tells-nato-allies-russia-not-serious-about-ukraine-peace-deal",
+     "time": "2026-12-04T01:24:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 13
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-04T22:15:01.001Z",
+   "generatedAt": "2026-12-05T01:54:02.277Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T22:15:01.001Z",
-    "to": "2026-12-04T22:15:01.001Z"
+    "from": "2026-12-02T01:54:02.277Z",
+    "to": "2026-12-05T01:54:02.277Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 41,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-01 23:00 UTC to 2026-12-04 16:15 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12.",
+    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-02 16:31 UTC to 2026-12-04 16:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 12.",
     "evidence": [
      1,
      3,
+     4,
+     5,
+     6,
+     7,
+     8,
      9,
      10,
-     11,
      12,
      13,
-     14,
-     15,
-     16,
-     18,
-     19
+     14
     ]
    },
    "developments": [
@@ -1234,32 +1182,6 @@
     {
      "kind": "reporting",
      "n": 3,
-     "headline": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Ukraine"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 9,
      "headline": "Russia Summons British, French Ambassadors Over Disputed Ukraine War Transcript",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/world/russia-summons-british-french-ambassadors-over-disputed-ukraine-war-transcript-6132863",
@@ -1279,7 +1201,7 @@
     },
     {
      "kind": "reporting",
-     "n": 10,
+     "n": 4,
      "headline": "Russia says no need for Ukraine negotiators seeking to prolong war until 2029",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/eurasia/russia-says-no-need-for-ukraine-negotiators-seeking-to-prolong-war-until-2029/4147749",
@@ -1299,12 +1221,32 @@
     },
     {
      "kind": "reporting",
-     "n": 11,
+     "n": 5,
      "headline": "Russia-Ukraine war latest: UK ambassador summoned in Moscow over alleged Burnham-Macron 'transcript'",
      "publisher": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-peace-deal-map-b3096610.html",
      "time": "2026-12-04T14:45:00.000Z",
      "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 6,
+     "headline": "Türkiye's deputy foreign minister says there is no winner in Russia-Ukraine war",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/turkiye/turkiyes-deputy-foreign-minister-says-there-is-no-winner-in-russia-ukraine-war/4147654",
+     "time": "2026-12-04T11:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1325,18 +1267,18 @@
      "evidence": [
       1,
       3,
+      4,
+      5,
+      6,
+      7,
+      8,
       9,
       10,
-      11,
       12,
       13,
-      14,
-      15,
-      16,
-      18,
-      19
+      14
      ],
-     "text": "12 of the 12 listed reports use diplomacy wording (embassy, ambassador, ambassadors, negotiators) [1][3][9][10][11][12][13][14][15][16][18][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use diplomacy wording (embassy, ambassadors, negotiators, ambassador) [1][3][4][5][6][7][8][9][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -1344,18 +1286,18 @@
      "evidence": [
       1,
       3,
+      4,
+      5,
+      6,
+      7,
+      8,
       9,
       10,
-      11,
       12,
       13,
-      14,
-      15,
-      16,
-      18,
-      19
+      14
      ],
-     "text": "12 of the 12 listed reports use security wording (drone attacks, missiles, war, drone strike) [1][3][9][10][11][12][13][14][15][16][18][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (drone attacks, war, drone strike, nuclear) [1][3][4][5][6][7][8][9][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1363,18 +1305,18 @@
      "evidence": [
       1,
       3,
+      4,
+      5,
+      6,
+      7,
+      8,
       9,
       10,
-      11,
       12,
       13,
-      14,
-      15,
-      16,
-      18,
-      19
+      14
      ],
-     "text": "12 listed reports with topic keywords also name Russia [1][3][9][10][11][12][13][14][15][16][18][19]. A headline that names two countries does not show how they are connected."
+     "text": "12 listed reports with topic keywords also name Russia [1][3][4][5][6][7][8][9][10][12][13][14]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -1382,16 +1324,12 @@
      "evidence": [
       1,
       2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      16,
-      17
+      10,
+      11,
+      14,
+      15
      ],
-     "text": "3 listed headlines were carried by more than one outlet [1][3][16]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [1][10][14]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1417,66 +1355,6 @@
     },
     {
      "n": 3,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 4,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "2news.com",
-     "url": "https://www.2news.com/news/world/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/article_60a1e7ac-390c-5c6c-8c2b-0940a0a612d4.html",
-     "time": "2026-12-01T14:01:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 5,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "bostonglobe.com",
-     "url": "https://www.bostonglobe.com/2026/12/01/world/russia-ukraine-war/",
-     "time": "2026-12-01T14:13:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 6,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "japantoday.com",
-     "url": "https://japantoday.com/category/world/russia-fires-drones-at-ukraine-as-zelenskyy-warns-of-a-possible-ballistic-missile-attack",
-     "time": "2026-12-01T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 7,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "thehindu.com",
-     "url": "https://www.thehindu.com/news/international/uk-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-missiles/article71767462.ece",
-     "time": "2026-12-02T00:42:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 8,
-     "title": "British ambassador's residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-     "publisher": "decaturdaily.com",
-     "url": "https://www.decaturdaily.com/news/other_news/international/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/article_f68e3561-b79d-4d5d-b5b2-abce5e9dbac0.html",
-     "time": "2026-12-02T06:00:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 9,
      "title": "Russia Summons British, French Ambassadors Over Disputed Ukraine War Transcript",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/world/russia-summons-british-french-ambassadors-over-disputed-ukraine-war-transcript-6132863",
@@ -1486,7 +1364,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 4,
      "title": "Russia says no need for Ukraine negotiators seeking to prolong war until 2029",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/eurasia/russia-says-no-need-for-ukraine-negotiators-seeking-to-prolong-war-until-2029/4147749",
@@ -1496,7 +1374,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 5,
      "title": "Russia-Ukraine war latest: UK ambassador summoned in Moscow over alleged Burnham-Macron 'transcript'",
      "publisher": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-nato-peace-deal-map-b3096610.html",
@@ -1506,7 +1384,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 6,
      "title": "Türkiye's deputy foreign minister says there is no winner in Russia-Ukraine war",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/turkiye/turkiyes-deputy-foreign-minister-says-there-is-no-winner-in-russia-ukraine-war/4147654",
@@ -1516,7 +1394,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 7,
      "title": "Following a drone strike near the German Embassy in Kiev: German government escalates confrontation with Russia",
      "publisher": "wsws.org",
      "url": "https://www.wsws.org/en/articles/2026/12/04/zdqi-d04.html",
@@ -1526,7 +1404,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 8,
      "title": "Fake phone call, real diplomatic fallout: Russia accuses UK, France of prolonging Ukraine war, summons envoys",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/fake-phone-call-real-diplomatic-fallout-russia-accuses-uk-france-of-prolonging-ukraine-war-summons-envoys-article-14096009.html",
@@ -1536,7 +1414,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 9,
      "title": "Russia Accuses UK and France of Plotting 'Nuclear War' as Fake Call Fuels Ukraine Peace Talks Row",
      "publisher": "ibtimes.co.uk",
      "url": "https://www.ibtimes.co.uk/russia-uk-france-disputed-macron-burnham-transcript-1836618",
@@ -1546,7 +1424,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 16,
+     "n": 10,
      "title": "Rubio Tells NATO Russia Is Not Serious About Ukraine Peace Talks",
      "publisher": "worthynews.com",
      "url": "https://www.worthynews.com/119588-rubio-nato-russia-ukraine-peace-talks",
@@ -1556,17 +1434,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 11,
      "title": "Rubio Tells NATO Russia Is Not Serious About Ukraine Peace Talks",
      "publisher": "freemalaysiatoday.com",
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/rubio-tells-nato-allies-russia-not-serious-about-ukraine-peace-deal",
      "time": "2026-12-04T01:24:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 10
     },
     {
-     "n": 18,
+     "n": 12,
      "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine",
@@ -1576,7 +1454,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 19,
+     "n": 13,
      "title": "German foreign minister urges Russia not to escalate Ukraine war further",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/europe/german-foreign-minister-urges-russia-not-to-escalate-ukraine-war-further/4147165",
@@ -1584,19 +1462,39 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
+     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+     "publisher": "thehindu.com",
+     "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+     "time": "2026-12-03T19:21:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 15,
+     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+     "publisher": "cyprus-mail.com",
+     "url": "https://cyprus-mail.com/2026/12/03/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
+     "time": "2026-12-03T19:24:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 14
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-04T22:15:01.001Z",
+   "generatedAt": "2026-12-05T01:54:02.277Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-01T22:15:01.001Z",
-    "to": "2026-12-04T22:15:01.001Z"
+    "from": "2026-12-02T01:54:02.277Z",
+    "to": "2026-12-05T01:54:02.277Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
