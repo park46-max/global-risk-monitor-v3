@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-05T07:31:52.566Z",
+  "checkedAt": "2026-12-05T13:24:28.423Z",
   "lastSuccessAt": "2026-12-05T07:36:19.406Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-05T07:35:28.472Z",
-      "checkedAt": "2026-12-05T07:35:28.472Z",
+      "checkedAt": "2026-12-05T13:27:05.105Z",
       "articles": [
         {
           "title": "AP News Summary at 2 : 06 a . m . EST",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
+      "status": "error",
       "attempted": true,
-      "error": null,
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-05T07:32:41.189Z",
-      "checkedAt": "2026-12-05T07:32:41.190Z",
+      "checkedAt": "2026-12-05T13:27:05.105Z",
       "articles": [
         {
           "title": "CHINA - GANSU - YONGJING - FOSSILIZED FOOTPRINTS - DISCOVERY ( CN )",
@@ -348,11 +348,11 @@
     },
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-05T07:33:04.585Z",
-      "checkedAt": "2026-12-05T07:33:04.585Z",
+      "checkedAt": "2026-12-05T13:27:05.105Z",
       "articles": [
         {
           "title": "Fire kills five at Russia main nuclear weapons research centre",
@@ -518,11 +518,11 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-05T07:36:19.406Z",
-      "checkedAt": "2026-12-05T07:36:19.406Z",
+      "checkedAt": "2026-12-05T13:27:05.105Z",
       "articles": [
         {
           "title": "OECD raises global growth forecasts as AI investment cushions energy shock",
@@ -692,7 +692,7 @@
       "attempted": true,
       "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-04T19:27:10.436Z",
-      "checkedAt": "2026-12-05T07:34:34.716Z",
+      "checkedAt": "2026-12-05T13:25:47.239Z",
       "articles": [
         {
           "title": "Chinese hackers target Taiwan major political parties",
