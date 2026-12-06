@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T04:25:02.123Z",
- "checkedAt": "2026-12-06T04:25:02.123Z",
- "lastSuccessAt": "2026-12-06T04:25:02.123Z",
+ "generatedAt": "2026-12-06T07:39:46.013Z",
+ "checkedAt": "2026-12-06T07:39:46.013Z",
+ "lastSuccessAt": "2026-12-06T07:39:46.013Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 31,
-  "filteredOffTopic": 21,
-  "groupedDuplicates": 29,
-  "incidentalMentions": 15,
-  "sensationalStyle": 1,
+  "filteredNotices": 30,
+  "filteredOffTopic": 20,
+  "groupedDuplicates": 30,
+  "incidentalMentions": 8,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-06T04:25:02.123Z",
-   "lastSuccessAt": "2026-12-06T04:25:02.123Z",
+   "checkedAt": "2026-12-06T07:39:46.013Z",
+   "lastSuccessAt": "2026-12-06T07:39:46.013Z",
    "error": null,
-   "latestFile": "20261206043000"
+   "latestFile": "20261206074500"
   }
  },
  "files": {
-  "20261202043000": "ok",
-  "20261202044500": "ok",
-  "20261202050000": "ok",
-  "20261202051500": "ok",
-  "20261202053000": "ok",
-  "20261202061500": "ok",
-  "20261202063000": "ok",
-  "20261202064500": "ok",
-  "20261202070000": "ok",
-  "20261202071500": "ok",
-  "20261202073000": "ok",
   "20261202074500": "ok",
   "20261202080000": "ok",
   "20261202081500": "ok",
@@ -473,7 +462,19 @@
   "20261206034500": "ok",
   "20261206040000": "ok",
   "20261206041500": "ok",
-  "20261206043000": "ok"
+  "20261206043000": "ok",
+  "20261206050000": "ok",
+  "20261206051500": "ok",
+  "20261206053000": "ok",
+  "20261206054500": "ok",
+  "20261206060000": "ok",
+  "20261206061500": "ok",
+  "20261206063000": "ok",
+  "20261206064500": "ok",
+  "20261206070000": "ok",
+  "20261206071500": "ok",
+  "20261206073000": "ok",
+  "20261206074500": "ok"
  },
  "items": [
   {
@@ -3295,9 +3296,17 @@
      "url": "https://legalinsurrection.com/2026/12/trump-taps-mike-waltz-as-white-house-press-secretary/",
      "published": "2026-12-05T15:00:00.000Z",
      "seenByGdelt": "2026-12-06T03:45:00.000Z"
+    },
+    {
+     "publisher": "koreaherald.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.koreaherald.com/article/10960382",
+     "published": null,
+     "seenByGdelt": "2026-12-06T05:15:00.000Z"
     }
    ],
-   "variantsTotal": 5
+   "variantsTotal": 6
   },
   {
    "title": "'At any moment things can go out of control': Iran top diplomat warns amid war with US",
@@ -3423,6 +3432,101 @@
       "label": "Diplomacy",
       "terms": [
        "negotiations"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia Calls on NATO Countries to Withdraw Alliance Forces From Eastern Europe",
+   "url": "https://sputnikglobe.com/20261206/russia-calls-on-nato-countries-to-withdraw-alliance-forces-from-eastern-europe---diplomat-1125195494.html",
+   "publisher": "sputnikglobe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-06T05:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "alliance"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1,747…\"Russia is destroying its economy in service of the war,\"",
+   "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1747-russia-is-destroying-its-economy-in-service-of-the-war/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-06T05:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
       ]
      }
     ]
@@ -3807,14 +3911,14 @@
    "variantsTotal": 2
   },
   {
-   "title": "600,000 Russian troops killed in war in Ukraine, U.K. spy chief says",
-   "url": "https://www.latimes.com/world-nation/story/2026-12-05/600-000-russian-troops-killed-in-war-in-ukraine-u-k-spy-chief-says",
-   "publisher": "latimes.com",
+   "title": "'You choose a side – darkness or light': the Russian exile making missiles for Ukraine | Ukraine",
+   "url": "https://www.theguardian.com/news/2026/dec/06/you-choose-a-side-darkness-or-light-the-russian-exile-making-missiles-for-ukraine",
+   "publisher": "theguardian.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-05T18:17:00.000Z",
-   "seenByGdelt": "2026-12-05T21:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-06T07:00:00.000Z",
    "matches": {
     "RUS": {
      "level": "country",
@@ -3831,8 +3935,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-05T22:08:53.086Z",
-   "lastSeenAt": "2026-12-05T22:08:53.086Z",
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -3841,8 +3945,7 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "troops",
-       "war"
+       "missiles"
       ]
      }
     ]
@@ -3852,71 +3955,15 @@
    },
    "variants": [
     {
-     "publisher": "arabnews.com",
+     "publisher": "aol.co.uk",
      "publisherId": "gdelt",
      "tier": "unassessed",
-     "url": "https://www.arabnews.com/world/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says-3015347",
-     "published": "2026-12-05T15:35:00.000Z",
-     "seenByGdelt": "2026-12-05T18:30:00.000Z"
-    },
-    {
-     "publisher": "theadvocate.com.au",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.theadvocate.com.au/story/9403784/more-than-600000-russian-troops-killed-in-ukraine-uk/",
-     "published": "2026-12-05T15:58:00.000Z",
-     "seenByGdelt": "2026-12-05T16:45:00.000Z"
-    },
-    {
-     "publisher": "freepressjournal.in",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.freepressjournal.in/world/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says",
-     "published": "2026-12-05T16:24:00.000Z",
-     "seenByGdelt": "2026-12-05T17:30:00.000Z"
-    },
-    {
-     "publisher": "krcgtv.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://krcgtv.com/news/nation-world/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded",
-     "published": "2026-12-05T17:44:00.000Z",
-     "seenByGdelt": "2026-12-05T19:15:00.000Z"
-    },
-    {
-     "publisher": "wn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://article.wn.com/view/2026/12/05/Over_600000_Russian_troops_killed_in_Ukraine_UK_spy_chief/",
-     "published": null,
-     "seenByGdelt": "2026-12-05T19:15:00.000Z"
-    },
-    {
-     "publisher": "chicagotribune.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.chicagotribune.com/2026/12/05/russian-troops-death-toll/",
-     "published": "2026-12-05T17:07:00.000Z",
-     "seenByGdelt": "2026-12-05T19:45:00.000Z"
-    },
-    {
-     "publisher": "breitbart.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.breitbart.com/europe/2026/12/05/over-600000-russian-troops-killed-in-ukraine-uk-spy-chief-claims/",
-     "published": "2026-12-05T17:08:00.000Z",
-     "seenByGdelt": "2026-12-05T20:15:00.000Z"
-    },
-    {
-     "publisher": "deccanchronicle.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.deccanchronicle.com/world/europe/uk-spy-chief-over-600000-russian-troops-killed-in-ukraine-war-2011205",
-     "published": null,
-     "seenByGdelt": "2026-12-05T19:45:00.000Z"
+     "url": "https://www.aol.co.uk/articles/choose-side-darkness-light-russian-060048000.html",
+     "published": "2026-12-06T06:00:00.000Z",
+     "seenByGdelt": "2026-12-06T07:45:00.000Z"
     }
    ],
-   "variantsTotal": 11
+   "variantsTotal": 1
   },
   {
    "title": "Nvidia made a secret agreement with the Chinese Communist Party, House committee claims — Jensen Huang showed 'alarming' lack of knowledge regarding CCP, espionage in Taiwan, more",
@@ -5043,50 +5090,6 @@
    }
   },
   {
-   "title": "US Army Building \"Autonomous Kill Webs\" On Russia's Doorstep",
-   "url": "https://www.zerohedge.com/military/us-army-building-autonomous-kill-webs-russias-doorstep",
-   "publisher": "zerohedge.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-05T12:10:00.000Z",
-   "seenByGdelt": "2026-12-05T14:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T16:09:30.767Z",
-   "lastSeenAt": "2026-12-05T16:09:30.767Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "army"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "APEC summit spotlights deep-rooted US-China rivalry, regional stakes",
    "url": "https://ianslive.in/apec-summit-spotlights-deep-rooted-us-china-rivalry-regional-stakes--20261205171815",
    "publisher": "ianslive.in",
@@ -5264,94 +5267,6 @@
    }
   },
   {
-   "title": "Russia ridiculed over repeating claim of call between Britain and France pushing for prolonged Ukraine war",
-   "url": "https://www.dailymail.com/news/article-16347275/Russia-ridiculed-call-claim-Britain-France-Ukraine.html",
-   "publisher": "dailymail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-05T16:25:00.000Z",
-   "seenByGdelt": "2026-12-05T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T19:21:24.891Z",
-   "lastSeenAt": "2026-12-05T19:21:24.891Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kremlin Seeks Clarity From Europe on Ukraine Peace Talks, State Media Reports",
-   "url": "https://www.deccanchronicle.com/world/europe/kremlin-seeks-clarity-from-europe-on-ukraine-peace-talks-state-media-reports-2011163",
-   "publisher": "deccanchronicle.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-05T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Kremlin"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T19:21:24.891Z",
-   "lastSeenAt": "2026-12-05T19:21:24.891Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Russia warns about US weapons testing in outer space",
    "url": "https://dailypost.ng/2026/12/05/russia-warns-about-us-weapons-testing-in-outer-space/",
    "publisher": "dailypost.ng",
@@ -5387,50 +5302,6 @@
       "label": "Security",
       "terms": [
        "weapons"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Rajnath Singh Highlights India's Role in Russia-Ukraine Peace Talks as PM Modi Gains Global Recognition",
-   "url": "https://openthemagazine.com/india/rajnath-singh-says-russia-and-ukraine-look-to-india-for-peace-as-pm-modis-diplomatic-role-grows",
-   "publisher": "openthemagazine.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-05T18:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T19:21:24.891Z",
-   "lastSeenAt": "2026-12-05T19:21:24.891Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
       ]
      }
     ]
@@ -5549,50 +5420,6 @@
    }
   },
   {
-   "title": "Europe Does Not Want to Negotiate Settlement of Conflict in Ukraine – Russian Envoy",
-   "url": "https://sputnikglobe.com/20261205/europe-does-not-want-to-negotiate-settlement-of-conflict-in-ukraine-russian-envoy-1125194547.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-05T19:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T19:21:24.891Z",
-   "lastSeenAt": "2026-12-05T19:21:24.891Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
    "title": "Leadership: US Tried to Adopt the Ukrainian Way of War",
    "url": "http://www.strategypage.com/htmw/htlead/articles/20261205091458.aspx",
    "publisher": "strategypage.com",
@@ -5706,7 +5533,7 @@
     }
    },
    "firstSeenAt": "2026-12-06T04:25:02.123Z",
-   "lastSeenAt": "2026-12-06T04:25:02.123Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5815,9 +5642,17 @@
      "url": "https://www.perthnow.com.au/news/world/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-c-23258364",
      "published": "2026-12-06T00:01:00.000Z",
      "seenByGdelt": "2026-12-06T03:00:00.000Z"
+    },
+    {
+     "publisher": "moneycontrol.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.moneycontrol.com/world/china-s-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says-article-14096967.html",
+     "published": null,
+     "seenByGdelt": "2026-12-06T07:00:00.000Z"
     }
    ],
-   "variantsTotal": 6
+   "variantsTotal": 7
   },
   {
    "title": "Russia restricts flights at three Moscow airports amid Ukrainian drone attack",
@@ -5979,7 +5814,7 @@
     }
    },
    "firstSeenAt": "2026-12-06T04:25:02.123Z",
-   "lastSeenAt": "2026-12-06T04:25:02.123Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6053,14 +5888,14 @@
    }
   },
   {
-   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran | National News",
-   "url": "http://www.goskagit.com/news/nation/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_4f8ccc1d-56a4-59cf-ab5a-90993f80d253.html",
-   "publisher": "goskagit.com",
+   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran | National & World",
+   "url": "http://www.dailyadvance.com/news/national/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_a6aada57-b1ea-523a-9d7e-355f7218c8d0.html",
+   "publisher": "dailyadvance.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": "2026-12-06T02:36:00.000Z",
-   "seenByGdelt": "2026-12-06T03:15:00.000Z",
+   "seenByGdelt": "2026-12-06T07:00:00.000Z",
    "matches": {
     "RUS": {
      "level": "country",
@@ -6077,8 +5912,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-06T04:25:02.123Z",
-   "lastSeenAt": "2026-12-06T04:25:02.123Z",
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6096,6 +5931,14 @@
     "tier": "unassessed"
    },
    "variants": [
+    {
+     "publisher": "goskagit.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.goskagit.com/news/nation/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_4f8ccc1d-56a4-59cf-ab5a-90993f80d253.html",
+     "published": "2026-12-06T02:36:00.000Z",
+     "seenByGdelt": "2026-12-06T03:15:00.000Z"
+    },
     {
      "publisher": "reflector.com",
      "publisherId": "gdelt",
@@ -6151,17 +5994,54 @@
      "url": "https://www.stcatharinesstandard.ca/news/world/united-states/cia-chief-says-russia-won-t-end-ukraine-war-this-winter-touts-trump-s-strategic-patience-on-iran/article_905eb1d5-961b-5bfb-80d9-1fcf25333b55.html",
      "published": "2026-12-06T02:37:00.000Z",
      "seenByGdelt": "2026-12-06T03:30:00.000Z"
-    },
-    {
-     "publisher": "winnipegfreepress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/05/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
-     "published": "2026-12-06T02:37:00.000Z",
-     "seenByGdelt": "2026-12-06T03:15:00.000Z"
     }
    ],
-   "variantsTotal": 10
+   "variantsTotal": 19
+  },
+  {
+   "title": "Putin to Skip Trump's Miami G20 Summit, Sending Lavrov Instead Amid Rising U.S.-Russia Tensions",
+   "url": "https://www.latintimes.com/putin-skips-g20-summit-trump-miami-resort-602282",
+   "publisher": "latintimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-06T03:20:00.000Z",
+   "seenByGdelt": "2026-12-06T06:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "Russia unlikely to consider Ukraine peace deal before spring: CIA chief John Ratcliffe",
@@ -6296,34 +6176,218 @@
    }
   },
   {
-   "title": "Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over the next decade",
-   "url": "https://www.digitimes.com/news/a20261203PD213/taiwan-supply-chain-demand-infrastructure-industrial.html",
-   "publisher": "digitimes.com",
+   "title": "Nuclear Warning: Former Russian President Dmitry Medvedev warned that Ukraine and NATO actions could justify a preventive nuclear strike",
+   "url": "https://nuclear-news.net/2026/12/06/3-b1-nuclear-warning-former-russian-president-dmitry-medvedev-warned-that-ukraine-and-nato-actions-could-justify-a-preventive-nuclear-strike/",
+   "publisher": "nuclear-news.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-06T05:08:00.000Z",
+   "seenByGdelt": "2026-12-06T07:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear",
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine finds a weak spot in Russia's military presence in Africa",
+   "url": "https://cyprusnews.eu/cnn-kosmos/ukraine-finds-a-weak-spot-in-russias-military-presence-in-africa/",
+   "publisher": "cyprusnews.eu",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-06T05:10:00.000Z",
+   "seenByGdelt": "2026-12-06T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1747",
+   "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1747/",
+   "publisher": "politicaldog101.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-03T05:45:00.000Z",
+   "seenByGdelt": "2026-12-06T05:30:00.000Z",
    "matches": {
-    "TWN": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "Taiwan"
+      "Russia"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-03T05:42:22.966Z",
-   "lastSeenAt": "2026-12-03T05:42:22.966Z",
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
-    "score": 3,
+    "score": 4,
     "tier": "high",
     "topics": [
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "supply chain"
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia unlikely to consider deal to end Ukraine war until at least March, CIA chief says",
+   "url": "https://www.rnz.co.nz/news/world/3039440/russia-unlikely-to-consider-deal-to-end-ukraine-war-until-at-least-march-cia-chief-says",
+   "publisher": "rnz.co.nz",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-06T06:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China tested space-based weapon to intercept missile, US official says: Report",
+   "url": "https://aninews.in/news/world/us/china-tested-space-based-weapon-to-intercept-missile-us-official-says-report20261206121552/",
+   "publisher": "aninews.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-06T07:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
       ]
      }
     ]
@@ -7426,6 +7490,71 @@
    },
    "firstSeenAt": "2026-12-06T04:25:02.123Z",
    "lastSeenAt": "2026-12-06T04:25:02.123Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan headline news - Focus Taiwan",
+   "url": "https://focustaiwan.tw/society/202612060002",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-06T03:52:00.000Z",
+   "seenByGdelt": "2026-12-06T07:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan boosting its defence capabilities is not provocation against China: President Lai",
+   "url": "https://www.dailyexcelsior.com/taiwan-boosting-its-defence-capabilities-is-not-provocation-against-china-president-lai/",
+   "publisher": "dailyexcelsior.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-06T07:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-06T07:39:46.013Z",
+   "lastSeenAt": "2026-12-06T07:39:46.013Z",
    "relevance": {
     "score": 0,
     "tier": "other",
