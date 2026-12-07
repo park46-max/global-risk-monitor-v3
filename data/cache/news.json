@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-07T13:40:10.668Z",
+  "checkedAt": "2026-12-07T19:42:48.820Z",
   "lastSuccessAt": "2026-12-07T13:44:03.661Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-06T19:13:06.517Z",
-      "checkedAt": "2026-12-07T13:41:22.851Z",
+      "checkedAt": "2026-12-07T19:44:22.136Z",
       "articles": [
         {
           "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-07T13:44:03.661Z",
-      "checkedAt": "2026-12-07T13:44:03.661Z",
+      "checkedAt": "2026-12-07T19:46:05.286Z",
       "articles": [
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
@@ -349,10 +349,10 @@
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
-      "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-07T07:58:17.036Z",
-      "checkedAt": "2026-12-07T13:45:20.459Z",
+      "checkedAt": "2026-12-07T19:46:05.286Z",
       "articles": [
         {
           "title": "Inside a growing fight over regulating political influencers",
@@ -520,9 +520,9 @@
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-07T07:55:52.318Z",
-      "checkedAt": "2026-12-07T13:43:36.306Z",
+      "checkedAt": "2026-12-07T19:46:05.286Z",
       "articles": [
         {
           "title": "Europe has no intention of blockading Russia exclave : France FM",
@@ -688,11 +688,11 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-07T13:42:12.356Z",
-      "checkedAt": "2026-12-07T13:42:12.356Z",
+      "checkedAt": "2026-12-07T19:46:05.286Z",
       "articles": [
         {
           "title": "Marine gets suspended sentence for smuggling liquid cannabis onto Okinawa",
