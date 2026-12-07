@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T19:52:55.121Z",
- "checkedAt": "2026-12-07T19:52:55.121Z",
- "lastSuccessAt": "2026-12-07T19:52:55.121Z",
+ "generatedAt": "2026-12-07T22:26:21.532Z",
+ "checkedAt": "2026-12-07T22:26:21.532Z",
+ "lastSuccessAt": "2026-12-07T22:26:21.532Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 32,
-  "filteredOffTopic": 19,
-  "groupedDuplicates": 48,
-  "incidentalMentions": 31,
-  "sensationalStyle": 4,
+  "filteredOffTopic": 20,
+  "groupedDuplicates": 52,
+  "incidentalMentions": 16,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-07T19:52:55.121Z",
-   "lastSuccessAt": "2026-12-07T19:52:55.121Z",
+   "checkedAt": "2026-12-07T22:26:21.532Z",
+   "lastSuccessAt": "2026-12-07T22:26:21.532Z",
    "error": null,
-   "latestFile": "20261207200000",
-   "warning": "2 of 12 files could not be read this run"
+   "latestFile": "20261207223000"
   }
  },
  "files": {
-  "20261203200000": "ok",
-  "20261203201500": "ok",
-  "20261203203000": "ok",
-  "20261203204500": "ok",
-  "20261203210000": "ok",
-  "20261203211500": "ok",
-  "20261203213000": "ok",
-  "20261203214500": "ok",
-  "20261203220000": "ok",
-  "20261203221500": "ok",
   "20261203223000": "ok",
   "20261203224500": "ok",
   "20261203230000": "ok",
@@ -471,7 +460,17 @@
   "20261207191500": "ok",
   "20261207193000": "ok",
   "20261207194500": "missing",
-  "20261207200000": "missing"
+  "20261207200000": "missing",
+  "20261207201500": "ok",
+  "20261207203000": "ok",
+  "20261207204500": "ok",
+  "20261207210000": "ok",
+  "20261207211500": "ok",
+  "20261207213000": "ok",
+  "20261207214500": "ok",
+  "20261207220000": "ok",
+  "20261207221500": "ok",
+  "20261207223000": "ok"
  },
  "items": [
   {
@@ -1002,6 +1001,108 @@
       "terms": [
        "summit",
        "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
+   "url": "https://en.interfax.com.ua/news/general/1248564.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T20:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Participants in Crimea Platform summit demand that Russia withdraw its troops Ukraine's TOT",
+   "url": "https://en.interfax.com.ua/news/general/1248577.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T20:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
       ]
      }
     ]
@@ -2193,9 +2294,17 @@
      "url": "https://thefrontierpost.com/iran-says-us-sanctions-wont-raise-diplomatic-leverage/",
      "published": null,
      "seenByGdelt": "2026-12-07T15:00:00.000Z"
+    },
+    {
+     "publisher": "kashmirreader.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://kashmirreader.com/2026/12/08/iran-says-us-sanctions-wont-raise-diplomatic-leverage/",
+     "published": null,
+     "seenByGdelt": "2026-12-07T22:15:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 4
   },
   {
    "title": "US sanctions will not raise Washington's diplomatic leverage",
@@ -2348,7 +2457,7 @@
     }
    },
    "firstSeenAt": "2026-12-07T19:52:55.121Z",
-   "lastSeenAt": "2026-12-07T19:52:55.121Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -2594,69 +2703,6 @@
    }
   },
   {
-   "title": "Taiwan and Germany ties not up to China: diplomat",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-04T20:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-04T22:14:40.865Z",
-   "lastSeenAt": "2026-12-04T22:14:40.865Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomat"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "indiatimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says/articleshow/136437648.cms",
-     "published": "2026-12-04T09:57:00.000Z",
-     "seenByGdelt": "2026-12-04T03:00:00.000Z"
-    },
-    {
-     "publisher": "ltn.com.tw",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663520",
-     "published": null,
-     "seenByGdelt": "2026-12-04T20:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
    "title": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
    "url": "https://www.nbcnews.com/world/asia/china-touts-new-era-military-capability-zhuhai-air-show-rcna613234",
    "publisher": "nbcnews.com",
@@ -2750,6 +2796,61 @@
     }
    ],
    "variantsTotal": 6
+  },
+  {
+   "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn't avert shutdown | Donald Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T21:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "aol.co.uk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.aol.co.uk/articles/trump-threatens-withdraw-ukraine-aid-210151000.html",
+     "published": "2026-12-07T21:01:00.000Z",
+     "seenByGdelt": "2026-12-07T22:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "PLA Daily slams Japan's push to accelerate military expansion near Taiwan",
@@ -4116,50 +4217,6 @@
    }
   },
   {
-   "title": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare",
-   "url": "https://whbl.com/2026/12/07/france-expects-russia-to-intensify-attacks-on-ukraines-civilians-hybrid-warfare/",
-   "publisher": "whbl.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T08:08:00.000Z",
-   "seenByGdelt": "2026-12-07T09:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T10:41:34.302Z",
-   "lastSeenAt": "2026-12-07T10:41:34.302Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "warfare"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
    "url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
    "publisher": "euronews.com",
@@ -4195,94 +4252,6 @@
       "label": "Diplomacy",
       "terms": [
        "consulate"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian Red Cross aids Zaporizhia after Russian airstrikes",
-   "url": "https://en.interfax.com.ua/news/general/1248075.html",
-   "publisher": "interfax.com.ua",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T08:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T10:41:34.302Z",
-   "lastSeenAt": "2026-12-07T10:41:34.302Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "airstrikes"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia unlikely to weigh deal to end Ukraine war until spring: CIA chief - World",
-   "url": "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief",
-   "publisher": "dawn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T09:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T10:41:34.302Z",
-   "lastSeenAt": "2026-12-07T10:41:34.302Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
       ]
      }
     ]
@@ -4334,228 +4303,6 @@
       "label": "Diplomacy",
       "terms": [
        "alliance"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Kyiv disarmed nuclear weapons, Russia promised to respect Ukraine's borders, Clinton's stark warning to West - London Business News",
-   "url": "https://londonlovesbusiness.com/ukraine-disarmed-nuclear-weapons-russia-promised-to-respect-ukraines-borders-clintons-stark-warning-to-west/",
-   "publisher": "londonlovesbusiness.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T09:34:00.000Z",
-   "seenByGdelt": "2026-12-07T12:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T13:48:49.361Z",
-   "lastSeenAt": "2026-12-07T13:48:49.361Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "weapons"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Zelensky Says Ukraine Will Hit Back at Russian Warships",
-   "url": "https://www.kyivpost.com/post/92250",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T09:35:00.000Z",
-   "seenByGdelt": "2026-12-07T12:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T13:48:49.361Z",
-   "lastSeenAt": "2026-12-07T13:48:49.361Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "warships"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Europe Steps Up as US Diplomacy Stalls, Says Kyiv Post Editor Bohdan Nahaylo",
-   "url": "https://www.kyivpost.com/videos/92251",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T09:43:00.000Z",
-   "seenByGdelt": "2026-12-07T12:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T13:48:49.361Z",
-   "lastSeenAt": "2026-12-07T13:48:49.361Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomacy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Forces Inflict Heavy Losses on Ukrainian Troops Across Front Line – MoD",
-   "url": "https://sputnikglobe.com/20261207/russian-forces-inflict-heavy-losses-on-ukrainian-troops-across-front-line--mod-1125200674.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T10:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T10:41:34.302Z",
-   "lastSeenAt": "2026-12-07T10:41:34.302Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "front line",
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "The bear's new claws: Russia's military after Ukraine – European Council on Foreign Relations",
-   "url": "https://ecfr.eu/publication/the-bears-new-claws-russias-military-after-ukraine/",
-   "publisher": "ecfr.eu",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T10:29:00.000Z",
-   "seenByGdelt": "2026-12-07T12:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T13:48:49.361Z",
-   "lastSeenAt": "2026-12-07T13:48:49.361Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
       ]
      }
     ]
@@ -4744,50 +4491,6 @@
       "label": "Security",
       "terms": [
        "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List",
-   "url": "https://www.techtimes.com/articles/332298/20261207/yle-finds-300-plus-middlemen-shipped-nvidia-parts-russia-most-sit-no-us-eu-sanctions-list.htm",
-   "publisher": "techtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T11:03:00.000Z",
-   "seenByGdelt": "2026-12-07T13:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T13:48:49.361Z",
-   "lastSeenAt": "2026-12-07T13:48:49.361Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
       ]
      }
     ]
@@ -5032,9 +4735,17 @@
      "url": "https://www.kyivpost.com/post/92299",
      "published": "2026-12-07T16:19:00.000Z",
      "seenByGdelt": "2026-12-07T17:15:00.000Z"
+    },
+    {
+     "publisher": "kyivpost.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.kyivpost.com/post/92317",
+     "published": "2026-12-07T20:46:00.000Z",
+     "seenByGdelt": "2026-12-07T21:30:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 4
   },
   {
    "title": "Kremlin: CIA chief's information on course of war in Ukraine does not reflect reality",
@@ -5793,6 +5504,50 @@
    }
   },
   {
+   "title": "UpFront (Replay) - Russia's War in Ukraine; Corona Calls with Dr. John Swartzberg",
+   "url": "https://kpfa.org/episode/upfront-replay-december-7-2026/",
+   "publisher": "kpfa.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T18:00:00.000Z",
+   "seenByGdelt": "2026-12-07T20:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Russia Claims Ukraine Lost 1,135 Troops in 24 Hours",
    "url": "https://www.khaama.com/russia-claims-ukraine-lost-1135-troops/",
    "publisher": "khaama.com",
@@ -6110,6 +5865,226 @@
     }
    ],
    "variantsTotal": 1
+  },
+  {
+   "title": "Trump Threatens Global US Troop Withdrawal and Ukraine Aid Cuts if Iran War Dispute Triggers Shutdown",
+   "url": "https://www.ibtimes.co.uk/trump-threatens-troop-withdrawals-over-government-shutdown-1837294",
+   "publisher": "ibtimes.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T20:28:00.000Z",
+   "seenByGdelt": "2026-12-07T21:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Germany to authorize its intelligence service to share coordinates of military targets in Russia with Ukraine",
+   "url": "https://en.interfax.com.ua/news/general/1248572.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T20:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US President threatens to withdraw troops if there is government shutdown, and withhold funds from Ukraine",
+   "url": "https://wbj.pl/international/us-president-threatens-to-withdraw-troops-if-there-is-government-shutdown-and-withhold-funds-from-ukraine-1034550",
+   "publisher": "wbj.pl",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T20:38:00.000Z",
+   "seenByGdelt": "2026-12-07T22:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "WATCH Russian fighter jet aces show off their skills at Airshow China",
+   "url": "http://www.shanghainews.net/news/279489241/watch-russian-fighter-jet-aces-show-off-their-skills-at-airshow-china",
+   "publisher": "shanghainews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T20:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "fighter jet"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Donald Trump says lawmakers prioritize Ukraine weapons over US national security",
+   "url": "http://www.jpost.com/international/article-917438",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T21:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "weapons"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "Taiwan mulling tighter export controls for chips",
@@ -6858,35 +6833,6 @@
    }
   },
   {
-   "title": "Taiwan Biobank helped save NT$35bn: academy",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869085",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T18:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-07T19:52:55.121Z",
-   "lastSeenAt": "2026-12-07T19:52:55.121Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Taiwan Teams Up With Uncle Sam To Crack Down On China's Chip Smuggling",
    "url": "https://dailycaller.com/2026/12/07/taiwan-jensen-huang-alice-chips-china-nvidia/",
    "publisher": "dailycaller.com",
@@ -7162,6 +7108,100 @@
    }
   },
   {
+   "title": "As Taiwan's housing prices soar, young people are buying haunted homes",
+   "url": "https://www.kasu.org/business-economy/2026-12-07/as-taiwans-housing-prices-soar-young-people-are-buying-haunted-homes",
+   "publisher": "kasu.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T20:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "TaiwanPlus Presents \"Uncovering Taiwan,\" a Two-Part Documentary Series Exploring Taiwan's Mountains, Coasts, and Endangered Wildlife",
+   "url": "https://www.prnewswire.com/news-releases/taiwanplus-presents-uncovering-taiwan-a-two-part-documentary-series-exploring-taiwans-mountains-coasts-and-endangered-wildlife-302958722.html",
+   "publisher": "prnewswire.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T22:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Knicks present Trump with NBA championship ring and jersey at White House",
+   "url": "https://www.aol.co.uk/articles/knicks-present-trump-nba-championship-213832000.html",
+   "publisher": "aol.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T21:38:00.000Z",
+   "seenByGdelt": "2026-12-07T22:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "White House"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
    "title": "New York Times to buy film review site Letterboxd for US$330M",
    "url": "https://www.cp24.com/news/money/2026/12/07/the-new-york-times-plans-to-buy-film-review-site-letterboxd-for-us330-million/",
    "publisher": "cp24.com",
@@ -7230,6 +7270,42 @@
     "group": "entertainment",
     "terms": [
      "horoscope"
+    ]
+   }
+  },
+  {
+   "title": "Recipe: No-Noodle Chinese Chicken Salad is a crunchy delight",
+   "url": "https://www.readingeagle.com/2026/12/07/recipe-no-noodle-chinese-chicken-salad-is-a-crunchy-delight/",
+   "publisher": "readingeagle.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T18:00:00.000Z",
+   "seenByGdelt": "2026-12-07T20:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T22:26:21.532Z",
+   "lastSeenAt": "2026-12-07T22:26:21.532Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "recipe"
     ]
    }
   },
@@ -8119,77 +8195,6 @@
     "group": "entertainment",
     "terms": [
      "box office"
-    ]
-   }
-  },
-  {
-   "title": "US weather forecast: Tornado warnings, major storms, heavy rainfall alert for American residents. Check complete predictions",
-   "url": "https://economictimes.indiatimes.com/world/us/us-weather-forecast-tornado-warnings-major-storms-heavy-rainfall-alert-for-american-residents-check-complete-predictions/articleshow/136502131.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-06T15:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-06T16:10:03.025Z",
-   "lastSeenAt": "2026-12-06T16:10:03.025Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "weather forecast"
-    ]
-   }
-  },
-  {
-   "title": "Bitcoin crash BTC USD weekend: Bitcoin (BTC USD) crashed to $40,782 on Saturday, but why can't ETF investors trade while US markets are closed?",
-   "url": "https://economictimes.indiatimes.com/world/business/bitcoin-btc-usd-crashed-to-40782-on-saturday-but-why-cant-etf-investors-trade-while-us-markets-are-closed/articleshow/136502153.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-06T15:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-06T16:10:03.025Z",
-   "lastSeenAt": "2026-12-06T16:10:03.025Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "ETF"
     ]
    }
   },
