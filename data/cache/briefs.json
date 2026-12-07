@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-07T04:41:56.158Z",
- "lastSuccessAt": "2026-12-07T04:41:56.158Z",
- "checkedAt": "2026-12-07T04:41:56.158Z",
+ "generatedAt": "2026-12-07T08:06:09.079Z",
+ "lastSuccessAt": "2026-12-07T08:06:09.079Z",
+ "checkedAt": "2026-12-07T08:06:09.079Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 175,
-   "lastSuccessAt": "2026-12-07T04:41:35.508Z",
-   "checkedAt": "2026-12-07T04:41:35.508Z",
+   "items": 171,
+   "lastSuccessAt": "2026-12-07T08:05:48.054Z",
+   "checkedAt": "2026-12-07T08:05:48.054Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 175,
+  "read": 171,
   "noSource": 0,
   "noTime": 0,
   "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 21,
+  "offTopic": 20,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-07T04:41:56.158Z",
+   "generatedAt": "2026-12-07T08:06:09.079Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-04T04:41:56.158Z",
-    "to": "2026-12-07T04:41:56.158Z"
+    "from": "2026-12-04T08:06:09.079Z",
+    "to": "2026-12-07T08:06:09.079Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 66,
+   "reportsFound": 63,
    "overview": {
     "kind": "fact",
-    "text": "66 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 12:15 UTC to 2026-12-07 02:12 UTC and come from 10 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 9, sanctions and trade 4.",
+    "text": "63 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 12:15 UTC to 2026-12-07 02:12 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 9, sanctions and trade 4.",
     "evidence": [
      1,
      2,
@@ -55,10 +55,10 @@
      6,
      7,
      8,
-     9,
      10,
      11,
-     12
+     12,
+     13
     ]
    },
    "developments": [
@@ -177,12 +177,12 @@
       6,
       7,
       8,
-      9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "text": "12 of the 12 listed reports use diplomacy wording (foreign minister, ambassador, diplomatic, peace talks) [1][2][3][4][5][6][7][8][9][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use diplomacy wording (foreign minister, ambassador, diplomatic, peace talks) [1][2][3][4][5][6][7][8][10][11][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -196,20 +196,20 @@
       6,
       7,
       8,
-      10
+      11
      ],
-     "text": "9 of the 12 listed reports use security wording (war, missile, NATO, warship) [1][2][3][4][5][6][7][8][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (war, missile, NATO, warship) [1][2][3][4][5][6][7][8][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
       1,
-      9,
-      11,
-      12
+      10,
+      12,
+      13
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, trade deal, tariff) [1][9][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, trade deal, tariff) [1][10][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -222,6 +222,15 @@
       6
      ],
      "text": "5 listed reports with topic keywords also name Russia, Ukraine and China [2][3][4][5][6]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      8,
+      9
+     ],
+     "text": "1 listed headline was carried by more than one outlet [8]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -307,6 +316,16 @@
     },
     {
      "n": 9,
+     "title": "Turkish foreign minister warns of risk of renewed US-Iran war, wider regional escalation",
+     "publisher": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/turkish-fm-warns-us-iran-deadlock-risks-renewed-war-230242",
+     "time": "2026-12-07T07:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 8
+    },
+    {
+     "n": 10,
      "title": "Top US economic diplomat Helberg in New Delhi amid push to seal India-US trade deal",
      "publisher": "ianslive.in",
      "url": "https://ianslive.in/top-us-economic-diplomat-helberg-in-new-delhi-amid-push-to-seal-india-us-trade-deal--20261206232726",
@@ -316,7 +335,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "Upcoming R4+E4 summit to focus on regional conflicts, particularly US-Iran war: Top German diplomat",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/world/upcoming-r4-e4-summit-to-focus-on-regional-conflicts-particularly-us-iran-war-top-german-diplomat/4149517",
@@ -326,7 +345,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "India-US trade deal 'soon', dairy stays off the table in Canada pact: Piyush Goyal on two key trade negotiations",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/news/business/india-us-trade-deal-soon-dairy-stays-off-the-table-in-canada-pact-piyush-goyal-on-two-key-trade-negotiations-14097154.html",
@@ -336,7 +355,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Canada enlists US state leaders in tariff diplomacy",
      "publisher": "thearabianpost.com",
      "url": "https://thearabianpost.com/canada-enlists-us-state-leaders-in-tariff-diplomacy/",
@@ -352,31 +371,31 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-07T04:41:56.158Z",
+   "generatedAt": "2026-12-07T08:06:09.079Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-04T04:41:56.158Z",
-    "to": "2026-12-07T04:41:56.158Z"
+    "from": "2026-12-04T08:06:09.079Z",
+    "to": "2026-12-07T08:06:09.079Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 45,
    "overview": {
     "kind": "fact",
-    "text": "45 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 12:15 UTC to 2026-12-07 02:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 9, sanctions and trade 3, diplomacy 2, economic policy 1.",
+    "text": "45 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 12:15 UTC to 2026-12-07 08:15 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): security 7, diplomacy 4, sanctions and trade 3, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
      4,
      7,
-     8,
-     9,
      10,
      11,
      12,
      13,
-     14
+     14,
+     15,
+     16
     ]
    },
    "developments": [
@@ -443,6 +462,28 @@
     {
      "kind": "reporting",
      "n": 4,
+     "headline": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
+     "publisher": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/asia/china-touts-new-era-military-capability-zhuhai-air-show-rcna613234",
+     "time": "2026-12-07T07:40:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": [
+      5,
+      6
+     ]
+    },
+    {
+     "kind": "reporting",
+     "n": 7,
      "headline": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
@@ -458,28 +499,9 @@
       "Diplomacy"
      ],
      "alsoReportedBy": [
-      5,
-      6
+      8,
+      9
      ]
-    },
-    {
-     "kind": "reporting",
-     "n": 7,
-     "headline": "China space weapons test alarms US officials",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
-     "time": "2026-12-04T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -489,15 +511,24 @@
      "evidence": [
       1,
       2,
-      7,
-      8,
-      9,
-      10,
-      11,
+      4,
       13,
-      14
+      14,
+      15,
+      16
      ],
-     "text": "9 of the 12 listed reports use security wording (warship, war, weapons, military) [1][2][7][8][9][10][11][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use security wording (warship, war, military, missile) [1][2][4][13][14][15][16]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      7,
+      10,
+      11
+     ],
+     "text": "4 of the 12 listed reports use diplomacy wording (BRICS, diplomat, consulate) [1][7][10][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -507,16 +538,7 @@
       3,
       12
      ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (rare earth, tariffs, tariff) [2][3][12]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      4
-     ],
-     "text": "2 of the 12 listed reports use diplomacy wording (BRICS, diplomat) [1][4]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use sanctions and trade wording (rare earth, tariffs, export controls) [2][3][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -525,15 +547,15 @@
       1,
       4,
       7,
-      8,
-      9,
       10,
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16
      ],
-     "text": "10 listed reports with topic keywords also name the United States, Russia and Taiwan [1][4][7][8][9][10][11][12][13][14]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States, Russia and Taiwan [1][4][7][10][11][12][13][14][15][16]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -541,9 +563,12 @@
      "evidence": [
       4,
       5,
-      6
+      6,
+      7,
+      8,
+      9
      ],
-     "text": "1 listed headline was carried by more than one outlet [4]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [4][7]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -579,6 +604,36 @@
     },
     {
      "n": 4,
+     "title": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
+     "publisher": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/asia/china-touts-new-era-military-capability-zhuhai-air-show-rcna613234",
+     "time": "2026-12-07T07:40:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 5,
+     "title": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
+     "publisher": "japantoday.com",
+     "url": "https://japantoday.com/category/world/china-touts-new-era-of-military-capability-at-air-show-as-us-officers-look-on",
+     "time": "2026-12-07T07:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 4
+    },
+    {
+     "n": 6,
+     "title": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
+     "publisher": "chinatechnews.com",
+     "url": "https://www.chinatechnews.com/2026/12/07/134496-china-touts-new-era-of-military-capability-at-air-show-as-us-officers-look-on",
+     "time": "2026-12-07T08:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 4
+    },
+    {
+     "n": 7,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
@@ -588,57 +643,67 @@
      "sourceLabel": "established"
     },
     {
-     "n": 5,
+     "n": 8,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "indiatimes.com",
      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says/articleshow/136437648.cms",
      "time": "2026-12-04T09:57:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 7
     },
     {
-     "n": 6,
+     "n": 9,
      "title": "Taiwan and Germany ties not up to China: diplomat",
      "publisher": "ltn.com.tw",
      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663520",
      "time": "2026-12-04T20:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
-    },
-    {
-     "n": 7,
-     "title": "China space weapons test alarms US officials",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
-     "time": "2026-12-04T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 8,
-     "title": "China closes military gap with US, reshaping balance of power in Asia",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety",
-     "time": "2026-12-04T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 9,
-     "title": "China's military equipment spending surges past Pentagon's, new report says",
-     "publisher": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/china-military-spending-report/",
-     "time": "2026-12-04T16:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
+     "duplicateOf": 7
     },
     {
      "n": 10,
+     "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
+     "publisher": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
+     "time": "2026-12-07T08:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 11,
+     "title": "Chinese Consulate General in New York calls on US to fairly handle case of Chinese citizen killed in subway attack",
+     "publisher": "globaltimes.cn",
+     "url": "https://www.globaltimes.cn/page/202612/1375766.shtml",
+     "time": "2026-12-07T06:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "state"
+    },
+    {
+     "n": 12,
+     "title": "Taiwan mulls tighter chip export controls amid US efforts to curb shipments to China",
+     "publisher": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71785873.ece",
+     "time": "2026-12-07T05:38:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "China Used Space Weapon To Intercept Missile For First Time, Top US Admiral Says",
+     "publisher": "i24news.tv",
+     "url": "https://www.i24news.tv/en/news/international/asia-pacific/artc-china-used-space-weapon-to-intercept-missile-for-first-time-top-us-admiral-says",
+     "time": "2026-12-07T04:51:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
      "title": "SHRINKING FLEET: Navy Chief Warns U.S. Has Just 286 Ships As China Studies Iran Operation",
      "publisher": "theyeshivaworld.com",
      "url": "https://www.theyeshivaworld.com/news/israel-news/2632957/shrinking-fleet-navy-chief-warns-u-s-has-just-286-ships-as-china-studies-iran-operation.html",
@@ -648,7 +713,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 15,
+     "title": "US begins testing space weapons amid growing China threat, Air Force secretary confirms",
+     "publisher": "wrganews.com",
+     "url": "https://www.wrganews.com/2026/12/06/us-begins-testing-space-weapons-amid-growing-china-threat-air-force-secretary-confirms/",
+     "time": "2026-12-07T01:25:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 16,
      "title": "China analysis warns upgraded DF-17 missiles could overwhelm US-Japan defences",
      "publisher": "slguardian.org",
      "url": "https://slguardian.org/china-analysis-warns-upgraded-df-17-missiles-could-overwhelm-us-japan-defences/",
@@ -656,56 +731,26 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "Trump Tariff Plan Would Close The Back Door For Chinese PPE, U.S. Manufacturers Say",
-     "publisher": "textileworld.com",
-     "url": "https://www.textileworld.com/textile-world/2026/12/trump-tariff-plan-would-close-the-back-door-for-chinese-ppe-u-s-manufacturers-say/",
-     "time": "2026-12-06T21:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Chinese space weapon intercepted a missile in test, US admiral says",
-     "publisher": "kten.com",
-     "url": "https://www.kten.com/news/politics/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/article_ba88f7df-47f6-53d9-b85f-92d00ba82133.html",
-     "time": "2026-12-06T20:47:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "US Admiral Calls Out China's 'Brazenness' After Space-Based Weapons Test",
-     "publisher": "theepochtimes.com",
-     "url": "https://www.theepochtimes.com/us/us-admiral-calls-out-chinas-brazenness-after-space-based-weapons-test-6133471",
-     "time": "2026-12-06T19:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "8 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "9 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-07T04:41:56.158Z",
+   "generatedAt": "2026-12-07T08:06:09.079Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-04T04:41:56.158Z",
-    "to": "2026-12-07T04:41:56.158Z"
+    "from": "2026-12-04T08:06:09.079Z",
+    "to": "2026-12-07T08:06:09.079Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 52,
+   "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "52 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 15:15 UTC to 2026-12-07 00:40 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 11, sanctions and trade 1.",
+    "text": "48 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 15:15 UTC to 2026-12-07 00:40 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 11, sanctions and trade 1.",
     "evidence": [
      1,
      2,
@@ -1030,11 +1075,11 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-07T04:41:56.158Z",
+   "generatedAt": "2026-12-07T08:06:09.079Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-04T04:41:56.158Z",
-    "to": "2026-12-07T04:41:56.158Z"
+    "from": "2026-12-04T08:06:09.079Z",
+    "to": "2026-12-07T08:06:09.079Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
@@ -1366,18 +1411,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-07T04:41:56.158Z",
+   "generatedAt": "2026-12-07T08:06:09.079Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-04T04:41:56.158Z",
-    "to": "2026-12-07T04:41:56.158Z"
+    "from": "2026-12-04T08:06:09.079Z",
+    "to": "2026-12-07T08:06:09.079Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 19:02 UTC to 2026-12-06 18:30 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 7, sanctions and trade 3, diplomacy 2.",
+    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-04 19:02 UTC to 2026-12-07 06:30 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 7, sanctions and trade 4, diplomacy 1.",
     "evidence": [
      1,
      4,
@@ -1385,10 +1430,10 @@
      6,
      7,
      8,
-     10,
+     9,
      11,
      12,
-     14,
+     13,
      15,
      16
     ]
@@ -1419,6 +1464,25 @@
     {
      "kind": "reporting",
      "n": 4,
+     "headline": "Taiwan mulls tighter chip export controls amid US efforts to curb shipments to China",
+     "publisher": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71785873.ece",
+     "time": "2026-12-07T05:38:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Taiwan"
+      ]
+     },
+     "topics": [
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 5,
      "headline": "Taiwan detects 2 Chinese military aircraft, 8 ships around island over 24 hours",
      "publisher": "dailyexcelsior.com",
      "url": "https://www.dailyexcelsior.com/taiwan-detects-2-chinese-military-aircraft-8-ships-around-island-over-24-hours/",
@@ -1437,7 +1501,7 @@
     },
     {
      "kind": "reporting",
-     "n": 5,
+     "n": 6,
      "headline": "China-Taiwan Tensions Escalate as Taipei Reports Military Aircraft and Naval Activity",
      "publisher": "dailypioneer.com",
      "url": "https://dailypioneer.com/world/china-taiwan-tensions-persist-as-taipei-detects-military-aircraft-and-vessels-near-island",
@@ -1456,31 +1520,12 @@
     },
     {
      "kind": "reporting",
-     "n": 6,
+     "n": 7,
      "headline": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
      "publisher": "thehindu.com",
      "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
      "time": "2026-12-06T13:53:00.000Z",
      "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Taiwan"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 7,
-     "headline": "Taiwan spots Chinese military aircraft, vessels as president vows to protect island",
-     "publisher": "indiatimes.com",
-     "url": "https://timesofindia.indiatimes.com/world/china/taiwan-spots-chinese-military-aircraft-vessels-as-president-vows-to-protect-island/articleshow/136498520.cms",
-     "time": "2026-12-06T12:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1498,34 +1543,26 @@
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
-      4,
       5,
       6,
       7,
       8,
-      10,
-      11
+      9,
+      11,
+      12
      ],
-     "text": "7 of the 12 listed reports use security wording (military, naval, war) [4][5][6][7][8][10][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use security wording (military, naval, war) [5][6][7][8][9][11][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      12,
+      4,
+      13,
       15,
       16
      ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (export controls, semiconductor, tariffs) [12][15][16]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      14
-     ],
-     "text": "2 of the 12 listed reports use diplomacy wording (diplomat, embassy) [1][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (export controls, semiconductor) [4][13][15][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1537,10 +1574,11 @@
       6,
       7,
       8,
-      10,
-      11
+      9,
+      11,
+      12
      ],
-     "text": "8 listed reports with topic keywords also name China [1][4][5][6][7][8][10][11]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name China and the United States [1][4][5][6][7][8][9][11][12]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -1549,12 +1587,12 @@
       1,
       2,
       3,
-      8,
       9,
-      12,
-      13
+      10,
+      13,
+      14
      ],
-     "text": "3 listed headlines were carried by more than one outlet [1][8][12]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [1][9][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1590,6 +1628,16 @@
     },
     {
      "n": 4,
+     "title": "Taiwan mulls tighter chip export controls amid US efforts to curb shipments to China",
+     "publisher": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71785873.ece",
+     "time": "2026-12-07T05:38:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 5,
      "title": "Taiwan detects 2 Chinese military aircraft, 8 ships around island over 24 hours",
      "publisher": "dailyexcelsior.com",
      "url": "https://www.dailyexcelsior.com/taiwan-detects-2-chinese-military-aircraft-8-ships-around-island-over-24-hours/",
@@ -1599,7 +1647,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 6,
      "title": "China-Taiwan Tensions Escalate as Taipei Reports Military Aircraft and Naval Activity",
      "publisher": "dailypioneer.com",
      "url": "https://dailypioneer.com/world/china-taiwan-tensions-persist-as-taipei-detects-military-aircraft-and-vessels-near-island",
@@ -1609,7 +1657,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
      "publisher": "thehindu.com",
      "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
@@ -1619,7 +1667,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Taiwan spots Chinese military aircraft, vessels as president vows to protect island",
      "publisher": "indiatimes.com",
      "url": "https://timesofindia.indiatimes.com/world/china/taiwan-spots-chinese-military-aircraft-vessels-as-president-vows-to-protect-island/articleshow/136498520.cms",
@@ -1629,7 +1677,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Taiwan detects Chinese military aircraft, eight vessels around island",
      "publisher": "orissapost.com",
      "url": "https://www.orissapost.com/taiwan-detects-chinese-military-aircraft-eight-vessels-around-island/",
@@ -1639,17 +1687,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "Taiwan detects Chinese military aircraft, eight vessels around island",
      "publisher": "indiatimes.com",
      "url": "https://timesofindia.indiatimes.com/world/china/taiwan-detects-2-chinese-military-aircraft-8-vessels-around-island-in-24-hours/articleshow/136497555.cms",
      "time": "2026-12-06T11:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 9
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "PLA Daily slams Japan's push to accelerate military expansion near Taiwan",
      "publisher": "thestar.com.my",
      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/pla-daily-slams-japans-push-to-accelerate-military-expansion-near-taiwan",
@@ -1659,7 +1707,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "AI has dangerously changed the Chinese calculation on invading Taiwan – War is coming",
      "publisher": "thedailyblog.co.nz",
      "url": "https://thedailyblog.co.nz/ai-has-dangerously-changed-the-chinese-calculation-on-invading-taiwan-war-is-coming/",
@@ -1669,7 +1717,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Taiwan mulling tighter export controls for chips",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007",
@@ -1679,42 +1727,32 @@
      "sourceLabel": "established"
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "Taiwan mulling tighter export controls for chips",
      "publisher": "ltn.com.tw",
      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664991",
      "time": "2026-12-06T19:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
-    },
-    {
-     "n": 14,
-     "title": "Taiwanese Embassy Presents EC$2.5 Million Grant for Major Projects in Saint Lucia",
-     "publisher": "thevoiceslu.com",
-     "url": "https://thevoiceslu.com/2026/12/taiwanese-embassy-presents-ec2-5-million-grant-for-major-projects-in-saint-lucia/",
-     "time": "2026-12-05T14:47:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "duplicateOf": 13
     },
     {
      "n": 15,
-     "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
-     "publisher": "fool.com",
-     "url": "https://www.fool.com/investing/2026/12/05/taiwan-semiconductor-tsmc-stock-no-real-rival-why-no-brainer-buy/",
-     "time": "2026-12-05T13:15:00.000Z",
-     "timeBasis": "published",
+     "title": "Taiwan reviews chip export controls after Nvidia scandal",
+     "publisher": "hurriyetdailynews.com",
+     "url": "https://www.hurriyetdailynews.com/taiwan-reviews-chip-export-controls-after-nvidia-scandal-230233",
+     "time": "2026-12-07T06:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 16,
-     "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion",
-     "publisher": "heraldglobe.com",
-     "url": "http://www.heraldglobe.com/news/279484512/trump-touts-his-tariffs-at-tsmc-arizona-expansion-as-taiwan-firm-to-invest-additional-100-billion",
-     "time": "2026-12-05T02:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Taiwan Shares Drop 5.07% as AI Supply-Chain Fears Pressure Semiconductor Stocks",
+     "publisher": "econotimes.com",
+     "url": "https://econotimes.com/Taiwan-Shares-Drop-5-07-as-AI-Supply-Chain-Fears-Pressure-Semiconductor-Stocks-1784063",
+     "time": "2026-12-07T06:18:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
