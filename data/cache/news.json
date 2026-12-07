@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-06T19:12:25.248Z",
-  "lastSuccessAt": "2026-12-06T19:13:06.517Z",
+  "checkedAt": "2026-12-07T01:37:02.055Z",
+  "lastSuccessAt": "2026-12-07T01:38:40.252Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-06T19:13:06.517Z",
-      "checkedAt": "2026-12-06T19:13:06.517Z",
+      "checkedAt": "2026-12-07T01:41:24.270Z",
       "articles": [
         {
           "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
@@ -179,10 +179,10 @@
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-06T13:18:55.886Z",
-      "checkedAt": "2026-12-06T19:16:06.076Z",
+      "checkedAt": "2026-12-07T01:40:00.109Z",
       "articles": [
         {
           "title": "December stargazing : Geminid meteor shower , Super Cold Moon",
@@ -349,10 +349,10 @@
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-06T13:19:18.029Z",
-      "checkedAt": "2026-12-06T19:16:06.076Z",
+      "checkedAt": "2026-12-07T01:41:24.269Z",
       "articles": [
         {
           "title": "Russia unlikely to end Ukraine war until spring , CIA",
@@ -520,9 +520,9 @@
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
       "status": "error",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-05T07:36:19.406Z",
-      "checkedAt": "2026-12-06T19:14:33.787Z",
+      "checkedAt": "2026-12-07T01:38:18.703Z",
       "articles": [
         {
           "title": "OECD raises global growth forecasts as AI investment cushions energy shock",
@@ -688,27 +688,35 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-05T19:13:38.968Z",
-      "checkedAt": "2026-12-06T19:16:06.076Z",
+      "error": null,
+      "fetchedAt": "2026-12-07T01:38:40.252Z",
+      "checkedAt": "2026-12-07T01:38:40.252Z",
       "articles": [
         {
-          "title": "Chinese hackers target Taiwan major political parties",
-          "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties",
-          "domain": "russiaherald.com",
-          "seendate": "20261204T110000Z",
+          "title": "Pang Zhang - Whitaker",
+          "url": "https://natlawreview.com/author/pang-zhang-whitaker",
+          "domain": "natlawreview.com",
+          "seendate": "20261206T073000Z",
           "language": "English",
-          "sourcecountry": "Russia"
+          "sourcecountry": "United States"
         },
         {
-          "title": "PNG women need better game plan | The National",
-          "url": "https://www.thenational.com.pg/png-women-need-better-game-plan/",
-          "domain": "thenational.com.pg",
-          "seendate": "20261204T110000Z",
+          "title": "Watch : Trump Brings John Wayne Family On Stage , Renames A National Forest And A Peak After The Duke",
+          "url": "https://www.zerohedge.com/markets/watch-trump-brings-john-waynes-family-stage-renames-national-forest-and-peak-after-duke",
+          "domain": "zerohedge.com",
+          "seendate": "20261205T213000Z",
           "language": "English",
-          "sourcecountry": "Papua New Guinea"
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "The Chinese Navy Would Struggle in a Real Fight",
+          "url": "https://www.theepochtimes.com/opinion/the-chinese-navy-would-struggle-in-a-real-fight-6130542",
+          "domain": "theepochtimes.com",
+          "seendate": "20261205T213000Z",
+          "language": "English",
+          "sourcecountry": "United States"
         },
         {
           "title": "Suspected China - linked Threads accounts targeted Taiwan polls with thousands of posts , think - tank says",
@@ -725,6 +733,22 @@
           "seendate": "20261204T110000Z",
           "language": "English",
           "sourcecountry": "United States"
+        },
+        {
+          "title": "Chinese hackers target Taiwan major political parties",
+          "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties",
+          "domain": "russiaherald.com",
+          "seendate": "20261204T110000Z",
+          "language": "English",
+          "sourcecountry": "Russia"
+        },
+        {
+          "title": "PNG women need better game plan | The National",
+          "url": "https://www.thenational.com.pg/png-women-need-better-game-plan/",
+          "domain": "thenational.com.pg",
+          "seendate": "20261204T110000Z",
+          "language": "English",
+          "sourcecountry": "Papua New Guinea"
         },
         {
           "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
@@ -829,30 +853,6 @@
           "seendate": "20261204T061500Z",
           "language": "English",
           "sourcecountry": "China"
-        },
-        {
-          "title": "Receipt of Nasdaq Notification Regarding Minimum Bid Price Deficiency – IT Business Net",
-          "url": "https://itbusinessnet.com/2026/12/receipt-of-nasdaq-notification-regarding-minimum-bid-price-deficiency/",
-          "domain": "itbusinessnet.com",
-          "seendate": "20261204T061500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Korean won advances to 2 - year high , defying dollar strength",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/korean-won-advances-to-2-year-high-defying-dollar-strength",
-          "domain": "freemalaysiatoday.com",
-          "seendate": "20261204T061500Z",
-          "language": "English",
-          "sourcecountry": "Malaysia"
-        },
-        {
-          "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share , Added 43 % More Amazon , and Bought Another Trillion - Dollar AI Giant",
-          "url": "https://www.fool.com/investing/2026/12/03/billionaire-stanley-druckenmiller-sold-every-alphabet-share-added-43-more-amazon-and-bought-another-trillion-dollar-ai-giant/",
-          "domain": "fool.com",
-          "seendate": "20261204T061500Z",
-          "language": "English",
-          "sourcecountry": "United States"
         }
       ]
     }
