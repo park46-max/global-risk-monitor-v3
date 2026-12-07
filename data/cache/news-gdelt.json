@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T08:05:48.054Z",
- "checkedAt": "2026-12-07T08:05:48.054Z",
- "lastSuccessAt": "2026-12-07T08:05:48.054Z",
+ "generatedAt": "2026-12-07T10:41:34.302Z",
+ "checkedAt": "2026-12-07T10:41:34.302Z",
+ "lastSuccessAt": "2026-12-07T10:41:34.302Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 37,
-  "filteredOffTopic": 25,
-  "groupedDuplicates": 31,
-  "incidentalMentions": 28,
-  "sensationalStyle": 2,
+  "filteredNotices": 33,
+  "filteredOffTopic": 21,
+  "groupedDuplicates": 20,
+  "incidentalMentions": 22,
+  "sensationalStyle": 4,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-07T08:05:48.054Z",
-   "lastSuccessAt": "2026-12-07T08:05:48.054Z",
+   "checkedAt": "2026-12-07T10:41:34.302Z",
+   "lastSuccessAt": "2026-12-07T10:41:34.302Z",
    "error": null,
-   "latestFile": "20261207081500"
+   "latestFile": "20261207104500",
+   "warning": "2 of 10 files could not be read this run"
   }
  },
  "files": {
-  "20261203081500": "ok",
-  "20261203083000": "ok",
-  "20261203084500": "ok",
-  "20261203090000": "ok",
-  "20261203091500": "ok",
-  "20261203093000": "ok",
-  "20261203094500": "ok",
-  "20261203100000": "ok",
-  "20261203101500": "ok",
-  "20261203103000": "ok",
   "20261203104500": "ok",
   "20261203110000": "ok",
   "20261203111500": "missing",
@@ -472,7 +463,17 @@
   "20261207073000": "ok",
   "20261207074500": "ok",
   "20261207080000": "ok",
-  "20261207081500": "ok"
+  "20261207081500": "ok",
+  "20261207083000": "ok",
+  "20261207084500": "ok",
+  "20261207090000": "ok",
+  "20261207091500": "ok",
+  "20261207093000": "ok",
+  "20261207094500": "ok",
+  "20261207100000": "ok",
+  "20261207101500": "ok",
+  "20261207103000": "missing",
+  "20261207104500": "missing"
  },
  "items": [
   {
@@ -518,160 +519,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia Accuses UK and France of Plotting 'Nuclear War' as Fake Call Fuels Ukraine Peace Talks Row",
-   "url": "https://www.ibtimes.co.uk/russia-uk-france-disputed-macron-burnham-transcript-1836618",
-   "publisher": "ibtimes.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-04T08:07:00.000Z",
-   "seenByGdelt": "2026-12-04T08:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-04T10:28:30.564Z",
-   "lastSeenAt": "2026-12-04T10:28:30.564Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Fake phone call, real diplomatic fallout: Russia accuses UK, France of prolonging Ukraine war, summons envoys",
-   "url": "https://www.moneycontrol.com/world/fake-phone-call-real-diplomatic-fallout-russia-accuses-uk-france-of-prolonging-ukraine-war-summons-envoys-article-14096009.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-04T09:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-04T10:28:30.564Z",
-   "lastSeenAt": "2026-12-04T10:28:30.564Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomatic"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Following a drone strike near the German Embassy in Kiev: German government escalates confrontation with Russia",
-   "url": "https://www.wsws.org/en/articles/2026/12/04/zdqi-d04.html",
-   "publisher": "wsws.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-04T10:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kiev"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-04T10:28:30.564Z",
-   "lastSeenAt": "2026-12-04T10:28:30.564Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone strike"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "embassy"
       ]
      }
     ]
@@ -1471,51 +1318,6 @@
       "terms": [
        "summit",
        "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "British ambassador slams fake Russian claim that UK and France were planning a nuclear war against Putin as he is summoned by Moscow",
-   "url": "https://www.dailymail.com/news/article-16344515/British-ambassador-slams-fake-Russian-claim-UK-France-planning-nuclear-war.html",
-   "publisher": "dailymail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-04T09:31:00.000Z",
-   "seenByGdelt": "2026-12-04T10:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-04T10:28:30.564Z",
-   "lastSeenAt": "2026-12-04T10:28:30.564Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear",
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "ambassador"
       ]
      }
     ]
@@ -2691,43 +2493,136 @@
    }
   },
   {
-   "title": "US Excludes IMF and World Bank Chiefs from Miami G20 Summit",
-   "url": "https://article.wn.com/view/2026/12/04/US_Excludes_IMF_and_World_Bank_Chiefs_from_Miami_G20_Summit/",
-   "publisher": "wn.com",
+   "title": "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg",
+   "url": "https://euobserver.com/253732/this-week-diplomats-seek-eu-budget-and-russia-sanctions-deals-as-far-right-leaders-flex-power-in-rome-and-magdeburg/",
+   "publisher": "euobserver.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-04T10:15:00.000Z",
+   "published": "2026-12-07T05:00:00.000Z",
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
    "matches": {
-    "USA": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "US"
+      "Russia"
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-04T10:28:30.564Z",
-   "lastSeenAt": "2026-12-04T10:28:30.564Z",
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "summit",
-       "G20"
+       "diplomats"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Blockade-Proof: Russia's Second Gas Pipeline To China Is Almost Done As Europe Shuts Its Door",
+   "url": "https://www.zerohedge.com/energy/blockade-proof-russias-second-gas-pipeline-china-almost-done-europe-shuts-its-door",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T07:00:00.000Z",
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "blockade"
       ]
      },
      {
       "id": "economicPolicy",
       "label": "Economic policy",
       "terms": [
-       "World Bank",
-       "IMF"
+       "gas pipeline"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "\"We are not afraid of the negotiating table\": Iran hits back at US war rhetoric, sanctions",
+   "url": "https://aninews.in/news/world/middle-east/we-are-not-afraid-of-the-negotiating-table-iran-hits-back-at-us-war-rhetoric-sanctions20261207141906/",
+   "publisher": "aninews.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T09:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
       ]
      }
     ]
@@ -3177,9 +3072,17 @@
      "url": "https://www.chinatechnews.com/2026/12/07/134496-china-touts-new-era-of-military-capability-at-air-show-as-us-officers-look-on",
      "published": null,
      "seenByGdelt": "2026-12-07T08:00:00.000Z"
+    },
+    {
+     "publisher": "omanobserver.om",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.omanobserver.om/article/1200771/world/asia/china-touts-new-era-of-military-capability-at-air-show-as-us-officers-look-on",
+     "published": "2026-12-07T03:47:00.000Z",
+     "seenByGdelt": "2026-12-07T08:45:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 3
   },
   {
    "title": "AI has dangerously changed the Chinese calculation on invading Taiwan – War is coming",
@@ -4136,50 +4039,6 @@
    }
   },
   {
-   "title": "NetNewsLedger - Russian attacks kill at least 12 in Ukraine as missiles target dam",
-   "url": "https://www.netnewsledger.com/2026/12/06/russian-attacks-kill-at-least-12-in-ukraine-as-missiles-target-dam/",
-   "publisher": "netnewsledger.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-06T13:41:00.000Z",
-   "seenByGdelt": "2026-12-06T16:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-06T16:10:03.025Z",
-   "lastSeenAt": "2026-12-06T16:10:03.025Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan detects Chinese military aircraft, ships as President vows to protect island's sovereignty",
    "url": "https://www.thehindu.com/news/international/taiwan-detects-chinese-military-aircraft-ships-as-president-vows-to-protect-islands-sovereignty/article71783915.ece",
    "publisher": "thehindu.com",
@@ -4221,7 +4080,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "nagalandpost.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://nagalandpost.com/taiwan-detects-chinese-military-aircraft-ships/",
+     "published": "2026-12-07T06:22:00.000Z",
+     "seenByGdelt": "2026-12-07T08:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Over 600,000 Russian troops killed in Ukraine",
@@ -4265,7 +4135,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "lahainanews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.lahainanews.com/wire/?category=5041&ID=403687",
+     "published": null,
+     "seenByGdelt": "2026-12-07T08:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "\"Who is the boss, Trump or Putin?\": Zelenskyy questions US over Russia's G20 invite, Ukraine's exclusion",
@@ -4585,9 +4466,25 @@
      "url": "https://www.kurv.com/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/",
      "published": null,
      "seenByGdelt": "2026-12-07T01:15:00.000Z"
+    },
+    {
+     "publisher": "newstodaynet.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://newstodaynet.com/2026/12/07/russia-wont-end-ukraine-war-this-winter-cia-boss/",
+     "published": "2026-12-07T06:38:00.000Z",
+     "seenByGdelt": "2026-12-07T09:00:00.000Z"
+    },
+    {
+     "publisher": "lahainanews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.lahainanews.com/wire/?category=5035&ID=403695",
+     "published": null,
+     "seenByGdelt": "2026-12-07T08:45:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 4
   },
   {
    "title": "Russia Hits Dry Cargo Ship With Military Equipment for Ukraine in Odessa Port – MoD",
@@ -5795,6 +5692,50 @@
    }
   },
   {
+   "title": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare",
+   "url": "https://whbl.com/2026/12/07/france-expects-russia-to-intensify-attacks-on-ukraines-civilians-hybrid-warfare/",
+   "publisher": "whbl.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T08:08:00.000Z",
+   "seenByGdelt": "2026-12-07T09:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "warfare"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
    "url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
    "publisher": "euronews.com",
@@ -5836,6 +5777,139 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukrainian Red Cross aids Zaporizhia after Russian airstrikes",
+   "url": "https://en.interfax.com.ua/news/general/1248075.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T08:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "airstrikes"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia unlikely to weigh deal to end Ukraine war until spring: CIA chief - World",
+   "url": "https://www.dawn.com/news/2049541/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief",
+   "publisher": "dawn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian Forces Inflict Heavy Losses on Ukrainian Troops Across Front Line – MoD",
+   "url": "https://sputnikglobe.com/20261207/russian-forces-inflict-heavy-losses-on-ukrainian-troops-across-front-line--mod-1125200674.html",
+   "publisher": "sputnikglobe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "front line",
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
    }
   },
   {
@@ -6201,7 +6275,7 @@
     }
    },
    "firstSeenAt": "2026-12-07T08:05:48.054Z",
-   "lastSeenAt": "2026-12-07T08:05:48.054Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -6257,126 +6331,14 @@
    }
   },
   {
-   "title": "TSMC expansion would not ease the US' reliance on Taiwan: academic",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868994",
-   "publisher": "taipeitimes.com",
+   "title": "Taiwan maps out circular economy upgrade to address talent, investment and industrial challenges",
+   "url": "https://www.digitimes.com/news/a20261207PD213/taiwan-circular-economy-industrial-talent-investment.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-06T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-06T19:21:56.071Z",
-   "lastSeenAt": "2026-12-06T19:21:56.071Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "ltn.com.tw",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664998",
-     "published": null,
-     "seenByGdelt": "2026-12-06T19:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "《TAIPEI TIMES》Ministry proposes raising NHI inpatient copayment cap - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664992",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-06T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-06T22:11:03.439Z",
-   "lastSeenAt": "2026-12-06T22:11:03.439Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》China ramping up unification agenda - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664994",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-06T19:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-06T22:11:03.439Z",
-   "lastSeenAt": "2026-12-06T22:11:03.439Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it",
-   "url": "https://investinglive.com/stocks/taiwan-ai-server-makers-pause-shipments-to-5-markets-but-deny-nvidia-ordered-it/",
-   "publisher": "investinglive.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T00:31:00.000Z",
-   "seenByGdelt": "2026-12-07T03:15:00.000Z",
+   "seenByGdelt": "2026-12-07T09:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -6386,149 +6348,20 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-07T04:41:35.508Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan Stock Market May Open In The Red On Monday",
-   "url": "https://www.rttnews.com/3720731/taiwan-stock-market-may-open-in-the-red-on-monday.aspx",
-   "publisher": "rttnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T00:34:00.000Z",
-   "seenByGdelt": "2026-12-07T01:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-07T01:47:06.399Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/taiwan-expects-even-greater-chinese-pressure-in-xi-jinping-s-fourth-term",
-   "publisher": "freemalaysiatoday.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T00:44:00.000Z",
-   "seenByGdelt": "2026-12-07T04:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T04:41:35.508Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chinese gamers, state media melt down over Taiwanese flag in 'GTA 6'",
-   "url": "https://nypost.com/2026/12/06/entertainment/chinese-gamers-state-media-melt-down-over-taiwanese-flag-in-gta-6/",
-   "publisher": "nypost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T00:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T01:47:06.399Z",
-   "lastSeenAt": "2026-12-07T01:47:06.399Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
-   "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/",
-   "publisher": "investinglive.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T01:17:00.000Z",
-   "seenByGdelt": "2026-12-07T03:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T04:41:35.508Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
    },
    "source": {
     "tier": "unassessed"
@@ -6619,49 +6452,6 @@
    },
    "firstSeenAt": "2026-12-07T08:05:48.054Z",
    "lastSeenAt": "2026-12-07T08:05:48.054Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-   "url": "https://www.moneycontrol.com/world/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-article-14097282.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T02:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T04:41:35.508Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6835,6 +6625,35 @@
    "variantsTotal": 1
   },
   {
+   "title": "DOJ Probes Alice Huang as Taiwan Joins Nvidia Chip Inquiry",
+   "url": "https://www.hngn.com/articles/274069/20261207/doj-probes-alice-huang-taiwan-joins-nvidia-chip-inquiry.htm",
+   "publisher": "hngn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T05:28:00.000Z",
+   "seenByGdelt": "2026-12-07T10:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Tag: taiwan_strait",
    "url": "https://newsroomamerica.com/tag/taiwan_strait",
    "publisher": "newsroomamerica.com",
@@ -6854,6 +6673,78 @@
    },
    "firstSeenAt": "2026-12-07T08:05:48.054Z",
    "lastSeenAt": "2026-12-07T08:05:48.054Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+   "url": "https://www.moneycontrol.com/world/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-article-14097282.html",
+   "publisher": "moneycontrol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T07:26:00.000Z",
+   "seenByGdelt": "2026-12-07T02:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T04:41:35.508Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "APAC selloff led by TAIEX after NVDA re-evaluates Taiwan shipments and LG energy faces outage - Newsquawk EU Market Open",
+   "url": "http://www.zerohedge.com/markets/apac-selloff-led-taiex-after-nvda-re-evaluates-taiwan-shipments-and-lg-energy-faces-outage",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T07:30:00.000Z",
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6919,6 +6810,242 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan raises concerns over recognising CCP agents amid growing infiltration fears",
+   "url": "https://aninews.in/news/world/asia/taiwan-raises-concerns-over-recognising-ccp-agents-amid-growing-infiltration-fears20261207132908/",
+   "publisher": "aninews.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T08:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan accuses China of intensifying efforts to impose control through unification agenda",
+   "url": "https://news.webindia123.com/news/Articles/World/20261207/4529370.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T08:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Announces Artist for 2028 Venice Biennale",
+   "url": "https://www.artasiapacific.com/news/taiwan-announces-artist-for-2028-venice-biennale/",
+   "publisher": "artasiapacific.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T10:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "SG Digest: Aikido to expand APAC team after $370m raise; Taiwan courts investors",
+   "url": "https://www.dealstreetasia.com/stories/sg-digest-aikido-taiwan-se-503293",
+   "publisher": "dealstreetasia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T10:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan, US probe AI server exports to China",
+   "url": "https://www.samaa.tv/2087361656-taiwan-us-probe-ai-server-exports-to-china",
+   "publisher": "samaa.tv",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-07T10:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Amundi Global ex-US Government Bond UCITS ETF USD Hedged Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70317898-amundi-global-ex-us-government-bond-ucits-etf-usd-hedged-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T08:39:00.000Z",
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core MSCI China A Swap UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70317905-amundi-core-msci-china-a-swap-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T08:39:00.000Z",
+   "seenByGdelt": "2026-12-07T09:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
    }
   },
   {
@@ -7202,6 +7329,42 @@
     "kind": "financial-product",
     "terms": [
      "shares rise"
+    ]
+   }
+  },
+  {
+   "title": "Meet Alan Roach: The voice behind U.S. Bank Stadium, Super Bowl and the World Cup",
+   "url": "https://www.fox9.com/news/meet-alan-roach-voice-behind-u-s-bank-stadium-super-bowl-world-cup",
+   "publisher": "fox9.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-07T04:23:00.000Z",
+   "seenByGdelt": "2026-12-07T08:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-07T10:41:34.302Z",
+   "lastSeenAt": "2026-12-07T10:41:34.302Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "Super Bowl"
     ]
    }
   },
@@ -7881,121 +8044,6 @@
     "group": "entertainment",
     "terms": [
      "album"
-    ]
-   }
-  },
-  {
-   "title": "Manager: Canadian influencer detained in US home for Christmas",
-   "url": "https://www.cp24.com/news/canada/2026/12/05/manager-says-he-hopes-canadian-influencer-detained-in-us-will-be-home-for-christmas/",
-   "publisher": "cp24.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-05T21:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-05T22:08:53.086Z",
-   "lastSeenAt": "2026-12-05T22:08:53.086Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "influencer"
-    ]
-   }
-  },
-  {
-   "title": "BNY Mellon US Small Cap Core Equity ETF (BKSE) Stock Price, News & Analysis",
-   "url": "https://247wallst.com/companies/bkse/",
-   "publisher": "247wallst.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-05T19:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-05T19:21:24.891Z",
-   "lastSeenAt": "2026-12-05T19:21:24.891Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "ETF",
-     "stock price"
-    ]
-   }
-  },
-  {
-   "title": "FIFA Women's World Cup Playoffs - Chinese Taipei, Uzbekistan's hopes dashed",
-   "url": "https://www.the-afc.com/en/national/fifa_womens_world_cup.html/news/playoffs-chinese-taipei-uzbekistan%E2%80%99s-hopes-dashed",
-   "publisher": "the-afc.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-05T19:11:00.000Z",
-   "seenByGdelt": "2026-12-05T21:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-05T22:08:53.086Z",
-   "lastSeenAt": "2026-12-05T22:08:53.086Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "playoffs"
     ]
    }
   }
