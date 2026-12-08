@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-08T13:36:33.410Z",
-  "lastSuccessAt": "2026-12-08T13:42:12.172Z",
+  "checkedAt": "2026-12-08T19:20:32.988Z",
+  "lastSuccessAt": "2026-12-08T19:21:44.426Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
-      "status": "ok",
+      "status": "error",
       "attempted": true,
-      "error": null,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-08T13:37:11.819Z",
-      "checkedAt": "2026-12-08T13:37:11.819Z",
+      "checkedAt": "2026-12-08T19:24:32.853Z",
       "articles": [
         {
           "title": "Inside the playbook of aggressive skincare stores , according to former employees",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-08T13:42:12.172Z",
-      "checkedAt": "2026-12-08T13:42:12.172Z",
+      "checkedAt": "2026-12-08T19:24:32.853Z",
       "articles": [
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
@@ -348,11 +348,11 @@
     },
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-08T13:39:19.807Z",
-      "checkedAt": "2026-12-08T13:39:19.807Z",
+      "checkedAt": "2026-12-08T19:24:32.853Z",
       "articles": [
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
@@ -510,12 +510,148 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
-      "fetchedAt": "2026-12-08T07:42:12.765Z",
-      "checkedAt": "2026-12-08T13:38:33.022Z",
+      "error": null,
+      "fetchedAt": "2026-12-08T19:21:44.426Z",
+      "checkedAt": "2026-12-08T19:21:44.426Z",
       "articles": [
+        {
+          "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+          "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
+          "domain": "nvdaily.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Global arms sales hit record $766 billion",
+          "url": "http://www.albuquerqueexpress.com/news/279489205/global-arms-sales-hit-record-usd766-billion",
+          "domain": "albuquerqueexpress.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "newsroomamerica . com",
+          "url": "https://newsroomamerica.com/?before=128249",
+          "domain": "newsroomamerica.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "A far - right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.krcu.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era",
+          "domain": "krcu.org",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report",
+          "url": "https://wsbt.com/news/nation-world/hegseth-prepares-to-halt-aid-to-ukraine-amid-potential-government-shutdown-report-asia-nato-africa-congress-democrats-republicans-rrt",
+          "domain": "wsbt.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Trump Says Putin Started Ukraine War – Then Corrects Himself",
+          "url": "https://www.huffingtonpost.co.uk/entry/donald-trump-vladimir-putin-ukraine-war_uk_6b18208de4b0e476b2345c4c",
+          "domain": "huffingtonpost.co.uk",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
+          "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+          "domain": "ecfr.eu",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Russia"
+        },
+        {
+          "title": "Russia is targeting London global finance hub , experts say , and it could impact ordinary American citizens",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+          "domain": "cbsnews.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Shockwaves from Saxony - Anhalt : The AfD in power and Europe German question – European Council on Foreign Relations",
+          "url": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/",
+          "domain": "ecfr.eu",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Russia"
+        },
+        {
+          "title": "Far - Right Party Set to Lead a German State for First Time Since Nazi Era",
+          "url": "https://www.asianage.com/world/europe/far-right-party-set-to-lead-german-state-for-first-time-since-nazi-era-2011995",
+          "domain": "asianage.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "India"
+        },
+        {
+          "title": "Alexandria Ocasio - Cortez launches 2028 bid for Schumer Senate seat | Ap",
+          "url": "https://www.romesentinel.com/ap/national/alexandria-ocasio-cortez-launches-2028-bid-for-schumer-s-senate-seat/article_574c2e1b-3a3e-530f-8318-4bd5340d5e54.html",
+          "domain": "romesentinel.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "US government plane reported in Russia for the second time in 3 days",
+          "url": "https://www.nvdaily.com/associated_press_national/us-government-plane-reported-in-russia-for-the-second-time-in-3-days/article_366f9af9-5575-56c7-9923-0f8d4036af56.html",
+          "domain": "nvdaily.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "What did Donald Trump say about a government shutdown ?",
+          "url": "https://attackofthefanboy.com/news/no-money-will-be-available-trump-issues-shutdown-warning-to-democrats-claiming-us-troops-and-foreign-aid-could-be-affected-if-funding-lapses/",
+          "domain": "attackofthefanboy.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Japan"
+        },
+        {
+          "title": "Redding Chico Eureka",
+          "url": "https://krcrtv.com/news/nation-world/hegseth-prepares-to-halt-aid-to-ukraine-amid-potential-government-shutdown-report-asia-nato-africa-congress-democrats-republicans-rrt",
+          "domain": "krcrtv.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Wladimir Klitschko makes bold prediction for Fury vs Joshua as opponent of both",
+          "url": "https://www.aol.co.uk/articles/wladimir-klitschko-makes-bold-prediction-164220000.html",
+          "domain": "aol.co.uk",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Wladimir Klitschko makes Fury vs Joshua prediction with comeback threat",
+          "url": "https://www.aol.co.uk/articles/wladimir-klitschko-makes-fury-vs-161313000.html",
+          "domain": "aol.co.uk",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Global press freedom crackdown threatens tourism stability and traveler trust",
+          "url": "https://eturbonews.com/press-freedom-crackdown-threatens-global-tourism/",
+          "domain": "eturbonews.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
           "url": "https://www.livemint.com/news/india/mother-gifted-three-flats-worth-rs-45-lakh-each-to-daughters-why-karnataka-hc-backed-cancellation-of-deeds-11796635063657.html",
@@ -539,134 +675,6 @@
           "seendate": "20261207T114500Z",
           "language": "English",
           "sourcecountry": null
-        },
-        {
-          "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
-          "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
-          "domain": "livemint.com",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Andy Burnham tells Swiss president our new trade agreement is historic | East London and West Essex Guardian Series",
-          "url": "https://www.guardian-series.co.uk/news/national/26793786.andy-burnham-tells-swiss-president-our-new-trade-agreement-historic/",
-          "domain": "guardian-series.co.uk",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Andy Burnham tells Swiss president our new trade agreement is historic",
-          "url": "https://www.kentonline.co.uk/news/national/andy-burnham-tells-swiss-president-our-new-trade-agreement-is-historic-175215/",
-          "domain": "kentonline.co.uk",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Ashok Leyland to hike commercial vehicle prices by up to 2 . 5 % from January 2027 : Here how much you will pay",
-          "url": "https://www.livemint.com/companies/news/ashok-leyland-to-hike-commercial-vehicle-prices-by-up-to-2-5-from-january-2027-here-s-how-much-you-will-pay-11796638658469.html",
-          "domain": "livemint.com",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Mattarella laments attacks on civilians , media at Humanity in War conference - Politics",
-          "url": "https://www.ansa.it/english/news/politics/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_8dbb6b50-ed74-4a4a-b3dc-6d765280a261.html",
-          "domain": "ansa.it",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "Italy"
-        },
-        {
-          "title": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says on united kingdom visit",
-          "url": "https://www.the-messenger.com/news/world/article_6ce5d947-9080-58bd-9ab7-b4ff0b63c6ca.html",
-          "domain": "the-messenger.com",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Europe has no intention of blockading Russia exclave : France FM",
-          "url": "https://www.thelocal.dk/20261206/europe-has-no-intention-of-blockading-russia-exclave-france-fm",
-          "domain": "thelocal.dk",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "Denmark"
-        },
-        {
-          "title": "Le Pen meets Meloni in Rome as Europe conservatives and far - right weigh their next moves",
-          "url": "https://kdhnews.com/news/world/le-pen-meets-meloni-in-rome-as-europes-conservatives-and-far-right-weigh-their-next/article_1d627b64-7e7e-53d2-baa5-43e4e01fc041.html",
-          "domain": "kdhnews.com",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Russian airstrikes in Ukraine Zaporizhzhia wound at least 24 people",
-          "url": "https://kdhnews.com/news/world/russian-airstrikes-in-ukraines-zaporizhzhia-wound-at-least-24-people/article_264c36d7-13d1-5286-95e4-da5d6a7c3083.html",
-          "domain": "kdhnews.com",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Ukraine Zelenskiy urges US to change tactics on Russia",
-          "url": "https://www.aol.com/articles/ukraines-zelenskiy-urges-us-change-143515000.html",
-          "domain": "aol.com",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Ukraine Open Thread 2026 - 272 – Moon of Alabama",
-          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-272.html",
-          "domain": "moonofalabama.org",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "Syria"
-        },
-        {
-          "title": "Ratatype , The Typing Tutor with a Ukrainian Team , Has Grown Its Service Revenue More than 50 - Fold Since the Start of the Full - Scale Invasion",
-          "url": "https://www.stratfordbeaconherald.com/press-releases/newsfile/ratatype-the-typing-tutor-with-a-ukrainian-team-has-grown-its-service-revenue-more-than-50-fold-since-the-start-of-the-full-scale-invasion/",
-          "domain": "stratfordbeaconherald.com",
-          "seendate": "20261206T160000Z",
-          "language": "English",
-          "sourcecountry": "Canada"
-        },
-        {
-          "title": "Much of conflict now taking place in gray zone beyond threshold of open war : Air Chief Marshal",
-          "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece",
-          "domain": "thehindu.com",
-          "seendate": "20261206T073000Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Tata sons feud shouldnt play out in public : Nirmala Sitharaman seeks Parsi community , corporate leader intervention",
-          "url": "https://www.hindustantimes.com/business/settle-it-indoors-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-tata-sons-noel-tata-chandrasekaran-row-101796526311204.html",
-          "domain": "hindustantimes.com",
-          "seendate": "20261206T041500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Russia unlikely to end Ukraine war until spring , CIA",
-          "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
-          "domain": "centralwesterndaily.com.au",
-          "seendate": "20261206T041500Z",
-          "language": "English",
-          "sourcecountry": "Australia"
-        },
-        {
-          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary – Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/12/05/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-          "domain": "winnipegfreepress.com",
-          "seendate": "20261206T041500Z",
-          "language": "English",
-          "sourcecountry": "Canada"
         }
       ]
     },
@@ -674,9 +682,9 @@
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
       "status": "error",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-08T07:43:10.961Z",
-      "checkedAt": "2026-12-08T13:40:41.667Z",
+      "checkedAt": "2026-12-08T19:23:05.054Z",
       "articles": [
         {
           "title": "Marine gets suspended sentence for smuggling liquid cannabis onto Okinawa",
