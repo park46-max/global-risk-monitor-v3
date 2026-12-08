@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-08T19:28:16.885Z",
- "lastSuccessAt": "2026-12-08T19:28:16.885Z",
- "checkedAt": "2026-12-08T19:28:16.885Z",
+ "generatedAt": "2026-12-08T22:20:27.349Z",
+ "lastSuccessAt": "2026-12-08T22:20:27.349Z",
+ "checkedAt": "2026-12-08T22:20:27.349Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 194,
-   "lastSuccessAt": "2026-12-08T19:27:54.487Z",
-   "checkedAt": "2026-12-08T19:27:54.487Z",
+   "items": 193,
+   "lastSuccessAt": "2026-12-08T22:20:04.166Z",
+   "checkedAt": "2026-12-08T22:20:04.166Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 194,
+  "read": 193,
   "noSource": 0,
   "noTime": 0,
   "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 21,
+  "offTopic": 22,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-08T19:28:16.885Z",
+   "generatedAt": "2026-12-08T22:20:27.349Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-05T19:28:16.885Z",
-    "to": "2026-12-08T19:28:16.885Z"
+    "from": "2026-12-05T22:20:27.349Z",
+    "to": "2026-12-08T22:20:27.349Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 84,
    "overview": {
     "kind": "fact",
-    "text": "84 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-05 21:30 UTC to 2026-12-08 19:00 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 8, sanctions and trade 8.",
+    "text": "84 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-07 19:30 UTC to 2026-12-08 20:26 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 8, sanctions and trade 8, security 8.",
     "evidence": [
      1,
      2,
@@ -65,19 +65,18 @@
     {
      "kind": "reporting",
      "n": 1,
-     "headline": "IRAN STANDOFF: Foreign Minister Admits U.S. Sanctions Are Hurting Tehran, Warns Renewed War Could Erupt At Any Moment",
-     "publisher": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
-     "time": "2026-12-05T21:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "India says US trade deal talks at advanced stage ahead of G20 summit",
+     "publisher": "foxnews.com",
+     "url": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
+     "time": "2026-12-08T20:26:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
-       "U.S."
+       "US"
       ]
      },
      "topics": [
-      "Security",
       "Diplomacy",
       "Sanctions and trade"
      ],
@@ -166,22 +165,6 @@
    ],
    "why": [
     {
-     "rule": "topic:security",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      10,
-      11,
-      13
-     ],
-     "text": "9 of the 12 listed reports use security wording (war, military, blockade, naval) [1][2][3][4][5][6][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
@@ -194,7 +177,7 @@
       13,
       14
      ],
-     "text": "8 of the 12 listed reports use diplomacy wording (foreign minister, diplomat, embassy, negotiations) [1][3][6][8][9][10][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use diplomacy wording (summit, G20, diplomat, embassy) [1][3][6][8][9][10][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -209,7 +192,22 @@
       11,
       14
      ],
-     "text": "8 of the 12 listed reports use sanctions and trade wording (sanctions, trade deal, tariffs, trade talks) [1][2][4][5][8][9][11][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use sanctions and trade wording (trade deal, sanctions, tariffs, trade talks) [1][2][4][5][8][9][11][14]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:security",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      13
+     ],
+     "text": "8 of the 12 listed reports use security wording (military, war, blockade, naval) [2][3][4][5][6][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "several-outlets",
@@ -226,11 +224,11 @@
    "sources": [
     {
      "n": 1,
-     "title": "IRAN STANDOFF: Foreign Minister Admits U.S. Sanctions Are Hurting Tehran, Warns Renewed War Could Erupt At Any Moment",
-     "publisher": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
-     "time": "2026-12-05T21:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "India says US trade deal talks at advanced stage ahead of G20 summit",
+     "publisher": "foxnews.com",
+     "url": "https://www.foxnews.com/world/india-touts-advanced-stage-trade-talks-us-new-threat-25-tariff-looms",
+     "time": "2026-12-08T20:26:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
@@ -371,18 +369,18 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-08T19:28:16.885Z",
+   "generatedAt": "2026-12-08T22:20:27.349Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-05T19:28:16.885Z",
-    "to": "2026-12-08T19:28:16.885Z"
+    "from": "2026-12-05T22:20:27.349Z",
+    "to": "2026-12-08T22:20:27.349Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 46,
    "overview": {
     "kind": "fact",
-    "text": "46 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 18:05 UTC to 2026-12-08 18:45 UTC and come from 18 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 5, diplomacy 4, economic policy 1.",
+    "text": "46 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 18:05 UTC to 2026-12-08 21:30 UTC and come from 18 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 6, diplomacy 3, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -390,11 +388,11 @@
      4,
      5,
      12,
+     13,
      14,
-     15,
      16,
-     19,
-     20,
+     17,
+     18,
      21
     ]
    },
@@ -514,11 +512,11 @@
       1,
       2,
       4,
-      15,
-      16,
-      21
+      12,
+      17,
+      18
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (trade surplus, rare earth, sanctions, export controls) [1][2][4][15][16][21]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (trade surplus, rare earth, semiconductor, sanctions) [1][2][4][12][17][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -527,10 +525,11 @@
       3,
       4,
       5,
-      14,
-      19
+      13,
+      16,
+      21
      ],
-     "text": "5 of the 12 listed reports use security wording (blockade, war, military, nuclear) [3][4][5][14][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use security wording (blockade, war, military, missile) [3][4][5][13][16][21]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -538,10 +537,9 @@
      "evidence": [
       1,
       2,
-      12,
-      20
+      14
      ],
-     "text": "4 of the 12 listed reports use diplomacy wording (summit, foreign ministry, peace talks) [1][2][12][20]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use diplomacy wording (summit, foreign ministry) [1][2][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -550,14 +548,14 @@
       3,
       5,
       12,
+      13,
       14,
-      15,
       16,
-      19,
-      20,
+      17,
+      18,
       21
      ],
-     "text": "9 listed reports with topic keywords also name Russia, the United States and Ukraine [3][5][12][14][15][16][19][20][21]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name Russia, the United States and Ukraine [3][5][12][13][14][16][17][18][21]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -570,13 +568,13 @@
       9,
       10,
       11,
-      12,
-      13,
-      16,
-      17,
-      18
+      14,
+      15,
+      18,
+      19,
+      20
      ],
-     "text": "3 listed headlines were carried by more than one outlet [5][12][16]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [5][14][18]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -692,6 +690,26 @@
     },
     {
      "n": 12,
+     "title": "SMIC Co-Founder Predicts China's Semiconductor Industry Will Stand \"Shoulder To Shoulder\" With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier",
+     "publisher": "wccftech.com",
+     "url": "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/",
+     "time": "2026-12-08T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "Chinese space weapon is an air and missile defence platform, says top US Pacific commander",
+     "publisher": "flightglobal.com",
+     "url": "https://www.flightglobal.com/defence/2026/12/chinese-space-weapon-is-an-air-and-missile-defence-platform-says-top-us-pacific-commander/",
+     "time": "2026-12-08T20:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
      "title": "China, U.S. have shared responsibility to prevent resurgence of militarism: foreign ministry",
      "publisher": "chinamil.com.cn",
      "url": "http://eng.chinamil.com.cn/2025xb/V_251452/16504706.html",
@@ -701,17 +719,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 15,
      "title": "China, U.S. have shared responsibility to prevent resurgence of militarism: foreign ministry",
      "publisher": "english.news.cn",
      "url": "https://english.news.cn/20261208/a2c6cb2905ed4785849399dc389bf973/c.html",
      "time": "2026-12-08T19:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "state",
-     "duplicateOf": 12
+     "duplicateOf": 14
     },
     {
-     "n": 14,
+     "n": 16,
      "title": "Polish PM Tusk: China plays a stabilising role in Ukraine war and deters Russia from nuclear escalation",
      "publisher": "bgnes.com",
      "url": "http://www.bgnes.com/politics/polish-pm-tusk-china-plays-a-stabilising-role-in-ukraine-war-and-deters-russia-from-nuclear-escalation",
@@ -721,7 +739,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 17,
      "title": "China's trade surplus reaches US$1.16t in first 11 months of 2026, on track for another record year",
      "publisher": "channelnewsasia.com",
      "url": "https://www.channelnewsasia.com/watch/chinas-trade-surplus-reaches-us116t-in-first-11-months-2026-track-another-record-year-6638416",
@@ -731,7 +749,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 16,
+     "n": 18,
      "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions: sources",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
@@ -741,52 +759,32 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 19,
      "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions: sources",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-say-3015674",
      "time": "2026-12-08T15:01:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 18
     },
     {
-     "n": 18,
+     "n": 20,
      "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions: sources",
      "publisher": "yalibnan.com",
      "url": "https://yalibnan.com/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-reuters/",
      "time": "2026-12-08T17:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 18
     },
     {
-     "n": 19,
+     "n": 21,
      "title": "Russia Unveils Upgraded Mi-171Sh and Missiles at Airshow China",
      "publisher": "econotimes.com",
      "url": "https://econotimes.com/Russia-Unveils-Upgraded-Mi-171Sh-and-Missiles-at-Airshow-China-1784532",
      "time": "2026-12-08T12:44:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 20,
-     "title": "China, Germany Pledge Joint Effort for Ukraine Peace Talks",
-     "publisher": "kyivpost.com",
-     "url": "https://www.kyivpost.com/post/92369",
-     "time": "2026-12-08T10:52:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 21,
-     "title": "Nvidia's China technology deal raises questions over US chip export controls – Sri Lanka Guardian",
-     "publisher": "slguardian.org",
-     "url": "https://slguardian.org/nvidias-china-technology-deal-raises-questions-over-us-chip-export-controls/",
-     "time": "2026-12-08T08:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -797,28 +795,28 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-08T19:28:16.885Z",
+   "generatedAt": "2026-12-08T22:20:27.349Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-05T19:28:16.885Z",
-    "to": "2026-12-08T19:28:16.885Z"
+    "from": "2026-12-05T22:20:27.349Z",
+    "to": "2026-12-08T22:20:27.349Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 45,
+   "reportsFound": 46,
    "overview": {
     "kind": "fact",
-    "text": "45 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 11:23 UTC to 2026-12-08 12:17 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 11, security 9, sanctions and trade 3, economic policy 1.",
+    "text": "46 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 11:23 UTC to 2026-12-08 21:30 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 11, security 10, sanctions and trade 3.",
     "evidence": [
      1,
-     3,
+     2,
      4,
      5,
      6,
      7,
      8,
      9,
-     11,
+     10,
      12,
      13,
      14
@@ -828,6 +826,26 @@
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
+     "time": "2026-12-08T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Russia"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
      "headline": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "myjoyonline.com",
      "url": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
@@ -844,12 +862,12 @@
       "Diplomacy"
      ],
      "alsoReportedBy": [
-      2
+      3
      ]
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 4,
      "headline": "Trump warns shutdown could halt Ukraine funds, says Zelensky could get 1st G20 invite if he ends war with Russia",
      "publisher": "prokerala.com",
      "url": "https://www.prokerala.com/news/articles/a1846030.html",
@@ -869,7 +887,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 5,
      "headline": "UK to send more Storm Shadow missiles to Ukraine as peace talks with Russia stall",
      "publisher": "thenews.com.pk",
      "url": "https://www.thenews.com.pk/latest/1426797-uk-to-send-more-storm-shadow-missiles-to-ukraine-as-peace-talks-with-russia-stall",
@@ -889,7 +907,7 @@
     },
     {
      "kind": "reporting",
-     "n": 5,
+     "n": 6,
      "headline": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248564.html",
@@ -906,26 +924,6 @@
       "Sanctions and trade"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 6,
-     "headline": "Participants in Crimea Platform summit demand that Russia withdraw its troops Ukraine's TOT",
-     "publisher": "interfax.com.ua",
-     "url": "https://en.interfax.com.ua/news/general/1248577.html",
-     "time": "2026-12-07T20:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russia"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -933,77 +931,88 @@
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
-      1,
-      3,
+      2,
       4,
       5,
       6,
       7,
       8,
       9,
-      11,
+      10,
       12,
+      13,
       14
      ],
-     "text": "11 of the 12 listed reports use diplomacy wording (diplomatic, G20, peace talks, summit) [1][3][4][5][6][7][8][9][11][12][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use diplomacy wording (diplomatic, G20, peace talks, summit) [2][4][5][6][7][8][9][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
       1,
-      3,
+      2,
       4,
-      6,
+      5,
       7,
-      9,
-      11,
+      8,
+      10,
       12,
-      13
+      13,
+      14
      ],
-     "text": "9 of the 12 listed reports use security wording (war, missiles, troops, ceasefire) [1][3][4][6][7][9][11][12][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (war, missiles, troops, ceasefire) [1][2][4][5][7][8][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      5,
-      8,
-      14
+      1,
+      6,
+      9
      ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (sanctions) [5][8][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use sanctions and trade wording (sanctions) [1][6][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
       1,
-      3,
+      2,
       4,
       5,
       6,
       7,
       8,
       9,
-      13
+      10
      ],
-     "text": "9 listed reports with topic keywords also name Ukraine and China [1][3][4][5][6][7][8][9][13]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name Ukraine [1][2][4][5][6][7][8][9][10]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      1,
       2,
-      9,
-      10
+      3,
+      10,
+      11
      ],
-     "text": "2 listed headlines were carried by more than one outlet [1][9]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [2][10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
+     "time": "2026-12-08T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
      "title": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "myjoyonline.com",
      "url": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
@@ -1013,17 +1022,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 3,
      "title": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "ghanamma.com",
      "url": "https://www.ghanamma.com/2026/12/08/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
      "time": "2026-12-08T13:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 1
+     "duplicateOf": 2
     },
     {
-     "n": 3,
+     "n": 4,
      "title": "Trump warns shutdown could halt Ukraine funds, says Zelensky could get 1st G20 invite if he ends war with Russia",
      "publisher": "prokerala.com",
      "url": "https://www.prokerala.com/news/articles/a1846030.html",
@@ -1033,7 +1042,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 5,
      "title": "UK to send more Storm Shadow missiles to Ukraine as peace talks with Russia stall",
      "publisher": "thenews.com.pk",
      "url": "https://www.thenews.com.pk/latest/1426797-uk-to-send-more-storm-shadow-missiles-to-ukraine-as-peace-talks-with-russia-stall",
@@ -1043,7 +1052,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 6,
      "title": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248564.html",
@@ -1053,7 +1062,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "Participants in Crimea Platform summit demand that Russia withdraw its troops Ukraine's TOT",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248577.html",
@@ -1063,7 +1072,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Ukraine war and G20: Volodymyr Zelensky criticises exclusion from Florida summit as tensions with Russia mount",
      "publisher": "brisbanetimes.com.au",
      "url": "https://www.brisbanetimes.com.au/world/europe/who-s-the-boss-trump-or-putin-zelensky-fires-up-as-us-envoy-accused-of-pushing-russian-narratives-20261207-p61k9w.html",
@@ -1073,7 +1082,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
      "publisher": "politico.eu",
      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
@@ -1083,7 +1092,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "France, Baltic nations urge Russia to agree to immediate ceasefire to start peace talks on Ukraine",
      "publisher": "cyprus-mail.com",
      "url": "https://cyprus-mail.com/2026/12/06/france-baltic-nations-urge-russia-to-agree-to-immediate-ceasefire-to-start-peace-talks-on-ukraine",
@@ -1093,17 +1102,27 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "France, Baltic nations urge Russia to agree to immediate ceasefire to start peace talks on Ukraine",
      "publisher": "indiatimes.com",
      "url": "https://economictimes.indiatimes.com/news/defence/france-baltic-nations-urge-russia-to-agree-to-immediate-ceasefire-to-start-peace-talks-on-ukraine/articleshow/136497932.cms",
      "time": "2026-12-06T11:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 9
+     "duplicateOf": 10
     },
     {
-     "n": 11,
+     "n": 12,
+     "title": "NATO Country Warns Alliance's European Air Defenses Could Last Just One Week Under Russian Barrage",
+     "publisher": "ibtimes.com",
+     "url": "https://www.ibtimes.com/estonia-defense-minister-europe-russia-air-defense-warning-3810649",
+     "time": "2026-12-08T19:52:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
      "title": "'Beware of NATO in Asia-Pacific' - Russian envoy",
      "publisher": "austinglobe.com",
      "url": "http://www.austinglobe.com/news/279490423/beware-of-nato-in-asia-pacific-russian-envoy",
@@ -1113,31 +1132,11 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 14,
      "title": "Russian Foreign Minister Lavrov says Europe is sabotaging the peace deal and planning a war against Russia",
      "publisher": "pressenza.com",
      "url": "https://www.pressenza.com/2026/12/russian-foreign-minister-lavrov-says-europe-is-sabotaging-the-peace-deal-and-planning-a-war-against-russia/",
      "time": "2026-12-07T22:07:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Blockade-Proof: Russia's Second Gas Pipeline To China Is Almost Done As Europe Shuts Its Door",
-     "publisher": "zerohedge.com",
-     "url": "https://www.zerohedge.com/energy/blockade-proof-russias-second-gas-pipeline-china-almost-done-europe-shuts-its-door",
-     "time": "2026-12-07T07:00:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg",
-     "publisher": "euobserver.com",
-     "url": "https://euobserver.com/253732/this-week-diplomats-seek-eu-budget-and-russia-sanctions-deals-as-far-right-leaders-flex-power-in-rome-and-magdeburg/",
-     "time": "2026-12-07T05:00:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1149,28 +1148,28 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-08T19:28:16.885Z",
+   "generatedAt": "2026-12-08T22:20:27.349Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-05T19:28:16.885Z",
-    "to": "2026-12-08T19:28:16.885Z"
+    "from": "2026-12-05T22:20:27.349Z",
+    "to": "2026-12-08T22:20:27.349Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 47,
+   "reportsFound": 46,
    "overview": {
     "kind": "fact",
-    "text": "47 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 07:52 UTC to 2026-12-08 18:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 10, sanctions and trade 2.",
+    "text": "46 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-06 11:23 UTC to 2026-12-08 21:30 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): diplomacy 11, security 10, sanctions and trade 3.",
     "evidence": [
      1,
-     3,
+     2,
      4,
      5,
      6,
      7,
      8,
      9,
-     11,
+     10,
      12,
      13,
      14
@@ -1180,6 +1179,26 @@
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
+     "time": "2026-12-08T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
      "headline": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "myjoyonline.com",
      "url": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
@@ -1196,12 +1215,12 @@
       "Diplomacy"
      ],
      "alsoReportedBy": [
-      2
+      3
      ]
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 4,
      "headline": "Trump warns shutdown could halt Ukraine funds, says Zelensky could get 1st G20 invite if he ends war with Russia",
      "publisher": "prokerala.com",
      "url": "https://www.prokerala.com/news/articles/a1846030.html",
@@ -1221,7 +1240,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 5,
      "headline": "UK to send more Storm Shadow missiles to Ukraine as peace talks with Russia stall",
      "publisher": "thenews.com.pk",
      "url": "https://www.thenews.com.pk/latest/1426797-uk-to-send-more-storm-shadow-missiles-to-ukraine-as-peace-talks-with-russia-stall",
@@ -1241,7 +1260,7 @@
     },
     {
      "kind": "reporting",
-     "n": 5,
+     "n": 6,
      "headline": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248564.html",
@@ -1258,26 +1277,6 @@
       "Sanctions and trade"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 6,
-     "headline": "Participants in Crimea Platform summit demand that Russia withdraw its troops Ukraine's TOT",
-     "publisher": "interfax.com.ua",
-     "url": "https://en.interfax.com.ua/news/general/1248577.html",
-     "time": "2026-12-07T20:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Ukraine"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -1285,77 +1284,88 @@
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
-      1,
-      3,
+      2,
       4,
       5,
       6,
       7,
       8,
       9,
-      11,
+      10,
       12,
       13,
       14
      ],
-     "text": "12 of the 12 listed reports use diplomacy wording (diplomatic, G20, peace talks, summit) [1][3][4][5][6][7][8][9][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use diplomacy wording (diplomatic, G20, peace talks, summit) [2][4][5][6][7][8][9][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
       1,
-      3,
+      2,
       4,
-      6,
+      5,
       7,
-      9,
-      11,
+      8,
+      10,
       12,
       13,
       14
      ],
-     "text": "10 of the 12 listed reports use security wording (war, missiles, troops, ceasefire) [1][3][4][6][7][9][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (war, missiles, troops, ceasefire) [1][2][4][5][7][8][10][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      5,
-      8
+      1,
+      6,
+      9
      ],
-     "text": "2 of the 12 listed reports use sanctions and trade wording (sanctions) [5][8]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use sanctions and trade wording (sanctions) [1][6][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
       1,
-      3,
+      2,
       4,
       5,
       6,
       7,
       8,
-      9
+      9,
+      10
      ],
-     "text": "8 listed reports with topic keywords also name Russia [1][3][4][5][6][7][8][9]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name Russia [1][2][4][5][6][7][8][9][10]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      1,
       2,
-      9,
-      10
+      3,
+      10,
+      11
      ],
-     "text": "2 listed headlines were carried by more than one outlet [1][9]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [2][10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
+     "time": "2026-12-08T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
      "title": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "myjoyonline.com",
      "url": "https://www.myjoyonline.com/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
@@ -1365,17 +1375,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 3,
      "title": "Beyond diplomatic assurances: Can Ghana trust Russia's commitment to end the recruitment of Ghanaians for the Ukraine war?",
      "publisher": "ghanamma.com",
      "url": "https://www.ghanamma.com/2026/12/08/beyond-diplomatic-assurances-can-ghana-trust-russias-commitment-to-end-the-recruitment-of-ghanaians-for-the-ukraine-war/",
      "time": "2026-12-08T13:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 1
+     "duplicateOf": 2
     },
     {
-     "n": 3,
+     "n": 4,
      "title": "Trump warns shutdown could halt Ukraine funds, says Zelensky could get 1st G20 invite if he ends war with Russia",
      "publisher": "prokerala.com",
      "url": "https://www.prokerala.com/news/articles/a1846030.html",
@@ -1385,7 +1395,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 5,
      "title": "UK to send more Storm Shadow missiles to Ukraine as peace talks with Russia stall",
      "publisher": "thenews.com.pk",
      "url": "https://www.thenews.com.pk/latest/1426797-uk-to-send-more-storm-shadow-missiles-to-ukraine-as-peace-talks-with-russia-stall",
@@ -1395,7 +1405,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 6,
      "title": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248564.html",
@@ -1405,7 +1415,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "Participants in Crimea Platform summit demand that Russia withdraw its troops Ukraine's TOT",
      "publisher": "interfax.com.ua",
      "url": "https://en.interfax.com.ua/news/general/1248577.html",
@@ -1415,7 +1425,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Ukraine war and G20: Volodymyr Zelensky criticises exclusion from Florida summit as tensions with Russia mount",
      "publisher": "brisbanetimes.com.au",
      "url": "https://www.brisbanetimes.com.au/world/europe/who-s-the-boss-trump-or-putin-zelensky-fires-up-as-us-envoy-accused-of-pushing-russian-narratives-20261207-p61k9w.html",
@@ -1425,7 +1435,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
      "publisher": "politico.eu",
      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
@@ -1435,7 +1445,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "France, Baltic nations urge Russia to agree to immediate ceasefire to start peace talks on Ukraine",
      "publisher": "cyprus-mail.com",
      "url": "https://cyprus-mail.com/2026/12/06/france-baltic-nations-urge-russia-to-agree-to-immediate-ceasefire-to-start-peace-talks-on-ukraine",
@@ -1445,17 +1455,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "France, Baltic nations urge Russia to agree to immediate ceasefire to start peace talks on Ukraine",
      "publisher": "indiatimes.com",
      "url": "https://economictimes.indiatimes.com/news/defence/france-baltic-nations-urge-russia-to-agree-to-immediate-ceasefire-to-start-peace-talks-on-ukraine/articleshow/136497932.cms",
      "time": "2026-12-06T11:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 9
+     "duplicateOf": 10
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "NATO's Eastern Flank Not Up for Negotiation in Ukraine Peace Talks: Rutte",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/world/natos-eastern-flank-not-up-for-negotiation-in-ukraine-peace-talks-rutte-6134140",
@@ -1465,7 +1475,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Video. It's 'inevitable' that Ukraine will join NATO - Bush's ambassador says",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/video/2026/12/04/its-inevitable-that-ukraine-will-join-nato-bushs-ambassador-says",
@@ -1475,22 +1485,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "Trump warns shutdown could halt Ukraine funds, says Zelenskyy could get G20 invite if he ends war",
      "publisher": "calcuttanews.net",
      "url": "http://www.calcuttanews.net/news/279489768/trump-warns-shutdown-could-halt-ukraine-funds-says-zelenskyy-could-get-g20-invite-if-he-ends-war",
      "time": "2026-12-08T04:00:00.000Z",
      "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "Ukraine Invasion Day 1,746: EU, NATO, Eur., and UKR publish joint statement reaffirming full alignment and readiness for negotiations",
-     "publisher": "dailykos.com",
-     "url": "https://www.dailykos.com/stories/2026/12/5/800138331/community/ukraine-invasion-day-1746/",
-     "time": "2026-12-06T07:52:00.000Z",
-     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -1501,11 +1501,11 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-08T19:28:16.885Z",
+   "generatedAt": "2026-12-08T22:20:27.349Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-05T19:28:16.885Z",
-    "to": "2026-12-08T19:28:16.885Z"
+    "from": "2026-12-05T22:20:27.349Z",
+    "to": "2026-12-08T22:20:27.349Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
