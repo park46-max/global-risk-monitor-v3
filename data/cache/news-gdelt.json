@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T22:20:04.166Z",
- "checkedAt": "2026-12-08T22:20:04.166Z",
- "lastSuccessAt": "2026-12-08T22:20:04.166Z",
+ "generatedAt": "2026-12-09T01:46:54.736Z",
+ "checkedAt": "2026-12-09T01:46:54.736Z",
+ "lastSuccessAt": "2026-12-09T01:46:54.736Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 32,
-  "filteredOffTopic": 23,
-  "groupedDuplicates": 63,
-  "incidentalMentions": 34,
-  "sensationalStyle": 6,
+  "filteredNotices": 35,
+  "filteredOffTopic": 26,
+  "groupedDuplicates": 41,
+  "incidentalMentions": 19,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-08T22:20:04.166Z",
-   "lastSuccessAt": "2026-12-08T22:20:04.166Z",
+   "checkedAt": "2026-12-09T01:46:54.736Z",
+   "lastSuccessAt": "2026-12-09T01:46:54.736Z",
    "error": null,
-   "latestFile": "20261208223000",
-   "warning": "1 of 12 files could not be read this run"
+   "latestFile": "20261209014500",
+   "warning": "2 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261204231500": "ok",
-  "20261204233000": "ok",
-  "20261204234500": "ok",
-  "20261205000000": "ok",
-  "20261205001500": "ok",
-  "20261205003000": "ok",
-  "20261205004500": "ok",
-  "20261205010000": "ok",
-  "20261205011500": "ok",
-  "20261205013000": "missing",
-  "20261205014500": "missing",
   "20261205020000": "missing",
   "20261205021500": "ok",
   "20261205023000": "ok",
@@ -473,7 +462,19 @@
   "20261208214500": "ok",
   "20261208220000": "ok",
   "20261208221500": "ok",
-  "20261208223000": "missing"
+  "20261208223000": "missing",
+  "20261208230000": "ok",
+  "20261208231500": "ok",
+  "20261208233000": "ok",
+  "20261208234500": "ok",
+  "20261209000000": "ok",
+  "20261209001500": "ok",
+  "20261209003000": "ok",
+  "20261209004500": "ok",
+  "20261209010000": "ok",
+  "20261209011500": "ok",
+  "20261209013000": "missing",
+  "20261209014500": "missing"
  },
  "items": [
   {
@@ -943,6 +944,119 @@
       "label": "Security",
       "terms": [
        "war"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | US envoy Kushner announces US-Europe military talks on Ukraine in 'coming days'",
+   "url": "https://www.arabnews.com/world/us-envoy-kushner-announces-us-europe-military-talks-on-ukraine-in-coming-days-3015732",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T23:45:00.000Z",
+   "seenByGdelt": "2026-12-09T00:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "envoy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "bgnes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.bgnes.com/politics/kushner-announces-us-european-military-talks-on-ukraine-in-the-coming-days",
+     "published": null,
+     "seenByGdelt": "2026-12-08T21:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Chinese Engineers Reportedly Helped Iran Rebuild Military Industry Despite US Sanctions",
+   "url": "https://dailycaller.com/2026/12/08/chinese-engineers-reportedly-helped-iran-rebuild/",
+   "publisher": "dailycaller.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
       ]
      },
      {
@@ -3167,9 +3281,61 @@
      "url": "http://www.massachusettssun.com/news/279491850/us-treasury-secy-bessent-says-iran-economy-in-acceleration-phase-of-collapse-amid-fresh-sanctions-pressure",
      "published": null,
      "seenByGdelt": "2026-12-08T22:00:00.000Z"
+    },
+    {
+     "publisher": "britainnews.net",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.britainnews.net/news/279491850/us-treasury-secy-bessent-says-iran-economy-in-acceleration-phase-of-collapse-amid-fresh-sanctions-pressure",
+     "published": null,
+     "seenByGdelt": "2026-12-08T23:00:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
+  },
+  {
+   "title": "Iran's economy is collapsing as new sanctions bite: US",
+   "url": "https://www.singletonargus.com.au/story/9405976/irans-economy-is-collapsing-as-new-sanctions-bite-us/",
+   "publisher": "singletonargus.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T00:32:00.000Z",
+   "seenByGdelt": "2026-12-09T01:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "China touts new era of military capability at Zhuhai air show as U.S. officers look on",
@@ -3265,62 +3431,6 @@
     }
    ],
    "variantsTotal": 6
-  },
-  {
-   "title": "Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
-   "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
-   "publisher": "cbsnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T13:43:19.751Z",
-   "lastSeenAt": "2026-12-08T13:43:19.751Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "aol.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.aol.com/articles/hegseth-prepared-halt-ukraine-support-105349000.html",
-     "published": "2026-12-08T10:53:00.000Z",
-     "seenByGdelt": "2026-12-08T13:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "Trump threatens to withdraw Ukraine aid, US troops if Congress does not avert shutdown",
@@ -3658,50 +3768,6 @@
    },
    "source": {
     "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chinese Consulate General in New York calls on US to fairly handle case of Chinese citizen killed in subway attack",
-   "url": "https://www.globaltimes.cn/page/202612/1375766.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T06:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T08:05:48.054Z",
-   "lastSeenAt": "2026-12-07T08:05:48.054Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "consulate"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
    }
   },
   {
@@ -4968,150 +5034,6 @@
    "variantsTotal": 2
   },
   {
-   "title": "Russia Hammers Telecom Building, Locomotive and Military Cargo Ship for Ukraine – MoD",
-   "url": "https://sputnikglobe.com/20261208/russia-hammers-telecom-building-locomotive-and-military-cargo-ship-for-ukraine--mod-1125204346.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T07:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T07:48:35.860Z",
-   "lastSeenAt": "2026-12-08T07:48:35.860Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Ukraine War, Day 1,748: Zelensky - Russia at \"Its Weakest on the Battlefield in Years\"",
-   "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-russia-at-its-weakest-on-the-battlefield-in-years/",
-   "publisher": "eaworldview.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T07:57:00.000Z",
-   "seenByGdelt": "2026-12-08T11:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T13:43:19.751Z",
-   "lastSeenAt": "2026-12-08T13:43:19.751Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "NATO estimates Russian war dead at 700,000 as Ukraine conflict deepens",
-   "url": "https://slguardian.org/nato-estimates-russian-war-dead-at-700000-as-ukraine-conflict-deepens/",
-   "publisher": "slguardian.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T08:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "themunicheye.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://themunicheye.com/nato-estimates-700-000-russian-soldiers-dead-in-ukraine-conflict-35539",
-     "published": null,
-     "seenByGdelt": "2026-12-08T18:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "Nvidia's China technology deal raises questions over US chip export controls – Sri Lanka Guardian",
    "url": "https://slguardian.org/nvidias-china-technology-deal-raises-questions-over-us-chip-export-controls/",
    "publisher": "slguardian.org",
@@ -5147,57 +5069,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "export controls"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine: Zelenskyy Says US 'Pressure' On Russia Can Stop The War",
-   "url": "https://www.oneindia.com/international/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war-8282805.html",
-   "publisher": "oneindia.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T09:47:00.000Z",
-   "seenByGdelt": "2026-12-08T14:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T16:30:23.447Z",
-   "lastSeenAt": "2026-12-08T16:30:23.447Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
       ]
      }
     ]
@@ -5251,61 +5122,6 @@
    }
   },
   {
-   "title": "4 killed, 10 injured in Ukrainian drone attack on Russia's Belgorod-Xinhua",
-   "url": "https://english.news.cn/europe/20261208/4611106233594e4a91cbe863089e2f41/c.html",
-   "publisher": "english.news.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T11:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T13:43:19.751Z",
-   "lastSeenAt": "2026-12-08T13:43:19.751Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attack"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   },
-   "variants": [
-    {
-     "publisher": "chinamil.com.cn",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://eng.chinamil.com.cn/2025xb/W/N/16504710.html",
-     "published": null,
-     "seenByGdelt": "2026-12-08T18:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "Poland Rules Out Solo Interception of Russian Missiles Over Ukraine",
    "url": "https://www.kyivpost.com/post/92376",
    "publisher": "kyivpost.com",
@@ -5347,7 +5163,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "novinite.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.novinite.com/view_news.php?id=241971",
+     "published": null,
+     "seenByGdelt": "2026-12-08T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "'Highly confrontational': Russia warns NATO against shooting down missiles over Ukraine - London Business News",
@@ -6724,7 +6551,26 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "myjoyonline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.myjoyonline.com/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
+     "published": "2026-12-08T22:18:00.000Z",
+     "seenByGdelt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+     "publisher": "ghanamma.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.ghanamma.com/2026/12/08/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
+     "published": null,
+     "seenByGdelt": "2026-12-09T01:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
   },
   {
    "title": "Ukraine's New Commander Helps Slow Russia's Invasion Through Generational Change",
@@ -6815,50 +6661,6 @@
    }
   },
   {
-   "title": "Kushner announces US-European military talks on Ukraine in the coming days",
-   "url": "http://www.bgnes.com/politics/kushner-announces-us-european-military-talks-on-ukraine-in-the-coming-days",
-   "publisher": "bgnes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T21:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T22:20:04.166Z",
-   "lastSeenAt": "2026-12-08T22:20:04.166Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "SMIC Co-Founder Predicts China's Semiconductor Industry Will Stand \"Shoulder To Shoulder\" With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier",
    "url": "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/",
    "publisher": "wccftech.com",
@@ -6894,6 +6696,317 @@
       "label": "Sanctions and trade",
       "terms": [
        "semiconductor"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kushner says US, Ukrainian, European military officials to hold Ukraine talks in coming days",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-envoy-jared-kushner-says-us-ukrainian-european-military-officials-to-hold-ukraine-talks-in-coming-days-101796768033483.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T22:27:00.000Z",
+   "seenByGdelt": "2026-12-09T00:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine",
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US Air Force confirms space weapons testing amid China's own acceleration",
+   "url": "https://www.militarytimes.com/news/your-military/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+   "publisher": "militarytimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T22:29:00.000Z",
+   "seenByGdelt": "2026-12-08T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force",
+       "weapons"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1,749…Ukraine Military Adapts…..",
+   "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1749-ukraine-military-adapts/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-08T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine…Russia War… Evening Number 1749",
+   "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1749/",
+   "publisher": "politicaldog101.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-08T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kyiv Jewish community celebrates Hanukkah amid Russian shelling",
+   "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-917549",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-08T23:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "shelling"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Zelensky Says US Troops in Europe Needed To Keep Russia From Going 'Further'",
+   "url": "https://news.antiwar.com/2026/12/08/zelensky-says-us-troops-in-europe-needed-to-keep-russia-from-going-further/",
+   "publisher": "antiwar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ohio Plant Races To Make Nuclear Fuel At Home 13 Years Early As Russia Still Supplies US Reactors",
+   "url": "https://dailycaller.com/2026/12/08/ohio-centrus-uranium-enrichment-nuclear-fuel-expansion-russia/",
+   "publisher": "dailycaller.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
       ]
      }
     ]
@@ -7574,162 +7687,6 @@
    }
   },
   {
-   "title": "Taipei 101 observatory ticket cost to rise after renovation",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869154",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T17:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T19:27:54.487Z",
-   "lastSeenAt": "2026-12-08T19:27:54.487Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "focustaiwan.tw",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://focustaiwan.tw/society/202612080025",
-     "published": "2026-12-08T12:11:00.000Z",
-     "seenByGdelt": "2026-12-08T13:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Waste not - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869155",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T17:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T19:27:54.487Z",
-   "lastSeenAt": "2026-12-08T19:27:54.487Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Quality eggies - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869156",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T17:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T19:27:54.487Z",
-   "lastSeenAt": "2026-12-08T19:27:54.487Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Festival of illuminations - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869157",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T17:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T19:27:54.487Z",
-   "lastSeenAt": "2026-12-08T19:27:54.487Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "World News Quick Take - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/09/2003869163",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T17:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T19:27:54.487Z",
-   "lastSeenAt": "2026-12-08T19:27:54.487Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "《TAIPEI TIMES》Cooler temperatures, rain expected, CWA says - 焦點",
    "url": "https://news.ltn.com.tw/news/focus/breakingnews/5667094",
    "publisher": "ltn.com.tw",
@@ -7911,6 +7868,35 @@
    }
   },
   {
+   "title": "South Korea, Taiwan rocket startups eye Japan's Hokkaido for launches",
+   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/south-korea-taiwan-rocket-startups-eye-japan-s-hokkaido-for-launches",
+   "publisher": "nikkei.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T20:25:00.000Z",
+   "seenByGdelt": "2026-12-08T23:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Belize Among 7 Taiwan Allies China Is Trying to Sway, US Think Tank Says",
    "url": "https://www.greaterbelize.com/belize-among-7-taiwan-allies-china-is-trying-to-sway-us-think-tank-says/",
    "publisher": "greaterbelize.com",
@@ -7951,6 +7937,286 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "A Shared Warning for Taiwan and US: National Security and Judiciary Have Become Political Tools",
+   "url": "https://watchingamerica.com/2026/12/08/a-shared-warning-for-taiwan-and-us-national-security-and-judiciary-have-become-political-tools/",
+   "publisher": "watchingamerica.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T22:23:00.000Z",
+   "seenByGdelt": "2026-12-08T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan commits US$1.48m annually to sustain Tuvalu submarine cable",
+   "url": "https://pina.com.fj/2026/12/09/taiwan-commits-us1-48m-annually-to-sustain-tuvalu-submarine-cable/",
+   "publisher": "pina.com.fj",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-08T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Stock Market May See Additional Support",
+   "url": "https://www.rttnews.com/3721536/taiwan-stock-market-may-see-additional-support.aspx",
+   "publisher": "rttnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T00:29:00.000Z",
+   "seenByGdelt": "2026-12-09T01:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal — 8 units evade authorities, 56 intercepted due to documentation issues",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+   "publisher": "tomshardware.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Look past US 'blue wave' to corporate earnings, AI demand: DBS",
+   "url": "https://www.businesstimes.com.sg/companies-markets/look-past-us-blue-wave-corporate-earnings-ai-demand-dbs",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-08T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "U.S. Marshals capture Jackson robbery suspect",
+   "url": "https://www.wbbjtv.com/2026/12/08/us-marshals-capture-jackson-robbery-suspect/",
+   "publisher": "wbbjtv.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "robbery"
+    ]
+   }
+  },
+  {
+   "title": "2 juveniles shot dead outside U.S. Ohio elementary school-Xinhua",
+   "url": "https://english.news.cn/northamerica/20261209/f089764d56b147f2aadf306a625a2c6a/c.html",
+   "publisher": "english.news.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T00:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "state"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "shot dead"
+    ]
+   }
+  },
+  {
+   "title": "2 juveniles shot dead outside U.S. Ohio elementary school",
+   "url": "http://www.bignewsnetwork.com/news/279492041/2-juveniles-shot-dead-outside-us-ohio-elementary-school",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T01:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "shot dead"
+    ]
    }
   },
   {
@@ -8094,6 +8360,50 @@
     "group": "entertainment",
     "terms": [
      "horoscope"
+    ]
+   }
+  },
+  {
+   "title": "Chinese chef's death in US sparks anger in China as Asian celebrities pay tribute",
+   "url": "https://www.koreatimes.co.kr/world/20261209/chinese-chefs-death-in-us-sparks-anger-in-china-as-asian-celebrities-pay-tribute",
+   "publisher": "koreatimes.co.kr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-08T16:49:00.000Z",
+   "seenByGdelt": "2026-12-08T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China",
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T01:46:54.736Z",
+   "lastSeenAt": "2026-12-09T01:46:54.736Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "celebrities"
     ]
    }
   },
@@ -8774,41 +9084,6 @@
    }
   },
   {
-   "title": "IPO-bound InCred sees secured business loans outpacing student lending as US visa curbs bite",
-   "url": "https://www.dealstreetasia.com/stories/incred-business-loans-503410",
-   "publisher": "dealstreetasia.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T09:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "IPO"
-    ]
-   }
-  },
-  {
    "title": "Pink Floyd's The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart | Pink Floyd",
    "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
    "publisher": "theguardian.com",
@@ -8912,150 +9187,6 @@
     "group": "sport",
     "terms": [
      "Super Bowl"
-    ]
-   }
-  },
-  {
-   "title": "Pink Floyd's The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
-   "url": "https://www.aol.co.uk/articles/pink-floyd-dark-side-moon-085127000.html",
-   "publisher": "aol.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T08:51:00.000Z",
-   "seenByGdelt": "2026-12-08T09:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "album"
-    ]
-   }
-  },
-  {
-   "title": "Mariah Carey to sing US national anthem at next year's Super Bowl",
-   "url": "https://www.nzherald.co.nz/entertainment/mariah-carey-to-sing-us-national-anthem-at-next-years-super-bowl/EX2XLS3C35FOHI66IC26L57BKI/",
-   "publisher": "nzherald.co.nz",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T07:58:00.000Z",
-   "seenByGdelt": "2026-12-08T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "Super Bowl"
-    ]
-   }
-  },
-  {
-   "title": "Donald Trump: US president given NBA championship ring by New York Knicks owner James Dolan",
-   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o",
-   "publisher": "bbc.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T07:54:00.000Z",
-   "seenByGdelt": "2026-12-08T11:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T13:43:19.751Z",
-   "lastSeenAt": "2026-12-08T13:43:19.751Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "Australian Man Arrested for Allegedly Spying for China and Compiling Dossiers",
-   "url": "https://dailypioneer.com/world/man-accused-of-compiling-spy-dossiers-for-china-arrested-by-australias-federal-police",
-   "publisher": "dailypioneer.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-08T07:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-08T07:48:35.860Z",
-   "lastSeenAt": "2026-12-08T07:48:35.860Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "arrested for"
     ]
    }
   }
