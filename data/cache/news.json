@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-09T13:59:26.113Z",
-  "lastSuccessAt": "2026-12-08T19:21:44.426Z",
+  "checkedAt": "2026-12-09T19:24:21.469Z",
+  "lastSuccessAt": "2026-12-09T19:25:46.665Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-08T13:37:11.819Z",
-      "checkedAt": "2026-12-09T14:02:09.827Z",
+      "checkedAt": "2026-12-09T19:27:18.258Z",
       "articles": [
         {
           "title": "Inside the playbook of aggressive skincare stores , according to former employees",
@@ -182,7 +182,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-08T13:42:12.172Z",
-      "checkedAt": "2026-12-09T14:02:09.828Z",
+      "checkedAt": "2026-12-09T19:28:50.174Z",
       "articles": [
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
@@ -349,10 +349,10 @@
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-08T13:39:19.807Z",
-      "checkedAt": "2026-12-09T14:02:09.827Z",
+      "checkedAt": "2026-12-09T19:28:50.174Z",
       "articles": [
         {
           "title": "Mother gifted three flats worth ₹45 lakh each to daughters ; why Karnataka HC backed cancellation of deeds",
@@ -514,7 +514,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-08T19:21:44.426Z",
-      "checkedAt": "2026-12-09T14:02:09.828Z",
+      "checkedAt": "2026-12-09T19:28:50.174Z",
       "articles": [
         {
           "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
@@ -680,171 +680,171 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-08T07:43:10.961Z",
-      "checkedAt": "2026-12-09T14:00:41.323Z",
+      "error": null,
+      "fetchedAt": "2026-12-09T19:25:46.665Z",
+      "checkedAt": "2026-12-09T19:25:46.665Z",
       "articles": [
         {
-          "title": "Marine gets suspended sentence for smuggling liquid cannabis onto Okinawa",
-          "url": "https://www.stripes.com/branches/marine_corps/2026-12-07/marine-okinawa-drug-smuggling-sentence-23688069.html",
-          "domain": "stripes.com",
-          "seendate": "20261207T114500Z",
+          "title": "Taiwan Trade Surplus Shrinks In November",
+          "url": "https://www.rttnews.com/story.aspx?Id=3721700",
+          "domain": "rttnews.com",
+          "seendate": "20261209T151500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Nvidia Has Until Dec . 9 to Show Its Reporting Can Be Trusted .",
-          "url": "https://www.aol.com/articles/nvidia-until-dec-9-show-105502000.html",
+          "title": "Asia Pacific poised for resilient growth , but gains remain uneven : Mastercard Economics Institute 2027 Outlook",
+          "url": "http://www.laosnews.net/news/279492377/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
+          "domain": "laosnews.net",
+          "seendate": "20261209T063000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "EDITORIAL CARTOON - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869127",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Festival of illuminations - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869157",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Chinese CEO diverted Nvidia AI chips to China , US indictment alleges",
+          "url": "https://www.wptv.com/us-news/crime/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges",
+          "domain": "wptv.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "3 Dividend - Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
+          "url": "https://www.aol.com/articles/3-dividend-paying-tech-stocks-165101000.html",
           "domain": "aol.com",
-          "seendate": "20261207T114500Z",
+          "seendate": "20261208T171500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Stocks ease as caution prevails before Nvidia earnings",
-          "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-          "domain": "bendigoadvertiser.com.au",
-          "seendate": "20261207T114500Z",
+          "title": "Cooler temperatures , rain expected , CWA says",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869152",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Quad , Squad , Match : Australia Indo - Pacific Policy Is Getting Results",
+          "url": "https://www.ibtimes.com.au/quad-squad-indo-pacific-security-cooperation-china-1880098",
+          "domain": "ibtimes.com.au",
+          "seendate": "20261208T171500Z",
           "language": "English",
           "sourcecountry": "Australia"
         },
         {
-          "title": "Nvidia flags control failures , export review as it delays SEC filing",
-          "url": "http://www.calcuttanews.net/news/279485664/nvidia-flags-control-failures-export-review-as-it-delays-sec-filing",
-          "domain": "calcuttanews.net",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Tech stocks dominate trading as Wall Street 23 - hour day begins",
-          "url": "https://www.moneycontrol.com/news/markets/global-markets/tech-stocks-dominate-trading-as-wall-street-s-23-hour-day-begins-14098005.html",
-          "domain": "moneycontrol.com",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Sensex , Nifty open flat with modest gains as investors track global cues , Fed policy decision",
-          "url": "http://www.calcuttanews.net/news/279487888/sensex-nifty-open-flat-with-modest-gains-as-investors-track-global-cues-fed-policy-decision",
-          "domain": "calcuttanews.net",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "How Silicon Valley is tethered to China Robot Valley",
-          "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
-          "domain": "latimes.com",
-          "seendate": "20261207T114500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Pang Zhang - Whitaker",
-          "url": "https://natlawreview.com/author/pang-zhang-whitaker",
-          "domain": "natlawreview.com",
-          "seendate": "20261206T073000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Watch : Trump Brings John Wayne Family On Stage , Renames A National Forest And A Peak After The Duke",
-          "url": "https://www.zerohedge.com/markets/watch-trump-brings-john-waynes-family-stage-renames-national-forest-and-peak-after-duke",
-          "domain": "zerohedge.com",
-          "seendate": "20261205T213000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "The Chinese Navy Would Struggle in a Real Fight",
-          "url": "https://www.theepochtimes.com/opinion/the-chinese-navy-would-struggle-in-a-real-fight-6130542",
-          "domain": "theepochtimes.com",
-          "seendate": "20261205T213000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Suspected China - linked Threads accounts targeted Taiwan polls with thousands of posts , think - tank says",
-          "url": "https://www.channelnewsasia.com/asia/taiwan-elections-china-doublethink-lab-threads-6604446",
-          "domain": "channelnewsasia.com",
-          "seendate": "20261204T110000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Antengene to Host R & D Day on December 17th , 2026",
-          "url": "https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
-          "domain": "prnewswire.com",
-          "seendate": "20261204T110000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Chinese hackers target Taiwan major political parties",
-          "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties",
-          "domain": "russiaherald.com",
-          "seendate": "20261204T110000Z",
-          "language": "English",
-          "sourcecountry": "Russia"
-        },
-        {
-          "title": "PNG women need better game plan | The National",
-          "url": "https://www.thenational.com.pg/png-women-need-better-game-plan/",
-          "domain": "thenational.com.pg",
-          "seendate": "20261204T110000Z",
-          "language": "English",
-          "sourcecountry": "Papua New Guinea"
-        },
-        {
-          "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-          "url": "http://www.hongkongherald.com/news/279482866/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns",
-          "domain": "hongkongherald.com",
-          "seendate": "20261204T063000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "Asia - Pacific growth to remain resilient in 2027 , burst in AI boom poses risk : Fitch",
-          "url": "http://www.iraqsun.com/news/279482889/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch",
-          "domain": "iraqsun.com",
-          "seendate": "20261204T063000Z",
-          "language": "English",
-          "sourcecountry": "Iraq"
-        },
-        {
-          "title": "Germany ties with Taiwan not up to China , representative says",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868882",
+          "title": "Chip crunch deepens as demand expands , NXP says",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869118",
           "domain": "taipeitimes.com",
-          "seendate": "20261204T063000Z",
+          "seendate": "20261208T171500Z",
           "language": "English",
           "sourcecountry": "Taiwan"
         },
         {
-          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-          "url": "http://www.sitkasentinel.com/stories/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines,190746",
-          "domain": "sitkasentinel.com",
-          "seendate": "20261204T063000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Prosecutors appeal Polam Kopitiam food poisoning sentences",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868883",
+          "title": "Taiwan News Quick Take - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869113",
           "domain": "taipeitimes.com",
-          "seendate": "20261204T063000Z",
+          "seendate": "20261208T171500Z",
           "language": "English",
           "sourcecountry": "Taiwan"
         },
         {
-          "title": "The art of gifting well : Picks for every personality on your nice list this holiday season",
-          "url": "https://www.businesstimes.com.sg/lifestyle/bt-luxe/bt-luxe/art-gifting-well-picks-every-personality-your-nice-list-holiday-season",
-          "domain": "businesstimes.com.sg",
-          "seendate": "20261204T063000Z",
+          "title": "Quality eggies - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869156",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
           "language": "English",
-          "sourcecountry": "Singapore"
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "US Goods and Services trade deficit rises by 15 % MoM to USD 120 . 3 billion in October 2026",
+          "url": "http://www.heraldglobe.com/news/279490974/us-goods-and-services-trade-deficit-rises-by-15-mom-to-usd-1203-billion-in-october-2026",
+          "domain": "heraldglobe.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Taipei 101 observatory ticket cost to rise after renovation",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869154",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Nvidia Faces Filing Deadline After Warning Of Weak Financial Controls",
+          "url": "https://www.aol.com/articles/nvidia-faces-filing-deadline-warning-155031000.html",
+          "domain": "aol.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Is This a Plum ? is Book of the Week with Waterstones of King Lynn",
+          "url": "https://www.lynnnews.co.uk/news/is-this-a-plum-is-waterstones-book-of-the-week-9494718/",
+          "domain": "lynnnews.co.uk",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Is Xi Ready to Go for It in Taiwan ?",
+          "url": "https://conservativehq.com/post/is-xi-ready-to-go-for-it-in-taiwan",
+          "domain": "conservativehq.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Mitsubishi ASX VR - e Exceed 2026 review : snapshot | Zeekr X",
+          "url": "https://www.canberratimes.com.au/story/9405725/mitsubishi-asx-vr-e-exceed-2026-review-snapshot-zeekr-x/",
+          "domain": "canberratimes.com.au",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Australia"
+        },
+        {
+          "title": "Puma Shen and Maslow pyramid - Taipei Times",
+          "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869126",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Taiwan drone sector needs integrated solutions for growth , ITRI analyst says",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869119",
+          "domain": "taipeitimes.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "Taiwan"
+        },
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China , US indictment alleges",
+          "url": "https://www.news4jax.com/business/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+          "domain": "news4jax.com",
+          "seendate": "20261208T171500Z",
+          "language": "English",
+          "sourcecountry": "United States"
         }
       ]
     }
