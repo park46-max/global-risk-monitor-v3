@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T08:36:05.149Z",
- "checkedAt": "2026-12-10T08:36:05.149Z",
- "lastSuccessAt": "2026-12-10T08:36:05.149Z",
+ "generatedAt": "2026-12-10T11:02:15.420Z",
+ "checkedAt": "2026-12-10T11:02:15.420Z",
+ "lastSuccessAt": "2026-12-10T11:02:15.420Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,10 +78,10 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 33,
-  "filteredOffTopic": 14,
-  "groupedDuplicates": 42,
-  "incidentalMentions": 38,
+  "filteredNotices": 36,
+  "filteredOffTopic": 12,
+  "groupedDuplicates": 12,
+  "incidentalMentions": 17,
   "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
@@ -101,22 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-10T08:36:05.149Z",
-   "lastSuccessAt": "2026-12-10T08:36:05.149Z",
+   "checkedAt": "2026-12-10T11:02:15.420Z",
+   "lastSuccessAt": "2026-12-10T11:02:15.420Z",
    "error": null,
-   "latestFile": "20261210084500"
+   "latestFile": "20261210110000",
+   "warning": "3 of 9 files could not be read this run"
   }
  },
  "files": {
-  "20261206084500": "ok",
-  "20261206090000": "ok",
-  "20261206091500": "ok",
-  "20261206093000": "ok",
-  "20261206094500": "ok",
-  "20261206100000": "ok",
-  "20261206101500": "ok",
-  "20261206104500": "ok",
-  "20261206110000": "ok",
   "20261206111500": "ok",
   "20261206113000": "ok",
   "20261206114500": "ok",
@@ -472,7 +464,16 @@
   "20261210080000": "ok",
   "20261210081500": "ok",
   "20261210083000": "ok",
-  "20261210084500": "ok"
+  "20261210084500": "ok",
+  "20261210090000": "ok",
+  "20261210091500": "ok",
+  "20261210093000": "ok",
+  "20261210094500": "ok",
+  "20261210100000": "ok",
+  "20261210101500": "ok",
+  "20261210103000": "missing",
+  "20261210104500": "missing",
+  "20261210110000": "missing"
  },
  "items": [
   {
@@ -1183,105 +1184,6 @@
     }
    },
    "firstSeenAt": "2026-12-08T04:31:49.503Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US Democrats vow to end Iran war, Trump tariffs",
-   "url": "https://www.morungexpress.com/us-democrats-vow-to-end-iran-war-trump-tariffs",
-   "publisher": "morungexpress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T05:04:00.000Z",
-   "seenByGdelt": "2026-12-08T05:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T07:48:35.860Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "moneycontrol.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.moneycontrol.com/world/us-democrats-to-push-for-end-to-iran-war-reversal-of-trump-tariffs-in-first-100-days-says-schumer-article-14098772.html",
-     "published": null,
-     "seenByGdelt": "2026-12-08T08:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Zelensky questions friendship with Trump as US president links G20 invitation to ending war",
-   "url": "https://georgiatoday.ge/zelensky-questions-friendship-with-trump-as-us-president-links-g20-invitation-to-ending-war/",
-   "publisher": "georgiatoday.ge",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T06:21:00.000Z",
-   "seenByGdelt": "2026-12-08T08:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
    "lastSeenAt": "2026-12-08T10:28:30.757Z",
    "relevance": {
     "score": 7,
@@ -3327,6 +3229,96 @@
    }
   },
   {
+   "title": "India, US unlikely to announce trade deal at Miami G20 summit, says Rubio",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/india-us-unlikely-to-announce-trade-deal-at-miami-g20-summit-says-rubio",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T09:26:00.000Z",
+   "seenByGdelt": "2026-12-10T10:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Will India-US sign trade deal during G20 Summit? Marco Rubio reveals 'few more weeks' timeline",
+   "url": "https://article.wn.com/view/2026/12/10/Will_IndiaUS_sign_trade_deal_during_G20_Summit_Marco_Rubio_r/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T10:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "World Insights: 25 years after WTO accession, China continues to drive global trade, economic growth",
    "url": "http://www.bignewsnetwork.com/news/279494925/world-insights-25-years-after-wto-accession-china-continues-to-drive-global-trade-economic-growth",
    "publisher": "bignewsnetwork.com",
@@ -3345,7 +3337,7 @@
     }
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 6,
     "tier": "high",
@@ -3380,6 +3372,94 @@
     }
    ],
    "variantsTotal": 1
+  },
+  {
+   "title": "China's economy expands over 11 times since WTO accession",
+   "url": "http://www.bignewsnetwork.com/news/279495109/china-economy-expands-over-11-times-since-wto-accession",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "WTO"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "1st LD: China's economy expands over 11 times since WTO accession",
+   "url": "http://www.bignewsnetwork.com/news/279495112/1st-ld-china-economy-expands-over-11-times-since-wto-accession",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "WTO"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "US-Taiwan military cooperation deepens under NT$94m project",
@@ -3481,6 +3561,50 @@
    "variantsTotal": 1
   },
   {
+   "title": "Putin faces Russian public as questions mount over the Ukraine war",
+   "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+   "publisher": "nbcnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T07:00:00.000Z",
+   "seenByGdelt": "2026-12-10T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "《TAIPEI TIMES》 Air force inducts US-built high-altitude drones - 焦點",
    "url": "https://news.ltn.com.tw/news/focus/breakingnews/5665941",
    "publisher": "ltn.com.tw",
@@ -3578,94 +3702,6 @@
       "label": "Security",
       "terms": [
        "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China's export machine is still humming, so what of the US trade war?",
-   "url": "https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/",
-   "publisher": "investinglive.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T06:47:00.000Z",
-   "seenByGdelt": "2026-12-08T08:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T10:28:30.757Z",
-   "lastSeenAt": "2026-12-08T10:28:30.757Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China unveils new submarine-hunting helicopter amid US naval rivalry",
-   "url": "https://www.thenews.com.pk/latest/1426828-china-unveils-new-submarine-hunting-helicopter-amid-us-naval-rivalry",
-   "publisher": "thenews.com.pk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T07:03:00.000Z",
-   "seenByGdelt": "2026-12-08T07:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T07:48:35.860Z",
-   "lastSeenAt": "2026-12-08T07:48:35.860Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "naval"
       ]
      }
     ]
@@ -4863,113 +4899,6 @@
    }
   },
   {
-   "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
-   "url": "https://www.euronews.com/2026/12/09/ukraine-is-pushing-for-full-ceasefire-with-russia-lubinets-tells-euronews",
-   "publisher": "euronews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T16:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T16:59:45.375Z",
-   "lastSeenAt": "2026-12-09T16:59:45.375Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Zelenskyy Claims Trump Administration Doesn't Want Ukraine To Win the War With Russia",
-   "url": "https://www.ibtimes.com/zelenskyy-trump-administration-ukraine-war-support-3810688",
-   "publisher": "ibtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T16:15:00.000Z",
-   "seenByGdelt": "2026-12-09T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T19:30:21.587Z",
-   "lastSeenAt": "2026-12-09T19:30:21.587Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "komu.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.komu.com/news/nationworld/zelensky-claims-trump-doesn-t-want-ukraine-to-win-war-with-russia/article_d5632221-2011-5dc6-9fb1-57e038ef4609.html",
-     "published": "2026-12-09T11:51:00.000Z",
-     "seenByGdelt": "2026-12-09T17:30:00.000Z"
-    },
-    {
-     "publisher": "wn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://article.wn.com/view/2026/12/09/trump_doesn_8217t_want_ukraine_to_win_war_against_russia_zel/",
-     "published": null,
-     "seenByGdelt": "2026-12-09T19:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
    "title": "How U.S. Tariffs Deflected the Latest China Shock",
    "url": "https://www.nationalreview.com/corner/deflecting-the-current-china-shock",
    "publisher": "nationalreview.com",
@@ -5269,50 +5198,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Umerov: Ukraine, US, E8 reach consensus on future negotiation process",
-   "url": "https://en.interfax.com.ua/news/general/1249791.html",
-   "publisher": "interfax.com.ua",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T18:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T19:30:21.587Z",
-   "lastSeenAt": "2026-12-09T19:30:21.587Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "negotiation"
       ]
      }
     ]
@@ -5694,9 +5579,17 @@
      "url": "https://kdhnews.com/news/politics/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_7bdd0cf9-49c7-5951-aee8-22ce920b300a.html",
      "published": "2026-12-09T22:53:00.000Z",
      "seenByGdelt": "2026-12-09T23:30:00.000Z"
+    },
+    {
+     "publisher": "asiaone.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.asiaone.com/world/rubio-calls-zelenskyy-ungrateful-and-offers-grim-view-talks-russia-ukraine-war",
+     "published": "2026-12-10T07:30:00.000Z",
+     "seenByGdelt": "2026-12-10T09:30:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "Top US diplomat Rubio raps Ukraine's Zelenskiy for ungrateful comment, urges gratitude",
@@ -6464,7 +6357,7 @@
     }
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6527,7 +6420,7 @@
     }
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6615,7 +6508,7 @@
     }
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6792,6 +6685,138 @@
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
    "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Australia to extradite ex-US Marines pilot accused of training Chinese military pilots",
+   "url": "https://news.az/news/australia-to-extradite-ex-us-marines-pilot-accused-of-training-chinese-military-pilots",
+   "publisher": "news.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Zelensky is 'ungrateful' for US support and needs to show 'appreciation and gratitude', Marco Rubio says after Ukraine president said White House 'does not want Ukraine to win war'",
+   "url": "https://www.dailymail.com/news/article-16359037/Zelensky-ungrateful-US-support-needs-appreciation-gratitude-Marco-Rubio-says-Ukraine-president-said-White-House-does-not-want-Ukraine-win-war.html",
+   "publisher": "dailymail.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T09:18:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US expert: Europe ready for provocations for the sake of unnecessary war with Russia",
+   "url": "https://www.sb.by/en/us-expert-europe-ready-for-provocations-for-the-sake-of-unnecessary-war-with-russia.html",
+   "publisher": "sb.by",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T10:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -7230,43 +7255,6 @@
    }
   },
   {
-   "title": "Taiwan maps out circular economy upgrade to address talent, investment and industrial challenges",
-   "url": "https://www.digitimes.com/news/a20261207PD213/taiwan-circular-economy-industrial-talent-investment.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-07T09:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-07T10:41:34.302Z",
-   "lastSeenAt": "2026-12-07T10:41:34.302Z",
-   "relevance": {
-    "score": 2,
-    "tier": "medium",
-    "topics": [
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "economy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan Inflation Rises To 2.53% In November",
    "url": "https://www.finanzen.ch/nachrichten/zinsen/taiwan-inflation-rises-to-2-53percent-in-november-1036831863",
    "publisher": "finanzen.ch",
@@ -7352,25 +7340,25 @@
    "variantsTotal": 1
   },
   {
-   "title": "Festive tidings - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869184",
+   "title": "Taichung art exhibition explores how diversity has taken root in Taiwan",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869237",
    "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-09T21:30:00.000Z",
+   "seenByGdelt": "2026-12-10T10:15:00.000Z",
    "matches": {
     "TWN": {
-     "level": "institution",
+     "level": "country",
      "terms": [
-      "Taipei"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-09T22:30:52.791Z",
-   "lastSeenAt": "2026-12-09T22:30:52.791Z",
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7378,237 +7366,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "NVIDIA faces SEC, DOJ and state investigations. Possible export penalties. $69.3 billion in Taiwan revenue under review. Internal financial controls deemed unreliable. – Investment Watch Blog",
-   "url": "https://www.investmentwatchblog.com/nvidia-faces-sec-doj-and-state-investigations-possible-export-penalties-69-3-billion-in-taiwan-revenue-under-review-internal-financial-controls-deemed-unreliable/",
-   "publisher": "investmentwatchblog.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-10T00:29:00.000Z",
-   "seenByGdelt": "2026-12-10T04:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan Stock Market May Reverse Wednesday's Losses",
-   "url": "https://www.rttnews.com/3721921/taiwan-stock-market-may-reverse-wednesday-s-losses.aspx",
-   "publisher": "rttnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-10T00:30:00.000Z",
-   "seenByGdelt": "2026-12-10T01:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-10T02:13:01.616Z",
-   "lastSeenAt": "2026-12-10T02:13:01.616Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan shares open higher - Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612100001",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-10T01:11:00.000Z",
-   "seenByGdelt": "2026-12-10T04:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "U.S. dollar down in Taipei trading - Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612100003",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-10T02:08:00.000Z",
-   "seenByGdelt": "2026-12-10T04:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan headline news - Focus Taiwan",
-   "url": "https://focustaiwan.tw/society/202612100004",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-10T02:14:00.000Z",
-   "seenByGdelt": "2026-12-10T04:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Nvidia warns of 'material' fines over Taiwan chip shipments as US probes export violations",
-   "url": "https://economictimes.indiatimes.com/news/international/business/nvidia-warns-of-material-fines-over-taiwan-chip-shipments-as-us-probes-export-violations/articleshow/136608678.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-10T02:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Nvidia says it may face \"large fines\" over Taiwan chip shipments amid US probe into alleged diversion to China",
-   "url": "https://news.webindia123.com/news/Articles/World/20261210/4530664.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-10T03:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -7735,35 +7492,6 @@
    }
   },
   {
-   "title": "Nvidia files delayed 10-Q as Taiwan shipment review continues",
-   "url": "https://www.digitimes.com/news/a20261210VL201/nvidia-taiwan.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-10T03:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-10T05:08:56.925Z",
-   "lastSeenAt": "2026-12-10T05:08:56.925Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-10-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796863440292.html",
    "publisher": "livemint.com",
@@ -7858,6 +7586,64 @@
    }
   },
   {
+   "title": "24 deity statues depart Taiwan for Japan in cross-border temple exchange",
+   "url": "https://focustaiwan.tw/culture/202612100008",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T05:50:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan democracy an 'inspiration': Tibetan human rights award winner",
+   "url": "https://focustaiwan.tw/politics/202612100009",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T06:04:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Nvidia says it may face penalties over Taiwan deliveries",
    "url": "https://www.thetottenhamindependent.co.uk/news/national/26804893.nvidia-says-may-face-penalties-taiwan-deliveries/",
    "publisher": "thetottenhamindependent.co.uk",
@@ -7876,7 +7662,47 @@
     }
    },
    "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T08:36:05.149Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "irishtimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.irishtimes.com/technology/big-tech/2026/12/10/nvidia-says-it-may-face-penalties-over-taiwan-deliveries-cuts-huangs-salary/",
+     "published": null,
+     "seenByGdelt": "2026-12-10T09:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Gigabyte says it followed export rules as Nvidia reviews Taiwan chip flows",
+   "url": "https://focustaiwan.tw/business/202612100010",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T07:11:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7913,6 +7739,419 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan records 35th consecutive month of population decline",
+   "url": "https://focustaiwan.tw/society/202612100012",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T07:21:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rights groups urge Taiwan to combat discrimination, hate speech",
+   "url": "https://focustaiwan.tw/society/202612100013",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:12:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. dollar closes lower on Taipei forex market",
+   "url": "https://focustaiwan.tw/business/202612100014",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:14:00.000Z",
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Nvidia warns of 'material' fines tied to Taiwan chip flows",
+   "url": "https://www.businesstimes.com.sg/international/nvidia-warns-material-fines-tied-taiwan-chip-flows",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Tibetan, Uyghur and Taiwanese communities hold human rights march in Tokyo, slam China's ethnic unity law and demand global action",
+   "url": "http://www.northkoreatimes.com/news/279495064/tibetan-uyghur-and-taiwanese-communities-hold-human-rights-march-in-tokyo-slam-china-ethnic-unity-law-and-demand-global-action",
+   "publisher": "northkoreatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwanese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan's Mainland Affairs Council opposes foreign agent registration plan, warns it could legitimise Chinese agents",
+   "url": "https://news.webindia123.com/news/Articles/World/20261210/4530828.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T09:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Austal Shares Fall 3% as Shipbuilder Awaits Hanwha's Formal Offer for US Business After Extended Due Diligence",
+   "url": "https://www.ibtimes.com.au/austal-shares-fall-hanwha-us-business-bid-1880227",
+   "publisher": "ibtimes.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:43:00.000Z",
+   "seenByGdelt": "2026-12-10T09:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "shares fall"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core MSCI USA Swap UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70351435-amundi-core-msci-usa-swap-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:39:00.000Z",
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Inflation Expectations 10Y UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70351436-amundi-us-inflation-expectations-10y-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:39:00.000Z",
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "inflation"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi MSCI World Ex USA UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70351430-amundi-msci-world-ex-usa-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:39:00.000Z",
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond 3-7Y UCITS ETF Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70351438-amundi-us-treasury-bond-3-7y-ucits-etf-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:39:00.000Z",
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi US Treasury Bond Long Dated UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70351427-amundi-us-treasury-bond-long-dated-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T08:39:00.000Z",
+   "seenByGdelt": "2026-12-10T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T11:02:15.420Z",
+   "lastSeenAt": "2026-12-10T11:02:15.420Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
    }
   },
   {
@@ -8772,217 +9011,6 @@
     "kind": "financial-product",
     "terms": [
      "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "Ukrainian who stabbed 5 random people on Amsterdam Dam Square has PTSD: Experts",
-   "url": "https://nltimes.nl/2026/12/09/ukrainian-stabbed-5-random-people-amsterdam-dam-square-ptsd-experts",
-   "publisher": "nltimes.nl",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T09:00:00.000Z",
-   "seenByGdelt": "2026-12-09T13:00:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T14:12:18.952Z",
-   "lastSeenAt": "2026-12-09T14:12:18.952Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "stabbed"
-    ]
-   }
-  },
-  {
-   "title": "SpiceJet's €3 billion rescue bet: Who is the US investor eyeing a stake in the airline?",
-   "url": "https://www.businesstoday.in/industry/story/spicejets-eu3-billion-rescue-bet-who-is-the-us-investor-eyeing-a-stake-in-the-airline-572133-2026-12-09",
-   "publisher": "businesstoday.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T08:27:00.000Z",
-   "seenByGdelt": "2026-12-09T08:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T11:07:09.518Z",
-   "lastSeenAt": "2026-12-09T11:07:09.518Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stake in"
-    ]
-   }
-  },
-  {
-   "title": "National Tourism Awards follow US$480m fall in visitor earnings – Ghanamma.com",
-   "url": "https://www.ghanamma.com/2026/12/09/national-tourism-awards-follow-us480m-fall-in-visitor-earnings/",
-   "publisher": "ghanamma.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T08:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T08:22:42.546Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "earnings"
-    ]
-   }
-  },
-  {
-   "title": "Stock Market Today: Why Is Dalal Street Rising? How Is The US Fed Rate Decision Influencing The Market?",
-   "url": "https://www.jagranjosh.com/general-knowledge/stock-market-today-why-is-dalal-street-rising-how-is-the-us-fed-rate-decision-influencing-the-market-1820014607-1",
-   "publisher": "jagranjosh.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T06:46:00.000Z",
-   "seenByGdelt": "2026-12-09T07:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T08:22:42.546Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stock market today"
-    ]
-   }
-  },
-  {
-   "title": "U.S. Bancorp Raises Series B Preferred Dividend 10% to $0.3133",
-   "url": "https://econotimes.com/U-S-Bancorp-Raises-Series-B-Preferred-Dividend-10-to-0-3133-1784832",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T06:39:00.000Z",
-   "seenByGdelt": "2026-12-09T07:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T08:22:42.546Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "dividend"
-    ]
-   }
-  },
-  {
-   "title": "US Bancorp Sets $0.3438 Quarterly Dividend for Series K Shares",
-   "url": "https://econotimes.com/US-Bancorp-Sets-0-3438-Quarterly-Dividend-for-Series-K-Shares-1784828",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T06:37:00.000Z",
-   "seenByGdelt": "2026-12-09T07:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T08:22:42.546Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "dividend"
     ]
    }
   }
