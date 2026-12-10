@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T22:30:52.791Z",
- "checkedAt": "2026-12-09T22:30:52.791Z",
- "lastSuccessAt": "2026-12-09T22:30:52.791Z",
+ "generatedAt": "2026-12-10T02:13:01.616Z",
+ "checkedAt": "2026-12-10T02:13:01.616Z",
+ "lastSuccessAt": "2026-12-10T02:13:01.616Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,10 +78,10 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 34,
-  "filteredOffTopic": 17,
-  "groupedDuplicates": 68,
-  "incidentalMentions": 53,
+  "filteredNotices": 35,
+  "filteredOffTopic": 18,
+  "groupedDuplicates": 36,
+  "incidentalMentions": 23,
   "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
@@ -101,26 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-09T22:30:52.791Z",
-   "lastSuccessAt": "2026-12-09T22:30:52.791Z",
+   "checkedAt": "2026-12-10T02:13:01.616Z",
+   "lastSuccessAt": "2026-12-10T02:13:01.616Z",
    "error": null,
-   "latestFile": "20261209223000"
+   "latestFile": "20261210021500",
+   "warning": "1 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261205230000": "ok",
-  "20261205231500": "ok",
-  "20261205233000": "ok",
-  "20261205234500": "ok",
-  "20261206000000": "ok",
-  "20261206001500": "ok",
-  "20261206003000": "ok",
-  "20261206004500": "ok",
-  "20261206010000": "ok",
-  "20261206011500": "ok",
-  "20261206013000": "missing",
-  "20261206014500": "missing",
-  "20261206020000": "ok",
   "20261206021500": "ok",
   "20261206023000": "ok",
   "20261206024500": "ok",
@@ -474,61 +462,21 @@
   "20261209214500": "ok",
   "20261209220000": "ok",
   "20261209221500": "ok",
-  "20261209223000": "ok"
+  "20261209223000": "ok",
+  "20261209233000": "ok",
+  "20261209234500": "ok",
+  "20261210000000": "ok",
+  "20261210001500": "ok",
+  "20261210003000": "ok",
+  "20261210004500": "ok",
+  "20261210010000": "ok",
+  "20261210011500": "ok",
+  "20261210013000": "ok",
+  "20261210014500": "ok",
+  "20261210020000": "missing",
+  "20261210021500": "ok"
  },
  "items": [
-  {
-   "title": "Ukraine war and G20: Volodymyr Zelensky criticises exclusion from Florida summit as tensions with Russia mount",
-   "url": "https://www.brisbanetimes.com.au/world/europe/who-s-the-boss-trump-or-putin-zelensky-fires-up-as-us-envoy-accused-of-pushing-russian-narratives-20261207-p61k9w.html",
-   "publisher": "brisbanetimes.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T00:40:00.000Z",
-   "seenByGdelt": "2026-12-07T01:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T01:47:06.399Z",
-   "lastSeenAt": "2026-12-07T01:47:06.399Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
   {
    "title": "Zelenskyy and Burnham discuss winter support package for Ukraine, sanctions against Russia, UK's G20 presidency",
    "url": "https://en.interfax.com.ua/news/general/1248564.html",
@@ -1078,6 +1026,57 @@
    }
   },
   {
+   "title": "Russian Media Tied to Kremlin Claims Diplomatic Relations Between Cuba and U.S. Are Over, Predicts Military Clash",
+   "url": "https://www.cubaheadlines.com/articles/347763",
+   "publisher": "cubaheadlines.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T00:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomatic"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate",
    "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
    "publisher": "cbsnews.com",
@@ -1119,50 +1118,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Renewal Of Cambodia-U.S. Military Exercise Fortifies Bilateral Defense Commitment",
-   "url": "https://www.eurasiareview.com/07122026-renewal-of-cambodia-u-s-military-exercise-fortifies-bilateral-defense-commitment/",
-   "publisher": "eurasiareview.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-07T02:12:00.000Z",
-   "seenByGdelt": "2026-12-07T03:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-07T04:41:35.508Z",
-   "lastSeenAt": "2026-12-07T04:41:35.508Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -3240,41 +3195,41 @@
    }
   },
   {
-   "title": "Ukraine secures $1.6 billion IMF deal as war costs mount: Report",
-   "url": "https://www.hindustantimes.com/world-news/ukraine-secures-1-6-billion-imf-deal-as-war-costs-mount-report-101796602637047.html",
-   "publisher": "hindustantimes.com",
+   "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
+   "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
+   "publisher": "thehindu.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-07T00:46:00.000Z",
-   "seenByGdelt": "2026-12-07T01:15:00.000Z",
+   "published": "2026-12-09T23:07:00.000Z",
+   "seenByGdelt": "2026-12-09T23:45:00.000Z",
    "matches": {
-    "UKR": {
+    "USA": {
      "level": "country",
      "terms": [
-      "Ukraine"
+      "U.S."
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-07T01:47:06.399Z",
-   "lastSeenAt": "2026-12-07T01:47:06.399Z",
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
-      "id": "security",
-      "label": "Security",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "war"
+       "G20"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "IMF"
+       "trade deal"
       ]
      }
     ]
@@ -3284,85 +3239,14 @@
    }
   },
   {
-   "title": "US Treasury Secy Bessent says Iran's economy in \"acceleration phase\" of collapse amid fresh sanctions pressure",
-   "url": "https://news.webindia123.com/news/Articles/World/20261209/4530199.html",
-   "publisher": "webindia123.com",
+   "title": "\"We are very close\": Rubio optimistic on India-US trade deal, says G20 announcement not certain",
+   "url": "http://www.calcuttanews.net/news/279493957/we-are-very-close-rubio-optimistic-on-india-us-trade-deal-says-g20-announcement-not-certain",
+   "publisher": "calcuttanews.net",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-08T22:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-08T22:20:04.166Z",
-   "lastSeenAt": "2026-12-08T22:20:04.166Z",
-   "relevance": {
-    "score": 6,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "economy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "massachusettssun.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.massachusettssun.com/news/279491850/us-treasury-secy-bessent-says-iran-economy-in-acceleration-phase-of-collapse-amid-fresh-sanctions-pressure",
-     "published": null,
-     "seenByGdelt": "2026-12-08T22:00:00.000Z"
-    },
-    {
-     "publisher": "britainnews.net",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.britainnews.net/news/279491850/us-treasury-secy-bessent-says-iran-economy-in-acceleration-phase-of-collapse-amid-fresh-sanctions-pressure",
-     "published": null,
-     "seenByGdelt": "2026-12-08T23:00:00.000Z"
-    },
-    {
-     "publisher": "deccanchronicle.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.deccanchronicle.com/world/irans-economy-in-acceleration-phase-of-collapse-us-treasury-secy-bessent-2012248",
-     "published": null,
-     "seenByGdelt": "2026-12-09T09:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 3
-  },
-  {
-   "title": "Iran's economy is collapsing as new sanctions bite: US",
-   "url": "https://www.singletonargus.com.au/story/9405976/irans-economy-is-collapsing-as-new-sanctions-bite-us/",
-   "publisher": "singletonargus.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T00:32:00.000Z",
-   "seenByGdelt": "2026-12-09T01:15:00.000Z",
+   "seenByGdelt": "2026-12-10T00:30:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -3372,24 +3256,24 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-09T01:46:54.736Z",
-   "lastSeenAt": "2026-12-09T04:56:40.801Z",
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
      {
       "id": "sanctionsTrade",
       "label": "Sanctions and trade",
       "terms": [
-       "sanctions"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "economy"
+       "trade deal"
       ]
      }
     ]
@@ -3399,14 +3283,14 @@
    }
   },
   {
-   "title": "Australian PM: US war with Iran will increase global inflation",
-   "url": "https://en.apa.az/australia-and-oceania-countries/australian-pm-us-war-with-iran-will-increase-global-inflation-541017",
-   "publisher": "en.apa.az",
+   "title": "'Very close': Rubio says India-US trade deal likely in weeks, denies announcement at Miami G20",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/very-close-rubio-says-india-us-trade-deal-likely-in-weeks-denies-announcement-at-miami-g20/articleshow/136607878.cms",
+   "publisher": "indiatimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-09T02:30:00.000Z",
+   "seenByGdelt": "2026-12-10T01:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -3416,24 +3300,24 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-09T04:56:40.801Z",
-   "lastSeenAt": "2026-12-09T04:56:40.801Z",
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
-      "id": "security",
-      "label": "Security",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "war"
+       "G20"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "inflation"
+       "trade deal"
       ]
      }
     ]
@@ -3663,6 +3547,61 @@
    }
   },
   {
+   "title": "Ukraine war briefing: Rubio says Zelenskyy being 'ungrateful' to Trump and US | Ukraine",
+   "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T02:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "aol.co.uk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-rubio-says-011753000.html",
+     "published": "2026-12-10T01:17:00.000Z",
+     "seenByGdelt": "2026-12-10T02:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "Taiwan mulls tighter chip export controls amid US efforts to curb shipments to China",
    "url": "https://www.thehindubusinessline.com/news/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71785873.ece",
    "publisher": "thehindubusinessline.com",
@@ -3767,50 +3706,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "China's Export Surge and U.S. Tariffs Squeeze ASEAN Manufacturers",
-   "url": "https://econotimes.com/China-s-Export-Surge-and-U-S-Tariffs-Squeeze-ASEAN-Manufacturers-1784365",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-08T00:10:00.000Z",
-   "seenByGdelt": "2026-12-08T00:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-08T01:45:45.687Z",
-   "lastSeenAt": "2026-12-08T01:45:45.687Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "An Axis Without an Alliance: Why Russia, China, Iran and North Korea Are Closing Ranks",
@@ -5041,50 +4936,6 @@
    }
   },
   {
-   "title": "Ukraine Aims to Outproduce Russia in FPV Drones in 2027, Defense Minister Says",
-   "url": "https://www.kyivpost.com/post/92474",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T11:25:00.000Z",
-   "seenByGdelt": "2026-12-09T12:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T14:12:18.952Z",
-   "lastSeenAt": "2026-12-09T14:12:18.952Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "defense minister"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Chinese CEO Linked With Chinese Military Charged By US In Fresh NVIDIA Chip Smuggling Case That Also Involves Alice Huang's Megaspeed",
    "url": "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/",
    "publisher": "wccftech.com",
@@ -5129,94 +4980,6 @@
    }
   },
   {
-   "title": "'Ready to storm': Russian troops near outskirts of key Ukrainian city Zaporizhzhia",
-   "url": "https://timesofindia.indiatimes.com/world/europe/ready-to-storm-russian-troops-near-outskirts-of-key-ukrainian-city-zaporizhzhia/articleshow/136589626.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T12:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T14:12:18.952Z",
-   "lastSeenAt": "2026-12-09T14:12:18.952Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "\"Something serious is coming\": Everyone is preparing for a major war - Russia's new \"targets\" in Ukraine, Putin's plan on the Dnieper",
-   "url": "https://www.bankingnews.gr/diethni/articles/915852/something-serious-is-coming-everyone-is-preparing-for-a-major-war-russia-s-new-targets-in-ukraine-putin-s-plan-on-the-dnieper",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T12:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T14:12:18.952Z",
-   "lastSeenAt": "2026-12-09T14:12:18.952Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Cloud Shadow: China's jet drone surge darkens Taiwan war calculus",
    "url": "https://article.wn.com/view/2026/12/09/cloud_shadow_china_8217s_jet_drone_surge_darkens_taiwan_war_/",
    "publisher": "wn.com",
@@ -5243,50 +5006,6 @@
    },
    "firstSeenAt": "2026-12-09T14:12:18.952Z",
    "lastSeenAt": "2026-12-09T14:12:18.952Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "JCB statement after allegations about Russia war on Ukraine",
-   "url": "https://www.oxfordmail.co.uk/news/26801227.jcb-statement-allegations-russia-war-ukraine/",
-   "publisher": "oxfordmail.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T12:30:00.000Z",
-   "seenByGdelt": "2026-12-09T14:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-09T16:59:45.375Z",
-   "lastSeenAt": "2026-12-09T19:30:21.587Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6472,6 +6191,51 @@
    }
   },
   {
+   "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+   "url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security",
+   "publisher": "al-monitor.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T20:12:00.000Z",
+   "seenByGdelt": "2026-12-09T21:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-09T22:30:52.791Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "peace talks",
+       "negotiators"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Austria extends compulsory military service amid Russia-Ukraine war",
    "url": "https://www.euronews.com/2026/12/09/austria-extends-compulsory-military-service-amid-russia-ukraine-war",
    "publisher": "euronews.com",
@@ -6514,7 +6278,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "kyivpost.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.kyivpost.com/post/92531",
+     "published": "2026-12-09T22:06:00.000Z",
+     "seenByGdelt": "2026-12-10T01:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Ukraine's General Staff releases latest estimates of Russian war losses",
@@ -6602,7 +6377,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "kdhnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://kdhnews.com/news/politics/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_7bdd0cf9-49c7-5951-aee8-22ce920b300a.html",
+     "published": "2026-12-09T22:53:00.000Z",
+     "seenByGdelt": "2026-12-09T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Top US diplomat Rubio raps Ukraine's Zelenskiy for ungrateful comment, urges gratitude",
@@ -6674,7 +6460,7 @@
     }
    },
    "firstSeenAt": "2026-12-09T22:30:52.791Z",
-   "lastSeenAt": "2026-12-09T22:30:52.791Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6693,14 +6479,14 @@
    }
   },
   {
-   "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
-   "url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security",
-   "publisher": "al-monitor.com",
+   "title": "As NATO group takes over from US Army's Ukraine outfit, allies 'stepping up': Official",
+   "url": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/",
+   "publisher": "breakingdefense.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T21:45:00.000Z",
+   "published": "2026-12-09T21:36:00.000Z",
+   "seenByGdelt": "2026-12-10T00:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -6717,18 +6503,18 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-09T22:30:52.791Z",
-   "lastSeenAt": "2026-12-09T22:30:52.791Z",
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
    "relevance": {
     "score": 4,
     "tier": "high",
     "topics": [
      {
-      "id": "diplomacy",
-      "label": "Diplomacy",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "peace talks",
-       "negotiators"
+       "army",
+       "NATO"
       ]
      }
     ]
@@ -6773,6 +6559,283 @@
       "label": "Diplomacy",
       "terms": [
        "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "8 killed, dozens injured in Ukrainian missile and drone attack in southern Russia",
+   "url": "https://bnonews.com/index.php/2026/12/8-killed-dozens-injured-in-ukrainian-missile-and-drone-attack-in-southern-russia/",
+   "publisher": "bnonews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T22:52:00.000Z",
+   "seenByGdelt": "2026-12-10T00:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone attack",
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio Warns Ukraine War May Drag On, Defends Trump's Russia Strategy",
+   "url": "https://www.rferl.org/a/rubio-ukraine-war-trump-russia-strategy/33916607.html",
+   "publisher": "rferl.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T22:59:00.000Z",
+   "seenByGdelt": "2026-12-10T01:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "milwaukeesun.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.milwaukeesun.com/news/279493936/rubio-warns-ukraine-war-may-drag-on-defends-trumps-russia-strategy",
+     "published": null,
+     "seenByGdelt": "2026-12-09T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russian military claims troops are closing in on a major Ukrainian city",
+   "url": "https://krcgtv.com/news/nation-world/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city",
+   "publisher": "krcgtv.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T23:08:00.000Z",
+   "seenByGdelt": "2026-12-10T00:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US secretary of state says Washington lacks interceptor missiles requested by Ukraine",
+   "url": "https://en.apa.az/america/us-secretary-of-state-says-washington-lacks-interceptor-missiles-requested-by-ukraine-541278",
+   "publisher": "en.apa.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-09T23:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rubio calls Zelenskyy 'ungrateful' and offers grim view on Russia-Ukraine peace talks",
+   "url": "https://www.adn.com/nation-world/2026/12/09/rubio-calls-zelenskyy-ungrateful-and-offers-grim-view-on-russia-ukraine-peace-talks/",
+   "publisher": "adn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T01:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "peace talks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Nvidia's Secret Deal With China; How China Offset US Export Controls on Nvidia Chips",
+   "url": "https://www.theepochtimes.com/epochtv/nvidias-secret-deal-with-china-how-china-offset-us-export-controls-on-nvidia-chips-6134858",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T01:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
       ]
      }
     ]
@@ -7575,64 +7638,6 @@
    }
   },
   {
-   "title": "DPP authorities' one-sided obstruction the only obstacle to cross-Straits city exchanges: Taiwan Affairs Office spokesperson on upcoming Shanghai-Taipei City Forum",
-   "url": "https://www.globaltimes.cn/page/202612/1375934.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T15:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T16:59:45.375Z",
-   "lastSeenAt": "2026-12-09T16:59:45.375Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Shanghai Announces Official Delegation for Annual Taipei City Forum to Deepen Municipal Cooperation",
-   "url": "https://www.mumbrella.asia/2026/12/shanghai-announces-official-delegation.html",
-   "publisher": "mumbrella.asia",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T18:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T19:30:21.587Z",
-   "lastSeenAt": "2026-12-09T19:30:21.587Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Update: Shanghai to send delegation to annual city forum in Taipei",
    "url": "http://www.beijingbulletin.com/news/279492569/update-shanghai-to-send-delegation-to-annual-city-forum-in-taipei",
    "publisher": "beijingbulletin.com",
@@ -7671,6 +7676,54 @@
     }
    ],
    "variantsTotal": 1
+  },
+  {
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+   "url": "https://toronto.citynews.ca/2026/12/09/nvidia-faces-a-new-filing-deadline-after-requesting-time-to-address-scandals-fallout/",
+   "publisher": "toronto.citynews.ca",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T19:33:00.000Z",
+   "seenByGdelt": "2026-12-09T23:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "surreycomet.co.uk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.surreycomet.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries/",
+     "published": "2026-12-09T23:01:00.000Z",
+     "seenByGdelt": "2026-12-09T23:30:00.000Z"
+    },
+    {
+     "publisher": "nbcbayarea.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.nbcbayarea.com/news/local/nvidia-large-fines-taiwan-deliveries/4188833/",
+     "published": "2026-12-09T23:46:00.000Z",
+     "seenByGdelt": "2026-12-10T00:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
   },
   {
    "title": "《TAIPEI TIMES》 US senators urge progress on Taiwan security fund - 焦點",
@@ -7868,6 +7921,142 @@
    }
   },
   {
+   "title": "Taiwan Stock Market May Reverse Wednesday's Losses",
+   "url": "https://www.rttnews.com/3721921/taiwan-stock-market-may-reverse-wednesday-s-losses.aspx",
+   "publisher": "rttnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T00:30:00.000Z",
+   "seenByGdelt": "2026-12-10T01:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Stocks to watch: CapitaLand Investment, Manulife US Reit, Coliwoo, Capital World",
+   "url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-capitaland-investment-manulife-us-reit-coliwoo-capital-world",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-10T01:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stocks to watch"
+    ]
+   }
+  },
+  {
+   "title": "Forced out of first class on American Airlines, passenger in viral video asks: 'Is it because I am a Chinese woman?'",
+   "url": "https://www.asiaone.com/singapore/chinese-woman-american-airlines-first-class-forced-downgrade",
+   "publisher": "asiaone.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-10T00:06:00.000Z",
+   "seenByGdelt": "2026-12-10T00:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "viral video"
+    ]
+   }
+  },
+  {
+   "title": "Oconomowoc High School band fundraises for Washington, D.C. President's Cup",
+   "url": "https://cedarnews.net/newstasks/1261599/oconomowoc-high-school-band-fundraises-washington-d/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T23:53:00.000Z",
+   "seenByGdelt": "2026-12-10T00:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "Washington, D.C."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "high school"
+    ]
+   }
+  },
+  {
    "title": "Bangladesh gains US garment market share but falling prices squeeze export earnings",
    "url": "https://bdnews24.com/business/fpqxmh0xjb",
    "publisher": "bdnews24.com",
@@ -7934,6 +8123,42 @@
     "kind": "financial-product",
     "terms": [
      "portfolio"
+    ]
+   }
+  },
+  {
+   "title": "Mariah Carey to sing US national anthem at Super Bowl",
+   "url": "https://www.canberratimes.com.au/story/9406454/mariah-carey-to-sing-us-national-anthem-at-super-bowl/",
+   "publisher": "canberratimes.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T22:05:00.000Z",
+   "seenByGdelt": "2026-12-09T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "Super Bowl"
     ]
    }
   },
@@ -8076,6 +8301,42 @@
     "group": "entertainment",
     "terms": [
      "album"
+    ]
+   }
+  },
+  {
+   "title": "Turning Point USA Criticized Over Ties to Controversial Influencer",
+   "url": "https://globemagazine.com/turning-point-usa-faces-backlash-for-ties-to-influencer-who-says-doing-drugs-makes-her-happy/",
+   "publisher": "globemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-09T19:04:00.000Z",
+   "seenByGdelt": "2026-12-09T23:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-10T02:13:01.616Z",
+   "lastSeenAt": "2026-12-10T02:13:01.616Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "influencer"
     ]
    }
   },
@@ -8757,186 +9018,6 @@
     "group": "local",
     "terms": [
      "shot dead"
-    ]
-   }
-  },
-  {
-   "title": "Legendary Singer K J Yesudas to Perform Special Song at Dubai Conclave After Years in the US",
-   "url": "https://gulfnews.com/entertainment/a-rare-dubai-appearance-yesudas-to-headline-conclave-after-years-in-us-with-special-song-1.500776004",
-   "publisher": "gulfnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T03:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T04:56:40.801Z",
-   "lastSeenAt": "2026-12-09T04:56:40.801Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "singer"
-    ]
-   }
-  },
-  {
-   "title": "US continues to refuse to reopen case of Briton shot dead by father in Texas",
-   "url": "https://www.cotswoldjournal.co.uk/news/national/26800924.us-continues-refuse-reopen-case-briton-shot-dead-father-texas/",
-   "publisher": "cotswoldjournal.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T02:51:00.000Z",
-   "seenByGdelt": "2026-12-09T03:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T04:56:40.801Z",
-   "lastSeenAt": "2026-12-09T08:22:42.546Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "shot dead"
-    ]
-   }
-  },
-  {
-   "title": "U.S. Marshals capture Jackson robbery suspect",
-   "url": "https://www.wbbjtv.com/2026/12/08/us-marshals-capture-jackson-robbery-suspect/",
-   "publisher": "wbbjtv.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T00:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T01:46:54.736Z",
-   "lastSeenAt": "2026-12-09T01:46:54.736Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "robbery"
-    ]
-   }
-  },
-  {
-   "title": "2 juveniles shot dead outside U.S. Ohio elementary school",
-   "url": "http://www.bignewsnetwork.com/news/279492041/2-juveniles-shot-dead-outside-us-ohio-elementary-school",
-   "publisher": "bignewsnetwork.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-09T01:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T01:46:54.736Z",
-   "lastSeenAt": "2026-12-09T01:46:54.736Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "shot dead"
-    ]
-   }
-  },
-  {
-   "title": "Unsecure landing gear on Mötley Crüe singer's jet went undetected before fatal crash, report says | U.S.",
-   "url": "https://www.gjsentinel.com/news/us/unsecure-landing-gear-on-m-tley-cr-e-singer-s-jet-went-undetected-before-fatal/article_bbe59901-0733-50cf-aec3-ed86074ee2f2.html",
-   "publisher": "gjsentinel.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-09T00:33:00.000Z",
-   "seenByGdelt": "2026-12-09T03:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-09T04:56:40.801Z",
-   "lastSeenAt": "2026-12-09T04:56:40.801Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "singer"
     ]
    }
   }
