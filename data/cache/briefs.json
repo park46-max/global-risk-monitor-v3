@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-11T19:52:04.806Z",
- "lastSuccessAt": "2026-12-11T19:52:04.806Z",
- "checkedAt": "2026-12-11T19:52:04.806Z",
+ "generatedAt": "2026-12-11T22:31:23.492Z",
+ "lastSuccessAt": "2026-12-11T22:31:23.492Z",
+ "checkedAt": "2026-12-11T22:31:23.492Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 189,
-   "lastSuccessAt": "2026-12-11T19:51:41.954Z",
-   "checkedAt": "2026-12-11T19:51:41.954Z",
+   "items": 188,
+   "lastSuccessAt": "2026-12-11T22:31:04.593Z",
+   "checkedAt": "2026-12-11T22:31:04.593Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,23 +22,23 @@
   }
  },
  "itemStats": {
-  "read": 189,
+  "read": 188,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 2,
+  "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 15,
+  "offTopic": 13,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-11T19:52:04.806Z",
+   "generatedAt": "2026-12-11T22:31:23.492Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T19:52:04.806Z",
-    "to": "2026-12-11T19:52:04.806Z"
+    "from": "2026-12-08T22:31:23.492Z",
+    "to": "2026-12-11T22:31:23.492Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
@@ -585,11 +585,11 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-11T19:52:04.806Z",
+   "generatedAt": "2026-12-11T22:31:23.492Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T19:52:04.806Z",
-    "to": "2026-12-11T19:52:04.806Z"
+    "from": "2026-12-08T22:31:23.492Z",
+    "to": "2026-12-11T22:31:23.492Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
@@ -1128,18 +1128,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-11T19:52:04.806Z",
+   "generatedAt": "2026-12-11T22:31:23.492Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T19:52:04.806Z",
-    "to": "2026-12-11T19:52:04.806Z"
+    "from": "2026-12-08T22:31:23.492Z",
+    "to": "2026-12-11T22:31:23.492Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 48,
+   "reportsFound": 47,
    "overview": {
     "kind": "fact",
-    "text": "48 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 18:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 9, sanctions and trade 4.",
+    "text": "47 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 08:13 UTC to 2026-12-11 18:15 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 10, sanctions and trade 4.",
     "evidence": [
      1,
      2,
@@ -1151,7 +1151,7 @@
      8,
      9,
      10,
-     11,
+     12,
      13
     ]
    },
@@ -1259,6 +1259,23 @@
    ],
    "why": [
     {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+     ],
+     "text": "10 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [2][3][5][6][7][8][9][10][12][13]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
@@ -1271,26 +1288,9 @@
       7,
       8,
       9,
-      10,
-      13
+      12
      ],
-     "text": "11 of the 12 listed reports use security wording (drone attacks, missile, war, military) [1][2][3][4][5][6][7][8][9][10][13]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      2,
-      3,
-      5,
-      6,
-      7,
-      8,
-      9,
-      11,
-      13
-     ],
-     "text": "9 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [2][3][5][6][7][8][9][11][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (drone attacks, missile, war, military) [1][2][3][4][5][6][7][8][9][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -1299,9 +1299,9 @@
       1,
       4,
       10,
-      11
+      13
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, semiconductor) [1][4][10][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, semiconductor) [1][4][10][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1315,19 +1315,18 @@
       6,
       7,
       8,
-      9,
-      10
+      9
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Ukraine [1][2][3][4][5][6][7][8][9][10]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name the United States and Ukraine [1][2][3][4][5][6][7][8][9]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      11,
-      12
+      10,
+      11
      ],
-     "text": "1 listed headline was carried by more than one outlet [11]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1423,16 +1422,6 @@
     },
     {
      "n": 10,
-     "title": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
-     "time": "2026-12-08T21:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
      "title": "EU ambassadors agree on 22nd package of sanctions against Russia",
      "publisher": "en.apa.az",
      "url": "https://en.apa.az/foreign-policy/eu-ambassadors-agree-on-22nd-package-of-sanctions-against-russia-541707",
@@ -1442,21 +1431,31 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 11,
      "title": "EU ambassadors agree on 22nd package of sanctions against Russia",
      "publisher": "georgiatoday.ge",
      "url": "https://georgiatoday.ge/eu-agrees-on-22nd-package-of-sanctions-against-russia/",
      "time": "2026-12-11T17:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
     },
     {
-     "n": 13,
+     "n": 12,
      "title": "Iran war risks fracturing Saudi-Russia oil pact | Ron Bousso",
      "publisher": "middle-east-online.com",
      "url": "https://www.middle-east-online.com/en/iran-war-risks-fracturing-saudi-russia-oil-pact",
      "time": "2026-12-10T20:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "EU foreign policy chief says bloc will continue proposing new sanctions against Russia",
+     "publisher": "en.apa.az",
+     "url": "https://en.apa.az/europe/eu-foreign-policy-chief-says-bloc-will-continue-proposing-new-sanctions-against-russia-541485",
+     "time": "2026-12-10T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1468,18 +1467,18 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-11T19:52:04.806Z",
+   "generatedAt": "2026-12-11T22:31:23.492Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T19:52:04.806Z",
-    "to": "2026-12-11T19:52:04.806Z"
+    "from": "2026-12-08T22:31:23.492Z",
+    "to": "2026-12-11T22:31:23.492Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 41,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 08:12 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 7, sanctions and trade 3, economic policy 2.",
+    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 23:45 UTC to 2026-12-11 08:12 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 7, economic policy 3, sanctions and trade 2.",
     "evidence": [
      1,
      2,
@@ -1491,7 +1490,7 @@
      11,
      12,
      13,
-     14,
+     15,
      16
     ]
    },
@@ -1612,10 +1611,10 @@
       11,
       12,
       13,
-      14,
+      15,
       16
      ],
-     "text": "12 of the 12 listed reports use security wording (missile, war, shelling, military) [1][2][3][4][5][6][7][11][12][13][14][16]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (missile, war, shelling, military) [1][2][3][4][5][6][7][11][12][13][15][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -1627,28 +1626,28 @@
       5,
       6,
       7,
+      15
+     ],
+     "text": "7 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [1][2][4][5][6][7][15]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:economic-policy",
+     "kind": "analysis",
+     "evidence": [
+      11,
+      12,
       16
      ],
-     "text": "7 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [1][2][4][5][6][7][16]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use economic policy wording (economy, GDP) [11][12][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
       3,
-      11,
-      14
-     ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (semiconductor, sanctions, embargo) [3][11][14]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:economic-policy",
-     "kind": "analysis",
-     "evidence": [
-      12,
       13
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (economy) [12][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use sanctions and trade wording (semiconductor, embargo) [3][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1662,10 +1661,9 @@
       6,
       7,
       11,
-      12,
-      13
+      12
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Russia [1][2][3][4][5][6][7][11][12][13]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name the United States and Russia [1][2][3][4][5][6][7][11][12]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -1675,10 +1673,10 @@
       8,
       9,
       10,
-      14,
-      15
+      13,
+      14
      ],
-     "text": "2 listed headlines were carried by more than one outlet [7][14]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [7][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1784,16 +1782,6 @@
     },
     {
      "n": 11,
-     "title": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
-     "time": "2026-12-08T21:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
      "title": "Putin on Ukraine war, the Russian economy and relations with the US",
      "publisher": "thestar.com.my",
      "url": "https://www.thestar.com.my/news/world/2026/12/10/putin-on-ukraine-war-the-russian-economy-and-relations-with-the-us",
@@ -1803,7 +1791,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 12,
      "title": "Putin takes questions on Ukraine war, Kaliningrad and Russia economy",
      "publisher": "cnbc.com",
      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
@@ -1813,7 +1801,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 13,
      "title": "UN rights chief warns Sudan could face Ukraine-like drone warfare as arms embargo deadline nears",
      "publisher": "aa.com.tr",
      "url": "https://aa.com.tr/en/europe/un-rights-chief-warns-sudan-could-face-ukraine-like-drone-warfare-as-arms-embargo-deadline-nears/4152982",
@@ -1823,22 +1811,32 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 14,
      "title": "UN rights chief warns Sudan could face Ukraine-like drone warfare as arms embargo deadline nears",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/09/UN_rights_chief_warns_Sudan_could_face_Ukrainelike_drone_war_f/",
      "time": "2026-12-09T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 13
     },
     {
-     "n": 16,
+     "n": 15,
      "title": "Trump on Ukraine War: Putin, Zelenskyy and the G20 in Miami",
      "publisher": "wbrc.com",
      "url": "https://www.wbrc.com/2026/12/08/trump-says-neither-putin-or-zelenskyy-is-anxious-end-war/",
      "time": "2026-12-09T03:45:00.000Z",
      "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 16,
+     "title": "Record defense spending in Ukraine's 2027 budget: 43.5% of GDP dedicated to the military",
+     "publisher": "albeu.com",
+     "url": "https://albeu.com/english/record-defense-spending-in-ukraines-2027-budget-43-5-of-gdp-dedicated-to-the-military/1135832/",
+     "time": "2026-12-10T16:07:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -1849,18 +1847,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-11T19:52:04.806Z",
+   "generatedAt": "2026-12-11T22:31:23.492Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T19:52:04.806Z",
-    "to": "2026-12-11T19:52:04.806Z"
+    "from": "2026-12-08T22:31:23.492Z",
+    "to": "2026-12-11T22:31:23.492Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 39,
+   "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "39 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 07:15 UTC to 2026-12-11 15:45 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 3, diplomacy 2, economic policy 1.",
+    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 07:15 UTC to 2026-12-11 21:30 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 3, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -1873,7 +1871,7 @@
      9,
      10,
      11,
-     13
+     12
     ]
    },
    "developments": [
@@ -1956,11 +1954,11 @@
     {
      "kind": "reporting",
      "n": 5,
-     "headline": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor's Most Scarce Resource Keeps Me Buying",
-     "publisher": "247wallst.com",
-     "url": "https://247wallst.com/investing/2026/12/11/broadcoms-move-to-quietly-lock-down-460000-pieces-of-taiwan-semiconductors-most-scarce-resource-keeps-me-buying/",
-     "time": "2026-12-11T15:45:00.000Z",
-     "timeBasis": "published",
+     "headline": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+     "publisher": "digitimes.com",
+     "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
+     "time": "2026-12-11T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1981,11 +1979,11 @@
       5,
       6,
       7,
-      10,
+      8,
       11,
-      13
+      12
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (semiconductor, supply chain, export control) [5][6][7][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (supply chain, semiconductor) [5][6][7][8][11][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -2002,9 +2000,9 @@
      "kind": "analysis",
      "evidence": [
       2,
-      8
+      9
      ],
-     "text": "2 of the 12 listed reports use diplomacy wording (foreign ministry, bilateral) [2][8]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use diplomacy wording (foreign ministry, bilateral) [2][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -2014,20 +2012,18 @@
       2,
       3,
       4,
-      9
+      10
      ],
-     "text": "5 listed reports with topic keywords also name the United States and China [1][2][3][4][9]. A headline that names two countries does not show how they are connected."
+     "text": "5 listed reports with topic keywords also name the United States and China [1][2][3][4][10]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      11,
       12,
-      13,
-      14
+      13
      ],
-     "text": "2 listed headlines were carried by more than one outlet [11][13]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [12]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -2073,6 +2069,16 @@
     },
     {
      "n": 5,
+     "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+     "publisher": "digitimes.com",
+     "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
+     "time": "2026-12-11T21:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 6,
      "title": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor's Most Scarce Resource Keeps Me Buying",
      "publisher": "247wallst.com",
      "url": "https://247wallst.com/investing/2026/12/11/broadcoms-move-to-quietly-lock-down-460000-pieces-of-taiwan-semiconductors-most-scarce-resource-keeps-me-buying/",
@@ -2082,7 +2088,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
@@ -2092,7 +2098,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why",
      "publisher": "247wallst.com",
      "url": "https://247wallst.com/investing/2026/12/11/taiwan-semiconductor-is-set-up-to-double-to-700-in-2027-one-valuation-clue-tells-why/",
@@ -2102,7 +2108,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Taiwan defends investment record as Lithuania questions bilateral ties",
      "publisher": "focustaiwan.tw",
      "url": "https://focustaiwan.tw/politics/202612110016",
@@ -2112,7 +2118,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "Can hurting China's economy save Taiwan?",
      "publisher": "cedarnews.net",
      "url": "https://cedarnews.net/newstasks/1268012/can-hurting-chinas-economy-save-taiwan/",
@@ -2122,7 +2128,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
      "publisher": "insidermonkey.com",
      "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-tsm-is-one-of-the-most-interesting-trillion-dollar-picks-1876634/",
@@ -2132,7 +2138,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "Nexstrom Expands into Taiwan, Partnering with ITRI to Deploy 2D Semiconductor Technology towards Foundry Adoption – Thailand Business News",
      "publisher": "thailand-business-news.com",
      "url": "https://www.thailand-business-news.com/pr-news/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption",
@@ -2142,34 +2148,14 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Nexstrom Expands into Taiwan, Partnering with ITRI to Deploy 2D Semiconductor Technology towards Foundry Adoption – Thailand Business News",
      "publisher": "semiconductor-today.com",
      "url": "https://www.semiconductor-today.com/news_items/2026/dec/nexstrom-111226.shtml",
      "time": "2026-12-11T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
-    },
-    {
-     "n": 13,
-     "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties 'reasonably possible and could be material'",
-     "publisher": "tomshardware.com",
-     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-     "time": "2026-12-10T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties 'reasonably possible and could be material'",
-     "publisher": "econotimes.com",
-     "url": "https://econotimes.com/Nvidia-says-Taiwan-shipments-could-lead-to-material-fines-1785313",
-     "time": "2026-12-10T20:39:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 13
+     "duplicateOf": 12
     }
    ],
    "limitations": [
