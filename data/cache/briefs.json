@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-11T16:55:19.301Z",
- "lastSuccessAt": "2026-12-11T16:55:19.301Z",
- "checkedAt": "2026-12-11T16:55:19.301Z",
+ "generatedAt": "2026-12-11T19:52:04.806Z",
+ "lastSuccessAt": "2026-12-11T19:52:04.806Z",
+ "checkedAt": "2026-12-11T19:52:04.806Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 185,
-   "lastSuccessAt": "2026-12-11T16:54:56.734Z",
-   "checkedAt": "2026-12-11T16:54:56.734Z",
+   "items": 189,
+   "lastSuccessAt": "2026-12-11T19:51:41.954Z",
+   "checkedAt": "2026-12-11T19:51:41.954Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,10 +22,10 @@
   }
  },
  "itemStats": {
-  "read": 185,
+  "read": 189,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 0,
+  "outsideWindow": 2,
   "noCountry": 0,
   "routineNotices": 30,
   "offTopic": 15,
@@ -34,31 +34,31 @@
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-11T16:55:19.301Z",
+   "generatedAt": "2026-12-11T19:52:04.806Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T16:55:19.301Z",
-    "to": "2026-12-11T16:55:19.301Z"
+    "from": "2026-12-08T19:52:04.806Z",
+    "to": "2026-12-11T19:52:04.806Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 65,
+   "reportsFound": 66,
    "overview": {
     "kind": "fact",
-    "text": "65 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 23:45 UTC to 2026-12-11 12:15 UTC and come from 31 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 11, economic policy 1, sanctions and trade 1.",
+    "text": "66 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 23:45 UTC to 2026-12-11 18:14 UTC and come from 30 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 10, sanctions and trade 2, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
      4,
-     13,
+     5,
      14,
-     23,
+     15,
      24,
      25,
      26,
      27,
-     31
+     28
     ]
    },
    "developments": [
@@ -86,6 +86,26 @@
     {
      "kind": "reporting",
      "n": 2,
+     "headline": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+     "publisher": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+     "time": "2026-12-11T18:14:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "US"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
      "headline": "Xi to attend G20 summit in U.S. - China Military",
      "publisher": "chinamil.com.cn",
      "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505280.html",
@@ -105,7 +125,7 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 4,
      "headline": "China, U.S. hold military talks in Beijing ahead of G20 summit",
      "publisher": "sana.sy",
      "url": "https://sana.sy/en/international/2367339/",
@@ -125,7 +145,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 5,
      "headline": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "gazettextra.com",
      "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
@@ -142,35 +162,15 @@
       "Diplomacy"
      ],
      "alsoReportedBy": [
-      5,
       6,
       7,
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ]
-    },
-    {
-     "kind": "reporting",
-     "n": 13,
-     "headline": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
-     "publisher": "kyivpost.com",
-     "url": "https://www.kyivpost.com/post/92673",
-     "time": "2026-12-11T08:12:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "US"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -182,34 +182,42 @@
       2,
       3,
       4,
-      13,
+      5,
       14,
-      23,
+      15,
       24,
       25,
       26,
       27,
-      31
+      28
      ],
-     "text": "12 of the 12 listed reports use security wording (nuclear, military, truce, missile) [1][2][3][4][13][14][23][24][25][26][27][31]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (nuclear, drone attacks, military, truce) [1][2][3][4][5][14][15][24][25][26][27][28]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       1,
-      2,
       3,
       4,
-      13,
+      5,
       14,
-      23,
+      15,
       24,
       25,
-      27,
-      31
+      26,
+      28
      ],
-     "text": "11 of the 12 listed reports use diplomacy wording (pact, summit, G20, embassy) [1][2][3][4][13][14][23][24][25][27][31]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use diplomacy wording (pact, summit, G20, embassy) [1][3][4][5][14][15][24][25][26][28]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:sanctions-and-trade",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      27
+     ],
+     "text": "2 of the 12 listed reports use sanctions and trade wording (sanctions) [2][27]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -218,21 +226,21 @@
       2,
       3,
       4,
-      13,
+      5,
       14,
-      23,
+      15,
       24,
       25,
       26,
-      27
+      27,
+      28
      ],
-     "text": "10 listed reports with topic keywords also name China, Russia and Ukraine [2][3][4][13][14][23][24][25][26][27]. A headline that names two countries does not show how they are connected."
+     "text": "11 listed reports with topic keywords also name Russia, China and Ukraine [2][3][4][5][14][15][24][25][26][27][28]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      4,
       5,
       6,
       7,
@@ -241,7 +249,7 @@
       10,
       11,
       12,
-      14,
+      13,
       15,
       16,
       17,
@@ -250,12 +258,13 @@
       20,
       21,
       22,
-      27,
+      23,
       28,
       29,
-      30
+      30,
+      31
      ],
-     "text": "3 listed headlines were carried by more than one outlet [4][14][27]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [5][15][28]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -271,6 +280,16 @@
     },
     {
      "n": 2,
+     "title": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+     "publisher": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+     "time": "2026-12-11T18:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 3,
      "title": "Xi to attend G20 summit in U.S. - China Military",
      "publisher": "chinamil.com.cn",
      "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505280.html",
@@ -280,7 +299,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 4,
      "title": "China, U.S. hold military talks in Beijing ahead of G20 summit",
      "publisher": "sana.sy",
      "url": "https://sana.sy/en/international/2367339/",
@@ -290,7 +309,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 5,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "gazettextra.com",
      "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
@@ -300,87 +319,87 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 6,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "goskagit.com",
      "url": "http://www.goskagit.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d74a261f-37db-5b48-ad6e-2bf7d045c815.html",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "thegazette.com",
      "url": "http://www.thegazette.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d7118344-5012-5bce-8329-bb17fbaf89e2.html",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "2news.com",
      "url": "https://www.2news.com/news/national/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_dbf7e0c3-f424-583f-b29f-764ee47ef346.html",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "messenger-inquirer.com",
      "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_7acd12e1-b185-560d-8730-87710478782b.html",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "winknews.com",
      "url": "https://www.winknews.com/news/international/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_f005c05a-82c2-533b-9954-7ce31001b860.html",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "wsls.com",
      "url": "https://www.wsls.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended/",
      "time": "2026-12-11T08:30:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "winnipegfreepress.com",
      "url": "https://www.winnipegfreepress.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
      "time": "2026-12-11T08:31:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
      "publisher": "abcnews.com",
      "url": "https://abcnews.com/Business/wireStory/china-confirms-xis-g20-trip-declines-trade-truce-138840211",
      "time": "2026-12-11T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 5
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
      "publisher": "kyivpost.com",
      "url": "https://www.kyivpost.com/post/92673",
@@ -390,7 +409,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 15,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "hindustantimes.com",
      "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-will-extend-china-trade-truce-ahead-of-expected-xi-jinping-meeting-at-g20-101796946409588.html",
@@ -400,87 +419,87 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 16,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/10/Trump_says_USChina_trade_truce_will_be_extended_ahead_of_Xi_/",
      "time": "2026-12-11T01:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 16,
+     "n": 17,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "nikkei.com",
      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
      "time": "2026-12-10T19:34:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 17,
+     "n": 18,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
      "time": "2026-12-10T23:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 18,
+     "n": 19,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "businesstimes.com.sg",
      "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-will-extend-its-trade-truce-china",
      "time": "2026-12-11T00:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 19,
+     "n": 20,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "freemalaysiatoday.com",
      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/trump-says-will-extend-china-trade-truce",
      "time": "2026-12-10T22:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 20,
+     "n": 21,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "thestar.com.my",
      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
      "time": "2026-12-11T02:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 21,
+     "n": 22,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "kfyrtv.com",
      "url": "https://www.kfyrtv.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/",
      "time": "2026-12-11T03:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 22,
+     "n": 23,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "asiaone.com",
      "url": "https://www.asiaone.com/world/trump-says-us-will-extend-trade-truce-china",
      "time": "2026-12-11T03:17:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "duplicateOf": 15
     },
     {
-     "n": 23,
+     "n": 24,
      "title": "Britain's military AUKUS alliance with US and Australia should be expanded in the face of growing China threat - Tugendhat",
      "publisher": "dailymail.com",
      "url": "https://www.dailymail.com/news/article-16360397/Britain-military-AUKUS-alliance-expanded-growing-China-threat-Tugendhat.html",
@@ -490,7 +509,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 24,
+     "n": 25,
      "title": "Russian Media Tied to Kremlin Claims Diplomatic Relations Between Cuba and U.S. Are Over, Predicts Military Clash",
      "publisher": "cubaheadlines.com",
      "url": "https://www.cubaheadlines.com/articles/347763",
@@ -500,7 +519,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 25,
+     "n": 26,
      "title": "Former U.S. envoy rejects claim of Western pressure over Russia war",
      "publisher": "dfwatch.net",
      "url": "https://dfwatch.net/former-u-s-envoy-rejects-claim-of-western-pressure-over-russia-war-68048/",
@@ -510,7 +529,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 26,
+     "n": 27,
      "title": "Chinese Engineers Reportedly Helped Iran Rebuild Military Industry Despite US Sanctions",
      "publisher": "dailycaller.com",
      "url": "https://dailycaller.com/2026/12/08/chinese-engineers-reportedly-helped-iran-rebuild/",
@@ -520,7 +539,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 27,
+     "n": 28,
      "title": "Arab News | US envoy Kushner announces US-Europe military talks on Ukraine in 'coming days'",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/us-envoy-kushner-announces-us-europe-military-talks-on-ukraine-in-coming-days-3015732",
@@ -530,44 +549,34 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 28,
+     "n": 29,
      "title": "Arab News | US envoy Kushner announces US-Europe military talks on Ukraine in 'coming days'",
      "publisher": "bgnes.com",
      "url": "http://www.bgnes.com/politics/kushner-announces-us-european-military-talks-on-ukraine-in-the-coming-days",
      "time": "2026-12-08T21:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 27
+     "duplicateOf": 28
     },
     {
-     "n": 29,
+     "n": 30,
      "title": "Arab News | US envoy Kushner announces US-Europe military talks on Ukraine in 'coming days'",
      "publisher": "thefrontierpost.com",
      "url": "https://thefrontierpost.com/us-envoy-kushner-announces-us-europe-military-talks-on-ukraine-in-coming-days/",
      "time": "2026-12-09T07:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 27
+     "duplicateOf": 28
     },
     {
-     "n": 30,
+     "n": 31,
      "title": "Arab News | US envoy Kushner announces US-Europe military talks on Ukraine in 'coming days'",
      "publisher": "hurriyetdailynews.com",
      "url": "https://www.hurriyetdailynews.com/kushner-announces-us-europe-military-talks-230339",
      "time": "2026-12-09T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 27
-    },
-    {
-     "n": 31,
-     "title": "South Korea eyes resuming talks with US on nuclear-powered subs, nuclear pact early next year",
-     "publisher": "prokerala.com",
-     "url": "https://www.prokerala.com/news/articles/a1847500.html",
-     "time": "2026-12-11T11:57:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "duplicateOf": 28
     }
    ],
    "limitations": [
@@ -576,18 +585,18 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-11T16:55:19.301Z",
+   "generatedAt": "2026-12-11T19:52:04.806Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T16:55:19.301Z",
-    "to": "2026-12-11T16:55:19.301Z"
+    "from": "2026-12-08T19:52:04.806Z",
+    "to": "2026-12-11T19:52:04.806Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 47,
+   "reportsFound": 46,
    "overview": {
     "kind": "fact",
-    "text": "47 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 00:45 UTC to 2026-12-11 15:00 UTC and come from 27 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 8, sanctions and trade 4, economic policy 1.",
+    "text": "46 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 00:45 UTC to 2026-12-11 15:00 UTC and come from 28 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 8, sanctions and trade 4, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -598,9 +607,9 @@
      23,
      24,
      25,
-     27,
      28,
-     29
+     29,
+     30
     ]
    },
    "developments": [
@@ -736,11 +745,11 @@
       22,
       24,
       25,
-      27,
       28,
-      29
+      29,
+      30
      ],
-     "text": "11 of the 12 listed reports use security wording (military, truce, war) [1][2][3][12][21][22][24][25][27][28][29]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use security wording (military, truce, war) [1][2][3][12][21][22][24][25][28][29][30]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -763,10 +772,10 @@
      "evidence": [
       22,
       23,
-      27,
-      29
+      28,
+      30
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, tariff) [22][23][27][29]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, tariff) [22][23][28][30]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -778,9 +787,9 @@
       12,
       21,
       22,
-      28
+      29
      ],
-     "text": "7 listed reports with topic keywords also name the United States [1][2][3][12][21][22][28]. A headline that names two countries does not show how they are connected."
+     "text": "7 listed reports with topic keywords also name the United States [1][2][3][12][21][22][29]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -805,7 +814,8 @@
       19,
       20,
       25,
-      26
+      26,
+      27
      ],
      "text": "3 listed headlines were carried by more than one outlet [3][12][25]. The same headline appearing in several places is not independent verification."
     }
@@ -1073,6 +1083,16 @@
     },
     {
      "n": 27,
+     "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
+     "publisher": "thehindu.com",
+     "url": "https://www.thehindu.com/incoming/china-says-xi-to-attend-g20-mum-on-trade-truce-extension/article71805467.ece",
+     "time": "2026-12-11T16:29:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 25
+    },
+    {
+     "n": 28,
      "title": "Australia news live updates: Australian Signals Directorate warns of fake IT calls; Donald Trump to extend China tariff truce",
      "publisher": "afr.com",
      "url": "https://www.afr.com/politics/federal/australia-news-live-updates-spy-agency-warns-of-fake-it-calls-trump-to-extend-china-tariff-truce-20261211-p61ljs",
@@ -1082,7 +1102,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 28,
+     "n": 29,
      "title": "China says US-Israeli war on Iran has caused serious damage to world economy",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/10/China_says_USIsraeli_war_on_Iran_has_caused_serious_damage_t/",
@@ -1092,7 +1112,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 29,
+     "n": 30,
      "title": "Polish PM pushes for dialogue over tariff war in Shanghai as China-Poland industrial ties deepen",
      "publisher": "globaltimes.cn",
      "url": "https://www.globaltimes.cn/page/202612/1375951.shtml",
@@ -1108,18 +1128,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-11T16:55:19.301Z",
+   "generatedAt": "2026-12-11T19:52:04.806Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T16:55:19.301Z",
-    "to": "2026-12-11T16:55:19.301Z"
+    "from": "2026-12-08T19:52:04.806Z",
+    "to": "2026-12-11T19:52:04.806Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 42,
+   "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "42 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 08:12 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 10, sanctions and trade 3.",
+    "text": "48 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 18:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 9, sanctions and trade 4.",
     "evidence": [
      1,
      2,
@@ -1132,13 +1152,33 @@
      9,
      10,
      11,
-     12
+     13
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+     "publisher": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+     "time": "2026-12-11T18:14:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Russia"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
      "headline": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
      "publisher": "kyivpost.com",
      "url": "https://www.kyivpost.com/post/92673",
@@ -1158,7 +1198,7 @@
     },
     {
      "kind": "reporting",
-     "n": 2,
+     "n": 3,
      "headline": "Russia hits Kyiv bridge, Dnipro in fresh missile strikes; Zelensky calls for G20 action",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/russia-hits-kyiv-bridge-dnipro-in-fresh-missile-strikes-zelensky-calls-for-g20-action-article-14101285.html",
@@ -1178,7 +1218,7 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 4,
      "headline": "Russian stuff blowing up: Ukraine targets Russian missile semiconductor plant",
      "publisher": "dailykos.com",
      "url": "https://www.dailykos.com/stories/2026/12/10/800140163/community/russian-stuff-blowing-up/",
@@ -1198,32 +1238,12 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 5,
      "headline": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as a basis for future peace talks? (Ukraine Battlefield update, Day 1,750)",
      "publisher": "euobserver.com",
      "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750/",
      "time": "2026-12-10T13:49:00.000Z",
      "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russia"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
-     "publisher": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
-     "time": "2026-12-10T12:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1252,36 +1272,36 @@
       8,
       9,
       10,
-      12
+      13
      ],
-     "text": "11 of the 12 listed reports use security wording (missile, war, military, shelling) [1][2][3][4][5][6][7][8][9][10][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use security wording (drone attacks, missile, war, military) [1][2][3][4][5][6][7][8][9][10][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
-      1,
       2,
-      4,
+      3,
       5,
       6,
       7,
       8,
-      10,
+      9,
       11,
-      12
+      13
      ],
-     "text": "10 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [1][2][4][5][6][7][8][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use diplomacy wording (embassy, G20, peace talks, envoy) [2][3][5][6][7][8][9][11][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      3,
-      9,
+      1,
+      4,
+      10,
       11
      ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (semiconductor, sanctions) [3][9][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, semiconductor) [1][4][10][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1295,14 +1315,34 @@
       6,
       7,
       8,
-      9
+      9,
+      10
      ],
-     "text": "9 listed reports with topic keywords also name the United States and Ukraine [1][2][3][4][5][6][7][8][9]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States and Ukraine [1][2][3][4][5][6][7][8][9][10]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      11,
+      12
+     ],
+     "text": "1 listed headline was carried by more than one outlet [11]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+     "publisher": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+     "time": "2026-12-11T18:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
      "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
      "publisher": "kyivpost.com",
      "url": "https://www.kyivpost.com/post/92673",
@@ -1312,7 +1352,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 3,
      "title": "Russia hits Kyiv bridge, Dnipro in fresh missile strikes; Zelensky calls for G20 action",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/russia-hits-kyiv-bridge-dnipro-in-fresh-missile-strikes-zelensky-calls-for-g20-action-article-14101285.html",
@@ -1322,7 +1362,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 4,
      "title": "Russian stuff blowing up: Ukraine targets Russian missile semiconductor plant",
      "publisher": "dailykos.com",
      "url": "https://www.dailykos.com/stories/2026/12/10/800140163/community/russian-stuff-blowing-up/",
@@ -1332,7 +1372,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 5,
      "title": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as a basis for future peace talks? (Ukraine Battlefield update, Day 1,750)",
      "publisher": "euobserver.com",
      "url": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750/",
@@ -1342,7 +1382,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 6,
      "title": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
@@ -1352,7 +1392,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "Russian Media Tied to Kremlin Claims Diplomatic Relations Between Cuba and U.S. Are Over, Predicts Military Clash",
      "publisher": "cubaheadlines.com",
      "url": "https://www.cubaheadlines.com/articles/347763",
@@ -1362,7 +1402,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Despite Russian shelling, ambassadors and soldiers from the front celebrate Chanukah in Kiev",
      "publisher": "ejpress.org",
      "url": "https://ejpress.org/despite-russian-shelling-ambassadors-and-soldiers-from-the-front-celebrate-chanukah-in-kiev/",
@@ -1372,7 +1412,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Former U.S. envoy rejects claim of Western pressure over Russia war",
      "publisher": "dfwatch.net",
      "url": "https://dfwatch.net/former-u-s-envoy-rejects-claim-of-western-pressure-over-russia-war-68048/",
@@ -1382,7 +1422,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "Exclusive: British JCBs have aided Putin's war on Ukraine and flooded into Russia despite sanctions",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/08/Exclusive_British_JCBs_have_aided_Putin_s_war_on_Ukraine_and/",
@@ -1392,31 +1432,31 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
-     "title": "Iran war risks fracturing Saudi-Russia oil pact | Ron Bousso",
-     "publisher": "middle-east-online.com",
-     "url": "https://www.middle-east-online.com/en/iran-war-risks-fracturing-saudi-russia-oil-pact",
-     "time": "2026-12-10T20:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
      "n": 11,
-     "title": "EU foreign policy chief says bloc will continue proposing new sanctions against Russia",
+     "title": "EU ambassadors agree on 22nd package of sanctions against Russia",
      "publisher": "en.apa.az",
-     "url": "https://en.apa.az/europe/eu-foreign-policy-chief-says-bloc-will-continue-proposing-new-sanctions-against-russia-541485",
-     "time": "2026-12-10T18:15:00.000Z",
+     "url": "https://en.apa.az/foreign-policy/eu-ambassadors-agree-on-22nd-package-of-sanctions-against-russia-541707",
+     "time": "2026-12-11T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "Foreign minister compares Russia to a child testing NATO's patience",
-     "publisher": "baltictimes.com",
-     "url": "https://www.baltictimes.com/foreign_minister_compares_russia_to_a_child_testing_nato_s_patience/",
-     "time": "2026-12-10T16:45:00.000Z",
+     "title": "EU ambassadors agree on 22nd package of sanctions against Russia",
+     "publisher": "georgiatoday.ge",
+     "url": "https://georgiatoday.ge/eu-agrees-on-22nd-package-of-sanctions-against-russia/",
+     "time": "2026-12-11T17:19:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 11
+    },
+    {
+     "n": 13,
+     "title": "Iran war risks fracturing Saudi-Russia oil pact | Ron Bousso",
+     "publisher": "middle-east-online.com",
+     "url": "https://www.middle-east-online.com/en/iran-war-risks-fracturing-saudi-russia-oil-pact",
+     "time": "2026-12-10T20:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1428,18 +1468,18 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-11T16:55:19.301Z",
+   "generatedAt": "2026-12-11T19:52:04.806Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T16:55:19.301Z",
-    "to": "2026-12-11T16:55:19.301Z"
+    "from": "2026-12-08T19:52:04.806Z",
+    "to": "2026-12-11T19:52:04.806Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 40,
+   "reportsFound": 41,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 08:12 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 7, sanctions and trade 3, economic policy 2.",
+    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-08 21:30 UTC to 2026-12-11 08:12 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 7, sanctions and trade 3, economic policy 2.",
     "evidence": [
      1,
      2,
@@ -1809,18 +1849,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-11T16:55:19.301Z",
+   "generatedAt": "2026-12-11T19:52:04.806Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-08T16:55:19.301Z",
-    "to": "2026-12-11T16:55:19.301Z"
+    "from": "2026-12-08T19:52:04.806Z",
+    "to": "2026-12-11T19:52:04.806Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 40,
+   "reportsFound": 39,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 07:15 UTC to 2026-12-11 13:15 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): sanctions and trade 5, security 4, diplomacy 2, economic policy 1.",
+    "text": "39 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-09 07:15 UTC to 2026-12-11 15:45 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 3, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -1832,8 +1872,8 @@
      8,
      9,
      10,
-     12,
-     14
+     11,
+     13
     ]
    },
    "developments": [
@@ -1916,11 +1956,11 @@
     {
      "kind": "reporting",
      "n": 5,
-     "headline": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
-     "publisher": "digitimes.com",
-     "url": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
-     "time": "2026-12-11T13:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor's Most Scarce Resource Keeps Me Buying",
+     "publisher": "247wallst.com",
+     "url": "https://247wallst.com/investing/2026/12/11/broadcoms-move-to-quietly-lock-down-460000-pieces-of-taiwan-semiconductors-most-scarce-resource-keeps-me-buying/",
+     "time": "2026-12-11T15:45:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
@@ -1940,11 +1980,12 @@
      "evidence": [
       5,
       6,
-      9,
+      7,
       10,
-      12
+      11,
+      13
      ],
-     "text": "5 of the 12 listed reports use sanctions and trade wording (supply chain, semiconductor, export control) [5][6][9][10][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (semiconductor, supply chain, export control) [5][6][7][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -1952,19 +1993,18 @@
      "evidence": [
       1,
       3,
-      4,
-      14
+      4
      ],
-     "text": "4 of the 12 listed reports use security wording (military, warfare, war, arms deal) [1][3][4][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use security wording (military, warfare, war) [1][3][4]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       2,
-      7
+      8
      ],
-     "text": "2 of the 12 listed reports use diplomacy wording (foreign ministry, bilateral) [2][7]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use diplomacy wording (foreign ministry, bilateral) [2][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1974,20 +2014,20 @@
       2,
       3,
       4,
-      8
+      9
      ],
-     "text": "5 listed reports with topic keywords also name the United States and China [1][2][3][4][8]. A headline that names two countries does not show how they are connected."
+     "text": "5 listed reports with topic keywords also name the United States and China [1][2][3][4][9]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      10,
       11,
       12,
-      13
+      13,
+      14
      ],
-     "text": "2 listed headlines were carried by more than one outlet [10][12]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [11][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -2033,6 +2073,16 @@
     },
     {
      "n": 5,
+     "title": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor's Most Scarce Resource Keeps Me Buying",
+     "publisher": "247wallst.com",
+     "url": "https://247wallst.com/investing/2026/12/11/broadcoms-move-to-quietly-lock-down-460000-pieces-of-taiwan-semiconductors-most-scarce-resource-keeps-me-buying/",
+     "time": "2026-12-11T15:45:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 6,
      "title": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
@@ -2042,7 +2092,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 7,
      "title": "Taiwan Semiconductor Is Set Up to Double to $700 in 2027—One Valuation Clue Tells Why",
      "publisher": "247wallst.com",
      "url": "https://247wallst.com/investing/2026/12/11/taiwan-semiconductor-is-set-up-to-double-to-700-in-2027-one-valuation-clue-tells-why/",
@@ -2052,7 +2102,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 8,
      "title": "Taiwan defends investment record as Lithuania questions bilateral ties",
      "publisher": "focustaiwan.tw",
      "url": "https://focustaiwan.tw/politics/202612110016",
@@ -2062,7 +2112,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 9,
      "title": "Can hurting China's economy save Taiwan?",
      "publisher": "cedarnews.net",
      "url": "https://cedarnews.net/newstasks/1268012/can-hurting-chinas-economy-save-taiwan/",
@@ -2072,7 +2122,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 10,
      "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
      "publisher": "insidermonkey.com",
      "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-tsm-is-one-of-the-most-interesting-trillion-dollar-picks-1876634/",
@@ -2082,7 +2132,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "Nexstrom Expands into Taiwan, Partnering with ITRI to Deploy 2D Semiconductor Technology towards Foundry Adoption – Thailand Business News",
      "publisher": "thailand-business-news.com",
      "url": "https://www.thailand-business-news.com/pr-news/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption",
@@ -2092,17 +2142,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "Nexstrom Expands into Taiwan, Partnering with ITRI to Deploy 2D Semiconductor Technology towards Foundry Adoption – Thailand Business News",
      "publisher": "semiconductor-today.com",
      "url": "https://www.semiconductor-today.com/news_items/2026/dec/nexstrom-111226.shtml",
      "time": "2026-12-11T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 11
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties 'reasonably possible and could be material'",
      "publisher": "tomshardware.com",
      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
@@ -2112,24 +2162,14 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties 'reasonably possible and could be material'",
      "publisher": "econotimes.com",
      "url": "https://econotimes.com/Nvidia-says-Taiwan-shipments-could-lead-to-material-fines-1785313",
      "time": "2026-12-10T20:39:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
-    },
-    {
-     "n": 14,
-     "title": "Republican Senator Presses Rubio, Hegseth on $14 Billion Taiwan Arms Deal Ahead of Trump-Xi Meeting",
-     "publisher": "2paragraphs.com",
-     "url": "https://2paragraphs.com/2026/12/republican-senator-presses-rubio-hegseth-on-14-billion-taiwan-arms-deal-ahead-of-trump-xi-meeting/",
-     "time": "2026-12-10T16:40:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "duplicateOf": 13
     }
    ],
    "limitations": [
