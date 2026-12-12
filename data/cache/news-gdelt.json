@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T02:05:19.749Z",
- "checkedAt": "2026-12-12T02:05:19.749Z",
- "lastSuccessAt": "2026-12-12T02:05:19.749Z",
+ "generatedAt": "2026-12-12T04:53:18.015Z",
+ "checkedAt": "2026-12-12T04:53:18.015Z",
+ "lastSuccessAt": "2026-12-12T04:53:18.015Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 35,
-  "filteredOffTopic": 17,
-  "groupedDuplicates": 42,
-  "incidentalMentions": 11,
-  "sensationalStyle": 3,
+  "filteredNotices": 30,
+  "filteredOffTopic": 16,
+  "groupedDuplicates": 20,
+  "incidentalMentions": 6,
+  "sensationalStyle": 0,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-12T02:05:19.749Z",
-   "lastSuccessAt": "2026-12-12T02:05:19.749Z",
+   "checkedAt": "2026-12-12T04:53:18.015Z",
+   "lastSuccessAt": "2026-12-12T04:53:18.015Z",
    "error": null,
-   "latestFile": "20261212021500",
-   "warning": "3 of 12 files could not be read this run"
+   "latestFile": "20261212050000",
+   "warning": "3 of 11 files could not be read this run"
   }
  },
  "files": {
-  "20261208021500": "ok",
-  "20261208023000": "ok",
-  "20261208024500": "ok",
-  "20261208030000": "ok",
-  "20261208031500": "ok",
-  "20261208033000": "ok",
-  "20261208034500": "ok",
-  "20261208040000": "ok",
-  "20261208041500": "ok",
-  "20261208043000": "ok",
   "20261208050000": "ok",
   "20261208051500": "ok",
   "20261208053000": "ok",
@@ -475,7 +465,18 @@
   "20261212013000": "ok",
   "20261212014500": "missing",
   "20261212020000": "missing",
-  "20261212021500": "missing"
+  "20261212021500": "missing",
+  "20261212023000": "ok",
+  "20261212024500": "ok",
+  "20261212030000": "ok",
+  "20261212031500": "ok",
+  "20261212033000": "ok",
+  "20261212034500": "ok",
+  "20261212040000": "ok",
+  "20261212041500": "ok",
+  "20261212043000": "missing",
+  "20261212044500": "missing",
+  "20261212050000": "missing"
  },
  "items": [
   {
@@ -3829,6 +3830,50 @@
    }
   },
   {
+   "title": "South-east Asia data centre boom hit by US-China chip war",
+   "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
+   "publisher": "straitstimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-12T03:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-12T04:53:18.015Z",
+   "lastSeenAt": "2026-12-12T04:53:18.015Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Cloud Shadow: China's jet drone surge darkens Taiwan war calculus",
    "url": "https://article.wn.com/view/2026/12/09/cloud_shadow_china_8217s_jet_drone_surge_darkens_taiwan_war_/",
    "publisher": "wn.com",
@@ -3952,50 +3997,6 @@
       "label": "Security",
       "terms": [
        "warfare"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia's Largest LNG Producer Turns to China Ahead of EU Import Ban",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html",
-   "publisher": "oilprice.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T10:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "import ban"
       ]
      }
     ]
@@ -4550,95 +4551,6 @@
       "terms": [
        "air force",
        "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "'Insane' Russian bus strikes leave 25 dead as general dies in Kyiv bombing",
-   "url": "https://cedarnews.net/newstasks/1270105/insane-russian-bus-strikes-leave-25-dead/",
-   "publisher": "cedarnews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T17:37:00.000Z",
-   "seenByGdelt": "2026-12-11T18:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T19:51:41.954Z",
-   "lastSeenAt": "2026-12-11T19:51:41.954Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "bombing"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "5. Russia's Military Maps Paint a Misleading Picture of the Ukraine War",
-   "url": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html",
-   "publisher": "oilprice.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T19:51:41.954Z",
-   "lastSeenAt": "2026-12-11T19:51:41.954Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "war"
       ]
      }
     ]
@@ -6432,6 +6344,94 @@
    }
   },
   {
+   "title": "Trump negotiates Russia-Ukraine Christmas ceasefire | ABC News Top Stories",
+   "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/trump-negotiates-russia-ukraine-ceasefire/107492656",
+   "publisher": "abc.net.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-12T02:25:00.000Z",
+   "seenByGdelt": "2026-12-12T04:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-12T04:53:18.015Z",
+   "lastSeenAt": "2026-12-12T04:53:18.015Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says",
+   "url": "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says",
+   "publisher": "mercopress.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-12T02:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-12T04:53:18.015Z",
+   "lastSeenAt": "2026-12-12T04:53:18.015Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan Trade Surplus Shrinks In November",
    "url": "https://www.rttnews.com/3721700/taiwan-trade-surplus-shrinks-in-november.aspx",
    "publisher": "rttnews.com",
@@ -7268,35 +7268,6 @@
    }
   },
   {
-   "title": "The O'Shen Wave and its implications for Taiwan's 2026 local elections · Global Voices",
-   "url": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/",
-   "publisher": "globalvoices.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T09:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan takes delivery of first two MQ-9Bs",
    "url": "https://www.flightglobal.com/defence/2026/12/taiwan-takes-delivery-of-first-two-mq-9bs/",
    "publisher": "flightglobal.com",
@@ -7668,6 +7639,35 @@
    },
    "firstSeenAt": "2026-12-11T22:31:04.593Z",
    "lastSeenAt": "2026-12-11T22:31:04.593Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan headline news - Focus Taiwan",
+   "url": "https://focustaiwan.tw/society/202612120001",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-12T02:23:00.000Z",
+   "seenByGdelt": "2026-12-12T04:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-12T04:53:18.015Z",
+   "lastSeenAt": "2026-12-12T04:53:18.015Z",
    "relevance": {
     "score": 0,
     "tier": "other",
