@@ -3,8 +3,8 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-13T08:18:14.639Z",
-  "lastSuccessAt": "2026-12-13T08:18:27.947Z",
+  "checkedAt": "2026-12-13T13:43:47.425Z",
+  "lastSuccessAt": "2026-12-13T13:44:22.639Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
@@ -12,7 +12,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-12T19:34:25.313Z",
-      "checkedAt": "2026-12-13T08:21:37.492Z",
+      "checkedAt": "2026-12-13T13:47:05.705Z",
       "articles": [
         {
           "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
@@ -180,9 +180,9 @@
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-12T19:33:34.624Z",
-      "checkedAt": "2026-12-13T08:21:37.491Z",
+      "checkedAt": "2026-12-13T13:45:43.000Z",
       "articles": [
         {
           "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
@@ -349,10 +349,10 @@
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-12T19:34:03.383Z",
-      "checkedAt": "2026-12-13T08:21:37.492Z",
+      "checkedAt": "2026-12-13T13:47:05.705Z",
       "articles": [
         {
           "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
@@ -518,12 +518,116 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-12T13:44:00.946Z",
-      "checkedAt": "2026-12-13T08:19:59.446Z",
+      "error": null,
+      "fetchedAt": "2026-12-13T13:44:22.639Z",
+      "checkedAt": "2026-12-13T13:44:22.640Z",
       "articles": [
+        {
+          "title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
+          "url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
+          "domain": "eurasiareview.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Burnham seeking to broker AI safety agreement at major summit",
+          "url": "https://www.yourlocalguardian.co.uk/news/national/26813596.burnham-seeking-broker-ai-safety-agreement-major-summit/",
+          "domain": "yourlocalguardian.co.uk",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+          "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+          "domain": "durangoherald.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Trump G20 arrives with notable absences and low expectations – but it could signal a future of smaller , more focused summits | News",
+          "url": "http://www.grandrapidsmn.com/around_the_web/news/trump-s-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a/article_b51a0a5a-0db5-5f46-ab86-6b66e38fdcd7.html",
+          "domain": "grandrapidsmn.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "G20 Summit In Miami Offers Spotlight For South Caucasus , Central Asia - Analysis",
+          "url": "https://www.eurasiareview.com/13122026-g20-summit-in-miami-offers-spotlight-for-south-caucasus-central-asia-analysis/",
+          "domain": "eurasiareview.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Donald Trump erupt at Zelensky in tense 50 - minute phone call demanding go to Moscow",
+          "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-020303000.html",
+          "domain": "aol.co.uk",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Huge blasts level Serbian explosives factory , killing at least 11 and injuring more than 1 , 770",
+          "url": "https://www.mankatofreepress.com/news/state_national_news/huge-blasts-level-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1/article_5f369153-29d2-5b21-bb5e-ab6c32c26be8.html",
+          "domain": "mankatofreepress.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Donald Trump erupts at Zelensky in tense 50 - minute phone call as he demands go to Moscow",
+          "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-014900000.html",
+          "domain": "aol.co.uk",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Kim Jong - Un In Beijing : Strengthening The Communist Alliance And Poking America In The Eye - Analysis",
+          "url": "https://www.eurasiareview.com/13122026-kim-jong-un-in-beijing-strengthening-the-communist-alliance-and-poking-america-in-the-eye-analysis/",
+          "domain": "eurasiareview.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Huge blast levels Serbian explosives factory , killing at least 11 and injuring over 1 , 770",
+          "url": "https://abc23.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770",
+          "domain": "abc23.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "As attacks ramp up on Kyiv , Russia says diplomats remain at their own peril",
+          "url": "https://www.ualrpublicradio.org/2026-12-12/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+          "domain": "ualrpublicradio.org",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "U . S . Security Assistance To Ukraine Since 2022 - Analysis",
+          "url": "https://www.eurasiareview.com/13122026-u-s-security-assistance-to-ukraine-since-2022-analysis/",
+          "domain": "eurasiareview.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "AI bosses to cop warning as PM touches down in US",
+          "url": "https://www.oberonreview.com.au/story/9407990/ai-bosses-to-cop-warning-as-pm-touches-down-in-us/",
+          "domain": "oberonreview.com.au",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "Australia"
+        },
         {
           "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
           "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
@@ -579,120 +683,16 @@
           "seendate": "20261210T150000Z",
           "language": "English",
           "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-          "url": "https://radio.wpsu.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-          "domain": "radio.wpsu.org",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Costa cancels key EU budget talks in summit after caretaker Spanish PM Sánchez seeks delay",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
-          "domain": "euronews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Netherlands backs Ghana push to free three prisoners in Ukraine – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/10/netherlands-backs-ghanas-push-to-free-three-prisoners-in-ukraine/",
-          "domain": "ghanamma.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Ghana"
-        },
-        {
-          "title": "France Macron calls for military transformation as AI transforms warfare",
-          "url": "https://www.aol.co.uk/articles/frances-macron-calls-military-transformation-142632000.html",
-          "domain": "aol.co.uk",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Navi Pillay – Nobel Prize lecture - NobelPrize . org",
-          "url": "https://www.nobelprize.org/prizes/peace/2026/pillay/lecture/",
-          "domain": "nobelprize.org",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Luxembourg Co - Production Selected for Sundance Film Festival 2027",
-          "url": "https://www.chronicle.lu/category/culture/65178",
-          "domain": "chronicle.lu",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Luxembourg"
-        },
-        {
-          "title": "Let him come to Moscow : Putin invites Zelensky for direct talks , guarantees safety",
-          "url": "https://www.newindianexpress.com/world/2026/Dec/10/let-him-come-to-moscow-putin-invites-zelensky-for-direct-talks-guarantees-safety",
-          "domain": "newindianexpress.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Press briefing on next week plenary session",
-          "url": "https://sapo.pt/artigo/press-briefing-on-next-week-s-plenary-session-news-6b1ab39e7663c142d714b9a2",
-          "domain": "sapo.pt",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Portugal"
-        },
-        {
-          "title": "Gen Z Is Cooling on Self - Driving Cars , and More Say They Simply Love to Drive",
-          "url": "https://www.hazard-herald.com/news/national/gen-z-is-cooling-on-self-driving-cars-and-more-say-they-simply-love-to/article_965084ae-2523-5358-bbf2-2866a6d2534a.html",
-          "domain": "hazard-herald.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Russia to deploy upgraded military asset in Kaliningrad : Putin - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
-          "url": "https://dominicanrepublicpost.com/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin/",
-          "domain": "dominicanrepublicpost.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court – Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/12/10/nobel-peace-prize-winner-pillay-condemns-us-and-russian-attacks-on-the-international-criminal-court",
-          "domain": "winnipegfreepress.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Canada"
-        },
-        {
-          "title": "Russian nuclear plant blast killed scientists behind experimental military project : documents",
-          "url": "https://bdnews24.com/world/9aqqky9hts",
-          "domain": "bdnews24.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Bangladesh"
-        },
-        {
-          "title": "Tibetan , Uyghur and Taiwanese communities hold human rights march in Tokyo , slam China ethnic unity law and demand global action",
-          "url": "http://www.chinanationalnews.com/news/279495064/tibetan-uyghur-and-taiwanese-communities-hold-human-rights-march-in-tokyo-slam-china-ethnic-unity-law-and-demand-global-action",
-          "domain": "chinanationalnews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
         }
       ]
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-13T08:18:27.947Z",
-      "checkedAt": "2026-12-13T08:18:27.947Z",
+      "checkedAt": "2026-12-13T13:47:05.705Z",
       "articles": [
         {
           "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
