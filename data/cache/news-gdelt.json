@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T08:27:21.088Z",
- "checkedAt": "2026-12-13T08:27:21.088Z",
- "lastSuccessAt": "2026-12-13T08:27:21.088Z",
+ "generatedAt": "2026-12-13T10:49:00.767Z",
+ "checkedAt": "2026-12-13T10:49:00.767Z",
+ "lastSuccessAt": "2026-12-13T10:49:00.767Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 31,
-  "filteredOffTopic": 21,
+  "filteredOffTopic": 20,
   "groupedDuplicates": 12,
-  "incidentalMentions": 7,
-  "sensationalStyle": 2,
+  "incidentalMentions": 10,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-13T08:27:21.088Z",
-   "lastSuccessAt": "2026-12-13T08:27:21.088Z",
+   "checkedAt": "2026-12-13T10:49:00.767Z",
+   "lastSuccessAt": "2026-12-13T10:49:00.767Z",
    "error": null,
-   "latestFile": "20261213083000"
+   "latestFile": "20261213104500"
   }
  },
  "files": {
-  "20261209083000": "ok",
-  "20261209084500": "ok",
-  "20261209090000": "ok",
-  "20261209091500": "ok",
-  "20261209093000": "ok",
-  "20261209094500": "ok",
-  "20261209100000": "ok",
-  "20261209101500": "ok",
-  "20261209103000": "ok",
-  "20261209104500": "missing",
   "20261209110000": "missing",
   "20261209111500": "missing",
   "20261209113000": "ok",
@@ -475,7 +465,16 @@
   "20261213074500": "ok",
   "20261213080000": "ok",
   "20261213081500": "ok",
-  "20261213083000": "ok"
+  "20261213083000": "ok",
+  "20261213084500": "ok",
+  "20261213090000": "ok",
+  "20261213091500": "ok",
+  "20261213093000": "ok",
+  "20261213094500": "ok",
+  "20261213100000": "ok",
+  "20261213101500": "ok",
+  "20261213103000": "ok",
+  "20261213104500": "ok"
  },
  "items": [
   {
@@ -1344,7 +1343,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "wn.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://article.wn.com/view/2026/12/13/Trump_to_host_Xi_for_G20_dinner_as_US_eyes_trade_truce_exten/",
+     "published": null,
+     "seenByGdelt": "2026-12-13T10:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
@@ -1756,105 +1766,6 @@
       "label": "Security",
       "terms": [
        "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "\"India-US Ties Will Only Grow Closer\": Ambassador Sergio Gor Backs Rubio's Upbeat Assessment Of Partnership And Trade Deal Progress » IndiaPost NewsPaper",
-   "url": "https://indiapost.com/india-us-ties-will-only-grow-closer-ambassador-sergio-gor-backs-rubios-upbeat-assessment-of-partnership-and-trade-deal-progress/",
-   "publisher": "indiapost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T06:52:00.000Z",
-   "seenByGdelt": "2026-12-11T12:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T14:05:15.795Z",
-   "lastSeenAt": "2026-12-11T14:05:15.795Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "ambassador"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "webindia123.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.webindia123.com/news/Articles/World/20261211/4531280.html",
-     "published": null,
-     "seenByGdelt": "2026-12-11T07:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Australia supplies handwheel for US Navy sub as part of defense pact",
-   "url": "https://www.stripes.com/branches/navy/2026-12-11/aukus-australia-stirling-uss-colorado-submarine-23727743.html",
-   "publisher": "stripes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T07:39:00.000Z",
-   "seenByGdelt": "2026-12-11T09:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "navy"
       ]
      },
      {
@@ -2543,7 +2454,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "thehindubusinessline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thehindubusinessline.com/news/world/india-us-can-announce-substantial-completion-of-trade-deal-on-g20-margins/article71810049.ece",
+     "published": "2026-12-13T08:28:00.000Z",
+     "seenByGdelt": "2026-12-13T10:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "India-US Trade Deal Live Updates: Ahead Of PM Modi's US Visit, NDTV Exclusive With Envoy Sergio Gor",
@@ -3606,67 +3528,92 @@
    }
   },
   {
-   "title": "World Insights: 25 years after WTO accession, China continues to drive global trade, economic growth",
-   "url": "http://www.bignewsnetwork.com/news/279494925/world-insights-25-years-after-wto-accession-china-continues-to-drive-global-trade-economic-growth",
-   "publisher": "bignewsnetwork.com",
+   "title": "Carney heads to Trump's G20 meeting, where U.S. trade talks are No. 1 priority",
+   "url": "https://www.cbc.ca/news/politics/g20-carney-u-s-trade-talks-9.7459045",
+   "publisher": "cbc.ca",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-10T07:45:00.000Z",
+   "published": "2026-12-13T09:00:00.000Z",
+   "seenByGdelt": "2026-12-13T09:30:00.000Z",
    "matches": {
-    "CHN": {
+    "USA": {
      "level": "country",
      "terms": [
-      "China"
+      "U.S."
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-10T08:36:05.149Z",
-   "lastSeenAt": "2026-12-10T16:57:34.552Z",
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
      {
       "id": "sanctionsTrade",
       "label": "Sanctions and trade",
       "terms": [
-       "WTO"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "economic growth"
+       "trade talks"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "english.news.cn",
-     "publisherId": "gdelt",
-     "tier": "state",
-     "url": "https://english.news.cn/20261210/330537ab373f4ef38328518c8fe2c2b3/c.html",
-     "published": null,
-     "seenByGdelt": "2026-12-10T08:45:00.000Z"
-    },
-    {
-     "publisher": "english.news.cn",
-     "publisherId": "gdelt",
-     "tier": "state",
-     "url": "https://english.news.cn/20261210/a2eb121bd8494f2497dde22b1e1c4f24/c.html",
-     "published": null,
-     "seenByGdelt": "2026-12-10T16:30:00.000Z"
+   }
+  },
+  {
+   "title": "India, US likely to announce 'substantial conclusion' of trade deal on sidelines of G20 meeting: Official",
+   "url": "https://article.wn.com/view/2026/12/13/India_US_likely_to_announce_substantial_conclusion_of_trade_/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-13T10:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
     }
-   ],
-   "variantsTotal": 2
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "China's economy expands over 11 times since WTO accession",
@@ -3820,6 +3767,50 @@
    }
   },
   {
+   "title": "Putin's war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy",
+   "url": "https://www.independent.co.uk/news/world/europe/putin-year-end-broadcast-news-conference-russia-ukraine-war-b3100828.html",
+   "publisher": "independent.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-11T03:50:00.000Z",
+   "seenByGdelt": "2026-12-13T10:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "South-east Asia data centre boom hit by US-China chip war",
    "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
    "publisher": "straitstimes.com",
@@ -3905,50 +3896,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Chinese Tech Giants' Code Found Inside US Military Software",
-   "url": "https://dailycaller.com/2026/12/11/chinese-tech-giants-code-found-inside-us-military-software/",
-   "publisher": "dailycaller.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T18:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T19:51:41.954Z",
-   "lastSeenAt": "2026-12-11T19:51:41.954Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -4396,138 +4343,6 @@
       "label": "Diplomacy",
       "terms": [
        "diplomats"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia, Ukraine back Trump's holiday truce push",
-   "url": "https://www.prokerala.com/news/articles/a1847914.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T05:15:00.000Z",
-   "seenByGdelt": "2026-12-12T05:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T08:04:50.547Z",
-   "lastSeenAt": "2026-12-12T08:04:50.547Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine Invasion Day 1,752: RU profited while none of the 'diesel deal' reached the US",
-   "url": "https://www.dailykos.com/stories/2026/12/11/800140987/community/1752/",
-   "publisher": "dailykos.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T05:28:00.000Z",
-   "seenByGdelt": "2026-12-12T07:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T08:04:50.547Z",
-   "lastSeenAt": "2026-12-12T08:04:50.547Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Zelensky says Ukraine backs Trump's proposal for a holiday ceasefire with Russia",
-   "url": "https://sana.sy/en/politics/2367528/",
-   "publisher": "sana.sy",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T07:25:00.000Z",
-   "seenByGdelt": "2026-12-12T12:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T13:47:39.162Z",
-   "lastSeenAt": "2026-12-12T13:47:39.162Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
       ]
      }
     ]
@@ -6230,6 +6045,194 @@
    }
   },
   {
+   "title": "'Drop Shorts' – Russian Cruise Missiles Failed to Reach Ukraine on Saturday",
+   "url": "https://www.kyivpost.com/post/92814",
+   "publisher": "kyivpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-13T06:55:00.000Z",
+   "seenByGdelt": "2026-12-13T10:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia–Ukraine Holiday Ceasefire Plans: What Has Been Agreed",
+   "url": "https://www.newdelhitimes.com/russia-ukraine-holiday-ceasefire-december-2026-january-2027/",
+   "publisher": "newdelhitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-13T07:40:00.000Z",
+   "seenByGdelt": "2026-12-13T09:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump and Xi's G20 dinner: 4 things to know as Nvidia fallout tests US-China ties",
+   "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-13T08:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Paul Davis On Crime: Former U.S. Army Soldier Sentenced For Espionage Act Conspiracy To Obtain And Transmit National Defense Information To The People's Republic of China",
+   "url": "http://www.pauldavisoncrime.com/2026/12/former-us-army-soldier-sentenced-for.html",
+   "publisher": "pauldavisoncrime.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-13T09:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "espionage",
+       "army"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "pauldavisoncrime.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.pauldavisoncrime.com/search/label/Former%20soldier%20sentenced%20for%20information%20to%20Communist%20China",
+     "published": null,
+     "seenByGdelt": "2026-12-13T09:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "Taipei military structure must be preserved: expert",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869379",
    "publisher": "taipeitimes.com",
@@ -7528,6 +7531,41 @@
    }
   },
   {
+   "title": "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
+   "url": "https://www.livemint.com/market/stock-market-news/rising-dollar-5-us-bond-yields-challenge-fpi-flows-can-indias-earnings-growth-keep-foreign-investors-interested-11797147058380.html",
+   "publisher": "livemint.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-13T09:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
    "title": "Chinese J-10 fighter aborts landing moments before touchdown at Zhuhai air show",
    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/chinese-j-10-fighter-aborts-landing-moments-before-touchdown-at-zhuhai-air-show",
    "publisher": "thestar.com.my",
@@ -8560,42 +8598,6 @@
     "kind": "financial-product",
     "terms": [
      "dividend"
-    ]
-   }
-  },
-  {
-   "title": "Canada to face Italy, China and a playoff winner in 2027 Women's World Cup",
-   "url": "https://toronto.citynews.ca/2026/12/11/canada-to-face-italy-china-and-a-playoff-winner-in-2027-womens-world-cup/",
-   "publisher": "toronto.citynews.ca",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T18:06:00.000Z",
-   "seenByGdelt": "2026-12-11T21:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-11T22:31:04.593Z",
-   "lastSeenAt": "2026-12-11T22:31:04.593Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "playoff"
     ]
    }
   }
