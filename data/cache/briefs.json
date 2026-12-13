@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-13T02:10:02.207Z",
- "lastSuccessAt": "2026-12-13T02:10:02.207Z",
- "checkedAt": "2026-12-13T02:10:02.207Z",
+ "generatedAt": "2026-12-13T05:27:18.346Z",
+ "lastSuccessAt": "2026-12-13T05:27:18.346Z",
+ "checkedAt": "2026-12-13T05:27:18.346Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 189,
-   "lastSuccessAt": "2026-12-13T02:09:41.119Z",
-   "checkedAt": "2026-12-13T02:09:41.119Z",
+   "items": 187,
+   "lastSuccessAt": "2026-12-13T05:26:57.150Z",
+   "checkedAt": "2026-12-13T05:26:57.150Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,10 +22,10 @@
   }
  },
  "itemStats": {
-  "read": 189,
+  "read": 187,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 1,
+  "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
   "offTopic": 20,
@@ -34,29 +34,29 @@
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-13T02:10:02.207Z",
+   "generatedAt": "2026-12-13T05:27:18.346Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-10T02:10:02.207Z",
-    "to": "2026-12-13T02:10:02.207Z"
+    "from": "2026-12-10T05:27:18.346Z",
+    "to": "2026-12-13T05:27:18.346Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 71,
+   "reportsFound": 69,
    "overview": {
     "kind": "fact",
-    "text": "71 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 16:22 UTC to 2026-12-13 02:15 UTC and come from 28 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 10, sanctions and trade 4, economic policy 1.",
+    "text": "69 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 16:22 UTC to 2026-12-13 04:45 UTC and come from 27 outlets. Reports with topic keywords (a report can have several): diplomacy 11, security 11, sanctions and trade 2, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
      4,
+     5,
      6,
-     7,
-     16,
-     17,
-     26,
-     27,
+     8,
+     9,
+     18,
+     19,
      28,
      29
     ]
@@ -86,6 +86,46 @@
     {
      "kind": "reporting",
      "n": 2,
+     "headline": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+     "publisher": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china",
+     "time": "2026-12-13T04:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "US"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
+     "headline": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
+     "publisher": "businesstimes.com.sg",
+     "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
+     "time": "2026-12-13T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "US"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 4,
      "headline": "China confirms Xi's G20 attendance but offers no update on US trade truce",
      "publisher": "news.az",
      "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
@@ -105,7 +145,7 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 5,
      "headline": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
@@ -122,6 +162,484 @@
       "Sanctions and trade"
      ],
      "alsoReportedBy": []
+    }
+   ],
+   "why": [
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      18,
+      19,
+      28,
+      29
+     ],
+     "text": "11 of the 12 listed reports use diplomacy wording (pact, summit, G20, embassy) [1][2][3][4][6][8][9][18][19][28][29]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:security",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      18,
+      19,
+      28
+     ],
+     "text": "11 of the 12 listed reports use security wording (nuclear, truce, drone attacks, military) [1][2][3][4][5][6][8][9][18][19][28]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:sanctions-and-trade",
+     "kind": "analysis",
+     "evidence": [
+      5,
+      29
+     ],
+     "text": "2 of the 12 listed reports use sanctions and trade wording (sanctions, trade deal, tariff) [5][29]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "two-countries",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      18,
+      19,
+      28
+     ],
+     "text": "10 listed reports with topic keywords also name China, Russia and Ukraine [2][3][4][5][6][8][9][18][19][28]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ],
+     "text": "3 listed headlines were carried by more than one outlet [6][9][19]. The same headline appearing in several places is not independent verification."
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "India, US launch energy security pact: From oil and gas to nuclear power, here's what the deal covers",
+     "publisher": "indiatimes.com",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-launch-energy-security-pact-from-oil-and-gas-to-nuclear-power-heres-what-the-deal-covers/articleshow/136639316.cms",
+     "time": "2026-12-11T01:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
+     "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+     "publisher": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china",
+     "time": "2026-12-13T04:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 3,
+     "title": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
+     "publisher": "businesstimes.com.sg",
+     "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
+     "time": "2026-12-13T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 4,
+     "title": "China confirms Xi's G20 attendance but offers no update on US trade truce",
+     "publisher": "news.az",
+     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
+     "time": "2026-12-11T23:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 5,
+     "title": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
+     "publisher": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
+     "time": "2026-12-11T18:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 6,
+     "title": "Xi to attend G20 summit in U.S. - China Military",
+     "publisher": "chinamil.com.cn",
+     "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505280.html",
+     "time": "2026-12-11T12:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 7,
+     "title": "Xi to attend G20 summit in U.S. - China Military",
+     "publisher": "peoplesreview.com.np",
+     "url": "https://peoplesreview.com.np/2026/12/12/xi-to-attend-g20-summit-in-u-s/",
+     "time": "2026-12-12T14:15:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 6
+    },
+    {
+     "n": 8,
+     "title": "China, U.S. hold military talks in Beijing ahead of G20 summit",
+     "publisher": "sana.sy",
+     "url": "https://sana.sy/en/international/2367339/",
+     "time": "2026-12-11T11:45:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 9,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "gazettextra.com",
+     "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 10,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "goskagit.com",
+     "url": "http://www.goskagit.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d74a261f-37db-5b48-ad6e-2bf7d045c815.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 11,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "thegazette.com",
+     "url": "http://www.thegazette.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d7118344-5012-5bce-8329-bb17fbaf89e2.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 12,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "2news.com",
+     "url": "https://www.2news.com/news/national/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_dbf7e0c3-f424-583f-b29f-764ee47ef346.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 13,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "messenger-inquirer.com",
+     "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_7acd12e1-b185-560d-8730-87710478782b.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 14,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "winknews.com",
+     "url": "https://www.winknews.com/news/international/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_f005c05a-82c2-533b-9954-7ce31001b860.html",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 15,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "wsls.com",
+     "url": "https://www.wsls.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended/",
+     "time": "2026-12-11T08:30:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 16,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
+     "time": "2026-12-11T08:31:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 17,
+     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
+     "publisher": "abcnews.com",
+     "url": "https://abcnews.com/Business/wireStory/china-confirms-xis-g20-trip-declines-trade-truce-138840211",
+     "time": "2026-12-11T10:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 9
+    },
+    {
+     "n": 18,
+     "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
+     "publisher": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/92673",
+     "time": "2026-12-11T08:12:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 19,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-will-extend-china-trade-truce-ahead-of-expected-xi-jinping-meeting-at-g20-101796946409588.html",
+     "time": "2026-12-10T23:57:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 20,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/10/Trump_says_USChina_trade_truce_will_be_extended_ahead_of_Xi_/",
+     "time": "2026-12-11T01:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 21,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "nikkei.com",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+     "time": "2026-12-10T19:34:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 22,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "theepochtimes.com",
+     "url": "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
+     "time": "2026-12-10T23:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 23,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "businesstimes.com.sg",
+     "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-will-extend-its-trade-truce-china",
+     "time": "2026-12-11T00:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 24,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/trump-says-will-extend-china-trade-truce",
+     "time": "2026-12-10T22:19:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 25,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "thestar.com.my",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
+     "time": "2026-12-11T02:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 26,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "kfyrtv.com",
+     "url": "https://www.kfyrtv.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/",
+     "time": "2026-12-11T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 27,
+     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
+     "publisher": "asiaone.com",
+     "url": "https://www.asiaone.com/world/trump-says-us-will-extend-trade-truce-china",
+     "time": "2026-12-11T03:17:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 19
+    },
+    {
+     "n": 28,
+     "title": "Britain's military AUKUS alliance with US and Australia should be expanded in the face of growing China threat - Tugendhat",
+     "publisher": "dailymail.com",
+     "url": "https://www.dailymail.com/news/article-16360397/Britain-military-AUKUS-alliance-expanded-growing-China-threat-Tugendhat.html",
+     "time": "2026-12-10T16:22:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 29,
+     "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
+     "publisher": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/us-mexico-trade-deal-at-g20-unlikely-as-washington-steps-up-tariff-pressure-126121300107_1.html",
+     "time": "2026-12-13T04:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    }
+   ],
+   "limitations": [
+    "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
+    "12 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+   ]
+  },
+  "CHN": {
+   "generatedAt": "2026-12-13T05:27:18.346Z",
+   "window": {
+    "hours": 72,
+    "from": "2026-12-10T05:27:18.346Z",
+    "to": "2026-12-13T05:27:18.346Z"
+   },
+   "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
+   "status": "ok",
+   "reportsFound": 42,
+   "overview": {
+    "kind": "fact",
+    "text": "42 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 16:22 UTC to 2026-12-13 04:45 UTC and come from 28 outlets. Reports with topic keywords (a report can have several): diplomacy 12, security 9, sanctions and trade 3.",
+    "evidence": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     16,
+     25,
+     26,
+     27,
+     29,
+     30
+    ]
+   },
+   "developments": [
+    {
+     "kind": "reporting",
+     "n": 1,
+     "headline": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+     "publisher": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china",
+     "time": "2026-12-13T04:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
+     "headline": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
+     "publisher": "businesstimes.com.sg",
+     "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
+     "time": "2026-12-13T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
+     "headline": "China confirms Xi's G20 attendance but offers no update on US trade truce",
+     "publisher": "news.az",
+     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
+     "time": "2026-12-11T23:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
     },
     {
      "kind": "reporting",
@@ -134,7 +652,7 @@
      "matched": {
       "level": "country",
       "terms": [
-       "U.S."
+       "China"
       ]
      },
      "topics": [
@@ -156,7 +674,7 @@
      "matched": {
       "level": "country",
       "terms": [
-       "U.S."
+       "China"
       ]
      },
      "topics": [
@@ -173,16 +691,18 @@
      "evidence": [
       1,
       2,
+      3,
       4,
       6,
       7,
       16,
-      17,
+      25,
       26,
       27,
-      29
+      29,
+      30
      ],
-     "text": "10 of the 12 listed reports use diplomacy wording (pact, G20, summit, embassy) [1][2][4][6][7][16][17][26][27][29]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use diplomacy wording (summit, G20, alliance, security council) [1][2][3][4][6][7][16][25][26][27][29][30]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -195,37 +715,35 @@
       6,
       7,
       16,
-      17,
-      26,
-      28
+      25,
+      30
      ],
-     "text": "10 of the 12 listed reports use security wording (nuclear, truce, drone attacks, military) [1][2][3][4][6][7][16][17][26][28]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (truce, military) [1][2][3][4][6][7][16][25][30]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      3,
+      26,
       27,
-      28,
       29
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (sanctions, trade deal, embargo) [3][27][28][29]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use sanctions and trade wording (trade deal, sanctions, tariff) [26][27][29]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
+      1,
       2,
       3,
       4,
       6,
       7,
       16,
-      17,
-      26
+      25
      ],
-     "text": "8 listed reports with topic keywords also name China, Russia and Ukraine [2][3][4][6][7][16][17][26]. A headline that names two countries does not show how they are connected."
+     "text": "8 listed reports with topic keywords also name the United States [1][2][3][4][6][7][16][25]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -242,6 +760,7 @@
       13,
       14,
       15,
+      16,
       17,
       18,
       19,
@@ -250,39 +769,40 @@
       22,
       23,
       24,
-      25
+      27,
+      28
      ],
-     "text": "3 listed headlines were carried by more than one outlet [4][7][17]. The same headline appearing in several places is not independent verification."
+     "text": "4 listed headlines were carried by more than one outlet [4][7][16][27]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
-     "title": "India, US launch energy security pact: From oil and gas to nuclear power, here's what the deal covers",
-     "publisher": "indiatimes.com",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-launch-energy-security-pact-from-oil-and-gas-to-nuclear-power-heres-what-the-deal-covers/articleshow/136639316.cms",
-     "time": "2026-12-11T01:15:00.000Z",
+     "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+     "publisher": "thestar.com.my",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china",
+     "time": "2026-12-13T04:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 2,
-     "title": "China confirms Xi's G20 attendance but offers no update on US trade truce",
-     "publisher": "news.az",
-     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
-     "time": "2026-12-11T23:30:00.000Z",
+     "title": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
+     "publisher": "businesstimes.com.sg",
+     "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
+     "time": "2026-12-13T03:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 3,
-     "title": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
-     "publisher": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
-     "time": "2026-12-11T18:14:00.000Z",
-     "timeBasis": "published",
+     "title": "China confirms Xi's G20 attendance but offers no update on US trade truce",
+     "publisher": "news.az",
+     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
+     "time": "2026-12-11T23:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
@@ -408,16 +928,6 @@
     },
     {
      "n": 16,
-     "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
-     "publisher": "kyivpost.com",
-     "url": "https://www.kyivpost.com/post/92673",
-     "time": "2026-12-11T08:12:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 17,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "hindustantimes.com",
      "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-will-extend-china-trade-truce-ahead-of-expected-xi-jinping-meeting-at-g20-101796946409588.html",
@@ -427,606 +937,107 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 18,
+     "n": 17,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/10/Trump_says_USChina_trade_truce_will_be_extended_ahead_of_Xi_/",
      "time": "2026-12-11T01:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 19,
+     "n": 18,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "nikkei.com",
      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
      "time": "2026-12-10T19:34:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 20,
+     "n": 19,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
      "time": "2026-12-10T23:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 21,
+     "n": 20,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "businesstimes.com.sg",
      "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-will-extend-its-trade-truce-china",
      "time": "2026-12-11T00:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 22,
+     "n": 21,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "freemalaysiatoday.com",
      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/trump-says-will-extend-china-trade-truce",
      "time": "2026-12-10T22:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 23,
+     "n": 22,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "thestar.com.my",
      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
      "time": "2026-12-11T02:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 24,
+     "n": 23,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "kfyrtv.com",
      "url": "https://www.kfyrtv.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/",
      "time": "2026-12-11T03:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 25,
+     "n": 24,
      "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
      "publisher": "asiaone.com",
      "url": "https://www.asiaone.com/world/trump-says-us-will-extend-trade-truce-china",
      "time": "2026-12-11T03:17:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 17
+     "duplicateOf": 16
     },
     {
-     "n": 26,
+     "n": 25,
      "title": "Britain's military AUKUS alliance with US and Australia should be expanded in the face of growing China threat - Tugendhat",
      "publisher": "dailymail.com",
      "url": "https://www.dailymail.com/news/article-16360397/Britain-military-AUKUS-alliance-expanded-growing-China-threat-Tugendhat.html",
      "time": "2026-12-10T16:22:00.000Z",
      "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 26,
+     "title": "Trump to meet China's Xi Jinping, sign Vietnam trade deal during two-day G20 Leaders' Summit in Florida",
+     "publisher": "livemint.com",
+     "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
+     "time": "2026-12-13T02:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 27,
-     "title": "Indian ambassador to US Vinay Kwatra outlines India's Miami G20 agenda, says trade deal talks are",
-     "publisher": "orlandoecho.com",
-     "url": "http://www.orlandoecho.com/news/279500644/indian-ambassador-to-us-vinay-kwatra-outlines-india-miami-g20-agenda-says-trade-deal-talks-are-close",
-     "time": "2026-12-13T02:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 28,
-     "title": "US Congressman McGovern condemns Trump-Rubio threats against Cuba, demands end to embargo and war path",
-     "publisher": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/12/783009/congressman-mcgovern-calls-for-end-to-us-embargo-and-threats-of-war-against-cuba",
-     "time": "2026-12-13T01:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 29,
-     "title": "US signals possible India trade deal announcement at G20 summit in Miami",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/12/US_signals_possible_India_trade_deal_announcement_at_G20_sum/",
-     "time": "2026-12-12T22:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    }
-   ],
-   "limitations": [
-    "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "12 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
-   ]
-  },
-  "CHN": {
-   "generatedAt": "2026-12-13T02:10:02.207Z",
-   "window": {
-    "hours": 72,
-    "from": "2026-12-10T02:10:02.207Z",
-    "to": "2026-12-13T02:10:02.207Z"
-   },
-   "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
-   "status": "ok",
-   "reportsFound": 42,
-   "overview": {
-    "kind": "fact",
-    "text": "42 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 04:15 UTC to 2026-12-12 07:00 UTC and come from 30 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 10, sanctions and trade 3, economic policy 1.",
-    "evidence": [
-     1,
-     2,
-     4,
-     5,
-     14,
-     23,
-     24,
-     26,
-     27,
-     28,
-     31,
-     32
-    ]
-   },
-   "developments": [
-    {
-     "kind": "reporting",
-     "n": 1,
-     "headline": "China confirms Xi's G20 attendance but offers no update on US trade truce",
-     "publisher": "news.az",
-     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
-     "time": "2026-12-11T23:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 2,
-     "headline": "Xi to attend G20 summit in U.S. - China Military",
-     "publisher": "chinamil.com.cn",
-     "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505280.html",
-     "time": "2026-12-11T12:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      3
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 4,
-     "headline": "China, U.S. hold military talks in Beijing ahead of G20 summit",
-     "publisher": "sana.sy",
-     "url": "https://sana.sy/en/international/2367339/",
-     "time": "2026-12-11T11:45:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "gazettextra.com",
-     "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 14,
-     "headline": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-will-extend-china-trade-truce-ahead-of-expected-xi-jinping-meeting-at-g20-101796946409588.html",
-     "time": "2026-12-10T23:57:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22
-     ]
-    }
-   ],
-   "why": [
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      4,
-      5,
-      14,
-      23,
-      24,
-      26,
-      27,
-      28
-     ],
-     "text": "10 of the 12 listed reports use diplomacy wording (G20, summit, alliance, security council) [1][2][4][5][14][23][24][26][27][28]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:security",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      4,
-      5,
-      14,
-      23,
-      27,
-      28,
-      31,
-      32
-     ],
-     "text": "10 of the 12 listed reports use security wording (truce, military, war) [1][2][4][5][14][23][27][28][31][32]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:sanctions-and-trade",
-     "kind": "analysis",
-     "evidence": [
-      24,
-      26,
-      31
-     ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (sanctions, tariff) [24][26][31]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "two-countries",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      4,
-      5,
-      14,
-      23,
-      32
-     ],
-     "text": "7 listed reports with topic keywords also name the United States [1][2][4][5][14][23][32]. A headline that names two countries does not show how they are connected."
-    },
-    {
-     "rule": "several-outlets",
-     "kind": "analysis",
-     "evidence": [
-      2,
-      3,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      24,
-      25,
-      28,
-      29,
-      30
-     ],
-     "text": "5 listed headlines were carried by more than one outlet [2][5][14][24][28]. The same headline appearing in several places is not independent verification."
-    }
-   ],
-   "sources": [
-    {
-     "n": 1,
-     "title": "China confirms Xi's G20 attendance but offers no update on US trade truce",
-     "publisher": "news.az",
-     "url": "https://news.az/news/china-confirms-xi-s-g20-attendance-but-offers-no-update-on-us-trade-truce",
-     "time": "2026-12-11T23:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 2,
-     "title": "Xi to attend G20 summit in U.S. - China Military",
-     "publisher": "chinamil.com.cn",
-     "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505280.html",
-     "time": "2026-12-11T12:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 3,
-     "title": "Xi to attend G20 summit in U.S. - China Military",
-     "publisher": "peoplesreview.com.np",
-     "url": "https://peoplesreview.com.np/2026/12/12/xi-to-attend-g20-summit-in-u-s/",
-     "time": "2026-12-12T14:15:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 2
-    },
-    {
-     "n": 4,
-     "title": "China, U.S. hold military talks in Beijing ahead of G20 summit",
-     "publisher": "sana.sy",
-     "url": "https://sana.sy/en/international/2367339/",
-     "time": "2026-12-11T11:45:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 5,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "gazettextra.com",
-     "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 6,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "goskagit.com",
-     "url": "http://www.goskagit.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d74a261f-37db-5b48-ad6e-2bf7d045c815.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 7,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "thegazette.com",
-     "url": "http://www.thegazette.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d7118344-5012-5bce-8329-bb17fbaf89e2.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 8,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "2news.com",
-     "url": "https://www.2news.com/news/national/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_dbf7e0c3-f424-583f-b29f-764ee47ef346.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 9,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "messenger-inquirer.com",
-     "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_7acd12e1-b185-560d-8730-87710478782b.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 10,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "winknews.com",
-     "url": "https://www.winknews.com/news/international/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_f005c05a-82c2-533b-9954-7ce31001b860.html",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 11,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "wsls.com",
-     "url": "https://www.wsls.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended/",
-     "time": "2026-12-11T08:30:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 12,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
-     "time": "2026-12-11T08:31:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 13,
-     "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-     "publisher": "abcnews.com",
-     "url": "https://abcnews.com/Business/wireStory/china-confirms-xis-g20-trip-declines-trade-truce-138840211",
-     "time": "2026-12-11T10:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 5
-    },
-    {
-     "n": 14,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-will-extend-china-trade-truce-ahead-of-expected-xi-jinping-meeting-at-g20-101796946409588.html",
-     "time": "2026-12-10T23:57:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 15,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/10/Trump_says_USChina_trade_truce_will_be_extended_ahead_of_Xi_/",
-     "time": "2026-12-11T01:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 16,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "nikkei.com",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-     "time": "2026-12-10T19:34:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 17,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "theepochtimes.com",
-     "url": "https://www.theepochtimes.com/china/us-will-extend-trade-truce-with-china-trump-says-6135397",
-     "time": "2026-12-10T23:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 18,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "businesstimes.com.sg",
-     "url": "https://www.businesstimes.com.sg/international/global/trump-says-us-will-extend-its-trade-truce-china",
-     "time": "2026-12-11T00:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 19,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/11/trump-says-will-extend-china-trade-truce",
-     "time": "2026-12-10T22:19:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 20,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "thestar.com.my",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/11/trump-says-us-will-extend-its-trade-truce-with-china",
-     "time": "2026-12-11T02:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 21,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "kfyrtv.com",
-     "url": "https://www.kfyrtv.com/2026/12/10/trump-says-he-will-extend-us-china-trade-truce/",
-     "time": "2026-12-11T03:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 22,
-     "title": "Trump says US will extend China trade truce ahead of expected Xi Jinping meeting at G20",
-     "publisher": "asiaone.com",
-     "url": "https://www.asiaone.com/world/trump-says-us-will-extend-trade-truce-china",
-     "time": "2026-12-11T03:17:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 23,
-     "title": "Britain's military AUKUS alliance with US and Australia should be expanded in the face of growing China threat - Tugendhat",
-     "publisher": "dailymail.com",
-     "url": "https://www.dailymail.com/news/article-16360397/Britain-military-AUKUS-alliance-expanded-growing-China-threat-Tugendhat.html",
-     "time": "2026-12-10T16:22:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 24,
      "title": "UN Security Council should respect Sudan's sovereignty in adjusting sanctions regime: Chinese envoy-Xinhua",
      "publisher": "english.news.cn",
      "url": "https://english.news.cn/20261212/3974a08eb4a5415aa58067ea23d329bb/c.html",
@@ -1036,17 +1047,17 @@
      "sourceLabel": "state"
     },
     {
-     "n": 25,
+     "n": 28,
      "title": "UN Security Council should respect Sudan's sovereignty in adjusting sanctions regime: Chinese envoy-Xinhua",
      "publisher": "en.people.cn",
      "url": "http://en.people.cn/n3/2026/1212/c90000-20528768.html",
      "time": "2026-12-12T12:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 24
+     "duplicateOf": 27
     },
     {
-     "n": 26,
+     "n": 29,
      "title": "China confirms Xi's G20 trip as tariff deadline nears – Ghanamma.com",
      "publisher": "ghanamma.com",
      "url": "https://www.ghanamma.com/2026/12/11/china-confirms-xis-g20-trip-as-tariff-deadline-nears/",
@@ -1056,62 +1067,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 27,
+     "n": 30,
      "title": "China won't say if Xi will extend trade truce during G20 trip to Florida",
      "publisher": "timescall.com",
      "url": "https://www.timescall.com/2026/12/11/china-xi-g20-florida/",
      "time": "2026-12-11T14:44:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 28,
-     "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
-     "publisher": "channelnewsasia.com",
-     "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
-     "time": "2026-12-11T11:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 29,
-     "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
-     "publisher": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/china-says-xi-to-attend-g20-mum-on-trade-truce-extension",
-     "time": "2026-12-11T13:34:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 28
-    },
-    {
-     "n": 30,
-     "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
-     "publisher": "thehindu.com",
-     "url": "https://www.thehindu.com/incoming/china-says-xi-to-attend-g20-mum-on-trade-truce-extension/article71805467.ece",
-     "time": "2026-12-11T16:29:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 28
-    },
-    {
-     "n": 31,
-     "title": "Australia news live updates: Australian Signals Directorate warns of fake IT calls; Donald Trump to extend China tariff truce",
-     "publisher": "afr.com",
-     "url": "https://www.afr.com/politics/federal/australia-news-live-updates-spy-agency-warns-of-fake-it-calls-trump-to-extend-china-tariff-truce-20261211-p61ljs",
-     "time": "2026-12-10T15:02:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 32,
-     "title": "China says US-Israeli war on Iran has caused serious damage to world economy",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/10/China_says_USIsraeli_war_on_Iran_has_caused_serious_damage_t/",
-     "time": "2026-12-10T04:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -1122,18 +1083,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-13T02:10:02.207Z",
+   "generatedAt": "2026-12-13T05:27:18.346Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-10T02:10:02.207Z",
-    "to": "2026-12-13T02:10:02.207Z"
+    "from": "2026-12-10T05:27:18.346Z",
+    "to": "2026-12-13T05:27:18.346Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 42,
+   "reportsFound": 43,
    "overview": {
     "kind": "fact",
-    "text": "42 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 12:00 UTC to 2026-12-11 18:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 9, sanctions and trade 5.",
+    "text": "43 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 12:00 UTC to 2026-12-11 18:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): diplomacy 10, security 9, sanctions and trade 5.",
     "evidence": [
      1,
      2,
@@ -1458,18 +1419,18 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-13T02:10:02.207Z",
+   "generatedAt": "2026-12-13T05:27:18.346Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-10T02:10:02.207Z",
-    "to": "2026-12-13T02:10:02.207Z"
+    "from": "2026-12-10T05:27:18.346Z",
+    "to": "2026-12-13T05:27:18.346Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 11:15 UTC to 2026-12-12 23:45 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 6, economic policy 3, sanctions and trade 1.",
+    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 11:15 UTC to 2026-12-13 03:30 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 6, economic policy 3, sanctions and trade 1.",
     "evidence": [
      1,
      2,
@@ -1769,20 +1730,20 @@
     },
     {
      "n": 12,
-     "title": "Ukrainian drone strike kills man in Russia's Belgorod region",
-     "publisher": "news.az",
-     "url": "https://news.az/news/ukrainian-drone-strike-kills-man-in-russias-belgorod-region",
-     "time": "2026-12-12T23:45:00.000Z",
+     "title": "Ukraine…Russia War… Evening Number 1,754….Serbia Massive Blast….",
+     "publisher": "politicaldog101.com",
+     "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1754-serbia-massive-blast/",
+     "time": "2026-12-13T03:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
-     "publisher": "cbs58.com",
-     "url": "https://www.cbs58.com/news/ukraine-blames-russia-after-blast-kills-general-in-what-appears-to-be-one-of-the-highest-profile-assassinations-of-the-war",
-     "time": "2026-12-12T23:30:00.000Z",
+     "title": "Ukraine…Russia War… Evening Number 1754",
+     "publisher": "politicaldog101.com",
+     "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1754/",
+     "time": "2026-12-13T03:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1794,18 +1755,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-13T02:10:02.207Z",
+   "generatedAt": "2026-12-13T05:27:18.346Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-10T02:10:02.207Z",
-    "to": "2026-12-13T02:10:02.207Z"
+    "from": "2026-12-10T05:27:18.346Z",
+    "to": "2026-12-13T05:27:18.346Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 40,
+   "reportsFound": 39,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 23:00 UTC to 2026-12-12 21:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): sanctions and trade 7, diplomacy 3, economic policy 1, security 1.",
+    "text": "39 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-10 23:00 UTC to 2026-12-12 21:15 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): sanctions and trade 7, diplomacy 3, economic policy 1, security 1.",
     "evidence": [
      1,
      2,
