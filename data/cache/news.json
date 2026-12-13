@@ -3,8 +3,8 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-13T01:59:19.370Z",
-  "lastSuccessAt": "2026-12-12T19:34:25.313Z",
+  "checkedAt": "2026-12-13T08:18:14.639Z",
+  "lastSuccessAt": "2026-12-13T08:18:27.947Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
@@ -12,7 +12,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-12T19:34:25.313Z",
-      "checkedAt": "2026-12-13T02:01:55.653Z",
+      "checkedAt": "2026-12-13T08:21:37.492Z",
       "articles": [
         {
           "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
@@ -179,10 +179,10 @@
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-12T19:33:34.624Z",
-      "checkedAt": "2026-12-13T02:01:55.653Z",
+      "checkedAt": "2026-12-13T08:21:37.491Z",
       "articles": [
         {
           "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
@@ -352,7 +352,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-12T19:34:03.383Z",
-      "checkedAt": "2026-12-13T02:01:55.653Z",
+      "checkedAt": "2026-12-13T08:21:37.492Z",
       "articles": [
         {
           "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
@@ -522,7 +522,7 @@
       "attempted": true,
       "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-12T13:44:00.946Z",
-      "checkedAt": "2026-12-13T02:01:55.653Z",
+      "checkedAt": "2026-12-13T08:19:59.446Z",
       "articles": [
         {
           "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
@@ -688,35 +688,67 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-11T19:48:56.199Z",
-      "checkedAt": "2026-12-13T02:00:34.014Z",
+      "error": null,
+      "fetchedAt": "2026-12-13T08:18:27.947Z",
+      "checkedAt": "2026-12-13T08:18:27.947Z",
       "articles": [
         {
-          "title": "Taiwan visitors get up close with Y - 20B at Airshow China",
-          "url": "http://www.taiwansun.com/news/279495343/taiwan-visitors-get-up-close-with-y-20b-at-airshow-china",
-          "domain": "taiwansun.com",
-          "seendate": "20261210T150000Z",
+          "title": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
+          "domain": "thestar.com.my",
+          "seendate": "20261213T030000Z",
           "language": "English",
-          "sourcecountry": "China"
+          "sourcecountry": "Malaysia"
         },
         {
-          "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-          "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-          "domain": "mainemirror.com",
-          "seendate": "20261210T150000Z",
+          "title": "Nationwide rallies honor Jacky Liang , Chinese chef killed in the New York subway",
+          "url": "https://www.ualrpublicradio.org/npr-news/2026-12-12/nationwide-rallies-honor-jacky-liang-chinese-chef-killed-in-the-new-york-subway",
+          "domain": "ualrpublicradio.org",
+          "seendate": "20261213T030000Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
-          "url": "http://www.taiwansun.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
-          "domain": "taiwansun.com",
-          "seendate": "20261210T150000Z",
+          "title": "The upcoming Miami G20 Summit and the unravelling of the global economic order",
+          "url": "https://www.interest.co.nz/public-policy/141512/beijing-based-xianbai-ji-says-there-compelling-case-closer-china-new-zealand",
+          "domain": "interest.co.nz",
+          "seendate": "20261213T030000Z",
           "language": "English",
-          "sourcecountry": "China"
+          "sourcecountry": "New Zealand"
+        },
+        {
+          "title": "Kim Jong - Un In Beijing : Strengthening The Communist Alliance And Poking America In The Eye - Analysis",
+          "url": "https://www.eurasiareview.com/13122026-kim-jong-un-in-beijing-strengthening-the-communist-alliance-and-poking-america-in-the-eye-analysis/",
+          "domain": "eurasiareview.com",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats",
+          "domain": "thestar.com.my",
+          "seendate": "20261213T030000Z",
+          "language": "English",
+          "sourcecountry": "Malaysia"
+        },
+        {
+          "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+          "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+          "domain": "newyorktelegraph.com",
+          "seendate": "20261212T013000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "IShowSpeed faces backlash after wrapping himself in Chinese flag ; fans hit back against racist comments",
+          "url": "https://www.indiatimes.com/trending/ishowspeed-faces-backlash-after-wrapping-himself-in-chinese-flag-fans-hit-back-against-racist-comments/articleshow/136666785.html",
+          "domain": "indiatimes.com",
+          "seendate": "20261212T013000Z",
+          "language": "English",
+          "sourcecountry": "India"
         },
         {
           "title": "Nvidia CEO Jensen Huang returning to Capitol Hill for House interview",
@@ -741,6 +773,14 @@
           "seendate": "20261210T150000Z",
           "language": "English",
           "sourcecountry": "United States"
+        },
+        {
+          "title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
+          "url": "http://www.chinanationalnews.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
+          "domain": "chinanationalnews.com",
+          "seendate": "20261210T150000Z",
+          "language": "English",
+          "sourcecountry": "China"
         },
         {
           "title": "Rotterdam Film Festival to Open With Candy Kings",
@@ -783,76 +823,36 @@
           "sourcecountry": "Sweden"
         },
         {
+          "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+          "url": "http://www.shanghainews.net/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+          "domain": "shanghainews.net",
+          "seendate": "20261210T150000Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
+          "title": "Taiwan visitors get up close with Y - 20B at Airshow China",
+          "url": "http://www.taiwansun.com/news/279495343/taiwan-visitors-get-up-close-with-y-20b-at-airshow-china",
+          "domain": "taiwansun.com",
+          "seendate": "20261210T150000Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
           "title": "Nvidia says it may owe large fines related to Taiwan deliveries",
-          "url": "https://www.clactonandfrintongazette.co.uk/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries/",
-          "domain": "clactonandfrintongazette.co.uk",
+          "url": "https://www.herefordtimes.com/news/national/26804834.nvidia-says-may-owe-large-fines-related-taiwan-deliveries/",
+          "domain": "herefordtimes.com",
           "seendate": "20261209T234500Z",
           "language": "English",
           "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Live updates : Federal Reserve lifts key interest rate , signals more hikes despite Trump pressure | National & World",
-          "url": "http://www.dailyadvance.com/news/national/live-updates-federal-reserve-lifts-key-interest-rate-signals-more-hikes-despite-trump-s-pressure/article_577e31ff-9202-5028-92a1-554ea4efe118.html",
-          "domain": "dailyadvance.com",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Federal watchdog says 3 Trump cabinet members violated the Hatch Act with anti - Mamdani remarks",
-          "url": "https://www.orlandosentinel.com/2026/12/09/hatch-act/",
-          "domain": "orlandosentinel.com",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Why Kids With ADHD Are More Likely To Get Injured , And What To Do About It",
-          "url": "https://www.scoop.co.nz/stories/GE2612/S00021/why-kids-with-adhd-are-more-likely-to-get-injured-and-what-to-do-about-it.htm",
-          "domain": "scoop.co.nz",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "New Zealand"
-        },
-        {
-          "title": "Nvidia files delayed quarter report as scrutiny mounts",
-          "url": "https://www.canberratimes.com.au/story/9406417/nvidia-files-delayed-quarter-report-as-scrutiny-mounts/",
-          "domain": "canberratimes.com.au",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "Australia"
         },
         {
           "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "url": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "domain": "newzealandstar.com",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "New Zealand"
-        },
-        {
-          "title": "Jensen Huang to be paid $1 a year , Nvidia says in delayed filing",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
-          "domain": "theguardian.com",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "What the Fed interest rate hike really means for Black households",
-          "url": "https://thegrio.com/2026/12/09/what-the-feds-interest-rate-hike-really-means-for-black-households/",
-          "domain": "thegrio.com",
+          "url": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "domain": "clevelandstar.com",
           "seendate": "20261209T234500Z",
           "language": "English",
           "sourcecountry": "United States"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "url": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "domain": "australiannews.net",
-          "seendate": "20261209T234500Z",
-          "language": "English",
-          "sourcecountry": "Australia"
         }
       ]
     }
