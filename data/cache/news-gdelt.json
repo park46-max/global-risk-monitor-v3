@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T16:59:46.527Z",
- "checkedAt": "2026-12-14T16:59:46.527Z",
- "lastSuccessAt": "2026-12-14T16:59:46.527Z",
+ "generatedAt": "2026-12-14T19:48:26.180Z",
+ "checkedAt": "2026-12-14T19:48:26.180Z",
+ "lastSuccessAt": "2026-12-14T19:48:26.180Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 31,
-  "filteredOffTopic": 23,
-  "groupedDuplicates": 57,
-  "incidentalMentions": 34,
-  "sensationalStyle": 8,
+  "filteredNotices": 33,
+  "filteredOffTopic": 24,
+  "groupedDuplicates": 48,
+  "incidentalMentions": 31,
+  "sensationalStyle": 9,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-14T16:59:46.527Z",
-   "lastSuccessAt": "2026-12-14T16:59:46.527Z",
+   "checkedAt": "2026-12-14T19:48:26.180Z",
+   "lastSuccessAt": "2026-12-14T19:48:26.180Z",
    "error": null,
-   "latestFile": "20261214170000"
+   "latestFile": "20261214194500"
   }
  },
  "files": {
-  "20261210170000": "ok",
-  "20261210171500": "ok",
-  "20261210173000": "ok",
-  "20261210174500": "ok",
-  "20261210180000": "ok",
-  "20261210181500": "ok",
-  "20261210183000": "ok",
-  "20261210184500": "ok",
-  "20261210190000": "ok",
-  "20261210191500": "ok",
-  "20261210193000": "missing",
-  "20261210194500": "missing",
   "20261210200000": "missing",
   "20261210201500": "ok",
   "20261210203000": "ok",
@@ -473,7 +461,18 @@
   "20261214161500": "ok",
   "20261214163000": "ok",
   "20261214164500": "ok",
-  "20261214170000": "ok"
+  "20261214170000": "ok",
+  "20261214171500": "ok",
+  "20261214173000": "ok",
+  "20261214174500": "ok",
+  "20261214180000": "ok",
+  "20261214181500": "ok",
+  "20261214183000": "ok",
+  "20261214184500": "ok",
+  "20261214190000": "ok",
+  "20261214191500": "ok",
+  "20261214193000": "ok",
+  "20261214194500": "ok"
  },
  "items": [
   {
@@ -528,41 +527,42 @@
    }
   },
   {
-   "title": "Arab News | UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks",
-   "url": "https://www.arabnews.com/middle-east/un-extends-sudan-sanctions-for-2-months-as-russia-blocks-tougher-us-action-on-drone-attacks-3016147",
-   "publisher": "arabnews.com",
+   "title": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+   "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+   "publisher": "indiatimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-11T18:14:00.000Z",
-   "seenByGdelt": "2026-12-11T19:15:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:45:00.000Z",
    "matches": {
-    "USA": {
+    "UKR": {
      "level": "country",
      "terms": [
-      "US"
+      "Ukraine"
      ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-11T19:51:41.954Z",
-   "lastSeenAt": "2026-12-11T19:51:41.954Z",
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
-    "score": 8,
+    "score": 10,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "drone attacks"
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
       ]
      },
      {
@@ -570,6 +570,65 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "The Latest: World leaders tackle Russia-Ukraine war and the global economy at G20 summit",
+   "url": "http://www.goskagit.com/news/nation/the-latest-world-leaders-tackle-russia-ukraine-war-and-the-global-economy-at-g20-summit/article_9c71fa7f-0b57-58bd-83d9-a4fa8b67817c.html",
+   "publisher": "goskagit.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:11:00.000Z",
+   "seenByGdelt": "2026-12-14T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 10,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
       ]
      }
     ]
@@ -899,6 +958,57 @@
    }
   },
   {
+   "title": "Putin Defends Ukraine Invasion as 'Self-Determination' in G20 Speech — The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516",
+   "publisher": "themoscowtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:56:00.000Z",
+   "seenByGdelt": "2026-12-14T18:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "institution",
+     "terms": [
+      "Moscow"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Ukraine-Russia war latest: Trump urges G20 leaders to 'respect' Putin as major summit gets underway in Miami",
    "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html",
    "publisher": "independent.co.uk",
@@ -941,6 +1051,468 @@
       "label": "Diplomacy",
       "terms": [
        "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin denies Russia invaded Ukraine and blames Western sanctions for cost of living crisis",
+   "url": "https://www.lbc.co.uk/article/putin-denies-russia-invaded-ukraine-g20-5HjdpSm_2/",
+   "publisher": "lbc.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:44:00.000Z",
+   "seenByGdelt": "2026-12-14T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invaded"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 Summit 2026: G20 summit: Xi takes swipe at Trump's tariffs, calls for US-China cooperation; top developments",
+   "url": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "tariffs"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump at G20: Russia, Ukraine Agreed to \"Complete Ceasefire\" on Dec. 24-26",
+   "url": "https://www.kyivpost.com/post/92950",
+   "publisher": "kyivpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:59:00.000Z",
+   "seenByGdelt": "2026-12-14T19:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | Putin denies Russian 'invasion' of Ukraine in speech to G20",
+   "url": "https://www.arabnews.com/world/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20-3016465",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:10:00.000Z",
+   "seenByGdelt": "2026-12-14T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin Denies Russian Invasion of Ukraine, Questions Kyiv's Legitimacy at G20 Summit",
+   "url": "https://openthemagazine.com/world/putin-denies-russia-invaded-ukraine-questions-kyivs-legitimacy-at-g20-summit",
+   "publisher": "openthemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump Secures Third Russia-Ukraine Ceasefire for Christmas at Miami G20 Summit",
+   "url": "https://openthemagazine.com/world/trump-announces-third-russia-ukraine-ceasefire-for-christmas-at-miami-g20-summit",
+   "publisher": "openthemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian President Vladimir Putin denies Russian 'invasion' of Ukraine in speech to G20",
+   "url": "https://www.hindustantimes.com/world-news/russian-president-vladimir-putin-denies-russian-invasion-of-ukraine-in-speech-to-g20-summit-miami-donald-trump-101797271302213.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:17:00.000Z",
+   "seenByGdelt": "2026-12-14T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin denies Russian invasion of Ukraine, says peace deal requires legitimacy of Kyiv authorities",
+   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532766.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "peace deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Burnham condemns Putin's illegal war in Ukraine as Russian president makes G20 appearance",
+   "url": "https://www.independent.co.uk/news/uk/politics/burnham-putin-trump-g20-ukraine-war-b3102532.html",
+   "publisher": "independent.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T19:28:00.000Z",
+   "seenByGdelt": "2026-12-14T19:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
        "G20"
       ]
      }
@@ -1037,6 +1609,62 @@
    "source": {
     "tier": "established"
    }
+  },
+  {
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+   "publisher": "bbc.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:17:00.000Z",
+   "seenByGdelt": "2026-12-14T18:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion",
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "cbc.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020",
+     "published": "2026-12-14T19:12:00.000Z",
+     "seenByGdelt": "2026-12-14T19:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "EU ambassadors agree on 22nd package of sanctions against Russia",
@@ -1430,193 +2058,6 @@
    }
   },
   {
-   "title": "Piyush Goyal joins PM Modi's US visit amid possibility of India-US trade deal announcement at G20",
-   "url": "https://www.moneycontrol.com/news/india/piyush-goyal-joins-pm-modi-s-us-visit-amid-possibility-of-india-us-trade-deal-announcement-at-g20-14102785.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T16:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T16:28:34.426Z",
-   "lastSeenAt": "2026-12-13T16:28:34.426Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "indiatimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://economictimes.indiatimes.com/news/india/piyush-goyal-joins-pm-modi-on-us-visit-amid-india-us-trade-deal-announcement-hopes/articleshow/136703685.cms",
-     "published": null,
-     "seenByGdelt": "2026-12-13T15:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Iran will never yield to US economic pressure, sanctions or blockade: Araghchi",
-   "url": "https://www.prokerala.com/news/articles/a1848498.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T16:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T16:28:34.426Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "blockade"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Destruction of Serbian explosives plant leaves US and European military supply chains vulnerable",
-   "url": "https://fortune.com/2026/12/13/us-european-military-supply-chains-defense-industrial-base-serbia-explosives-plant-russia-sobotage-hybrid-war/",
-   "publisher": "fortune.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T17:30:00.000Z",
-   "seenByGdelt": "2026-12-13T19:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "supply chains"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Piyush Goyal accompanies PM Modi to US amid possibility of trade deal announcement at G20 sidelines: Report",
-   "url": "https://timesofindia.indiatimes.com/business/india-business/piyush-goyal-accompanies-pm-modi-to-us-amid-possibility-of-trade-deal-announcement-at-g20-sidelines-report/articleshow/136706846.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T18:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Ukraine war looms over G20 summit in Florida",
    "url": "https://www.abc.net.au/listen/programs/radionational-breakfast/g20-summit/107494386",
    "publisher": "abc.net.au",
@@ -1660,198 +2101,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "Araghchi says US sanctions, naval blockade will not force Iran to surrender",
-   "url": "https://dunyanews.tv/en/World/988097-araghchi-says-us-sanctions-naval-blockade-will-not-force-iran-to-surr",
-   "publisher": "dunyanews.tv",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "blockade",
-       "naval"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "PM Modi arrives in Miami to attend G20 leaders summit; key bilateral talks, US trade deal on cards",
-   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532280.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral",
-       "summit",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Vietnam to scrap tariffs on US industrial goods to zero, says USTR as Trump set to sign trade deal with Hanoi at G20",
-   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532281.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal",
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Modi-Trump bilateral in Miami crucial to \"clear the air\" on India-US trade deal: Ex-diplomat Veena Sikri",
-   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532282.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral",
-       "diplomat"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "outlookindia.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.outlookindia.com/international/india-us-trade-deal-signing-330-pm-miami-narendra-modi-donald-trump-g20-summit",
-     "published": null,
-     "seenByGdelt": "2026-12-14T15:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "UK PM Burnham Set To Confront Putin About Ukraine War At G20 Summit",
@@ -2018,95 +2267,6 @@
    }
   },
   {
-   "title": "The coming fight over the U.S.-Israel military alliance",
-   "url": "https://www.sott.net/article/509925-The-coming-fight-over-the-US-Israel-military-alliance",
-   "publisher": "sott.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T00:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T02:12:55.422Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "alliance"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "White House Officials Say US-Canada Trade Deal Unlikely at G20 Summit",
-   "url": "https://www.theepochtimes.com/world/white-house-officials-say-u-s-canada-trade-deal-unlikely-at-g20-summit-6136405",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T00:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T02:12:55.422Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Trump says US is 'very close' to a trade deal with India ahead of talks with Modi at G20",
    "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-us-is-very-close-to-a-trade-deal-with-india-ahead-of-talks-with-modi-at-g20-101797206346006.html",
    "publisher": "hindustantimes.com",
@@ -2157,9 +2317,17 @@
      "url": "https://www.thehindubusinessline.com/news/trump-says-us-and-india-are-very-close-to-a-trade-deal/article71812606.ece",
      "published": "2026-12-14T00:59:00.000Z",
      "seenByGdelt": "2026-12-14T03:45:00.000Z"
+    },
+    {
+     "publisher": "idrw.org",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://idrw.org/trump-says-us-very-close-to-india-trade-deal/",
+     "published": "2026-12-14T15:12:00.000Z",
+     "seenByGdelt": "2026-12-14T19:00:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold",
@@ -2791,9 +2959,17 @@
      "url": "https://aa.com.tr/en/world/uk-says-russia-almost-certainly-behind-cyberattack-on-energy-sector/4157904",
      "published": null,
      "seenByGdelt": "2026-12-14T11:15:00.000Z"
+    },
+    {
+     "publisher": "energylivenews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.energylivenews.com/2026/12/14/russia-behind-energy-sector-cyber-attacks-says-prime-minister/",
+     "published": "2026-12-14T10:00:00.000Z",
+     "seenByGdelt": "2026-12-14T17:15:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 3
   },
   {
    "title": "UK PM to call for immediate ceasefire in Ukraine at G20 summit",
@@ -3167,7 +3343,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "law360.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.law360.com/articles/2566537",
+     "published": "2026-12-14T15:02:00.000Z",
+     "seenByGdelt": "2026-12-14T17:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "China opposes military threats, sanctions against Cuba: spokesperson",
@@ -3243,7 +3430,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3292,9 +3479,25 @@
      "url": "https://www.dailypress.com/2026/12/14/mexico-us-trade-talks-g20/",
      "published": "2026-12-14T15:52:00.000Z",
      "seenByGdelt": "2026-12-14T16:45:00.000Z"
+    },
+    {
+     "publisher": "reporterherald.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.reporterherald.com/2026/12/14/mexico-us-trade-talks-g20/",
+     "published": "2026-12-14T15:52:00.000Z",
+     "seenByGdelt": "2026-12-14T17:30:00.000Z"
+    },
+    {
+     "publisher": "chicagotribune.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.chicagotribune.com/2026/12/14/mexico-us-trade/",
+     "published": "2026-12-14T13:05:00.000Z",
+     "seenByGdelt": "2026-12-14T17:15:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 5
   },
   {
    "title": "Chinese Foreign Ministry Warns NATO Against Fueling Confrontation in Arctic",
@@ -3662,6 +3865,57 @@
    }
   },
   {
+   "title": "G20 Miami: India leads growth, Outpaces US & China in GDP race",
+   "url": "https://organiser.org/2026/12/14/432512/world/india-leads-g20-growth-outpaces-us-how-economic-might-fuels-strategic-clout-for-global-south-prosperity/",
+   "publisher": "organiser.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T13:00:00.000Z",
+   "seenByGdelt": "2026-12-14T17:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "GDP"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Trump announces new diplomatic efforts to end Ukraine war",
    "url": "https://dailythepatriot.com/trump-announces-new-diplomatic-efforts-to-end-ukraine-war/",
    "publisher": "dailythepatriot.com",
@@ -3724,7 +3978,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3929,6 +4183,50 @@
    }
   },
   {
+   "title": "Trump Says He's \"Sure\" G20 Leaders Will Be \"Respectful\" to Putin — UK Prime Minister Vows to \"Unequivocally Call Out Russia's Illegal Invasion\"",
+   "url": "https://2paragraphs.com/2026/12/trump-says-hes-sure-g20-leaders-will-be-respectful-to-putin-uk-prime-minister-vows-to-unequivocally-call-out-russias-illegal-in/",
+   "publisher": "2paragraphs.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T14:08:00.000Z",
+   "seenByGdelt": "2026-12-14T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "India US likely to sign bilateral trade deal in Miami today: White House official",
    "url": "https://www.businesstoday.in/latest/economy/story/india-us-likely-to-sign-bilateral-trade-deal-in-miami-today-white-house-official-573232-2026-12-14",
    "publisher": "businesstoday.in",
@@ -4014,7 +4312,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "channelnewsasia.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.channelnewsasia.com/world/zelenskyy-asks-g20-allies-push-us-faster-missile-deliveries-6715206",
+     "published": null,
+     "seenByGdelt": "2026-12-14T18:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "India, US likely to sign Bilateral Trade Deal on sidelines of G20 Summit today",
@@ -4035,7 +4344,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -4098,6 +4407,50 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK sanctions Russia over cyberattack on energy facility",
+   "url": "https://organiser.org/2026/12/14/432584/international/uk-sanctions-russian-intelligence-unit-over-cyberattack-on-energy-facility-kremlin-rejects-allegations-as-groundless/",
+   "publisher": "organiser.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T15:30:00.000Z",
+   "seenByGdelt": "2026-12-14T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
       ]
      }
     ]
@@ -4197,6 +4550,50 @@
    }
   },
   {
+   "title": "UK's Burnham at G20 calls for Putin to end war in Ukraine, saying he's the 'one person who could end the killing now' | News",
+   "url": "https://kdhnews.com/news/nation/uk-s-burnham-at-g20-calls-for-putin-to-end-war-in-ukraine-saying-he/article_387b948b-381a-502c-84d1-aaff38ce6a60.html",
+   "publisher": "kdhnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T16:46:00.000Z",
+   "seenByGdelt": "2026-12-14T17:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "\"Both sides are optimistic\": Former US NSA John Bolton says expectation on bilateral trade deal closure is high",
    "url": "https://news.webindia123.com/news/Articles/World/20261214/4532726.html",
    "publisher": "webindia123.com",
@@ -4215,7 +4612,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -4294,6 +4691,695 @@
     }
    ],
    "variantsTotal": 1
+  },
+  {
+   "title": "GIFT Nifty rises on reports of a breakthrough in India-US trade deal negotiations",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gift-nifty-rises-on-reports-of-a-breakthrough-in-india-us-trade-deal-negotiations/articleshow/136734532.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "negotiations"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "PM Modi set for high-stakes meeting with Trump at G20 Summit; India-US trade deal likely on sidelines",
+   "url": "https://www.tribuneindia.com/news/india/pm-modi-trump-set-for-key-meeting-at-g20-india-us-trade-deal-likely-on-sidelines/",
+   "publisher": "tribuneindia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Andy Burnham and Putin clash over Ukraine war at G20 summit - 'end this now'",
+   "url": "https://www.express.co.uk/news/politics/2274179/andy-burnham-vladimir-putin-g20-condemn",
+   "publisher": "express.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:26:00.000Z",
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "openthemagazine.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://openthemagazine.com/world/only-putin-can-end-the-killing-in-ukraine-uk-pm-andy-burnham-at-miami-g20-summit",
+     "published": null,
+     "seenByGdelt": "2026-12-14T18:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Andy Burnham urges Putin to immediately end Ukraine war in summit confrontation",
+   "url": "https://www.rutland-times.co.uk/national/andy-burnham-urges-putin-to-immediately-end-ukraine-war-in-summit-confrontation-175533/",
+   "publisher": "rutland-times.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:31:00.000Z",
+   "seenByGdelt": "2026-12-14T17:30:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 begins in Miami, PM Modi says \"lots of meetings, discussions ahead\" as India-US trade deal signing likely",
+   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532740.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin claims Ukraine war 'not an invasion' during G20 summit",
+   "url": "https://nypost.com/2026/12/14/us-news/putin-claims-ukraine-war-not-an-invasion-during-g20-summit/",
+   "publisher": "nypost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:00:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion",
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Tensions over Ukraine war dominate opening of Trump's G20 summit",
+   "url": "https://lufkindailynews.com/news_reuters/top_news/tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/article_9cca463e-5259-504b-84c0-396d542c9ea2.html",
+   "publisher": "lufkindailynews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:06:00.000Z",
+   "seenByGdelt": "2026-12-14T18:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US Trade Deal on the Horizon as Modi, Trump, and Xi Share the Spotlight at G20 Miami",
+   "url": "https://openthemagazine.com/india/g20-miami-india-us-trade-deal-likely-as-modi-trump-and-xi-walk-together",
+   "publisher": "openthemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "PM Modi Shares G20 Selfie with Trump, Xi, and Meloni Amid India-US Trade Deal Talks",
+   "url": "https://openthemagazine.com/world/pm-modi-shares-g20-selfie-with-trump-xi-and-meloni-as-india-us-trade-deal-nears-signing",
+   "publisher": "openthemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
+   "url": "http://www.goskagit.com/news/world/mexico-and-the-us-fail-to-strike-a-trade-deal-as-g20-summit-kicks-off/article_d29214e7-8660-5190-9d4f-2cb8cfc8c302.html",
+   "publisher": "goskagit.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:30:00.000Z",
+   "seenByGdelt": "2026-12-14T19:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US trade deal nears finish line as legal negotiations continue",
+   "url": "https://www.livemint.com/news/india/indiaus-trade-deal-nears-finish-line-as-legal-negotiations-continue-11797261520508.html",
+   "publisher": "livemint.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "negotiations"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Donald Trump tells G20 leaders US will not allow Iran to obtain nuclear weapon",
+   "url": "https://www.jpost.com/international/article-918180",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China's Xi urges global supply chain stability at G20",
+   "url": "https://aa.com.tr/en/world/china-s-xi-urges-global-supply-chain-stability-at-g20/4158671",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "supply chain"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "'End The Killing Now': UK PM Andy Burnham Challenges Vladimir Putin At G20 Summit, Calls For Permanent Ukraine Ceasefire",
+   "url": "https://www.freepressjournal.in/world/end-the-killing-now-uk-pm-andy-burnham-challenges-vladimir-putin-at-g20-summit-calls-for-permanent-ukraine-ceasefire",
+   "publisher": "freepressjournal.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T19:22:00.000Z",
+   "seenByGdelt": "2026-12-14T19:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "lbc.co.uk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.lbc.co.uk/article/andy-burnham-calls-on-putin-to-end-the-killing-in-ukraine-now-in-speech-at-g20-s-5HjdpSc_2/",
+     "published": "2026-12-14T16:50:00.000Z",
+     "seenByGdelt": "2026-12-14T19:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "As India-US Trade Deal Nears, Can Canada's Pact Offer Delhi Leverage?",
+   "url": "https://www.outlookindia.com/international/india-us-trade-deal-agriculture-dairy-tariffs-market-access-canada-cepa-donald-trump-narendra-modi-mark-carney",
+   "publisher": "outlookindia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "Russian Foreign Minister Lavrov arrives in Miami for G20 Summit with trade, energy security, AI as top agenda",
@@ -4432,50 +5518,6 @@
    }
   },
   {
-   "title": "Humanoid robots drafted into escalating US-China tech war",
-   "url": "https://www.straitstimes.com/opinion/humanoid-robots-drafted-into-escalating-us-china-tech-war",
-   "publisher": "straitstimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T13:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T13:47:39.162Z",
-   "lastSeenAt": "2026-12-12T13:47:39.162Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "US tariff rate on Taiwan to fall below 13 percent",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428",
    "publisher": "taipeitimes.com",
@@ -4520,311 +5562,6 @@
    }
   },
   {
-   "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
-   "publisher": "cbsnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T14:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "China urges U.S. automakers to safeguard stable global supply chains-Xinhua",
-   "url": "https://english.news.cn/20261212/6783c180e76749dc86629c11d2100d83/c.html",
-   "publisher": "english.news.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T14:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "supply chains"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   },
-   "variants": [
-    {
-     "publisher": "china.org.cn",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.china.org.cn/2026-12/13/content_118811370.shtml",
-     "published": null,
-     "seenByGdelt": "2026-12-13T02:45:00.000Z"
-    },
-    {
-     "publisher": "en.ce.cn",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://en.ce.cn/main/latest/202612/t20261213_3328537.shtml",
-     "published": null,
-     "seenByGdelt": "2026-12-13T06:15:00.000Z"
-    },
-    {
-     "publisher": "en.people.cn",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://en.people.cn/n3/2026/1213/c90000-20528772.html",
-     "published": null,
-     "seenByGdelt": "2026-12-13T07:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 3
-  },
-  {
-   "title": "U.S. confirms it is testing space-based weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial — Air Force Secretary says restraint is 'irresponsible' after China's kinetic test",
-   "url": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
-   "publisher": "tomshardware.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T14:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "air force",
-       "missile",
-       "weapons"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "'Iran's oil is replaceable': Bessent says US blockade has cut off Iran's oil supply to China",
-   "url": "https://www.moneycontrol.com/world/iran-s-oil-is-replaceable-bessent-says-us-blockade-has-cut-off-iran-s-oil-supply-to-china-article-14102422.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T15:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "blockade"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China's expanding economic retaliation toolkit raises risks for US supply chains: Report",
-   "url": "http://www.austinglobe.com/news/279499932/china-expanding-economic-retaliation-toolkit-raises-risks-for-us-supply-chains-report",
-   "publisher": "austinglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T16:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "supply chains"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "webindia123.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.webindia123.com/news/Articles/Business/20261212/4531894.html",
-     "published": null,
-     "seenByGdelt": "2026-12-12T16:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Dual U.S.-Ecuadorian Citizen Charged With Providing Defense Services to Chinese Military, Money Laundering",
-   "url": "https://newsroomamerica.com/a/X2TrC6tEVuzeKDFWOLzhssdo6zy/augusto_borys_reyes_cuenca_a_former_ecuadorian_air_force_pilot_is_charged_with_training_chinese_military_pilots_without_u_s_authorization_and_laundering_roughly_23_000_a_month_in_payments.html",
-   "publisher": "newsroomamerica.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T17:36:00.000Z",
-   "seenByGdelt": "2026-12-12T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Chinese embassy demands retraction of Taiwan articles – Lesotho Times",
    "url": "https://lestimes.com/?p=92188",
    "publisher": "lestimes.com",
@@ -4860,51 +5597,6 @@
       "label": "Diplomacy",
       "terms": [
        "embassy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China opposes US bill to ban Chinese vehicles through at least 2042, 'summons GM, other automakers'; Xi in Miami for G20",
-   "url": "https://www.livemint.com/news/world/china-opposes-us-bill-to-ban-chinese-vehicles-through-at-least-2042-summons-gm-other-automakers-xi-in-miami-for-g20-11797123901164.html",
-   "publisher": "livemint.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T02:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China",
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T05:26:57.150Z",
-   "lastSeenAt": "2026-12-13T05:26:57.150Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -5633,50 +6325,6 @@
    }
   },
   {
-   "title": "UK warns Russia may escalate Ukraine war, hybrid attacks in 2027",
-   "url": "https://www.orissapost.com/uk-warns-russia-may-escalate-ukraine-war-hybrid-attacks-in-2027/",
-   "publisher": "orissapost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T10:12:00.000Z",
-   "seenByGdelt": "2026-12-14T11:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "NVIDIA's China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip Profits For 2027",
    "url": "https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/",
    "publisher": "wccftech.com",
@@ -5712,229 +6360,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "export controls"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "G20 showdown? Putin to skip Ukraine mention in speech, UK PM vows to confront Russia",
-   "url": "https://timesofindia.indiatimes.com/world/us/g20-showdown-putin-to-skip-ukraine-mention-in-speech-uk-pm-vows-to-confront-russia/articleshow/136724048.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T10:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian envoy says he meets US officials on sidelines of G20 summit",
-   "url": "https://aa.com.tr/en/americas/russian-envoy-says-he-meets-us-officials-on-sidelines-of-g20-summit/4158041",
-   "publisher": "aa.com.tr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T11:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "envoy",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine: New EU Sanctions Against Russia: \"Extended for Up to 3 Years.\" Europe Bans Entry for Moscow-Backed Fighters • Vivere San Benedetto",
-   "url": "https://www.viveresanbenedetto.it/altrigiornali/7/230523-2026",
-   "publisher": "viveresanbenedetto.it",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T11:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "What are Russia and the US discussing behind the closed doors of the G20? - Dmitriev revelation on secret contacts in Miami",
-   "url": "https://www.bankingnews.gr/diethni/articles/916928/what-are-russia-and-the-us-discussing-behind-the-closed-doors-of-the-g20-dmitriev-revelation-on-secret-contacts-in-miami",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Caught off guard: Russia outmatches the military power of the entire West - Ukraine heads to Africa, NATO fears the Arctic",
-   "url": "https://www.bankingnews.gr/diethni/articles/916936/caught-off-guard-russia-outmatches-the-military-power-of-the-entire-west-ukraine-heads-to-africa-nato-fears-the-arctic",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T11:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "NATO"
       ]
      }
     ]
@@ -6032,50 +6457,6 @@
    }
   },
   {
-   "title": "US Soldier Holding Russian Flag for Lavrov's G20 Arrival Sparks Anger",
-   "url": "https://www.newsweek.com/us-soldier-holding-russian-flag-for-lavrov-g20-arrival-sparks-anger-12821777",
-   "publisher": "newsweek.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T12:11:00.000Z",
-   "seenByGdelt": "2026-12-14T15:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Can 'space diplomacy' hold as the US and China race back to the moon?",
    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/can-space-diplomacy-hold-as-the-us-and-china-race-back-to-the-moon",
    "publisher": "thestar.com.my",
@@ -6164,69 +6545,6 @@
    }
   },
   {
-   "title": "'Highly likely' Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/14/highly-likely-russia-will-intensify-pressure-on-ukraine-and-increase-hybrid-attacks-on-nato-allies-uk-intelligence-says/",
-   "publisher": "kvia.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T12:17:00.000Z",
-   "seenByGdelt": "2026-12-14T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "localnews8.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/14/highly-likely-russia-will-intensify-pressure-on-ukraine-and-increase-hybrid-attacks-on-nato-allies-uk-intelligence-says/",
-     "published": "2026-12-14T12:17:00.000Z",
-     "seenByGdelt": "2026-12-14T14:00:00.000Z"
-    },
-    {
-     "publisher": "cyprusnews.eu",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://cyprusnews.eu/cnn-kosmos/highly-likely-russia-will-intensify-pressure-on-ukraine-and-increase-hybrid-attacks-on-nato-allies-uk-intelligence-says/",
-     "published": "2026-12-14T12:26:00.000Z",
-     "seenByGdelt": "2026-12-14T12:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
    "title": "Beijing's nuclear arsenal gap derails Trump's ambitious US-Russia-China arms control push",
    "url": "https://ianslive.in/beijings-nuclear-arsenal-gap-derails-trumps-ambitious-us-russia-china-arms-control-push--20261214163739",
    "publisher": "ianslive.in",
@@ -6278,602 +6596,6 @@
    }
   },
   {
-   "title": "Ukraine war threatens Black Sea trade as Russian territorial gains slow | Hellenic Shipping News Worldwide",
-   "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-   "publisher": "hellenicshippingnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T12:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Residents of city in Russian-controlled Ukraine describe life under drone attack",
-   "url": "https://kathmandupost.com/world/2026/12/14/residents-of-city-in-russian-controlled-ukraine-describe-life-under-drone-attack",
-   "publisher": "kathmandupost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T13:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attack"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "UK intelligence: Russia likely to escalate Ukraine war and hybrid attacks in Europe",
-   "url": "https://www.wgauradio.com/news/world/russia-likely/GKA6OPQ4TQ7UVI7VIF6KGEZLDQ/",
-   "publisher": "wgauradio.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:13:00.000Z",
-   "seenByGdelt": "2026-12-14T13:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian President's strong reaction to Russia's participation in the G20 summit",
-   "url": "https://dailythepatriot.com/ukrainian-presidents-strong-reaction-to-russias-participation-in-the-g20-summit/",
-   "publisher": "dailythepatriot.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:19:00.000Z",
-   "seenByGdelt": "2026-12-14T13:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Zelensky: US software issues delay delivery of NASAMS missiles to Ukraine until January",
-   "url": "https://georgiatoday.ge/zelensky-us-software-issues-delay-delivery-of-nasams-missiles-to-ukraine-until-january/",
-   "publisher": "georgiatoday.ge",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:27:00.000Z",
-   "seenByGdelt": "2026-12-14T16:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian Forces Hit Iskander Missile System Inside Russia",
-   "url": "https://www.kyivpost.com/post/92922",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:30:00.000Z",
-   "seenByGdelt": "2026-12-14T15:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chasing a Deal on the Russia-Ukraine War",
-   "url": "https://www.justsecurity.org/178444/chasing-deal-russia-ukraine-war/",
-   "publisher": "justsecurity.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:49:00.000Z",
-   "seenByGdelt": "2026-12-14T15:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
-   "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
-   "publisher": "themoscowtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:52:00.000Z",
-   "seenByGdelt": "2026-12-14T14:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia Announces Third Holiday Truce With Ukraine From December 24 To 26",
-   "url": "https://www.cinaradio.com/2026/12/14/russia-announces-third-holiday-truce-with-ukraine-from-december-24-to-26/",
-   "publisher": "cinaradio.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T13:54:00.000Z",
-   "seenByGdelt": "2026-12-14T14:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine and Russia Agree to Christmas Ceasefire",
-   "url": "https://politicalwire.com/2026/12/14/ukraine-and-russia-agree-to-christmas-ceasefire/",
-   "publisher": "politicalwire.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T14:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "crossmap.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.crossmap.com/2026/12/12/trump-says-war-in-ukraine-must-end-as-russia-agrees-to-christmas-ceasefire/",
-     "published": null,
-     "seenByGdelt": "2026-12-14T16:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-   "url": "https://www.al-monitor.com/originals/2026/12/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25",
-   "publisher": "al-monitor.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T14:50:00.000Z",
-   "seenByGdelt": "2026-12-14T15:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia-Ukraine Christmas Ceasefire: Russia announces Christmas ceasefire with Ukraine from December 24 to 26",
-   "url": "https://timesofindia.indiatimes.com/world/europe/russia-announces-christmas-ceasefire-with-ukraine-from-december-24-to-26/articleshow/136732141.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T15:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "webindia123.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.webindia123.com/news/Articles/World/20261214/4532678.html",
-     "published": null,
-     "seenByGdelt": "2026-12-14T15:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Ukraine: Russia Announces a Truce for Christmas as Well: \"Ceasefire Agreed for December 24 and 25\" • Vivere San Benedetto",
-   "url": "https://www.viveresanbenedetto.it/altrigiornali/7/230874-2026",
-   "publisher": "viveresanbenedetto.it",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T15:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "India's 7% growth leaves G20 peers behind, with China at 4.5%, US at 2.3%: Govt data",
    "url": "https://news.webindia123.com/news/Articles/World/20261214/4532695.html",
    "publisher": "webindia123.com",
@@ -6899,7 +6621,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6918,14 +6640,191 @@
    }
   },
   {
-   "title": "Russia will observe temporary ceasefire on Ukraine for Christmas",
-   "url": "https://nypost.com/2026/12/14/world-news/russia-will-observe-temporary-ceasefire-on-ukraine-for-christmas/",
-   "publisher": "nypost.com",
+   "title": "President Donald Trump, Xi Jinping Discuss AI Guardrails At G20 Summit; US & China Weigh Joint Or Separate Safeguards",
+   "url": "https://www.freepressjournal.in/tech/president-donald-trump-xi-jinping-discuss-ai-guardrails-at-g20-summit-us-china-weigh-joint-or-separate-safeguards",
+   "publisher": "freepressjournal.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:47:00.000Z",
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China-US trade in LatAm no zero-sum game, G20 should boost business confidence: CAMACOL chief",
+   "url": "https://www.globaltimes.cn/page/202612/1376245.shtml",
+   "publisher": "globaltimes.cn",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-14T16:15:00.000Z",
+   "seenByGdelt": "2026-12-14T18:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "French Mayor Who Refused to Receive US Ambassador Faces Scrutiny Over Meeting Chinese Officials",
+   "url": "https://www.theepochtimes.com/world/french-mayor-who-refused-to-receive-us-ambassador-faces-scrutiny-over-meeting-chinese-officials-6136441",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China vows to safeguard legitimate rights, interests amid new U.S. tech export controls",
+   "url": "http://www.bignewsnetwork.com/news/279503365/china-vows-to-safeguard-legitimate-rights-interests-amid-new-us-tech-export-controls",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump announces three-day Christmas truce between Russia and Ukraine, pushes for exchange of 3,400 prisoners",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-announces-three-day-christmas-truce-between-russia-and-ukraine-pushes-for-exchange-of-3400-prisoners/articleshow/136736386.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
    "matches": {
     "RUS": {
      "level": "country",
@@ -6942,8 +6841,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6952,7 +6851,473 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "ceasefire"
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "LIVE: Ukraine reports strike on Russian missile-production facility as Moscow steps up flights to Kaliningrad",
+   "url": "https://news.az/news/live-ukraine-reports-strike-on-russian-missile-production-facility-as-moscow-steps-up-flights-to-kaliningrad",
+   "publisher": "news.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Calls US Military Ties 'A Cornerstone' of Indo-Pacific Peace",
+   "url": "https://www.theepochtimes.com/china/taiwan-calls-us-military-ties-a-cornerstone-of-indo-pacific-peace-6136704",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+   "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+   "publisher": "yahoo.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T18:28:00.000Z",
+   "seenByGdelt": "2026-12-14T19:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "More Ceasefire Dates Were Just Announced in Russia-Ukraine War",
+   "url": "https://wcbm.com/national-headline/more-ceasefire-dates-were-just-announced-in-russia-ukraine-war/",
+   "publisher": "wcbm.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US allows some transactions for Russian civil nuclear energy",
+   "url": "http://www.jpost.com/international/article-918177",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian drone strike burns monastery church in Ukraine: report",
+   "url": "https://www.christianpost.com/news/russian-drone-strike-burns-monastery-church-in-ukraine-report.html",
+   "publisher": "christianpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone strike"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "crossmap.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://news.crossmap.com/2026/12/14/russian-drone-strike-torches-monastery-church-in-ukraine-report/",
+     "published": null,
+     "seenByGdelt": "2026-12-14T19:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Trump secures Russia-Ukraine Christmas truce, major prisoner exchange expected",
+   "url": "https://www.israelnationalnews.com/news/438653",
+   "publisher": "israelnationalnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T19:02:00.000Z",
+   "seenByGdelt": "2026-12-14T19:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia, Ukraine agree to Christmas truce: Trump",
+   "url": "https://aa.com.tr/en/americas/russia-ukraine-agree-to-christmas-truce-trump/4158657",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Miami G20 Summit: Russian President Vladimir Putin Sets Conditions For Ukraine Peace Deal, Questions Legitimacy Of Ukrainian Authorities",
+   "url": "https://www.freepressjournal.in/world/miami-g20-summit-russian-president-vladimir-putin-sets-conditions-for-ukraine-peace-deal-questions-legitimacy-of-ukrainian-authorities",
+   "publisher": "freepressjournal.in",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T19:27:00.000Z",
+   "seenByGdelt": "2026-12-14T19:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine",
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "peace deal",
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "ianslive.in",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://ianslive.in/putin-sets-conditions-for-ukraine-peace-deal--20261215002702",
+     "published": null,
+     "seenByGdelt": "2026-12-14T19:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Ģirts Jaunzems at the EU Foreign Affairs Council: Latvia's foreign policy priorities remain unchanged – support for Ukraine and weakening Russia's aggression",
+   "url": "https://www.mfa.gov.lv/en/article/girts-jaunzems-eu-foreign-affairs-council-latvias-foreign-policy-priorities-remain-unchanged-support-ukraine-and-weakening-russias-aggression",
+   "publisher": "mfa.gov.lv",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T19:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "foreign policy"
       ]
      }
     ]
@@ -7511,100 +7876,6 @@
    }
   },
   {
-   "title": "Taiwan eyes exchanges with Czech Republic on mountain, forest management",
-   "url": "https://focustaiwan.tw/society/202612140005",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T04:25:00.000Z",
-   "seenByGdelt": "2026-12-14T06:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Representative Kalsang Gyaltsen Bawa Pays a Courtesy Call on Taiwan's Deputy Minister of Foreign Affairs, Hon'ble François Chihchung WU – Central Tibetan Administration",
-   "url": "https://tibet.net/representative-kalsang-gyaltsen-bawa-pays-a-courtesy-call-on-taiwans-deputy-minister-of-foreign-affairs-honble-francois-chihchung-wu/",
-   "publisher": "tibet.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T05:46:00.000Z",
-   "seenByGdelt": "2026-12-14T07:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China to open new Xiamen airport just across from Taiwan in January",
-   "url": "https://www.asiaone.com/china/china-open-new-xiamen-airport-just-across-taiwan-january",
-   "publisher": "asiaone.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T06:16:00.000Z",
-   "seenByGdelt": "2026-12-14T07:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "AI server tracker: Taiwan's BMC, optics and power suppliers top 2025 sales a month early",
    "url": "https://www.digitimes.com/news/a20261211VL211/bmc-optics-power-supply-revenue-2026.html",
    "publisher": "digitimes.com",
@@ -8145,6 +8416,142 @@
    }
   },
   {
+   "title": "Q&A How Is Taipei Fubon Bank Scaling AI With Human Oversight?",
+   "url": "https://gfmag.com/award/winner-insights/taipei-fubon-andy-chen-kevin-tsai-human-in-the-loop-ai/",
+   "publisher": "gfmag.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T14:06:00.000Z",
+   "seenByGdelt": "2026-12-14T17:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Rogue AI, China blockading Taiwan or Climate Change – what kills us first?",
+   "url": "https://thedailyblog.co.nz/rogue-ai-china-blockading-taiwan-or-climate-change-what-kills-us-first/",
+   "publisher": "thedailyblog.co.nz",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T17:40:00.000Z",
+   "seenByGdelt": "2026-12-14T19:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Can Acquisitions and Margin Expansion Unlock U.S. Physical Therapy's (USPH) Further Earnings Growth?",
+   "url": "https://www.insidermonkey.com/news/can-acquisitions-and-margin-expansion-unlock-u-s-physical-therapys-usph-further-earnings-growth-1877665/",
+   "publisher": "insidermonkey.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T17:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "Daily Chinese Horoscope, 14th December: Water Dog Day Brings Protective Energy, as Tigers and Horses Feel Secure While Dragons Face Pushback",
+   "url": "https://timesofindia.indiatimes.com/astrology/horoscope/daily-chinese-horoscope-14th-december-water-dog-day-brings-protective-energy-as-tigers-and-horses-feel-secure-while-dragons-face-pushback/articleshow/136586081.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T18:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "horoscope"
+    ]
+   }
+  },
+  {
    "title": "Swedish Man Visiting U.S. in Custody After Stabbing Family Member During Altercation, Cops Say",
    "url": "https://www.longisland.com/news/12-14-26/570038234546468.html",
    "publisher": "longisland.com",
@@ -8177,6 +8584,41 @@
     "group": "local",
     "terms": [
      "stabbing"
+    ]
+   }
+  },
+  {
+   "title": "China Mobile confirms plans to sell up to 1% stake in True",
+   "url": "https://www.telecompaper.com/news/china-mobile-confirms-plans-to-sell-up-to-1-stake-in-true--1591850",
+   "publisher": "telecompaper.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T16:16:00.000Z",
+   "seenByGdelt": "2026-12-14T19:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T19:48:26.180Z",
+   "lastSeenAt": "2026-12-14T19:48:26.180Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stake in"
     ]
    }
   },
@@ -9046,77 +9488,6 @@
    }
   },
   {
-   "title": "Daily Chinese Horoscope, 12th December: Metal Monkey Day Favours Clever Solutions, as Rats and Dragons Win While Tigers Should Slow Down",
-   "url": "https://timesofindia.indiatimes.com/astrology/horoscope/daily-chinese-horoscope-12th-december-metal-monkey-day-favours-clever-solutions-as-rats-and-dragons-win-while-tigers-should-slow-down/articleshow/136585995.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T18:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "horoscope"
-    ]
-   }
-  },
-  {
-   "title": "Zimbabwean investors secure full share allocation in US$2.05 billion Dangote IPO",
-   "url": "https://bulawayo24.com/index-id-business-sc-companies-byo-268132.html",
-   "publisher": "bulawayo24.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "IPO"
-    ]
-   }
-  },
-  {
    "title": "Singer reflects on Taiwanese roots in album",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869383",
    "publisher": "taipeitimes.com",
@@ -9186,42 +9557,6 @@
     "group": "entertainment",
     "terms": [
      "singer"
-    ]
-   }
-  },
-  {
-   "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-   "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-   "publisher": "space.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T15:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "weather forecast"
     ]
    }
   }
