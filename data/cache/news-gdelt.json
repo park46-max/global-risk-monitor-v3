@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T02:12:55.422Z",
- "checkedAt": "2026-12-14T02:12:55.422Z",
- "lastSuccessAt": "2026-12-14T02:12:55.422Z",
+ "generatedAt": "2026-12-14T05:11:52.069Z",
+ "checkedAt": "2026-12-14T05:11:52.069Z",
+ "lastSuccessAt": "2026-12-14T05:11:52.069Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 32,
-  "filteredOffTopic": 25,
+  "filteredNotices": 30,
+  "filteredOffTopic": 24,
   "groupedDuplicates": 12,
-  "incidentalMentions": 14,
-  "sensationalStyle": 1,
+  "incidentalMentions": 8,
+  "sensationalStyle": 0,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-14T02:12:55.422Z",
-   "lastSuccessAt": "2026-12-14T02:12:55.422Z",
+   "checkedAt": "2026-12-14T05:11:52.069Z",
+   "lastSuccessAt": "2026-12-14T05:11:52.069Z",
    "error": null,
-   "latestFile": "20261214021500"
+   "latestFile": "20261214051500",
+   "warning": "4 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261210021500": "ok",
-  "20261210023000": "ok",
-  "20261210024500": "ok",
-  "20261210030000": "ok",
-  "20261210031500": "ok",
-  "20261210033000": "ok",
-  "20261210034500": "ok",
-  "20261210040000": "ok",
-  "20261210041500": "ok",
-  "20261210043000": "missing",
-  "20261210044500": "ok",
-  "20261210050000": "ok",
   "20261210051500": "missing",
   "20261210060000": "ok",
   "20261210061500": "ok",
@@ -473,60 +462,21 @@
   "20261214013000": "ok",
   "20261214014500": "ok",
   "20261214020000": "ok",
-  "20261214021500": "ok"
+  "20261214021500": "ok",
+  "20261214023000": "ok",
+  "20261214024500": "ok",
+  "20261214030000": "ok",
+  "20261214031500": "ok",
+  "20261214033000": "ok",
+  "20261214034500": "ok",
+  "20261214040000": "ok",
+  "20261214041500": "ok",
+  "20261214043000": "missing",
+  "20261214044500": "missing",
+  "20261214050000": "missing",
+  "20261214051500": "missing"
  },
  "items": [
-  {
-   "title": "Russia hits Kyiv bridge, Dnipro in fresh missile strikes; Zelensky calls for G20 action",
-   "url": "https://www.moneycontrol.com/world/russia-hits-kyiv-bridge-dnipro-in-fresh-missile-strikes-zelensky-calls-for-g20-action-article-14101285.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T02:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T05:02:24.153Z",
-   "lastSeenAt": "2026-12-11T05:02:24.153Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
   {
    "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
    "url": "https://www.kyivpost.com/post/92673",
@@ -1446,198 +1396,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "US sees 'good chance' of announcing substantial completion of India trade deal at G20 Summit this week",
-   "url": "https://news.webindia123.com/news/Articles/World/20261212/4531919.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T17:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "prokerala.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.prokerala.com/news/articles/a1848197.html",
-     "published": null,
-     "seenByGdelt": "2026-12-12T17:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
-   "url": "https://www.hindustantimes.com/world-news/us-news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-101797098131735.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T17:58:00.000Z",
-   "seenByGdelt": "2026-12-12T19:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "institution",
-     "terms": [
-      "White House"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-13T08:27:21.088Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "wn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://article.wn.com/view/2026/12/12/White_House_reports_Trump_will_sign_trade_deal_with_Vietnam_/",
-     "published": null,
-     "seenByGdelt": "2026-12-13T00:45:00.000Z"
-    },
-    {
-     "publisher": "business-standard.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.business-standard.com/world-news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-126121300110_1.html",
-     "published": null,
-     "seenByGdelt": "2026-12-13T04:00:00.000Z"
-    },
-    {
-     "publisher": "wn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://article.wn.com/view/2026/12/13/Trump_to_sign_trade_deal_with_Vietnam_during_G20_summit_Whit_8/",
-     "published": null,
-     "seenByGdelt": "2026-12-13T18:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 3
-  },
-  {
-   "title": "Trump: Miami G20 visit: Trump confirms bilateral meeting with PM Modi, says India-US trade deal 'going fine' | India News",
-   "url": "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T18:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "indiatimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms",
-     "published": null,
-     "seenByGdelt": "2026-12-12T19:30:00.000Z"
-    },
-    {
-     "publisher": "newindianexpress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.newindianexpress.com/world/2026/Dec/12/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-modi-on-sidelines-of-g20-summit",
-     "published": null,
-     "seenByGdelt": "2026-12-12T20:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
   },
   {
    "title": "\"Close as it's ever been\": US Envoy Sergio Gor on India-US trade deal, says Trump \"big fan\" of PM Modi",
@@ -3216,7 +2974,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "thehindubusinessline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thehindubusinessline.com/news/trump-says-us-and-india-are-very-close-to-a-trade-deal/article71812606.ece",
+     "published": "2026-12-14T00:59:00.000Z",
+     "seenByGdelt": "2026-12-14T03:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold",
@@ -3281,7 +3050,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T02:12:55.422Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3305,17 +3074,81 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "indiatimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-negotiations-getting-very-close-says-trump/articleshow/136712747.cms",
+     "published": null,
+     "seenByGdelt": "2026-12-14T02:30:00.000Z"
+    },
+    {
+     "publisher": "indiatimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/trump-says-us-india-getting-very-close-to-trade-deal-ahead-of-bilateral-with-pm-modi-in-miami/articleshow/136713292.cms",
+     "published": null,
+     "seenByGdelt": "2026-12-14T02:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
   },
   {
-   "title": "Putin's war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy",
-   "url": "https://www.independent.co.uk/news/world/europe/putin-year-end-broadcast-news-conference-russia-ukraine-war-b3100828.html",
-   "publisher": "independent.co.uk",
+   "title": "'Very close': Trump signals US India trade deal breakthrough ahead of Miami G20 summit",
+   "url": "https://www.businesstoday.in/india/story/very-close-trump-signals-us-india-trade-deal-breakthrough-ahead-of-miami-g20-summit-572984-2026-12-14",
+   "publisher": "businesstoday.in",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-11T03:50:00.000Z",
-   "seenByGdelt": "2026-12-13T10:15:00.000Z",
+   "published": "2026-12-14T01:41:00.000Z",
+   "seenByGdelt": "2026-12-14T02:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine Weapons Row Shatters Italy's Anti-Meloni Alliance",
+   "url": "https://www.eurasiareview.com/14122026-ukraine-weapons-row-shatters-italys-anti-meloni-alliance/",
+   "publisher": "eurasiareview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T02:00:00.000Z",
+   "seenByGdelt": "2026-12-14T04:15:00.000Z",
    "matches": {
     "UKR": {
      "level": "country",
@@ -3325,24 +3158,113 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T10:49:00.767Z",
-   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "war"
+       "weapons"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "economy"
+       "alliance"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US Trade Deal Nears Completion as Trump and Modi Set to Meet at Miami G20 Summit",
+   "url": "https://openthemagazine.com/world/india-us-trade-deal-very-close-says-trump-ahead-of-meeting-with-pm-modi-at-miami-g20-summit",
+   "publisher": "openthemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T03:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "[News FAQ] Parallel command model emerges as option for post-OPCON US-Korea military alliance",
+   "url": "https://www.hani.co.kr/arti/english_edition/e_national/1291873.html",
+   "publisher": "hani.co.kr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T04:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "alliance"
       ]
      }
     ]
@@ -3389,6 +3311,51 @@
       "label": "Economic policy",
       "terms": [
        "energy security"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Daily Urges G20 to Defend Open Economy at Miami Summit",
+   "url": "https://econotimes.com/China-Daily-Urges-G20-to-Defend-Open-Economy-at-Miami-Summit-1786199",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T00:30:00.000Z",
+   "seenByGdelt": "2026-12-14T02:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
       ]
      }
     ]
@@ -3590,50 +3557,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "China is Modernizing its Military. U.S. Officials Acknowledge Technological Gap Is Closing.",
-   "url": "https://www.ibtimes.com/china-military-modernization-challenges-us-pacific-3810796",
-   "publisher": "ibtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T22:15:00.000Z",
-   "seenByGdelt": "2026-12-11T23:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T02:05:19.749Z",
-   "lastSeenAt": "2026-12-12T02:05:19.749Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -3929,50 +3852,6 @@
    "variantsTotal": 3
   },
   {
-   "title": "Deadly Russian strike hits Ukraine's Kyiv region after 16-missile barrage",
-   "url": "https://naharnet.com/stories/en/324368-deadly-russian-strike-hits-ukraine-s-kyiv-region-after-16-missile-barrage",
-   "publisher": "naharnet.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T14:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "U.S. confirms it is testing space-based weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial — Air Force Secretary says restraint is 'irresponsible' after China's kinetic test",
    "url": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
    "publisher": "tomshardware.com",
@@ -4019,50 +3898,6 @@
    }
   },
   {
-   "title": "US sends nuclear 'sniffer' plane to Europe after Russia blast",
-   "url": "https://article.wn.com/view/2026/12/12/US_sends_nuclear_sniffer_plane_to_Europe_after_Russia_blast/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T15:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "'Iran's oil is replaceable': Bessent says US blockade has cut off Iran's oil supply to China",
    "url": "https://www.moneycontrol.com/world/iran-s-oil-is-replaceable-bessent-says-us-blockade-has-cut-off-iran-s-oil-supply-to-china-article-14102422.html",
    "publisher": "moneycontrol.com",
@@ -4098,140 +3933,6 @@
       "label": "Security",
       "terms": [
        "blockade"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "What Ukraine is getting right about war fighting - and the U.S. military/political establishment is not.",
-   "url": "https://www.dailykos.com/stories/2026/12/12/800140904/community/what-ukraine-is-getting-right-about-war-fighting-and-the-military-establishment-is-not/",
-   "publisher": "dailykos.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T15:34:00.000Z",
-   "seenByGdelt": "2026-12-12T16:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian Defense Forces strike missile component manufacturing facility in Russia's Veliky Novgorod – General Staff",
-   "url": "https://en.interfax.com.ua/news/general/1251364.html",
-   "publisher": "interfax.com.ua",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T15:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump-Putin Ukraine Ceasefire: Russia Confirms New Year Truce as 25 December Pause Remains Unclear",
-   "url": "https://www.ibtimes.co.uk/kremlin-putin-proposed-ukraine-ceasefires-new-year-christmas-1838306",
-   "publisher": "ibtimes.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T15:46:00.000Z",
-   "seenByGdelt": "2026-12-12T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "truce"
       ]
      }
     ]
@@ -5223,7 +4924,7 @@
     }
    },
    "firstSeenAt": "2026-12-13T10:49:00.767Z",
-   "lastSeenAt": "2026-12-13T10:49:00.767Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6147,6 +5848,94 @@
    }
   },
   {
+   "title": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans",
+   "url": "https://fortune.com/2026/12/13/russia-budget-spending-prosthetics-medical-equipment-ukraine-war-veterans-casualties/",
+   "publisher": "fortune.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T00:12:00.000Z",
+   "seenByGdelt": "2026-12-14T04:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia And Ukraine To Observe Holiday Ceasefire, Undertake Prisoner Exchange - OpEd",
+   "url": "https://www.eurasiareview.com/14122026-russia-and-ukraine-to-observe-holiday-ceasefire-undertake-prisoner-exchange-oped/",
+   "publisher": "eurasiareview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T00:18:00.000Z",
+   "seenByGdelt": "2026-12-14T03:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Arab News | Trump urges respect for Putin as UK vows to confront Russia over Ukraine at G20",
    "url": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376",
    "publisher": "arabnews.com",
@@ -6276,7 +6065,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "freemalaysiatoday.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20",
+     "published": "2026-12-14T00:49:00.000Z",
+     "seenByGdelt": "2026-12-14T03:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Alabuga, Ghana's Russian jobs partner, is under US sanctions – Ghanamma.com",
@@ -6323,6 +6123,139 @@
    }
   },
   {
+   "title": "Russia to escalate Ukraine war, UK military chief warns",
+   "url": "https://www.newcastleherald.com.au/story/9408720/russia-to-escalate-ukraine-war-uk-military-chief-warns/",
+   "publisher": "newcastleherald.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T02:24:00.000Z",
+   "seenByGdelt": "2026-12-14T02:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe – BRFM",
+   "url": "https://www.brfm.net/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe/",
+   "publisher": "brfm.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T02:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan",
+   "url": "https://www.thenationalnews.com/news/us/2026/12/13/russia-wealth-fund-i20-ukraine-g20/",
+   "publisher": "thenationalnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T03:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctioned"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taipei military structure must be preserved: expert",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869379",
    "publisher": "taipeitimes.com",
@@ -6357,43 +6290,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
-   "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-tsm-is-one-of-the-most-interesting-trillion-dollar-picks-1876634/",
-   "publisher": "insidermonkey.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-11T03:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-11T05:02:24.153Z",
-   "lastSeenAt": "2026-12-11T05:02:24.153Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -7030,14 +6926,14 @@
    }
   },
   {
-   "title": "Taiwan NGO's policy recommendations included in WHO toolkit",
-   "url": "https://focustaiwan.tw/society/202612130010",
-   "publisher": "focustaiwan.tw",
+   "title": "Experts advise treatment models to help Taiwan's 100,000 alcoholics",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869448",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-13T11:11:00.000Z",
-   "seenByGdelt": "2026-12-13T12:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-14T03:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -7047,73 +6943,15 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T13:51:38.427Z",
-   "lastSeenAt": "2026-12-13T13:51:38.427Z",
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "2 cold fronts to bring chillier weather, rain to Taiwan next week",
-   "url": "https://focustaiwan.tw/society/202612130011",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T11:30:00.000Z",
-   "seenByGdelt": "2026-12-13T12:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T13:51:38.427Z",
-   "lastSeenAt": "2026-12-13T13:51:38.427Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Foreign residents share praise, concerns at Taipei Migrants Day event",
-   "url": "https://focustaiwan.tw/culture/202612130013",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T11:58:00.000Z",
-   "seenByGdelt": "2026-12-13T13:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T13:51:38.427Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -7377,6 +7215,71 @@
    }
   },
   {
+   "title": "Taiwan headline news - Focus Taiwan",
+   "url": "https://focustaiwan.tw/society/202612140002",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T02:08:00.000Z",
+   "seenByGdelt": "2026-12-14T03:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. dollar up in Taipei trading - Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612140003",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T02:14:00.000Z",
+   "seenByGdelt": "2026-12-14T03:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "DIGITIMES Insight: Taiwan's CCS expansion hinges on shared infrastructure as capture and transport investment lags",
    "url": "https://www.digitimes.com/news/a20261210PD224/taiwan-ccs-digitimes-investment-infrastructure.html",
    "publisher": "digitimes.com",
@@ -7483,6 +7386,35 @@
    },
    "firstSeenAt": "2026-12-14T02:12:55.422Z",
    "lastSeenAt": "2026-12-14T02:12:55.422Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Five Taiwan Hospital Services Show Why Carbon Accounting Choices Matter",
+   "url": "https://cedarnews.net/newstasks/1280029/five-taiwan-hospital-services-show-why-carbon/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T02:24:00.000Z",
+   "seenByGdelt": "2026-12-14T02:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T05:11:52.069Z",
    "relevance": {
     "score": 0,
     "tier": "other",
