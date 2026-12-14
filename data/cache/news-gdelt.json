@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T08:58:04.874Z",
- "checkedAt": "2026-12-14T08:58:04.874Z",
- "lastSuccessAt": "2026-12-14T08:58:04.874Z",
+ "generatedAt": "2026-12-14T11:22:05.083Z",
+ "checkedAt": "2026-12-14T11:22:05.083Z",
+ "lastSuccessAt": "2026-12-14T11:22:05.083Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 32,
-  "filteredOffTopic": 26,
-  "groupedDuplicates": 35,
-  "incidentalMentions": 22,
-  "sensationalStyle": 2,
+  "filteredOffTopic": 25,
+  "groupedDuplicates": 49,
+  "incidentalMentions": 32,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-14T08:58:04.874Z",
-   "lastSuccessAt": "2026-12-14T08:58:04.874Z",
+   "checkedAt": "2026-12-14T11:22:05.083Z",
+   "lastSuccessAt": "2026-12-14T11:22:05.083Z",
    "error": null,
-   "latestFile": "20261214090000",
-   "warning": "3 of 12 files could not be read this run"
+   "latestFile": "20261214113000"
   }
  },
  "files": {
-  "20261210090000": "ok",
-  "20261210091500": "ok",
-  "20261210093000": "ok",
-  "20261210094500": "ok",
-  "20261210100000": "ok",
-  "20261210101500": "ok",
-  "20261210103000": "missing",
-  "20261210104500": "missing",
-  "20261210110000": "missing",
   "20261210113000": "ok",
   "20261210114500": "ok",
   "20261210120000": "ok",
@@ -473,7 +463,17 @@
   "20261214081500": "ok",
   "20261214083000": "missing",
   "20261214084500": "missing",
-  "20261214090000": "missing"
+  "20261214090000": "missing",
+  "20261214091500": "ok",
+  "20261214093000": "ok",
+  "20261214094500": "ok",
+  "20261214100000": "ok",
+  "20261214101500": "ok",
+  "20261214103000": "ok",
+  "20261214104500": "ok",
+  "20261214110000": "ok",
+  "20261214111500": "ok",
+  "20261214113000": "ok"
  },
  "items": [
   {
@@ -962,6 +962,50 @@
    }
   },
   {
+   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
    "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
    "publisher": "channelnewsasia.com",
@@ -1322,50 +1366,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "India-US trade deal 'as close as it's ever been', announcement likely at G20: Sergio Gor",
-   "url": "https://www.newindianexpress.com/india/2026/Dec/12/india-us-trade-deal-as-close-as-its-ever-been-announcement-likely-at-g20-sergio-gor",
-   "publisher": "newindianexpress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T20:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T22:33:11.440Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "US signals possible India trade deal announcement at G20 summit in Miami",
@@ -3268,7 +3268,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3349,6 +3349,70 @@
    }
   },
   {
+   "title": "Russia 'almost certainly' behind state cyber attack on UK energy sector, Burnham says ahead of G20 summit",
+   "url": "https://www.lbc.co.uk/article/russia-behind-state-cyber-attack-uk-energy-burnham-putin-g20-5HjdpNN_2/",
+   "publisher": "lbc.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T07:13:00.000Z",
+   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyber attack"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "bbc.co.uk",
+     "publisherId": "gdelt",
+     "tier": "established",
+     "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0pt4h7g",
+     "published": null,
+     "seenByGdelt": "2026-12-14T10:45:00.000Z"
+    },
+    {
+     "publisher": "aa.com.tr",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://aa.com.tr/en/world/uk-says-russia-almost-certainly-behind-cyberattack-on-energy-sector/4157904",
+     "published": null,
+     "seenByGdelt": "2026-12-14T11:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
    "title": "PM Modi at Miami G20 Summit: Trump bilateral talks, India-US trade deal and Global South push in focus",
    "url": "http://www.africaleader.com/news/279502330/pm-modi-at-miami-g20-summit-trump-bilateral-talks-india-us-trade-deal-and-global-south-push-in-focus",
    "publisher": "africaleader.com",
@@ -3367,7 +3431,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3386,6 +3450,524 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian ship sanctioned for supporting military visits North Korea's Rason port",
+   "url": "https://www.nknews.org/pro/russian-ship-sanctioned-for-supporting-military-visits-north-koreas-rason-port/",
+   "publisher": "nknews.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:11:00.000Z",
+   "seenByGdelt": "2026-12-14T11:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctioned"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK accuses Russia's FSB of energy cyberattack, imposes sanctions on security unit",
+   "url": "https://www.orissapost.com/uk-accuses-russias-fsb-of-energy-cyberattack-imposes-sanctions-on-security-unit/",
+   "publisher": "orissapost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:41:00.000Z",
+   "seenByGdelt": "2026-12-14T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin 'not welcome' in UK, security minister says - as he confirms Russia will be sanctioned over 'destructive' energy cyber attack",
+   "url": "https://www.lbc.co.uk/article/putin-security-minister-russia-cyber-attack-5HjdpNk_2/",
+   "publisher": "lbc.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:55:00.000Z",
+   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyber attack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctioned"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions",
+   "url": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T09:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "EU clears major hurdle for 22nd Russia sanctions package ahead of Putin's G20 speech",
+   "url": "https://www.thenews.com.pk/latest/1427623-eu-clears-major-hurdle-for-22nd-russia-sanctions-package-ahead-of-putins-g20-speech",
+   "publisher": "thenews.com.pk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T09:16:00.000Z",
+   "seenByGdelt": "2026-12-14T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Britain Imposes Sanctions on Russian Spy Unit Linked to Cyberattacks on European Energy Infrastructure",
+   "url": "https://cedarnews.net/newstasks/1281350/britain-imposes-sanctions-russian-spy-unit-linked/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T09:52:00.000Z",
+   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattacks"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China opposes military threats, sanctions against Cuba: spokesperson",
+   "url": "http://en.people.cn/n3/2026/1214/c90000-20529256.html",
+   "publisher": "en.people.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "english.news.cn",
+     "publisherId": "gdelt",
+     "tier": "state",
+     "url": "https://english.news.cn/20261214/e0b9fe8adcf0486f9f1031da3d638695/c.html",
+     "published": null,
+     "seenByGdelt": "2026-12-14T10:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
+   "url": "http://www.wdtimes.com/news/world/mexico-and-the-us-push-for-an-interim-trade-deal-ahead-of-the-g20-summit/article_0eac5817-4a30-57cb-b364-aa1573a37686.html",
+   "publisher": "wdtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T10:00:00.000Z",
+   "seenByGdelt": "2026-12-14T10:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "winnipegfreepress.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/14/mexico-and-the-us-push-for-an-interim-trade-deal-ahead-of-the-g20-summit",
+     "published": "2026-12-14T10:01:00.000Z",
+     "seenByGdelt": "2026-12-14T11:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Chinese Foreign Ministry Warns NATO Against Fueling Confrontation in Arctic",
+   "url": "https://sputnikglobe.com/20261214/chinese-foreign-ministry-warns-nato-against-fueling-confrontation-in-arctic-1125241140.html",
+   "publisher": "sputnikglobe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "foreign ministry"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "UK Blames Russia's FSB for Cyberattack on Energy Sector, Imposes Sanctions",
+   "url": "https://www.deccanchronicle.com/world/uk-blames-russias-fsb-for-cyberattack-on-energy-sector-imposes-sanctions-2013764",
+   "publisher": "deccanchronicle.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "bgnes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.bgnes.com/politics/uk-sanctions-russia-s-fsb-over-cyberattack-on-british-energy-sector",
+     "published": null,
+     "seenByGdelt": "2026-12-14T11:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Czechia supports possible EU sanctions on recruiters for Russian army",
+   "url": "https://aa.com.tr/en/europe/czechia-supports-possible-eu-sanctions-on-recruiters-for-russian-army/4158205",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
       ]
      }
     ]
@@ -3528,50 +4110,6 @@
    },
    "source": {
     "tier": "unassessed"
-   }
-  },
-  {
-   "title": "South-east Asia data centre boom hit by US-China chip war",
-   "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
-   "publisher": "straitstimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T03:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T04:53:18.015Z",
-   "lastSeenAt": "2026-12-12T04:53:18.015Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
    }
   },
   {
@@ -3723,138 +4261,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "US battery probe poses new tariff threat for China and Asian suppliers",
-   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
-   "publisher": "nikkei.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T23:38:00.000Z",
-   "seenByGdelt": "2026-12-12T00:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T02:05:19.749Z",
-   "lastSeenAt": "2026-12-12T02:05:19.749Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US Commission Urges Washington to Press Beijing on Political Prisoners Ahead of G20",
-   "url": "https://www.theepochtimes.com/china/us-commission-urges-washington-to-press-beijing-on-political-prisoners-ahead-of-g20-6135922",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T00:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "institution",
-     "terms": [
-      "Beijing"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T02:05:19.749Z",
-   "lastSeenAt": "2026-12-12T02:05:19.749Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China Secretly Tried An American Scientist For Spying, Locked Out US Diplomats",
-   "url": "https://www.zerohedge.com/markets/china-secretly-tried-american-scientist-spying-locked-out-us-diplomats",
-   "publisher": "zerohedge.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T04:00:00.000Z",
-   "seenByGdelt": "2026-12-12T05:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T08:04:50.547Z",
-   "lastSeenAt": "2026-12-12T08:04:50.547Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomats"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -4251,333 +4657,6 @@
    }
   },
   {
-   "title": "Ukraine Says It Struck Russian Missile Plant",
-   "url": "https://politicalwire.com/2026/12/12/ukraine-says-it-struck-russian-missile-plant/",
-   "publisher": "politicalwire.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T18:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump raises his voice on the phone to Zelensky: \"Go to Moscow.\" No new missiles to Ukraine and peace agreement by January",
-   "url": "https://www.thevermilion.com/trump-raises-his-voice-on-the-phone-to-zelensky-go-to-moscow-no-new-missiles-to-ukraine-and-peace-agreement-by-january/article_23836/",
-   "publisher": "thevermilion.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T18:47:00.000Z",
-   "seenByGdelt": "2026-12-12T21:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Moscow"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T22:33:11.440Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Arab News | Ukraine's military says it struck an electronics plant in Russia's Novgorod region",
-   "url": "https://www.arabnews.com/world/ukraines-military-says-it-struck-an-electronics-plant-in-russias-novgorod-region-3016243",
-   "publisher": "arabnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T20:14:00.000Z",
-   "seenByGdelt": "2026-12-12T20:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T22:33:11.440Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks – Ya Libnan",
-   "url": "https://yalibnan.com/2026/12/12/trump-claims-putin-will-stop-escalating-ukraine-war-urges-zelensky-to-go-to-moscow-for-talks/",
-   "publisher": "yalibnan.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T21:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "institution",
-     "terms": [
-      "Moscow"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T22:33:11.440Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "dunyanews.tv",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://dunyanews.tv/en/World/988000-trump-claims-putin-will-stop-escalating-ukraine-war-urges-zelensky-",
-     "published": null,
-     "seenByGdelt": "2026-12-13T02:15:00.000Z"
-    },
-    {
-     "publisher": "freemalaysiatoday.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/13/trump-says-he-s-confident-putin-will-stop-escalating-ukraine-war",
-     "published": "2026-12-12T21:28:00.000Z",
-     "seenByGdelt": "2026-12-12T23:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
-   "url": "https://www.cbs58.com/news/ukraine-blames-russia-after-blast-kills-general-in-what-appears-to-be-one-of-the-highest-profile-assassinations-of-the-war",
-   "publisher": "cbs58.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T23:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T02:09:41.119Z",
-   "lastSeenAt": "2026-12-13T02:09:41.119Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainian drone strike kills man in Russia's Belgorod region",
-   "url": "https://news.az/news/ukrainian-drone-strike-kills-man-in-russias-belgorod-region",
-   "publisher": "news.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T23:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T02:09:41.119Z",
-   "lastSeenAt": "2026-12-13T02:09:41.119Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone strike"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia's War Empowers Ukrainian Women - Analysis",
-   "url": "https://www.eurasiareview.com/13122026-russias-war-empowers-ukrainian-women-analysis/",
-   "publisher": "eurasiareview.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T02:38:00.000Z",
-   "seenByGdelt": "2026-12-13T03:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T05:26:57.150Z",
-   "lastSeenAt": "2026-12-13T05:26:57.150Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China opposes US bill to ban Chinese vehicles through at least 2042, 'summons GM, other automakers'; Xi in Miami for G20",
    "url": "https://www.livemint.com/news/world/china-opposes-us-bill-to-ban-chinese-vehicles-through-at-least-2042-summons-gm-other-automakers-xi-in-miami-for-g20-11797123901164.html",
    "publisher": "livemint.com",
@@ -4614,94 +4693,6 @@
       "label": "Diplomacy",
       "terms": [
        "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine…Russia War… Evening Number 1,754….Serbia Massive Blast….",
-   "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1754-serbia-massive-blast/",
-   "publisher": "politicaldog101.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T03:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T05:26:57.150Z",
-   "lastSeenAt": "2026-12-13T05:26:57.150Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine…Russia War… Evening Number 1754",
-   "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1754/",
-   "publisher": "politicaldog101.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T03:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T05:26:57.150Z",
-   "lastSeenAt": "2026-12-13T05:26:57.150Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
       ]
      }
     ]
@@ -5157,50 +5148,6 @@
       "label": "Security",
       "terms": [
        "missiles",
-       "NATO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump's NATO dilemma: Permanent US base in Poland awaits final approval as Russia threat intensifies - London Business News",
-   "url": "https://londonlovesbusiness.com/trumps-nato-dilemma-permanent-us-base-in-poland-awaits-final-approval-as-russia-threat-intensifies/",
-   "publisher": "londonlovesbusiness.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T12:25:00.000Z",
-   "seenByGdelt": "2026-12-13T15:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T16:28:34.426Z",
-   "lastSeenAt": "2026-12-13T16:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
        "NATO"
       ]
      }
@@ -6363,6 +6310,603 @@
    }
   },
   {
+   "title": "Russia hits 4 vessels in Black Sea used for Ukraine military needs",
+   "url": "https://www.lbc.co.uk/article/russia-black-sea-ukraine-5HjdpNj_2/",
+   "publisher": "lbc.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:50:00.000Z",
+   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukrainian army strikes Russia's Belgorod region, killing two and injuring eight",
+   "url": "https://en.apa.az/cis-countries/ukrainian-army-strikes-russias-belgorod-region-killing-two-and-injuring-eight-542019",
+   "publisher": "en.apa.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T09:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+   "url": "https://en.apa.az/europe/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn-541999",
+   "publisher": "en.apa.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T09:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "warfare"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
+   "url": "http://www.reflector.com/news/national/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/article_85a05e38-d298-588a-a505-76baec4d5b55.html",
+   "publisher": "reflector.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T09:19:00.000Z",
+   "seenByGdelt": "2026-12-14T10:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "NATO",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "winnipegfreepress.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says",
+     "published": "2026-12-14T09:20:00.000Z",
+     "seenByGdelt": "2026-12-14T09:45:00.000Z"
+    },
+    {
+     "publisher": "abcnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+     "published": null,
+     "seenByGdelt": "2026-12-14T10:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
+   "title": "G20 Summit faces first-ever joint declaration failure as China, Brazil push back against US trade plan",
+   "url": "https://www.moneycontrol.com/world/g20-summit-faces-first-ever-joint-declaration-failure-as-china-brazil-push-back-against-us-trade-plan-article-14103303.html",
+   "publisher": "moneycontrol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T09:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump says US and China are discussing comprehensive trade deal",
+   "url": "https://econotimes.com/Trump-says-US-and-China-are-discussing-comprehensive-trade-deal-1786286",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T10:09:00.000Z",
+   "seenByGdelt": "2026-12-14T11:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK warns Russia may escalate Ukraine war, hybrid attacks in 2027",
+   "url": "https://www.orissapost.com/uk-warns-russia-may-escalate-ukraine-war-hybrid-attacks-in-2027/",
+   "publisher": "orissapost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T10:12:00.000Z",
+   "seenByGdelt": "2026-12-14T11:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "NVIDIA's China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip Profits For 2027",
+   "url": "https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/",
+   "publisher": "wccftech.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 showdown? Putin to skip Ukraine mention in speech, UK PM vows to confront Russia",
+   "url": "https://timesofindia.indiatimes.com/world/us/g20-showdown-putin-to-skip-ukraine-mention-in-speech-uk-pm-vows-to-confront-russia/articleshow/136724048.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian envoy says he meets US officials on sidelines of G20 summit",
+   "url": "https://aa.com.tr/en/americas/russian-envoy-says-he-meets-us-officials-on-sidelines-of-g20-summit/4158041",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "envoy",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine: New EU Sanctions Against Russia: \"Extended for Up to 3 Years.\" Europe Bans Entry for Moscow-Backed Fighters • Vivere San Benedetto",
+   "url": "https://www.viveresanbenedetto.it/altrigiornali/7/230523-2026",
+   "publisher": "viveresanbenedetto.it",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "What are Russia and the US discussing behind the closed doors of the G20? - Dmitriev revelation on secret contacts in Miami",
+   "url": "https://www.bankingnews.gr/diethni/articles/916928/what-are-russia-and-the-us-discussing-behind-the-closed-doors-of-the-g20-dmitriev-revelation-on-secret-contacts-in-miami",
+   "publisher": "bankingnews.gr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Caught off guard: Russia outmatches the military power of the entire West - Ukraine heads to Africa, NATO fears the Arctic",
+   "url": "https://www.bankingnews.gr/diethni/articles/916936/caught-off-guard-russia-outmatches-the-military-power-of-the-entire-west-ukraine-heads-to-africa-nato-fears-the-arctic",
+   "publisher": "bankingnews.gr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "NATO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taipei military structure must be preserved: expert",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869379",
    "publisher": "taipeitimes.com",
@@ -6397,50 +6941,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Can hurting China's economy save Taiwan?",
-   "url": "https://cedarnews.net/newstasks/1268012/can-hurting-chinas-economy-save-taiwan/",
-   "publisher": "cedarnews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T09:05:00.000Z",
-   "seenByGdelt": "2026-12-11T09:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "economy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -6751,34 +7251,34 @@
    }
   },
   {
-   "title": "APO Group - Africa Newsroom / Press release | Liberia: Ambassador Yin Chengwu Hosts Reception for China Human Resources Program Trainees",
-   "url": "https://www.africa-newsroom.com/press/liberia-ambassador-yin-chengwu-hosts-reception-for-china-human-resources-program-trainees",
-   "publisher": "africa-newsroom.com",
+   "title": "Taiwan-South Korea startup collab extends AI supply chain into computing power, smart manufacturing",
+   "url": "https://www.digitimes.com/news/a20261214PD230/taiwan-startup-smart-manufacturing-supply-chain-market.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-14T08:00:00.000Z",
+   "seenByGdelt": "2026-12-14T10:45:00.000Z",
    "matches": {
-    "CHN": {
+    "TWN": {
      "level": "country",
      "terms": [
-      "China"
+      "Taiwan"
      ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
    "relevance": {
     "score": 3,
     "tier": "high",
     "topics": [
      {
-      "id": "diplomacy",
-      "label": "Diplomacy",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "ambassador"
+       "supply chain"
       ]
      }
     ]
@@ -6822,64 +7322,6 @@
    },
    "source": {
     "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Winter blooms - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869406",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T21:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "EDITORIAL CARTOON - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869411",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T21:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
    }
   },
   {
@@ -6967,93 +7409,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Higher Open Predicted For Taiwan Stock Market",
-   "url": "https://www.rttnews.com/3722842/higher-open-predicted-for-taiwan-stock-market.aspx",
-   "publisher": "rttnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T00:32:00.000Z",
-   "seenByGdelt": "2026-12-14T01:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T02:12:55.422Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan shares open higher - Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612140001",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T01:06:00.000Z",
-   "seenByGdelt": "2026-12-14T02:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T02:12:55.422Z",
-   "lastSeenAt": "2026-12-14T02:12:55.422Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan headline news - Focus Taiwan",
-   "url": "https://focustaiwan.tw/society/202612140002",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T02:08:00.000Z",
-   "seenByGdelt": "2026-12-14T03:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T05:11:52.069Z",
-   "lastSeenAt": "2026-12-14T05:11:52.069Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -7575,6 +7930,205 @@
    },
    "source": {
     "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "taiwansun.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.taiwansun.com/news/279502539/new-delhi-taipei-direct-flights-resume-after-6-years-5-things-to-do-in-taiwan",
+     "published": null,
+     "seenByGdelt": "2026-12-14T09:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "U.S. dollar closes lower on Taipei forex market",
+   "url": "https://focustaiwan.tw/business/202612140012",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T08:26:00.000Z",
+   "seenByGdelt": "2026-12-14T11:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan shares end higher but retreat from intraday highs amid AI concerns",
+   "url": "https://focustaiwan.tw/business/202612140015",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T09:56:00.000Z",
+   "seenByGdelt": "2026-12-14T11:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Jolin Tsai's 2027 Taipei Dome concert tickets sell out",
+   "url": "https://focustaiwan.tw/culture/202612140017",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T10:36:00.000Z",
+   "seenByGdelt": "2026-12-14T11:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Morris Chang flags Taiwan power concerns: can grid expansion keep pace with AI chip growth?",
+   "url": "https://www.digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan-growth-expansion.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T10:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Office of Tibet in Taiwan Organises Commemorative Banquet on the 37th Anniversary of His Holiness the Dalai Lama's Nobel Peace Prize – Central Tibetan Administration",
+   "url": "https://tibet.net/office-of-tibet-in-taiwan-organises-commemorative-banquet-on-the-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/",
+   "publisher": "tibet.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T11:10:00.000Z",
+   "seenByGdelt": "2026-12-14T11:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "'Fake News': BJP Hits Out At Congress Over Red Carpet Row During PM's US Visit",
+   "url": "https://www.dailyexcelsior.com/fake-news-bjp-hits-out-at-congress-over-red-carpet-row-during-pms-us-visit/",
+   "publisher": "dailyexcelsior.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T11:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "red carpet"
+    ]
    }
   },
   {
@@ -7603,7 +8157,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T08:58:04.874Z",
-   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7653,6 +8207,41 @@
     "group": "entertainment",
     "terms": [
      "box office"
+    ]
+   }
+  },
+  {
+   "title": "State giant set to acquire key stake in BP's US onshore gas asset",
+   "url": "https://www.upstreamonline.com/finance/state-giant-set-to-acquire-key-stake-in-bp-s-us-onshore-gas-asset/2-1-2088193",
+   "publisher": "upstreamonline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T06:30:00.000Z",
+   "seenByGdelt": "2026-12-14T10:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T11:22:05.083Z",
+   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stake in"
     ]
    }
   },
@@ -8482,41 +9071,6 @@
    }
   },
   {
-   "title": "Niger acts against Chinese firms after dispute over earnings distribution: Report",
-   "url": "https://ianslive.in/niger-acts-against-chinese-firms-after-dispute-over-earnings-distribution-report--20261212155050",
-   "publisher": "ianslive.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T11:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T13:47:39.162Z",
-   "lastSeenAt": "2026-12-12T13:47:39.162Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "earnings"
-    ]
-   }
-  },
-  {
    "title": "U.S. Spot Bitcoin ETFs Post $571.3M Net Inflows; Ether ETFs Record $21.7M Net Outflows",
    "url": "https://econotimes.com/U-S-Spot-Bitcoin-ETFs-Post-571-3M-Net-Inflows-Ether-ETFs-Record-21-7M-Net-Outflows-1785985",
    "publisher": "econotimes.com",
@@ -8620,42 +9174,6 @@
     "group": "entertainment",
     "terms": [
      "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Gunman bearing a swastika kills 1 at US mosque in Wisconsin, is then shot dead - World",
-   "url": "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead",
-   "publisher": "dawn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T10:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T10:39:19.728Z",
-   "lastSeenAt": "2026-12-12T10:39:19.728Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "shot dead"
     ]
    }
   }
