@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T05:11:52.069Z",
- "checkedAt": "2026-12-14T05:11:52.069Z",
- "lastSuccessAt": "2026-12-14T05:11:52.069Z",
+ "generatedAt": "2026-12-14T08:58:04.874Z",
+ "checkedAt": "2026-12-14T08:58:04.874Z",
+ "lastSuccessAt": "2026-12-14T08:58:04.874Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 30,
-  "filteredOffTopic": 24,
-  "groupedDuplicates": 12,
-  "incidentalMentions": 8,
-  "sensationalStyle": 0,
+  "filteredNotices": 32,
+  "filteredOffTopic": 26,
+  "groupedDuplicates": 35,
+  "incidentalMentions": 22,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,27 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-14T05:11:52.069Z",
-   "lastSuccessAt": "2026-12-14T05:11:52.069Z",
+   "checkedAt": "2026-12-14T08:58:04.874Z",
+   "lastSuccessAt": "2026-12-14T08:58:04.874Z",
    "error": null,
-   "latestFile": "20261214051500",
-   "warning": "4 of 12 files could not be read this run"
+   "latestFile": "20261214090000",
+   "warning": "3 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261210051500": "missing",
-  "20261210060000": "ok",
-  "20261210061500": "ok",
-  "20261210063000": "ok",
-  "20261210064500": "ok",
-  "20261210070000": "ok",
-  "20261210071500": "ok",
-  "20261210073000": "ok",
-  "20261210074500": "ok",
-  "20261210080000": "ok",
-  "20261210081500": "ok",
-  "20261210083000": "ok",
-  "20261210084500": "ok",
   "20261210090000": "ok",
   "20261210091500": "ok",
   "20261210093000": "ok",
@@ -474,18 +461,30 @@
   "20261214043000": "missing",
   "20261214044500": "missing",
   "20261214050000": "missing",
-  "20261214051500": "missing"
+  "20261214051500": "missing",
+  "20261214061500": "ok",
+  "20261214063000": "ok",
+  "20261214064500": "ok",
+  "20261214070000": "ok",
+  "20261214071500": "ok",
+  "20261214073000": "ok",
+  "20261214074500": "ok",
+  "20261214080000": "ok",
+  "20261214081500": "ok",
+  "20261214083000": "missing",
+  "20261214084500": "missing",
+  "20261214090000": "missing"
  },
  "items": [
   {
-   "title": "US Embassy Shifts to Remote Work as Ukraine Reports Russian Missile Launch",
-   "url": "https://www.kyivpost.com/post/92673",
-   "publisher": "kyivpost.com",
+   "title": "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi",
+   "url": "https://www.hindustantimes.com/world-news/iran-wont-bow-to-us-sanctions-blockade-says-foreign-minister-abbas-araghchi-101797228070169.html",
+   "publisher": "hindustantimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-11T08:12:00.000Z",
-   "seenByGdelt": "2026-12-11T11:00:00.000Z",
+   "published": "2026-12-14T06:06:00.000Z",
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -493,40 +492,33 @@
       "US"
      ],
      "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
-    "score": 8,
+    "score": 10,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "missile"
+       "blockade"
       ]
      },
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "embassy"
+       "foreign minister"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
       ]
      }
     ]
@@ -534,124 +526,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "China confirms Xi's G20 trip, declines to say if trade truce with the US will be extended | Nation/World",
-   "url": "http://www.gazettextra.com/news/nation_world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_96c05521-b934-58e5-9c35-43acca7b0d8c.html",
-   "publisher": "gazettextra.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-11T08:30:00.000Z",
-   "seenByGdelt": "2026-12-11T09:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-11T11:00:12.063Z",
-   "lastSeenAt": "2026-12-11T11:00:12.063Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "goskagit.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.goskagit.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d74a261f-37db-5b48-ad6e-2bf7d045c815.html",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T09:00:00.000Z"
-    },
-    {
-     "publisher": "thegazette.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.thegazette.com/news/world/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_d7118344-5012-5bce-8329-bb17fbaf89e2.html",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T09:15:00.000Z"
-    },
-    {
-     "publisher": "2news.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.2news.com/news/national/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_dbf7e0c3-f424-583f-b29f-764ee47ef346.html",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T10:30:00.000Z"
-    },
-    {
-     "publisher": "messenger-inquirer.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.messenger-inquirer.com/ap/ap_international_news/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_7acd12e1-b185-560d-8730-87710478782b.html",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T09:15:00.000Z"
-    },
-    {
-     "publisher": "winknews.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.winknews.com/news/international/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us/article_f005c05a-82c2-533b-9954-7ce31001b860.html",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T10:00:00.000Z"
-    },
-    {
-     "publisher": "wsls.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.wsls.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended/",
-     "published": "2026-12-11T08:30:00.000Z",
-     "seenByGdelt": "2026-12-11T09:00:00.000Z"
-    },
-    {
-     "publisher": "winnipegfreepress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.winnipegfreepress.com/business/2026/12/11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
-     "published": "2026-12-11T08:31:00.000Z",
-     "seenByGdelt": "2026-12-11T09:30:00.000Z"
-    },
-    {
-     "publisher": "abcnews.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://abcnews.com/Business/wireStory/china-confirms-xis-g20-trip-declines-trade-truce-138840211",
-     "published": null,
-     "seenByGdelt": "2026-12-11T10:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 21
   },
   {
    "title": "China, U.S. hold military talks in Beijing ahead of G20 summit",
@@ -1036,6 +910,58 @@
    }
   },
   {
+   "title": "Russia's War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters",
+   "url": "https://www.rferl.org/a/trump-xi-putin-g20-miami-doral-ukraine-russia/33919251.html",
+   "publisher": "rferl.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T05:00:00.000Z",
+   "seenByGdelt": "2026-12-14T06:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomatic",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "China says Xi to attend G20, tight-lipped on trade truce extension",
    "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316",
    "publisher": "channelnewsasia.com",
@@ -1396,149 +1322,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "\"Close as it's ever been\": US Envoy Sergio Gor on India-US trade deal, says Trump \"big fan\" of PM Modi",
-   "url": "http://www.calcuttanews.net/news/279500233/close-as-it-ever-been-us-envoy-sergio-gor-on-india-us-trade-deal-says-trump-big-fan-of-pm-modi",
-   "publisher": "calcuttanews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T22:33:11.440Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India, US may announce 'substantial completion' of trade deal at G20 meet in Miami",
-   "url": "https://www.tribuneindia.com/news/india/india-us-may-announce-substantial-completion-of-trade-deal-at-g20-meet-in-miami/",
-   "publisher": "tribuneindia.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T19:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "deccanchronicle.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.deccanchronicle.com/nation/india-us-may-announce-near-completion-of-trade-deal-at-g20-2013398",
-     "published": null,
-     "seenByGdelt": "2026-12-12T19:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "India, US May Announce Major Trade Deal Progress on G20 Sidelines: Official",
-   "url": "https://www.deccanchronicle.com/news/current-affairs/india-us-may-announce-major-trade-deal-progress-on-g20-sidelines-official-2013330",
-   "publisher": "deccanchronicle.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T19:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-13T08:27:21.088Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "India-US trade deal 'as close as it's ever been', announcement likely at G20: Sergio Gor",
@@ -2348,7 +2131,7 @@
     }
    },
    "firstSeenAt": "2026-12-13T16:28:34.426Z",
-   "lastSeenAt": "2026-12-13T16:28:34.426Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -2795,9 +2578,17 @@
      "url": "https://www.bordermail.com.au/story/9408338/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/",
      "published": "2026-12-13T20:37:00.000Z",
      "seenByGdelt": "2026-12-13T21:00:00.000Z"
+    },
+    {
+     "publisher": "bdnews24.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://bdnews24.com/world/fbbvgek92m",
+     "published": "2026-12-14T04:34:00.000Z",
+     "seenByGdelt": "2026-12-14T06:15:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "U.S.-Cuba Negotiations Deemed a Failure; Analyst Suggests Limited Military Action",
@@ -3032,6 +2823,50 @@
    }
   },
   {
+   "title": "Mexico echoes US in playing down prospects for trade deal at G20",
+   "url": "https://www.yumasun.com/news/national_news/mexico-echoes-us-in-playing-down-prospects-for-trade-deal-at-g20/article_c90f92ee-7202-5c23-948f-9f1e81dc871f.html",
+   "publisher": "yumasun.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T00:51:00.000Z",
+   "seenByGdelt": "2026-12-14T07:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Trump says India-US bilateral trade deal negotiations getting",
    "url": "http://www.bignewsnetwork.com/news/279501869/trump-says-india-us-bilateral-trade-deal-negotiations-getting-very-close",
    "publisher": "bignewsnetwork.com",
@@ -3091,9 +2926,17 @@
      "url": "https://timesofindia.indiatimes.com/business/india-business/trump-says-us-india-getting-very-close-to-trade-deal-ahead-of-bilateral-with-pm-modi-in-miami/articleshow/136713292.cms",
      "published": null,
      "seenByGdelt": "2026-12-14T02:30:00.000Z"
+    },
+    {
+     "publisher": "webindia123.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://news.webindia123.com/news/Articles/World/20261214/4532312.html",
+     "published": null,
+     "seenByGdelt": "2026-12-14T07:15:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 3
   },
   {
    "title": "'Very close': Trump signals US India trade deal breakthrough ahead of Miami G20 summit",
@@ -3274,6 +3117,284 @@
    }
   },
   {
+   "title": "Getting very...: Trump on India-US trade deal ahead of Modi meet at G20",
+   "url": "https://www.rediff.com/news/report/getting-very-trump-on-india-us-trade-deal-ahead-of-modi-meet-at-g20/20261214.htm",
+   "publisher": "rediff.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T04:47:00.000Z",
+   "seenByGdelt": "2026-12-14T06:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump-Xi meeting, Iran war, Ukraine: 5 key flashpoints at G20 summit",
+   "url": "https://www.hindustantimes.com/world-news/trump-xi-meeting-iran-war-ukraine-nvidia-5-key-flashpoints-at-g20-summit-101797227356791.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T05:54:00.000Z",
+   "seenByGdelt": "2026-12-14T07:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 Miami: India-US trade deal expected as Modi-Trump hold talks",
+   "url": "https://organiser.org/2026/12/14/432428/world/g20-summit-india-us-trade-deal-expected-as-modi-trump-hold-talks-new-delhi-to-pitch-energy-ai-global-south-growth/",
+   "publisher": "organiser.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T06:50:00.000Z",
+   "seenByGdelt": "2026-12-14T07:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK sanctions Russian spies over cyber attack on energy sector",
+   "url": "https://www.yourlocalguardian.co.uk/news/national/26814663.uk-sanctions-russian-spies-cyber-attack-energy-sector/",
+   "publisher": "yourlocalguardian.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T07:01:00.000Z",
+   "seenByGdelt": "2026-12-14T07:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyber attack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "dailymail.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html",
+     "published": "2026-12-14T07:00:00.000Z",
+     "seenByGdelt": "2026-12-14T07:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Ukraine War, Day 1,754: Zelensky to G20 - Stand Up to Putin",
+   "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-to-g20-stand-up-to-putin/",
+   "publisher": "eaworldview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T07:12:00.000Z",
+   "seenByGdelt": "2026-12-14T07:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "PM Modi at Miami G20 Summit: Trump bilateral talks, India-US trade deal and Global South push in focus",
+   "url": "http://www.africaleader.com/news/279502330/pm-modi-at-miami-g20-summit-trump-bilateral-talks-india-us-trade-deal-and-global-south-push-in-focus",
+   "publisher": "africaleader.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T07:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "bilateral",
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Russian Foreign Minister Lavrov arrives in Miami for G20 Summit with trade, energy security, AI as top agenda",
    "url": "http://www.bignewsnetwork.com/news/279501697/russian-foreign-minister-lavrov-arrives-in-miami-for-g20-summit-with-trade-energy-security-ai-as-top-agenda",
    "publisher": "bignewsnetwork.com",
@@ -3348,6 +3469,51 @@
       "label": "Diplomacy",
       "terms": [
        "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "economy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Kremlin envoy says G20 seeking investment in Russian economy",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/kremlin-envoy-says-at-g20-seeking-investment-in-russian-economy",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T07:12:00.000Z",
+   "seenByGdelt": "2026-12-14T08:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 6,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "envoy",
        "G20"
       ]
      },
@@ -3942,51 +4108,6 @@
    }
   },
   {
-   "title": "Russia launches coordinated strike on Ukraine's military-industrial complex: missile plants, power grid and transport links targeted – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-12-russia-launches-strike-on-ukraines-military-complex.html",
-   "publisher": "naturalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T16:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T16:31:19.002Z",
-   "lastSeenAt": "2026-12-12T16:31:19.002Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military",
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China's expanding economic retaliation toolkit raises risks for US supply chains: Report",
    "url": "http://www.austinglobe.com/news/279499932/china-expanding-economic-retaliation-toolkit-raises-risks-for-us-supply-chains-report",
    "publisher": "austinglobe.com",
@@ -4040,94 +4161,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "'Like a horror film': Ukrainian teacher loses hand after surviving Russian bus strike as drone attacks kill 27",
-   "url": "https://www.lbc.co.uk/article/like-a-horror-film-ukrainian-teacher-loses-hand-after-surviving-russian-bus-stri-5HjdpLX_2/",
-   "publisher": "lbc.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T17:07:00.000Z",
-   "seenByGdelt": "2026-12-12T19:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-12T19:41:13.608Z",
-   "lastSeenAt": "2026-12-12T19:41:13.608Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "drone attacks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
-   "url": "https://www.wfae.org/world/2026-12-12/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
-   "publisher": "wfae.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T17:35:00.000Z",
-   "seenByGdelt": "2026-12-12T23:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T02:09:41.119Z",
-   "lastSeenAt": "2026-12-13T05:26:57.150Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomats"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Dual U.S.-Ecuadorian Citizen Charged With Providing Defense Services to Chinese Military, Money Laundering",
@@ -5757,7 +5790,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "cyprus-mail.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://cyprus-mail.com/2026/12/14/burnham-says-he-will-confront-russias-invasion-of-ukraine-at-g20",
+     "published": "2026-12-14T05:58:00.000Z",
+     "seenByGdelt": "2026-12-14T07:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Ukraine supports a holiday cease fire in war with Russia",
@@ -5977,7 +6021,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "thefrontierpost.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://thefrontierpost.com/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20/",
+     "published": null,
+     "seenByGdelt": "2026-12-14T07:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "US, China leaders to meet as trade truce deadline nears | Hellenic Shipping News Worldwide",
@@ -6074,9 +6129,17 @@
      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20",
      "published": "2026-12-14T00:49:00.000Z",
      "seenByGdelt": "2026-12-14T03:45:00.000Z"
+    },
+    {
+     "publisher": "timesofmalta.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://timesofmalta.com/article/trump-urges-respect-putin-uk-vows-call-out-russia-g20.1138541",
+     "published": "2026-12-14T05:44:00.000Z",
+     "seenByGdelt": "2026-12-14T08:15:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "Alabuga, Ghana's Russian jobs partner, is under US sanctions – Ghanamma.com",
@@ -6148,7 +6211,7 @@
     }
    },
    "firstSeenAt": "2026-12-14T05:11:52.069Z",
-   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6253,6 +6316,50 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Bulgaria Allocated $1.5Bln to Kiev Since 2022 - Russian Ambassador",
+   "url": "https://sputnikglobe.com/20261214/bulgaria-allocated-15bln-to-ukraine-since-2022---russian-ambassador-1125240521.html",
+   "publisher": "sputnikglobe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T07:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kiev"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
    }
   },
   {
@@ -6607,43 +6714,14 @@
    }
   },
   {
-   "title": "TSMC market share rises to 74% - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
-   "publisher": "taipeitimes.com",
+   "title": "Global aerospace supply chain recovery remains elusive as Taiwan firms seek new opportunities",
+   "url": "https://www.digitimes.com/news/a20261214PD223/supply-chain-demand-taiwan-recovery-aircraft.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Reconnecting Taiwan and India - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869408",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -6653,55 +6731,71 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "supply chain"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
-   "title": "Voters put pressure on legislature - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869409",
-   "publisher": "taipeitimes.com",
+   "title": "APO Group - Africa Newsroom / Press release | Liberia: Ambassador Yin Chengwu Hosts Reception for China Human Resources Program Trainees",
+   "url": "https://www.africa-newsroom.com/press/liberia-ambassador-yin-chengwu-hosts-reception-for-china-human-resources-program-trainees",
+   "publisher": "africa-newsroom.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
+   "seenByGdelt": "2026-12-14T08:00:00.000Z",
    "matches": {
-    "TWN": {
-     "level": "institution",
+    "CHN": {
+     "level": "country",
      "terms": [
-      "Taipei"
+      "China"
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
-   "title": "Notes from Central Taiwan: Taiwan, Sakhalin and the threat to Japan on two fronts",
-   "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/14/2003869415",
-   "publisher": "taipeitimes.com",
+   "title": "Taiwan cuts 2027 EV subsidies by nearly 90% as local industry races to catch up",
+   "url": "https://www.digitimes.com/news/a20261214PD228/subsidies-taiwan-budget-2026-2027.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -6711,73 +6805,23 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "subsidies"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Taiwan acknowledged in WHO report - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869431",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Taipei MRT issues fines for eating and drinking",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869434",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T17:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
@@ -6839,93 +6883,6 @@
    }
   },
   {
-   "title": "AI's financial risks revealed - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/14/2003869412",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T21:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Taiwanese nonagenarian completes senior fitness challenge",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869439",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T21:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Welcome party - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869441",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T21:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Experts advise treatment models to help Taiwan's 100,000 alcoholics",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869448",
    "publisher": "taipeitimes.com",
@@ -6955,50 +6912,14 @@
    }
   },
   {
-   "title": "China's New Attack Drones Could Overwhelm Taiwan's Air Defenses, Experts Warn",
-   "url": "https://www.theepochtimes.com/china/chinas-new-attack-drones-could-overwhelm-taiwans-air-defenses-experts-warn-6136115",
-   "publisher": "theepochtimes.com",
+   "title": "Taiwan extends condolences after Gansu quake",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869451",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-13T19:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Epoch Times Editor Honored in Taiwan for Book on Forced Organ Harvesting",
-   "url": "https://www.theepochtimes.com/china/epoch-times-editor-honored-in-taiwan-for-book-on-forced-organ-harvesting-6136377",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T19:15:00.000Z",
+   "seenByGdelt": "2026-12-14T08:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -7008,134 +6929,26 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T19:40:11.289Z",
-   "lastSeenAt": "2026-12-13T19:40:11.289Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "《TAIPEI TIMES》 US to review China early-warning monitoring: report - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5671812",
-   "publisher": "ltn.com.tw",
+   "title": "Taipei keeping contact on arms sales ahead of Trump-Xi talks",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869452",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-13T20:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Funding rules tightened amid KMT's China visit issue - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5671813",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Taiwan acknowledged in WHO report - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5671814",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Lai praises the contributions of immigrants - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5671815",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:15:00.000Z",
+   "seenByGdelt": "2026-12-14T08:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "institution",
@@ -7145,15 +6958,15 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -7422,6 +7235,425 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan eyes exchanges with Czech Republic on mountain, forest management",
+   "url": "https://focustaiwan.tw/society/202612140005",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T04:25:00.000Z",
+   "seenByGdelt": "2026-12-14T06:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ex-president urges Taiwan, Japan, US to jointly protect undersea cables",
+   "url": "https://focustaiwan.tw/politics/202612140006",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T04:57:00.000Z",
+   "seenByGdelt": "2026-12-14T06:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Representative Kalsang Gyaltsen Bawa Pays a Courtesy Call on Taiwan's Deputy Minister of Foreign Affairs, Hon'ble François Chihchung WU – Central Tibetan Administration",
+   "url": "https://tibet.net/representative-kalsang-gyaltsen-bawa-pays-a-courtesy-call-on-taiwans-deputy-minister-of-foreign-affairs-honble-francois-chihchung-wu/",
+   "publisher": "tibet.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T05:46:00.000Z",
+   "seenByGdelt": "2026-12-14T07:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China to open new Xiamen airport just across from Taiwan in January",
+   "url": "https://www.asiaone.com/china/china-open-new-xiamen-airport-just-across-taiwan-january",
+   "publisher": "asiaone.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-14T06:16:00.000Z",
+   "seenByGdelt": "2026-12-14T07:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "AI server tracker: Taiwan's BMC, optics and power suppliers top 2025 sales a month early",
+   "url": "https://www.digitimes.com/news/a20261211VL211/bmc-optics-power-supply-revenue-2026.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan to enter quantum computing PoC phase with algorithms",
+   "url": "https://www.digitimes.com/news/a20261214PD208/taiwan-quantum-computing-nstc-quantum-technology.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan pushes back on Lutnick: TSMC and govt share mutually beneficial ties",
+   "url": "https://www.digitimes.com/news/a20261214PD214/government-tsmc-taiwan-investment-ceo.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan LCD capacity cuts fuel OLED shift amid polarized demand and China expansion",
+   "url": "https://www.digitimes.com/news/a20261214PD216/demand-display-capacity-lcd-taiwan.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Foxconn sees Level 4 autonomous driving nearing maturity, urges Taiwan suppliers to compete on value",
+   "url": "https://www.digitimes.com/news/a20261214PD226/autonomous-driving-foxconn-taiwan-technology-tesla.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan's, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead",
+   "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T06:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "New DelhiTaipei direct flights resume after 6 years: 5 things to do in Taiwan",
+   "url": "https://news.webindia123.com/news/Articles/World/20261214/4532418.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T07:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "\"Steady erosion of stature of PMO\": Pawan Khera questions lack of red carpet for PM Modi in US, contrasts it with welcome for Chinese President",
+   "url": "https://news.webindia123.com/news/Articles/India/20261214/4532363.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T07:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "red carpet"
+    ]
+   }
+  },
+  {
+   "title": "China Box Office: 'Karry Wang's Concert' Tops Chart",
+   "url": "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/",
+   "publisher": "variety.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-14T07:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-14T08:58:04.874Z",
+   "lastSeenAt": "2026-12-14T08:58:04.874Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "box office"
+    ]
    }
   },
   {
@@ -8424,78 +8656,6 @@
     "group": "local",
     "terms": [
      "shot dead"
-    ]
-   }
-  },
-  {
-   "title": "Gunman bearing swastika kills 1 at US Islamic centre before being shot dead",
-   "url": "https://www.channelnewsasia.com/world/us-gunman-swastika-milwaukee-islamic-centre-6711411",
-   "publisher": "channelnewsasia.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-12T06:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-12T08:04:50.547Z",
-   "lastSeenAt": "2026-12-12T08:04:50.547Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "shot dead"
-    ]
-   }
-  },
-  {
-   "title": "Both sides are home: Vietnamese-Taiwanese singer Dao Tu A1J explores cross-cultural identity",
-   "url": "https://focustaiwan.tw/culture/202612120004",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T06:24:00.000Z",
-   "seenByGdelt": "2026-12-12T09:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwanese"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-12T10:39:19.728Z",
-   "lastSeenAt": "2026-12-12T10:39:19.728Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "singer"
     ]
    }
   }
