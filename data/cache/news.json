@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-14T19:41:48.882Z",
+  "checkedAt": "2026-12-15T01:58:22.229Z",
   "lastSuccessAt": "2026-12-14T19:43:26.270Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
-      "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-14T14:14:11.624Z",
-      "checkedAt": "2026-12-14T19:46:07.280Z",
+      "checkedAt": "2026-12-15T02:00:54.051Z",
       "articles": [
         {
           "title": "A 116 - year - old Pennsylvania woman has been named the world oldest person",
@@ -182,7 +182,7 @@
       "attempted": true,
       "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-12T19:33:34.624Z",
-      "checkedAt": "2026-12-14T19:43:01.823Z",
+      "checkedAt": "2026-12-15T01:59:31.358Z",
       "articles": [
         {
           "title": "Strong global ties vital to protect Malaysia interests , says PM Anwar",
@@ -350,9 +350,9 @@
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-14T14:13:22.089Z",
-      "checkedAt": "2026-12-14T19:44:49.816Z",
+      "checkedAt": "2026-12-15T02:00:54.050Z",
       "articles": [
         {
           "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
@@ -518,11 +518,11 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-14T19:43:26.270Z",
-      "checkedAt": "2026-12-14T19:43:26.270Z",
+      "checkedAt": "2026-12-15T02:00:54.051Z",
       "articles": [
         {
           "title": "The Latest : World leaders begin first session of G20 summit",
@@ -692,7 +692,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-14T14:15:09.698Z",
-      "checkedAt": "2026-12-14T19:46:07.280Z",
+      "checkedAt": "2026-12-15T02:00:54.051Z",
       "articles": [
         {
           "title": "China space weapon test raises concerns of future space war",
