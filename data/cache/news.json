@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-15T08:15:49.905Z",
+  "checkedAt": "2026-12-15T13:58:35.618Z",
   "lastSuccessAt": "2026-12-15T08:18:05.147Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-15T08:18:05.147Z",
-      "checkedAt": "2026-12-15T08:18:05.147Z",
+      "checkedAt": "2026-12-15T14:01:12.116Z",
       "articles": [
         {
           "title": "NextGen Provides Corporate Update on Recent Business Operations and Centi Transaction",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-15T08:16:08.976Z",
-      "checkedAt": "2026-12-15T08:16:08.976Z",
+      "checkedAt": "2026-12-15T14:01:12.116Z",
       "articles": [
         {
           "title": "Auckland councillors fight back against Government ban on unelected members voting",
@@ -352,7 +352,7 @@
       "attempted": true,
       "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-14T14:13:22.089Z",
-      "checkedAt": "2026-12-15T08:17:39.820Z",
+      "checkedAt": "2026-12-15T13:59:50.869Z",
       "articles": [
         {
           "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
@@ -519,10 +519,10 @@
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
       "status": "error",
-      "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-14T19:43:26.270Z",
-      "checkedAt": "2026-12-15T08:20:48.106Z",
+      "checkedAt": "2026-12-15T14:01:12.116Z",
       "articles": [
         {
           "title": "The Latest : World leaders begin first session of G20 summit",
@@ -690,9 +690,9 @@
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-14T14:15:09.698Z",
-      "checkedAt": "2026-12-15T08:19:26.798Z",
+      "checkedAt": "2026-12-15T14:01:12.116Z",
       "articles": [
         {
           "title": "China space weapon test raises concerns of future space war",
