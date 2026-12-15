@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T14:10:36.036Z",
- "checkedAt": "2026-12-15T14:10:36.036Z",
- "lastSuccessAt": "2026-12-15T14:10:36.036Z",
+ "generatedAt": "2026-12-15T16:56:54.107Z",
+ "checkedAt": "2026-12-15T16:56:54.107Z",
+ "lastSuccessAt": "2026-12-15T16:56:54.107Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 36,
-  "filteredOffTopic": 15,
-  "groupedDuplicates": 27,
-  "incidentalMentions": 30,
-  "sensationalStyle": 5,
+  "filteredNotices": 42,
+  "filteredOffTopic": 20,
+  "groupedDuplicates": 56,
+  "incidentalMentions": 53,
+  "sensationalStyle": 13,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-15T14:10:36.036Z",
-   "lastSuccessAt": "2026-12-15T14:10:36.036Z",
+   "checkedAt": "2026-12-15T16:56:54.107Z",
+   "lastSuccessAt": "2026-12-15T16:56:54.107Z",
    "error": null,
-   "latestFile": "20261215141500",
-   "warning": "4 of 12 files could not be read this run"
+   "latestFile": "20261215170000"
   }
  },
  "files": {
-  "20261211141500": "ok",
-  "20261211143000": "ok",
-  "20261211144500": "ok",
-  "20261211150000": "ok",
-  "20261211151500": "ok",
-  "20261211153000": "ok",
-  "20261211154500": "ok",
-  "20261211160000": "ok",
-  "20261211161500": "ok",
-  "20261211163000": "ok",
-  "20261211164500": "missing",
   "20261211170000": "missing",
   "20261211171500": "ok",
   "20261211173000": "ok",
@@ -472,7 +460,18 @@
   "20261215133000": "missing",
   "20261215134500": "missing",
   "20261215140000": "missing",
-  "20261215141500": "missing"
+  "20261215141500": "missing",
+  "20261215143000": "ok",
+  "20261215144500": "ok",
+  "20261215150000": "ok",
+  "20261215151500": "ok",
+  "20261215153000": "ok",
+  "20261215154500": "ok",
+  "20261215160000": "ok",
+  "20261215161500": "ok",
+  "20261215163000": "ok",
+  "20261215164500": "ok",
+  "20261215170000": "ok"
  },
  "items": [
   {
@@ -2719,47 +2718,54 @@
    }
   },
   {
-   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "publisher": "theguardian.com",
+   "title": "Trump hails Russia-Ukraine holiday ceasefire, says 'tremendous hatred' between Putin and Zelensky stands in way of peace deal",
+   "url": "https://www.hindustantimes.com/world-news/us-news/trump-hails-russia-ukraine-holiday-ceasefire-says-tremendous-hatred-between-putin-and-zelensky-stands-in-way-of-peace-deal-101797349402069.html",
+   "publisher": "hindustantimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T10:15:00.000Z",
+   "published": "2026-12-15T15:54:00.000Z",
+   "seenByGdelt": "2026-12-15T16:30:00.000Z",
    "matches": {
     "RUS": {
      "level": "country",
      "terms": [
-      "Russian"
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
-    "score": 7,
+    "score": 8,
     "tier": "high",
     "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     },
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
+       "peace deal"
       ]
      }
     ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
@@ -2915,61 +2921,6 @@
    }
   },
   {
-   "title": "Britain Imposes Sanctions on Russian Spy Unit Linked to Cyberattacks on European Energy Infrastructure",
-   "url": "https://cedarnews.net/newstasks/1281350/britain-imposes-sanctions-russian-spy-unit-linked/",
-   "publisher": "cedarnews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T09:52:00.000Z",
-   "seenByGdelt": "2026-12-14T10:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "cyberattacks"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "law360.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.law360.com/articles/2566537",
-     "published": "2026-12-14T15:02:00.000Z",
-     "seenByGdelt": "2026-12-14T17:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "China opposes military threats, sanctions against Cuba: spokesperson",
    "url": "http://en.people.cn/n3/2026/1214/c90000-20529256.html",
    "publisher": "en.people.cn",
@@ -3067,61 +3018,6 @@
    "source": {
     "tier": "state"
    }
-  },
-  {
-   "title": "UK Blames Russia's FSB for Cyberattack on Energy Sector, Imposes Sanctions",
-   "url": "https://www.deccanchronicle.com/world/uk-blames-russias-fsb-for-cyberattack-on-energy-sector-imposes-sanctions-2013764",
-   "publisher": "deccanchronicle.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T10:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T11:22:05.083Z",
-   "lastSeenAt": "2026-12-14T11:22:05.083Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "cyberattack"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "bgnes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.bgnes.com/politics/uk-sanctions-russia-s-fsb-over-cyberattack-on-british-energy-sector",
-     "published": null,
-     "seenByGdelt": "2026-12-14T11:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "Czechia supports possible EU sanctions on recruiters for Russian army",
@@ -3536,204 +3432,6 @@
    }
   },
   {
-   "title": "Envoy Vinay Kwatra calls US-India interim trade deal",
-   "url": "http://www.heraldglobe.com/news/279504190/envoy-vinay-kwatra-calls-us-india-interim-trade-deal-historic-milestone-toward-500-bn-goal",
-   "publisher": "heraldglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T02:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T02:06:33.814Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "webindia123.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://news.webindia123.com/news/Articles/World/20261215/4532829.html",
-     "published": null,
-     "seenByGdelt": "2026-12-15T03:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "US Chamber, industry bodies hail India trade deal, seek comprehensive pact",
-   "url": "https://ianslive.in/us-chamber-industry-bodies-hail-india-trade-deal-seek-comprehensive-pact--20261215064803",
-   "publisher": "ianslive.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T02:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T02:06:33.814Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "business-standard.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.business-standard.com/industry/news/us-industry-bodies-hail-india-us-trade-deal-seek-comprehensive-pact-126121500142_1.html",
-     "published": null,
-     "seenByGdelt": "2026-12-15T07:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "India-US trade deal: US-India trade agreement: PM Modi says pact will open new opportunities for farmers, workers and startups",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-india-trade-agreement-pm-modi-says-pact-will-open-new-opportunities-for-farmers-workers-and-startups/articleshow/136744097.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T02:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T05:03:21.576Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Sheinbaum rules out US-Mexico trade deal during G20",
-   "url": "https://www.jamaicaobserver.com/2026/12/14/sheinbaum-rules-us-mexico-trade-deal-g20/",
-   "publisher": "jamaicaobserver.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T02:59:00.000Z",
-   "seenByGdelt": "2026-12-15T03:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T05:03:21.576Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "India-US trade deal: Which sectors will benefit from the historic $500 billion interim pact? - Explained",
    "url": "https://www.livemint.com/economy/indiaus-trade-deal-which-sectors-will-benefit-from-the-historic-500-billion-interim-pact-explained-11797299578303.html",
    "publisher": "livemint.com",
@@ -3877,50 +3575,6 @@
    }
   },
   {
-   "title": "'Do what only you can do': Putin faces pushback from UK, Italy as he defends Ukraine war at G20",
-   "url": "https://www.moneycontrol.com/world/do-what-only-you-can-do-putin-faces-pushback-from-uk-italy-as-he-defends-ukraine-war-at-g20-article-14103848.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T03:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T05:03:21.576Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Xi Jinping calls for 'unfettered trade' as Trump defends US tariffs at G20",
    "url": "https://www.moneycontrol.com/world/xi-jinping-calls-for-unfettered-trade-as-trump-defends-us-tariffs-at-g20-article-14103915.html",
    "publisher": "moneycontrol.com",
@@ -3956,95 +3610,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "World News: Ukraine war dominates G20 summit",
-   "url": "https://www.gdnonline.com/Details/1415941/Ukraine-war-dominates-G20-summit",
-   "publisher": "gdnonline.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T03:30:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T05:03:21.576Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Andy Burnham Puts Vladimir Putin on the Spot at G20: 'You Are the One Person' Who Can Stop Ukraine War Bloodshed",
-   "url": "https://www.ibtimes.co.uk/andy-burnham-tells-putin-end-ukraine-war-1838732",
-   "publisher": "ibtimes.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T03:44:00.000Z",
-   "seenByGdelt": "2026-12-15T04:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T05:03:21.576Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -5196,60 +4761,48 @@
    }
   },
   {
-   "title": "US, India sign trade deal on G20 summit sidelines",
-   "url": "https://punchng.com/us-india-sign-trade-deal-on-g20-summit-sidelines/",
-   "publisher": "punchng.com",
+   "title": "FACT CHECK: Did Putin Tell the Truth to G20 About How the War Is Ukraine's Fault?",
+   "url": "https://www.kyivpost.com/post/93009",
+   "publisher": "kyivpost.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-15T11:07:00.000Z",
-   "seenByGdelt": "2026-12-15T11:30:00.000Z",
+   "published": "2026-12-15T11:28:00.000Z",
+   "seenByGdelt": "2026-12-15T14:45:00.000Z",
    "matches": {
-    "USA": {
+    "UKR": {
      "level": "country",
      "terms": [
-      "US"
+      "Ukraine"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 7,
     "tier": "high",
     "topics": [
      {
-      "id": "diplomacy",
-      "label": "Diplomacy",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "summit",
-       "G20"
+       "war"
       ]
      },
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "trade deal"
+       "G20"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "bangkokpost.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.bangkokpost.com/business/general/3372949/us-and-india-sign-trade-deal-at-g20-summit",
-     "published": null,
-     "seenByGdelt": "2026-12-15T12:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
+   }
   },
   {
    "title": "India-US trade pact to boost electronics, semiconductor supply chains: Industry",
@@ -5420,6 +4973,369 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Sri Lanka and Russia Hold First-Ever Army Talks as Foreign Minister Prepares for Moscow Visit",
+   "url": "https://www.lankanewspapers.com/2026/12/15/sri-lanka-and-russia-hold-first-ever-army-talks-as-foreign-minister-prepares-for-moscow-visit",
+   "publisher": "lankanewspapers.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T13:02:00.000Z",
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "foreign minister"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Top news of the day: Protesters storm Chhattisgarh Assembly premises, vandalise building; India, U.S. sign joint statement on interim bilateral trade deal, and more",
+   "url": "https://www.thehindu.com/news/top-news-of-the-day-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-india-us-sign-joint-statement-on-interim-bilateral-trade-deal-and-more/article71817965.ece",
+   "publisher": "thehindu.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T13:05:00.000Z",
+   "seenByGdelt": "2026-12-15T15:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "bilateral"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India, US ink interim trade deal during G20 summit to help rebuild tariff-strained relations",
+   "url": "https://www.wgal.com/article/india-us-interim-trade-deal-trumps-tariffs/74707724",
+   "publisher": "wgal.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T14:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal",
+       "tariff"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "No Ghanaian student on Russian scholarship has been recruited into army – Ambassador",
+   "url": "https://www.myjoyonline.com/no-ghanaian-student-on-russian-scholarship-has-been-recruited-into-army-ambassador/",
+   "publisher": "myjoyonline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T15:41:00.000Z",
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Beyond G20 diplomacy, US-Iran war takes rising toll on Indians",
+   "url": "https://article.wn.com/view/2026/12/15/Beyond_G20_diplomacy_USIran_war_takes_rising_toll_on_Indians/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T15:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomacy",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-Us Interim Trade Agreement: India-US trade deal: Sitharaman says pact will open opportunities for MSMEs, farmers and exporters",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-sitharaman-says-pact-will-open-opportunities-for-msmes-farmers-and-exporters/articleshow/136763835.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Putin Faces G20 Backlash Over Ukraine War Despite Ceasefire",
+   "url": "https://www.worthynews.com/119777-putin-g20-backlash-ukraine-war",
+   "publisher": "worthynews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T16:25:00.000Z",
+   "seenByGdelt": "2026-12-15T17:00:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India-US trade deal can push GDP growth into double digits, help compete with China, says CII chief R Mukundan",
+   "url": "https://www.mid-day.com/mumbai/mumbai-news/article/india-us-trade-deal-can-push-gdp-growth-into-double-digits-help-compete-with-china-cii-chief-r-mukundan-23664175",
+   "publisher": "mid-day.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     },
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "GDP"
       ]
      }
     ]
@@ -5730,101 +5646,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Can 'space diplomacy' hold as the US and China race back to the moon?",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/can-space-diplomacy-hold-as-the-us-and-china-race-back-to-the-moon",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T12:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomacy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Beijing's nuclear arsenal gap derails Trump's ambitious US-Russia-China arms control push",
-   "url": "https://ianslive.in/beijings-nuclear-arsenal-gap-derails-trumps-ambitious-us-russia-china-arms-control-push--20261214163739",
-   "publisher": "ianslive.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T12:28:00.000Z",
-   "seenByGdelt": "2026-12-14T12:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear"
       ]
      }
     ]
@@ -7009,7 +6830,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -7019,6 +6840,50 @@
       "label": "Security",
       "terms": [
        "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "'It's like drugs': Trump Says China Should Rely on US AI Chips as Senators Demand Tighter Export Controls",
+   "url": "https://www.ibtimes.co.uk/trump-china-us-ai-chips-export-controls-senators-nvidia-1838892",
+   "publisher": "ibtimes.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T14:59:00.000Z",
+   "seenByGdelt": "2026-12-15T15:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
       ]
      }
     ]
@@ -7093,6 +6958,43 @@
       "label": "Security",
       "terms": [
        "cyberattacks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Israel welcomes EU top envoy - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/16/2003869566",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "envoy"
       ]
      }
     ]
@@ -7324,6 +7226,80 @@
    }
   },
   {
+   "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here's the Catch.",
+   "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-tsm-posted-a-record-november-heres-the-catch-1878375/",
+   "publisher": "insidermonkey.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T15:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "semiconductor"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Cathay raises Taiwan's GDP forecast to 13.1%",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869527",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "GDP"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Taiwan cuts 2027 EV subsidies by nearly 90% as local industry races to catch up",
    "url": "https://www.digitimes.com/news/a20261214PD228/subsidies-taiwan-budget-2026-2027.html",
    "publisher": "digitimes.com",
@@ -7398,14 +7374,43 @@
    }
   },
   {
-   "title": "Over 100 Taipei businesses fined for labor contraventions last month",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869518",
+   "title": "Taiwan needs reforms to meet hub aims: PwC says",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869528",
    "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-15T07:00:00.000Z",
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Backup coal and climate goals - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/16/2003869536",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "institution",
@@ -7415,8 +7420,8 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7427,32 +7432,25 @@
    }
   },
   {
-   "title": "Chinese delegation makes rare trip to Taiwan",
-   "url": "https://www.straitstimes.com/asia/east-asia/chinese-delegation-makes-rare-trip-to-taiwan",
-   "publisher": "straitstimes.com",
+   "title": "Environmental Impact Assessment: A greener Taiwan, with a toxic catch",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/16/2003869542",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-15T07:25:00.000Z",
-   "seenByGdelt": "2026-12-15T07:45:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
    "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
     "TWN": {
      "level": "country",
      "terms": [
       "Taiwan"
      ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7463,318 +7461,72 @@
    }
   },
   {
-   "title": "Taipei-Shanghai city forum amid Taiwan-China tensions",
-   "url": "https://www.straitstimes.com/asia/shanghai-vice-mayor-arrives-in-taipei-for-only-remaining-high-level-china-taiwan-dialogue",
-   "publisher": "straitstimes.com",
+   "title": "Spies targeting air base security - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869556",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-15T07:45:00.000Z",
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
    "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Ørsted Secures 840MW for New Offshore Wind Farm Off Taiwan",
-   "url": "https://www.oedigital.com/news/545064-rsted-secures-840mw-for-new-offshore-wind-farm-off-taiwan",
-   "publisher": "oedigital.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T04:18:00.000Z",
-   "seenByGdelt": "2026-12-15T09:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan 'in discussions' on Haiti aid after Rubio's call",
-   "url": "https://focustaiwan.tw/politics/202612150008",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T06:32:00.000Z",
-   "seenByGdelt": "2026-12-15T08:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan's enterprise AI race shifts toward data governance",
-   "url": "https://www.digitimes.com/news/a20261215PD207/data-taiwan-governance-google-cloud-supply-chain.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T06:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan's Longtan Science Park expansion targets NT$550 billion in annual output",
-   "url": "https://www.digitimes.com/news/a20261215PD212/expansion-taiwan-development-manufacturing-silicon-valley.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T06:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan's revised reservist training based on foreign models: MND",
-   "url": "https://focustaiwan.tw/politics/202612150012",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T07:47:00.000Z",
-   "seenByGdelt": "2026-12-15T08:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "60 students take exam for Taiwan scholarship",
-   "url": "https://www.manilatimes.net/2026/12/15/regions/60-students-takeexamfor-taiwan-scholarship/2490240",
-   "publisher": "manilatimes.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T07:49:00.000Z",
-   "seenByGdelt": "2026-12-15T08:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan shares plunge over 900 points amid lingering AI concerns",
-   "url": "https://focustaiwan.tw/business/202612150013",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T07:55:00.000Z",
-   "seenByGdelt": "2026-12-15T08:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ørsted awarded 840 MW capacity for Dadu 1 offshore wind project in Taiwan",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387824-orsted-awarded-840-mw-capacity-for-dadu-1-offshore-wind-project-in-taiwan-015.htm",
-   "publisher": "finanznachrichten.de",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T08:15:00.000Z",
-   "seenByGdelt": "2026-12-15T08:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "U.S. dollar closes higher on Taipei forex market",
-   "url": "https://focustaiwan.tw/business/202612150017",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T08:17:00.000Z",
-   "seenByGdelt": "2026-12-15T12:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
     "TWN": {
      "level": "institution",
      "terms": [
       "Taipei"
      ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Orsted Beats CIP to Win Taiwan's Offshore Wind Auction, Secures 840 MW Dadu 1 Project - GreentechLead Orsted Wins Taiwan Offshore Wind Auction for 840 MW Dadu 1",
-   "url": "https://greentechlead.com/wind/orsted-taiwan-offshore-wind-auction-dadu-1-project-57089",
-   "publisher": "greentechlead.com",
+   "title": "Shanghai forum delegation arrives - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869557",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-15T08:27:00.000Z",
-   "seenByGdelt": "2026-12-15T12:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Taiwan to invest NT$3bn more in pedestrian safety",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869560",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -7784,15 +7536,15 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -7937,7 +7689,36 @@
     }
    },
    "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Exhibiting in grandma's house: new Taiwanese art fair pairs international contemporary art with local heritage - The Art Newspaper",
+   "url": "https://www.theartnewspaper.com/2026/12/15/exhibiting-grandmas-house-new-taiwanese-art-fair-pairs-international-contemporary-art-local-heritage",
+   "publisher": "theartnewspaper.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T12:37:00.000Z",
+   "seenByGdelt": "2026-12-15T16:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwanese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7981,6 +7762,494 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan issues workplace AI guidelines, clarifies limits on layoffs",
+   "url": "https://focustaiwan.tw/society/202612150024",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T12:56:00.000Z",
+   "seenByGdelt": "2026-12-15T16:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | 'Taipei Story' hits home for third-culture children",
+   "url": "https://www.arabnews.com/books-gaming/taipei-story-hits-home-for-third-culture-children-3016364",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T14:30:00.000Z",
+   "seenByGdelt": "2026-12-15T15:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Shanghai vice mayor arrives in Taipei for only remaining high-level China-Taiwan dialogue",
+   "url": "https://article.wn.com/view/2026/12/15/Shanghai_vice_mayor_arrives_in_Taipei_for_only_remaining_hig_e/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Israeli singer Noga Erez gets standing ovation on popular US TV show",
+   "url": "https://www.jpost.com/israel-news/culture/article-918301",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T15:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "singer"
+    ]
+   }
+  },
+  {
+   "title": "US vs. World format is coming back to this season's NBA All-Star Game in Phoenix",
+   "url": "https://www.tsn.ca/nba/article/us-vs-world-format-is-coming-back-to-this-seasons-nba-all-star-game-in-phoenix/",
+   "publisher": "tsn.ca",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "International exposure, youth development key to improving China's basketball competitiveness: FIBA secretary general",
+   "url": "https://www.globaltimes.cn/page/202612/1376318.shtml",
+   "publisher": "globaltimes.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "state"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "basketball"
+    ]
+   }
+  },
+  {
+   "title": "Bluffton School Board recap: U.S. News & World Report recognition for Elementary and Middle schools",
+   "url": "https://www.blufftonicon.com/news/2026/12/15/bluffton-school-board-recap-us-news-world-report-recognition-elementary-and-middle",
+   "publisher": "blufftonicon.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "school board"
+    ]
+   }
+  },
+  {
+   "title": "How did Chinese microdrama actress Zhao Zao'er die? Jing Boran's co-star passes away at 26 as family shares heartbreaking obituary",
+   "url": "https://www.indiatimes.com/trending/how-did-chinese-microdrama-actress-zhao-zaoer-die-jing-borans-co-star-passes-away-at-26-as-family-shares-heartbreaking-obituary/articleshow/136759977.html",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T16:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "actress"
+    ]
+   }
+  },
+  {
+   "title": "U.S. vs. World format returns for NBA All-Star Game",
+   "url": "http://www.bignewsnetwork.com/news/279505520/us-vs-world-format-returns-for-nba-all-star-game",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T16:03:00.000Z",
+   "seenByGdelt": "2026-12-15T17:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "2027 NBA All-Star Game format revealed: U.S. vs. World returns – NBC Connecticut",
+   "url": "https://www.nbcconnecticut.com/nba/2027-nba-all-star-game-format-usa-vs-world-rising-stars/3805981/",
+   "publisher": "nbcconnecticut.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T15:31:00.000Z",
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "2027 NBA All-Star Game format revealed: U.S. vs. World returns – NBC New York",
+   "url": "https://www.nbcnewyork.com/nba/2027-nba-all-star-game-format-usa-vs-world-rising-stars/6585012/",
+   "publisher": "nbcnewyork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T15:31:00.000Z",
+   "seenByGdelt": "2026-12-15T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core MSCI USA Swap UCITS ETF GBP Hedged Dist: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393201-amundi-core-msci-usa-swap-ucits-etf-gbp-hedged-dist-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T14:39:00.000Z",
+   "seenByGdelt": "2026-12-15T15:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "Amundi Core MSCI USA Swap UCITS ETF Acc: Net Asset Value(s)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70393197-amundi-core-msci-usa-swap-ucits-etf-acc-net-asset-value-s-015.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T14:39:00.000Z",
+   "seenByGdelt": "2026-12-15T15:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "net asset value"
+    ]
+   }
+  },
+  {
+   "title": "NBA keeps U.S.-vs.-World All-Star format for second year",
+   "url": "https://www.inquisitr.com/nba-keeps-us-world-revives-rookies-sophomores/",
+   "publisher": "inquisitr.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T14:19:00.000Z",
+   "seenByGdelt": "2026-12-15T16:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
    }
   },
   {
@@ -8050,6 +8319,41 @@
     "kind": "financial-product",
     "terms": [
      "stake in"
+    ]
+   }
+  },
+  {
+   "title": "U.S. Stocks May See Initial Strength On Upbeat Oracle Earnings",
+   "url": "https://www.rttnews.com/3723402/u-s-stocks-may-see-initial-strength-on-upbeat-oracle-earnings.aspx",
+   "publisher": "rttnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T13:59:00.000Z",
+   "seenByGdelt": "2026-12-15T14:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T16:56:54.107Z",
+   "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
     ]
    }
   },
@@ -8615,433 +8919,6 @@
     "group": "entertainment",
     "terms": [
      "wedding"
-    ]
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》Former baseball powerhouse school to close down - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5672786",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T20:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T22:38:35.959Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "baseball"
-    ]
-   }
-  },
-  {
-   "title": "Traditional Kartoshka recipe: Russian bakers substituted butter and condensed milk for fruit puree",
-   "url": "https://pravdareport.com/news/recipes/176985-banana-kartoshka-dessert-guide/",
-   "publisher": "pravdareport.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T21:34:00.000Z",
-   "seenByGdelt": "2026-12-14T23:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T02:06:33.814Z",
-   "lastSeenAt": "2026-12-15T02:06:33.814Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "recipe"
-    ]
-   }
-  },
-  {
-   "title": "Can Acquisitions and Margin Expansion Unlock U.S. Physical Therapy's (USPH) Further Earnings Growth?",
-   "url": "https://www.insidermonkey.com/news/can-acquisitions-and-margin-expansion-unlock-u-s-physical-therapys-usph-further-earnings-growth-1877665/",
-   "publisher": "insidermonkey.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T17:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T19:48:26.180Z",
-   "lastSeenAt": "2026-12-14T19:48:26.180Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "earnings"
-    ]
-   }
-  },
-  {
-   "title": "Daily Chinese Horoscope, 14th December: Water Dog Day Brings Protective Energy, as Tigers and Horses Feel Secure While Dragons Face Pushback",
-   "url": "https://timesofindia.indiatimes.com/astrology/horoscope/daily-chinese-horoscope-14th-december-water-dog-day-brings-protective-energy-as-tigers-and-horses-feel-secure-while-dragons-face-pushback/articleshow/136586081.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T18:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T19:48:26.180Z",
-   "lastSeenAt": "2026-12-14T19:48:26.180Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "horoscope"
-    ]
-   }
-  },
-  {
-   "title": "'Andy Burnham stands up to Vladimir Putin as Donald Trump rolls out the red carpet for Russian tyrant'",
-   "url": "https://www.mirror.co.uk/news/politics/andy-burnham-stands-up-vladimir-37977640",
-   "publisher": "mirror.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T19:15:00.000Z",
-   "seenByGdelt": "2026-12-14T20:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T22:38:35.959Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "red carpet"
-    ]
-   }
-  },
-  {
-   "title": "Swedish Man Visiting U.S. in Custody After Stabbing Family Member During Altercation, Cops Say",
-   "url": "https://www.longisland.com/news/12-14-26/570038234546468.html",
-   "publisher": "longisland.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T16:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "stabbing"
-    ]
-   }
-  },
-  {
-   "title": "China Mobile confirms plans to sell up to 1% stake in True",
-   "url": "https://www.telecompaper.com/news/china-mobile-confirms-plans-to-sell-up-to-1-stake-in-true--1591850",
-   "publisher": "telecompaper.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T16:16:00.000Z",
-   "seenByGdelt": "2026-12-14T19:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T19:48:26.180Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stake in"
-    ]
-   }
-  },
-  {
-   "title": "Al Ghurair offers US$204m for majority stake in National Cement - Cement Sector News",
-   "url": "https://www.globalcement.com/news/21602-al-ghurair-offers-us-204m-for-majority-stake-in-national-cement",
-   "publisher": "globalcement.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T12:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stake in"
-    ]
-   }
-  },
-  {
-   "title": "United States 12 Month Oil (USL) Stock Price, News & Analysis",
-   "url": "https://247wallst.com/companies/usl/",
-   "publisher": "247wallst.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T13:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "United States"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stock price"
-    ]
-   }
-  },
-  {
-   "title": "No Red Carpet For Modi @ USA?",
-   "url": "https://www.gulte.com/political-news/448072/no-red-carpet-for-modi-usa-heres-the-clarity",
-   "publisher": "gulte.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T13:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "USA"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "red carpet"
-    ]
-   }
-  },
-  {
-   "title": "Spailpín Fánach bought by Chinese duo with strong portfolio of city venues",
-   "url": "https://www.echolive.ie/corknews/arid-41950150.html",
-   "publisher": "echolive.ie",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T13:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "portfolio"
-    ]
-   }
-  },
-  {
-   "title": "Chinese Horoscope, December 15, 2026: This may not be the best day for risky choices or vague agreements; be careful and practical",
-   "url": "https://www.hindustantimes.com/astrology/horoscope/chinese-horoscope-december-15-2026-101797250191477.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T14:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-14T14:21:29.927Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "horoscope"
     ]
    }
   }
