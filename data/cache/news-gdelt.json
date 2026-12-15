@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T19:51:41.856Z",
- "checkedAt": "2026-12-15T19:51:41.856Z",
- "lastSuccessAt": "2026-12-15T19:51:41.856Z",
+ "generatedAt": "2026-12-15T22:41:02.490Z",
+ "checkedAt": "2026-12-15T22:41:02.490Z",
+ "lastSuccessAt": "2026-12-15T22:41:02.490Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 55,
-  "filteredOffTopic": 34,
-  "groupedDuplicates": 54,
-  "incidentalMentions": 43,
-  "sensationalStyle": 11,
+  "filteredNotices": 42,
+  "filteredOffTopic": 35,
+  "groupedDuplicates": 28,
+  "incidentalMentions": 20,
+  "sensationalStyle": 4,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-15T19:51:41.856Z",
-   "lastSuccessAt": "2026-12-15T19:51:41.856Z",
+   "checkedAt": "2026-12-15T22:41:02.490Z",
+   "lastSuccessAt": "2026-12-15T22:41:02.490Z",
    "error": null,
-   "latestFile": "20261215200000"
+   "latestFile": "20261215224500",
+   "warning": "2 of 11 files could not be read this run"
   }
  },
  "files": {
-  "20261211200000": "missing",
-  "20261211201500": "ok",
-  "20261211203000": "ok",
-  "20261211204500": "ok",
-  "20261211210000": "ok",
-  "20261211211500": "ok",
-  "20261211213000": "ok",
-  "20261211214500": "ok",
-  "20261211220000": "ok",
-  "20261211221500": "ok",
-  "20261211223000": "missing",
   "20261211233000": "ok",
   "20261211234500": "ok",
   "20261212000000": "ok",
@@ -471,7 +461,18 @@
   "20261215191500": "ok",
   "20261215193000": "ok",
   "20261215194500": "ok",
-  "20261215200000": "ok"
+  "20261215200000": "ok",
+  "20261215201500": "ok",
+  "20261215203000": "ok",
+  "20261215204500": "ok",
+  "20261215210000": "ok",
+  "20261215211500": "ok",
+  "20261215213000": "ok",
+  "20261215214500": "ok",
+  "20261215220000": "ok",
+  "20261215221500": "ok",
+  "20261215223000": "missing",
+  "20261215224500": "missing"
  },
  "items": [
   {
@@ -2813,69 +2814,6 @@
    }
   },
   {
-   "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
-   "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko",
-   "publisher": "bbc.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T04:15:00.000Z",
-   "seenByGdelt": "2026-12-15T06:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "namibian.com.na",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.namibian.com.na/trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20/",
-     "published": "2026-12-15T05:38:00.000Z",
-     "seenByGdelt": "2026-12-15T06:30:00.000Z"
-    },
-    {
-     "publisher": "realitytea.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.realitytea.com/2026/12/15/donald-trump-zelenskyy-putin-ukraine-war-comments/",
-     "published": "2026-12-15T08:25:00.000Z",
-     "seenByGdelt": "2026-12-15T08:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
    "title": "Trump to meet China's Xi Jinping, sign Vietnam trade deal during two-day G20 Leaders' Summit in Florida",
    "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
    "publisher": "livemint.com",
@@ -3062,94 +3000,6 @@
       "label": "Economic policy",
       "terms": [
        "GDP"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump Says He's \"Sure\" G20 Leaders Will Be \"Respectful\" to Putin — UK Prime Minister Vows to \"Unequivocally Call Out Russia's Illegal Invasion\"",
-   "url": "https://2paragraphs.com/2026/12/trump-says-hes-sure-g20-leaders-will-be-respectful-to-putin-uk-prime-minister-vows-to-unequivocally-call-out-russias-illegal-in/",
-   "publisher": "2paragraphs.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T14:08:00.000Z",
-   "seenByGdelt": "2026-12-14T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T19:48:26.180Z",
-   "lastSeenAt": "2026-12-14T19:48:26.180Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "UK sanctions Russia over cyberattack on energy facility",
-   "url": "https://organiser.org/2026/12/14/432584/international/uk-sanctions-russian-intelligence-unit-over-cyberattack-on-energy-facility-kremlin-rejects-allegations-as-groundless/",
-   "publisher": "organiser.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T15:30:00.000Z",
-   "seenByGdelt": "2026-12-14T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T19:48:26.180Z",
-   "lastSeenAt": "2026-12-14T19:48:26.180Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "cyberattack"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
       ]
      }
     ]
@@ -3440,51 +3290,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "Micheal Martin tells Donald Trump Ukraine war 'has to end' at G20 summit",
-   "url": "https://www.irishmirror.ie/news/irish-news/politics/micheal-martin-tells-donald-trump-37977959",
-   "publisher": "irishmirror.ie",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T05:00:00.000Z",
-   "seenByGdelt": "2026-12-15T07:30:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Ukraine Invasion Day 1,756: at the G20 summit Putin reiterated unexecutable demands as peace preconditions",
@@ -5182,7 +4987,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -5296,6 +5101,50 @@
    }
   },
   {
+   "title": "Putin is Confident About Russia's Stance in the War. He Reportedly Said When He Could Begin Peace Negotiations.",
+   "url": "https://www.ibtimes.com/putin-donbas-capture-target-june-peace-talks-3810924",
+   "publisher": "ibtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T19:50:00.000Z",
+   "seenByGdelt": "2026-12-15T22:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "negotiations"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "EU says Russia uses energy as a weapon; Lavrov hits back at EU sanctions at G20",
    "url": "https://www.prokerala.com/news/articles/a1849505.html",
    "publisher": "prokerala.com",
@@ -5331,6 +5180,140 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
+   "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
+   "publisher": "oilprice.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T20:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattack"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 Summit Shows Divisions Over Trade and Ukraine War",
+   "url": "https://www.greaterbelize.com/g20-summit-shows-divisions-over-trade-and-ukraine-war/",
+   "publisher": "greaterbelize.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T20:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 summit text drops climate change, Ukraine war in historic shift",
+   "url": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
+   "publisher": "dailysabah.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T21:02:00.000Z",
+   "seenByGdelt": "2026-12-15T22:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
       ]
      }
     ]
@@ -5685,140 +5668,6 @@
       "label": "Security",
       "terms": [
        "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chinese and Russian cyber threats linger over G20 summit",
-   "url": "https://turnto10.com/news/nation-world/chinese-and-russian-cyber-threats-linger-over-g20-summit-xi-jinping-ai-artificial-intelligence",
-   "publisher": "turnto10.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T20:31:00.000Z",
-   "seenByGdelt": "2026-12-14T21:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T22:38:35.959Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Xi Jinping: China's President Xi urges 'unfettered trade' at US-hosted G20 summit",
-   "url": "https://timesofindia.indiatimes.com/world/us/chinas-prez-xi-urges-unfettered-trade-at-us-hosted-g20-summit/articleshow/136740156.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T22:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T22:38:35.959Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off | Hellenic Shipping News Worldwide",
-   "url": "https://www.hellenicshippingnews.com/iran-war-deepens-energy-crisis-as-u-s-claims-china-oil-exports-cut-off/",
-   "publisher": "hellenicshippingnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-14T22:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T22:38:35.959Z",
-   "lastSeenAt": "2026-12-14T22:38:35.959Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
       ]
      }
     ]
@@ -6453,7 +6302,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6552,6 +6401,50 @@
       "label": "Sanctions and trade",
       "terms": [
        "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US trade chief sees room to extend China trade truce",
+   "url": "https://econotimes.com/US-trade-chief-sees-room-to-extend-China-trade-truce-1786934",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T16:11:00.000Z",
+   "seenByGdelt": "2026-12-15T21:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
       ]
      }
     ]
@@ -6739,6 +6632,61 @@
    }
   },
   {
+   "title": "China, Russia plan to use offensive online operations in conflicts, report warns",
+   "url": "https://www.thepeterboroughexaminer.com/news/canada/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_2a503f32-9a44-5342-a3f5-3909adc15e76.html",
+   "publisher": "thepeterboroughexaminer.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T18:01:00.000Z",
+   "seenByGdelt": "2026-12-15T21:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "offensive"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "wellandtribune.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.wellandtribune.ca/news/canada/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_d498a6f3-5f2e-50d5-8219-932bfc116e72.html",
+     "published": "2026-12-15T18:01:00.000Z",
+     "seenByGdelt": "2026-12-15T21:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "Xi Jinping Presses Open Trade Agenda in China-US Ties at G20",
    "url": "https://www.chinamoneynetwork.com/2026/12/15/xi-jinping-presses-open-trade-agenda-in-china-us-ties-at-g20",
    "publisher": "chinamoneynetwork.com",
@@ -6783,6 +6731,50 @@
    }
   },
   {
+   "title": "Man accused of planting bomb at US Air Force base is returned to US from China to face charges",
+   "url": "https://www.kten.com/news/politics/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from/article_ae79793e-4d07-5d28-8d9a-12a7d9649ce3.html",
+   "publisher": "kten.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T19:15:00.000Z",
+   "seenByGdelt": "2026-12-15T20:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens",
    "url": "http://www.shanghaisun.com/news/279505210/us-lawmakers-to-impose-sanctions-on-china-over-arbitrary-detention-of-american-citizens",
    "publisher": "shanghaisun.com",
@@ -6808,7 +6800,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6818,6 +6810,50 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Fact Check Team: US-China trade truce, who has leverage and who's paying the price?",
+   "url": "https://wsbt.com/news/nation-world/fact-check-team-us-china-trade-truce-who-has-leverage-and-whos-paying-the-price-tariff-business-consumers",
+   "publisher": "wsbt.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T19:58:00.000Z",
+   "seenByGdelt": "2026-12-15T20:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
       ]
      }
     ]
@@ -6898,43 +6934,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
-   "publisher": "fool.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-12T21:15:00.000Z",
-   "seenByGdelt": "2026-12-12T23:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-13T02:09:41.119Z",
-   "lastSeenAt": "2026-12-13T02:09:41.119Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -7807,14 +7806,43 @@
    }
   },
   {
-   "title": "U.S. vs. World format is coming back to this season's NBA All-Star Game",
-   "url": "https://www.inquirer.com/wires/ap/nba-all-star-game-format-us-world-teams-phoenix-20261215.html",
-   "publisher": "inquirer.com",
+   "title": "Zhang Xu Zhan will Represent Taiwan in the 62nd Venice Biennale",
+   "url": "https://hyperallergic.com/zhang-xu-zhan-will-represent-taiwan-in-the-62nd-venice-biennale/",
+   "publisher": "hyperallergic.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-15T17:15:00.000Z",
+   "seenByGdelt": "2026-12-15T20:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "NBA will bring back U.S. vs. World for All-Star Game",
+   "url": "https://www.yardbarker.com/nba/articles/nba_will_bring_back_us_vs_world_for_all_star_game_hopes_the_novelty_hasnt_worn_off/s1_13132_44716237",
+   "publisher": "yardbarker.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T20:15:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -7824,8 +7852,8 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7843,14 +7871,14 @@
    }
   },
   {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | News Radio 103.1 and 810 WGY",
-   "url": "https://wgy.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | Newsradio WOOD 1300 and 106.9 FM",
+   "url": "https://woodradio.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
    "publisher": "iheart.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-15T17:30:00.000Z",
+   "seenByGdelt": "2026-12-15T20:30:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -7860,8 +7888,8 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7875,6 +7903,292 @@
     "group": "sport",
     "terms": [
      "NBA"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | Rip City Radio 620 Portland",
+   "url": "https://ripcityradio.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T20:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "CFOs triple AI agent mentions on US earnings calls",
+   "url": "https://cfotech.news/story/cfos-triple-ai-agent-mentions-on-us-earnings-calls",
+   "publisher": "cfotech.news",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T20:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | WJBO Newsradio 1150 AM & 98.7 FM",
+   "url": "https://wjbo.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T21:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | 1049 Fox Sports Upstate",
+   "url": "https://1049foxsports.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T21:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | The Patriot KEIB AM 1150",
+   "url": "https://patriotla.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T21:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | Newsradio 970 KFBX-AM",
+   "url": "https://970kfbx.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T21:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "US-Versus-World Format Returns For NBA All-Star Game | Talk Radio 105.9",
+   "url": "https://knrs.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T22:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "NBA"
+    ]
+   }
+  },
+  {
+   "title": "HIVE Digital Gains 10.98% as Major U.S. Indexes and Several Crypto Shares Fall",
+   "url": "https://econotimes.com/HIVE-Digital-Gains-10-98-as-Major-U-S-Indexes-and-Several-Crypto-Shares-Fall-1787088",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T21:16:00.000Z",
+   "seenByGdelt": "2026-12-15T21:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "shares fall"
     ]
    }
   },
@@ -7897,7 +8211,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -8526,6 +8840,41 @@
    }
   },
   {
+   "title": "China's gold ETFs snap four-month inflow streak, but jewelry sales and imports surge on price dip – World Gold Council",
+   "url": "http://www.kitco.com/news/article/2026-12-15/chinas-gold-etfs-snap-four-month-inflow-streak-jewelry-sales-and-imports",
+   "publisher": "kitco.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T18:39:00.000Z",
+   "seenByGdelt": "2026-12-15T21:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "ETFs"
+    ]
+   }
+  },
+  {
    "title": "iShares U.S. Equity Factor ETF Sets $0.2364 Quarterly Distribution",
    "url": "https://econotimes.com/iShares-U-S-Equity-Factor-ETF-Sets-0-2364-Quarterly-Distribution-1787006",
    "publisher": "econotimes.com",
@@ -8557,328 +8906,6 @@
     "kind": "financial-product",
     "terms": [
      "iShares"
-    ]
-   }
-  },
-  {
-   "title": "Amundi Core MSCI China A Swap UCITS ETF Acc: Net Asset Value(s)",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394773-amundi-core-msci-china-a-swap-ucits-etf-acc-net-asset-value-s-015.htm",
-   "publisher": "finanznachrichten.de",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T17:15:00.000Z",
-   "seenByGdelt": "2026-12-15T17:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "Amundi Core MSCI China A Swap UCITS ETF Dist: Net Asset Value(s)",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70394772-amundi-core-msci-china-a-swap-ucits-etf-dist-net-asset-value-s-015.htm",
-   "publisher": "finanznachrichten.de",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T17:15:00.000Z",
-   "seenByGdelt": "2026-12-15T17:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "Israeli singer Noga Erez gets standing ovation on popular US TV show",
-   "url": "https://www.jpost.com/israel-news/culture/article-918301",
-   "publisher": "jpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T15:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "singer"
-    ]
-   }
-  },
-  {
-   "title": "US vs. World format is coming back to this season's NBA All-Star Game in Phoenix",
-   "url": "https://www.tsn.ca/nba/article/us-vs-world-format-is-coming-back-to-this-seasons-nba-all-star-game-in-phoenix/",
-   "publisher": "tsn.ca",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T16:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "International exposure, youth development key to improving China's basketball competitiveness: FIBA secretary general",
-   "url": "https://www.globaltimes.cn/page/202612/1376318.shtml",
-   "publisher": "globaltimes.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T16:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "state"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "basketball"
-    ]
-   }
-  },
-  {
-   "title": "Bluffton School Board recap: U.S. News & World Report recognition for Elementary and Middle schools",
-   "url": "https://www.blufftonicon.com/news/2026/12/15/bluffton-school-board-recap-us-news-world-report-recognition-elementary-and-middle",
-   "publisher": "blufftonicon.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T16:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "school board"
-    ]
-   }
-  },
-  {
-   "title": "How did Chinese microdrama actress Zhao Zao'er die? Jing Boran's co-star passes away at 26 as family shares heartbreaking obituary",
-   "url": "https://www.indiatimes.com/trending/how-did-chinese-microdrama-actress-zhao-zaoer-die-jing-borans-co-star-passes-away-at-26-as-family-shares-heartbreaking-obituary/articleshow/136759977.html",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T16:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "actress"
-    ]
-   }
-  },
-  {
-   "title": "U.S. vs. World format returns for NBA All-Star Game",
-   "url": "http://www.bignewsnetwork.com/news/279505520/us-vs-world-format-returns-for-nba-all-star-game",
-   "publisher": "bignewsnetwork.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T16:03:00.000Z",
-   "seenByGdelt": "2026-12-15T17:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "2027 NBA All-Star Game format revealed: U.S. vs. World returns – NBC Connecticut",
-   "url": "https://www.nbcconnecticut.com/nba/2027-nba-all-star-game-format-usa-vs-world-rising-stars/3805981/",
-   "publisher": "nbcconnecticut.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T15:31:00.000Z",
-   "seenByGdelt": "2026-12-15T16:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
     ]
    }
   }
