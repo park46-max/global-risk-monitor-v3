@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-15T13:58:35.618Z",
-  "lastSuccessAt": "2026-12-15T08:18:05.147Z",
+  "checkedAt": "2026-12-15T19:44:29.296Z",
+  "lastSuccessAt": "2026-12-15T19:48:33.103Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-15T08:18:05.147Z",
-      "checkedAt": "2026-12-15T14:01:12.116Z",
+      "checkedAt": "2026-12-15T19:49:52.600Z",
       "articles": [
         {
           "title": "NextGen Provides Corporate Update on Recent Business Operations and Centi Transaction",
@@ -178,12 +178,44 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
-      "fetchedAt": "2026-12-15T08:16:08.976Z",
-      "checkedAt": "2026-12-15T14:01:12.116Z",
+      "status": "ok",
+      "attempted": true,
+      "error": null,
+      "fetchedAt": "2026-12-15T19:48:33.103Z",
+      "checkedAt": "2026-12-15T19:48:33.103Z",
       "articles": [
+        {
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "url": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "domain": "wypr.org",
+          "seendate": "20261215T153000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Trump will press G20 leaders for more energy production , make AI pitch",
+          "url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
+          "domain": "troyrecord.com",
+          "seendate": "20261215T153000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
+          "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
+          "domain": "prnewswire.com",
+          "seendate": "20261215T153000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "A fake job offer led a couple into the world of Southeast Asia scam compounds",
+          "url": "https://www.aspenpublicradio.org/2026-12-15/a-fake-job-offer-led-a-couple-into-the-world-of-southeast-asias-scam-compounds",
+          "domain": "aspenpublicradio.org",
+          "seendate": "20261215T114500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
         {
           "title": "Auckland councillors fight back against Government ban on unelected members voting",
           "url": "https://www.nzherald.co.nz/nz/auckland-councillors-fight-back-against-governments-ban-on-unelected-members-voting/277SM6N2ZRHIZDVUFAX7YRIY7M/",
@@ -311,22 +343,120 @@
           "seendate": "20261215T043000Z",
           "language": "English",
           "sourcecountry": null
+        }
+      ]
+    },
+    "RUS": {
+      "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
+      "status": "ok",
+      "attempted": true,
+      "error": null,
+      "fetchedAt": "2026-12-15T19:45:09.023Z",
+      "checkedAt": "2026-12-15T19:45:09.023Z",
+      "articles": [
+        {
+          "title": "Russia and Ukraine to swap 3 , 000 prisoners in largest exchange of war",
+          "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo",
+          "domain": "bbc.com",
+          "seendate": "20261215T153000Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
         },
         {
-          "title": "17 - year - old in deadly NYC subway attack will be tried as an adult , judge rules",
-          "url": "https://www.kmuw.org/2026-12-14/17-year-old-in-deadly-nyc-subway-attack-will-be-tried-as-an-adult-judge-rules",
-          "domain": "kmuw.org",
-          "seendate": "20261215T043000Z",
+          "title": "Trump will press G20 leaders for more energy production , make AI pitch",
+          "url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
+          "domain": "troyrecord.com",
+          "seendate": "20261215T153000Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "China retail sales of goods , services up 2 . 5 pct in first 11 months - Xinhua",
-          "url": "https://english.news.cn/20261215/28c3da2be3c24315852a29a8b32263ce/c.html",
-          "domain": "english.news.cn",
+          "title": "Ukraine and Russia to hold largest - ever prisoner swap",
+          "url": "https://www.bendigoadvertiser.com.au/story/9410051/ukraine-and-russia-to-hold-largest-ever-prisoner-swap/",
+          "domain": "bendigoadvertiser.com.au",
+          "seendate": "20261215T114500Z",
+          "language": "English",
+          "sourcecountry": "Australia"
+        },
+        {
+          "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+          "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+          "domain": "kenyastar.com",
+          "seendate": "20261215T114500Z",
+          "language": "English",
+          "sourcecountry": "Kenya"
+        },
+        {
+          "title": "Rod Stewart , The Darkness , The Lottery Winners added to line - up for Songs Of Freedom Ukraine benefit show",
+          "url": "https://www.nme.com/news/music/rod-stewart-the-darkness-lottery-winners-songs-of-freedom-ukraine-benefit-show-3978911",
+          "domain": "nme.com",
+          "seendate": "20261215T114500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+          "domain": "businesstimes.com.sg",
           "seendate": "20261215T043000Z",
           "language": "English",
-          "sourcecountry": null
+          "sourcecountry": "Singapore"
+        },
+        {
+          "title": "Photo Gallery : G20 Miami Leader Summit",
+          "url": "https://www.winnipegsun.com/national-news/photo-gallery-g20-miami-leaders-summit/article_6ecae0aa-7136-5372-bb5b-bacadda1540c.html",
+          "domain": "winnipegsun.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Canada"
+        },
+        {
+          "title": "French regulator fines CNews record 650 , 000 euros over broadcasts",
+          "url": "https://www.winnipegsun.com/news/world/french-regulator-fines-cnews-record-650-000-euros-over-broadcasts/article_e8406744-d7eb-517d-a034-d74cfbaaca36.html",
+          "domain": "winnipegsun.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Canada"
+        },
+        {
+          "title": "Putin road to victory runs through the Mar - a - Lago G20",
+          "url": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
+          "domain": "businesstimes.com.sg",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Singapore"
+        },
+        {
+          "title": "Pakistan , 3 regional powers step up Afghan diplomacy - Newspaper",
+          "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+          "domain": "dawn.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Pakistan"
+        },
+        {
+          "title": "Omani honey wins top three places in international competition",
+          "url": "https://timesofoman.com/article/180347-omani-honey-wins-top-three-places-in-international-competition",
+          "domain": "timesofoman.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Oman"
+        },
+        {
+          "title": "Geely Pivots to Canada as North American Entry Point via EX5 Flagship",
+          "url": "https://pravdareport.com/news/auto/176997-geely-ex5-canada-market-entry/",
+          "domain": "pravdareport.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Russia"
+        },
+        {
+          "title": "Cuban Sonero Luis Frank Arias , Founder of Soneros de Verdad and Voice of Compay Segundo Group , Passes Away",
+          "url": "https://www.cubaheadlines.com/articles/348133",
+          "domain": "cubaheadlines.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Cuba"
         },
         {
           "title": "World leaders pose for traditional G20 family photo at Mar - a - Lago",
@@ -343,186 +473,56 @@
           "seendate": "20261215T043000Z",
           "language": "English",
           "sourcecountry": "South Africa"
-        }
-      ]
-    },
-    "RUS": {
-      "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
-      "status": "error",
-      "attempted": true,
-      "error": "GDELT is rate limiting requests.",
-      "fetchedAt": "2026-12-14T14:13:22.089Z",
-      "checkedAt": "2026-12-15T13:59:50.869Z",
-      "articles": [
+        },
         {
-          "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-          "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-          "domain": "whec.com",
-          "seendate": "20261213T164500Z",
+          "title": "Australian safety regulators announce recall for 7300 Omoda C5 units over chassis cracking risk",
+          "url": "https://pravdareport.com/news/auto/176996-chery-omoda-global-recall-axle-defect/",
+          "domain": "pravdareport.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Russia"
+        },
+        {
+          "title": "Trump eyes US oil exports to China for first time in two years",
+          "url": "https://www.businesstimes.com.sg/international/trump-eyes-us-oil-exports-china-first-time-two-years",
+          "domain": "businesstimes.com.sg",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Singapore"
+        },
+        {
+          "title": "Russian Dancer Opens Ballet Studio in Sanya",
+          "url": "https://www.prnewswire.com/news-releases/russian-dancer-opens-ballet-studio-in-sanya-302967258.html",
+          "domain": "prnewswire.com",
+          "seendate": "20261215T043000Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to make a deal",
-          "url": "https://www.wgal.com/article/zelenskyy-warns-welcoming-russia-trump-presses-deal/74686831",
-          "domain": "wgal.com",
-          "seendate": "20261213T164500Z",
+          "title": "Stop the Lecture : India High - Stakes Gamble to Rebuild How Doctors are Born",
+          "url": "https://pravdareport.com/news/world/176959-india-medical-education-reform/",
+          "domain": "pravdareport.com",
+          "seendate": "20261215T043000Z",
           "language": "English",
-          "sourcecountry": "United States"
+          "sourcecountry": "Russia"
         },
         {
-          "title": "Serbian rescuers find more bodies after explosives factory blast",
-          "url": "https://www.herefordtimes.com/news/national/26813867.serbian-rescuers-find-bodies-explosives-factory-blast/",
-          "domain": "herefordtimes.com",
-          "seendate": "20261213T164500Z",
+          "title": "G20 Summit : Xi Jinping concedes EU trade imbalances but warns against de - Sinicisation",
+          "url": "https://www.businesstimes.com.sg/international/g20-summit-xi-jinping-concedes-eu-trade-imbalances-warns-against-de-sinicisation",
+          "domain": "businesstimes.com.sg",
+          "seendate": "20261215T043000Z",
           "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Serbia increases security at military facilities after deadly blasts",
-          "url": "https://www.heraldseries.co.uk/news/national/26814279.serbia-increases-security-military-facilities-deadly-blasts/",
-          "domain": "heraldseries.co.uk",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Zelensky warns partners against welcoming Russia back as Trump pushes for deal",
-          "url": "https://www.heraldseries.co.uk/news/national/26813950.zelensky-warns-partners-welcoming-russia-back-trump-pushes-deal/",
-          "domain": "heraldseries.co.uk",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Trump to host G20 summit with US - China trade and AI rivalry in the spotlight",
-          "url": "https://www.wbaltv.com/article/trump-g20-summit-china-trade-ai-rivalry/74686753",
-          "domain": "wbaltv.com",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Race for Next UN Secretary - General and Battle for its Future",
-          "url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-          "domain": "thenewsnigeria.com.ng",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "Nigeria"
-        },
-        {
-          "title": "Finance Minister Meets Russian Delegation to Discuss Digital Track - and - Trace Systems – News Makers",
-          "url": "https://newsmakers.pk/finance-minister-meets-russian-delegation-to-discuss-digital-track-and-trace-systems/",
-          "domain": "newsmakers.pk",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "Pakistan"
-        },
-        {
-          "title": "Britain Burnham heads to G20 with ambitious AI aims",
-          "url": "https://www.canberratimes.com.au/story/9408289/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
-          "domain": "canberratimes.com.au",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "Australia"
-        },
-        {
-          "title": "Trump embraces crime bos persona Mueller used to indict him : historian",
-          "url": "https://www.alternet.org/trump-mueller-2678714279/",
-          "domain": "alternet.org",
-          "seendate": "20261213T164500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
-          "url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
-          "domain": "eurasiareview.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-          "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
-          "domain": "durangoherald.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Unsustainable Spending , Economic Collapse And How To Avoid It - OpEd",
-          "url": "https://www.eurasiareview.com/13122026-unsustainable-spending-economic-collapse-and-how-to-avoid-it-oped/",
-          "domain": "eurasiareview.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Trump G20 arrives with notable absences and low expectations – but it could signal a future of smaller , more focused summits | News",
-          "url": "http://www.grandrapidsmn.com/around_the_web/news/trump-s-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a/article_b51a0a5a-0db5-5f46-ab86-6b66e38fdcd7.html",
-          "domain": "grandrapidsmn.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "G20 Summit In Miami Offers Spotlight For South Caucasus , Central Asia - Analysis",
-          "url": "https://www.eurasiareview.com/13122026-g20-summit-in-miami-offers-spotlight-for-south-caucasus-central-asia-analysis/",
-          "domain": "eurasiareview.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Donald Trump erupt at Zelensky in tense 50 - minute phone call demanding go to Moscow",
-          "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-020303000.html",
-          "domain": "aol.co.uk",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Huge blasts level Serbian explosives factory , killing at least 11 and injuring more than 1 , 770",
-          "url": "https://www.mankatofreepress.com/news/state_national_news/huge-blasts-level-serbian-explosives-factory-killing-at-least-11-and-injuring-more-than-1/article_5f369153-29d2-5b21-bb5e-ab6c32c26be8.html",
-          "domain": "mankatofreepress.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Donald Trump erupts at Zelensky in tense 50 - minute phone call as he demands go to Moscow",
-          "url": "https://www.aol.co.uk/articles/donald-trump-erupts-zelensky-tense-014900000.html",
-          "domain": "aol.co.uk",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Kim Jong - Un In Beijing : Strengthening The Communist Alliance And Poking America In The Eye - Analysis",
-          "url": "https://www.eurasiareview.com/13122026-kim-jong-un-in-beijing-strengthening-the-communist-alliance-and-poking-america-in-the-eye-analysis/",
-          "domain": "eurasiareview.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Huge blast levels Serbian explosives factory , killing at least 11 and injuring over 1 , 770",
-          "url": "https://abc23.com/news/nation-world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1770",
-          "domain": "abc23.com",
-          "seendate": "20261213T030000Z",
-          "language": "English",
-          "sourcecountry": "United States"
+          "sourcecountry": "Singapore"
         }
       ]
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-14T19:43:26.270Z",
-      "checkedAt": "2026-12-15T14:01:12.116Z",
+      "checkedAt": "2026-12-15T19:48:10.126Z",
       "articles": [
         {
           "title": "The Latest : World leaders begin first session of G20 summit",
@@ -688,12 +688,92 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-14T14:15:09.698Z",
-      "checkedAt": "2026-12-15T14:01:12.116Z",
+      "error": null,
+      "fetchedAt": "2026-12-15T19:46:34.747Z",
+      "checkedAt": "2026-12-15T19:46:34.747Z",
       "articles": [
+        {
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "url": "https://www.wypr.org/2026-12-15/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "domain": "wypr.org",
+          "seendate": "20261215T153000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Amar Singh Devanda rewrites Asian Ultrarunning history with record - breaking 290 . 819 km performance",
+          "url": "http://www.cambodiantimes.com/news/279504471/amar-singh-devanda-rewrites-asian-ultrarunning-history-with-record-breaking-290819-km-performance",
+          "domain": "cambodiantimes.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Cambodia"
+        },
+        {
+          "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
+          "url": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
+          "domain": "timeslive.co.za",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "South Africa"
+        },
+        {
+          "title": "Asian stocks near three - week low amid AI worries",
+          "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+          "domain": "dailyliberal.com.au",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Australia"
+        },
+        {
+          "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+          "domain": "freemalaysiatoday.com",
+          "seendate": "20261215T043000Z",
+          "language": "English",
+          "sourcecountry": "Malaysia"
+        },
+        {
+          "title": "Giancarlo Devasini , the Tether billionaire who became Italy richest man",
+          "url": "https://www.repubblica.it/en/europe/people/2026/12/14/news/giancarlo_devasini_tether_bitcoin_juventus_richest_italian-425793725/",
+          "domain": "repubblica.it",
+          "seendate": "20261215T033000Z",
+          "language": "English",
+          "sourcecountry": "Italy"
+        },
+        {
+          "title": "Trump Florida G20 summit begins Monday with some notable absences",
+          "url": "https://www.wvik.org/npr-top-stories/2026-12-14/trumps-florida-g20-summit-begins-monday-with-some-notable-absences",
+          "domain": "wvik.org",
+          "seendate": "20261214T174500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "The Latest : World leaders begin first session of G20 summit",
+          "url": "http://www.goskagit.com/news/nation/the-latest-world-leaders-begin-first-session-of-g20-summit/article_9c71fa7f-0b57-58bd-83d9-a4fa8b67817c.html",
+          "domain": "goskagit.com",
+          "seendate": "20261214T174500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Q & A How Is Taipei Fubon Bank Scaling AI With Human Oversight ?",
+          "url": "https://gfmag.com/award/winner-insights/taipei-fubon-andy-chen-kevin-tsai-human-in-the-loop-ai/",
+          "domain": "gfmag.com",
+          "seendate": "20261214T174500Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
+          "title": "Indiana , South Korea ink driver license agreement – Inside INdiana Business",
+          "url": "https://www.insideindianabusiness.com/articles/indiana-south-korea-ink-drivers-license-agreement",
+          "domain": "insideindianabusiness.com",
+          "seendate": "20261214T174500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
         {
           "title": "China space weapon test raises concerns of future space war",
           "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war",
@@ -773,86 +853,6 @@
           "seendate": "20261212T013000Z",
           "language": "English",
           "sourcecountry": "India"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang returning to Capitol Hill for House interview",
-          "url": "https://www.bostonherald.com/2026/12/10/nvidia-jensen-huang-house-intelligence-interview/",
-          "domain": "bostonherald.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Taiwan chipmaker TSMC November revenue surges 63 . 5 % to USD 16 . 99 billion",
-          "url": "http://www.chinanationalnews.com/news/279495246/taiwan-chipmaker-tsmc-november-revenue-surges-635-to-usd-1699-billion",
-          "domain": "chinanationalnews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
-          "url": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
-          "domain": "investorideas.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
-          "url": "http://www.chinanationalnews.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
-          "domain": "chinanationalnews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "Rotterdam Film Festival to Open With Candy Kings",
-          "url": "https://variety.com/2026/film/global/rotterdam-film-festival-candy-kings-rita-and-wil-1236971217/",
-          "domain": "variety.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Tibetan , Uyghur and Taiwanese communities hold human rights march in Tokyo , slam China ethnic unity law and demand global action",
-          "url": "http://www.chinanationalnews.com/news/279495064/tibetan-uyghur-and-taiwanese-communities-hold-human-rights-march-in-tokyo-slam-china-ethnic-unity-law-and-demand-global-action",
-          "domain": "chinanationalnews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
-          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/10/china-showcases-swarm-drones-and-networked-warfare-in-challenge-to-us-superiority-in-asia/",
-          "domain": "krdo.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "TSMC to keep core operations in Taiwan despite expanding manufacturing footprint in US",
-          "url": "http://www.chinanationalnews.com/news/279495167/tsmc-to-keep-core-operations-in-taiwan-despite-expanding-manufacturing-footprint-in-us",
-          "domain": "chinanationalnews.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "Chip equipment billings hit third straight record in Q3",
-          "url": "https://evertiq.com/design/2026-12-10-chip-equipment-billings-hit-third-straight-record-in-q3",
-          "domain": "evertiq.com",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "Sweden"
-        },
-        {
-          "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-          "url": "http://www.shanghainews.net/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-          "domain": "shanghainews.net",
-          "seendate": "20261210T150000Z",
-          "language": "English",
-          "sourcecountry": "China"
         }
       ]
     }
