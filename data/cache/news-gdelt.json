@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T22:41:02.490Z",
- "checkedAt": "2026-12-15T22:41:02.490Z",
- "lastSuccessAt": "2026-12-15T22:41:02.490Z",
+ "generatedAt": "2026-12-16T01:34:01.007Z",
+ "checkedAt": "2026-12-16T01:34:01.007Z",
+ "lastSuccessAt": "2026-12-16T01:34:01.007Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 42,
-  "filteredOffTopic": 35,
-  "groupedDuplicates": 28,
-  "incidentalMentions": 20,
-  "sensationalStyle": 4,
+  "filteredNotices": 32,
+  "filteredOffTopic": 25,
+  "groupedDuplicates": 45,
+  "incidentalMentions": 16,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-15T22:41:02.490Z",
-   "lastSuccessAt": "2026-12-15T22:41:02.490Z",
+   "checkedAt": "2026-12-16T01:34:01.007Z",
+   "lastSuccessAt": "2026-12-16T01:34:01.007Z",
    "error": null,
-   "latestFile": "20261215224500",
-   "warning": "2 of 11 files could not be read this run"
+   "latestFile": "20261216013000"
   }
  },
  "files": {
-  "20261211233000": "ok",
-  "20261211234500": "ok",
-  "20261212000000": "ok",
-  "20261212001500": "ok",
-  "20261212003000": "ok",
-  "20261212004500": "ok",
-  "20261212010000": "ok",
-  "20261212011500": "ok",
-  "20261212013000": "ok",
   "20261212014500": "missing",
   "20261212020000": "missing",
   "20261212021500": "missing",
@@ -472,7 +462,18 @@
   "20261215220000": "ok",
   "20261215221500": "ok",
   "20261215223000": "missing",
-  "20261215224500": "missing"
+  "20261215224500": "missing",
+  "20261215230000": "ok",
+  "20261215231500": "ok",
+  "20261215233000": "ok",
+  "20261215234500": "ok",
+  "20261216000000": "ok",
+  "20261216001500": "ok",
+  "20261216003000": "ok",
+  "20261216004500": "ok",
+  "20261216010000": "ok",
+  "20261216011500": "ok",
+  "20261216013000": "ok"
  },
  "items": [
   {
@@ -609,9 +610,17 @@
      "url": "https://www.opinionnigeria.com/macron-says-russia-must-end-ukraine-war-to-secure-sanctions-relief/",
      "published": "2026-12-14T21:22:00.000Z",
      "seenByGdelt": "2026-12-14T22:15:00.000Z"
+    },
+    {
+     "publisher": "garoweonline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.garoweonline.com/en/news/world/european-leaders-tell-putin-at-g20-to-end-the-war-in-ukraine",
+     "published": "2026-12-15T20:21:00.000Z",
+     "seenByGdelt": "2026-12-16T00:00:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi",
@@ -871,6 +880,57 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Meloni at the G20: \"If Putin wants peace, stop bombing\". On tariffs: \"The agreement with the USA must be respected\"",
+   "url": "https://www.thevermilion.com/meloni-at-the-g20-if-putin-wants-peace-stop-bombing-on-tariffs-the-agreement-with-the-usa-must-be-respected/article_23955/",
+   "publisher": "thevermilion.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:47:00.000Z",
+   "seenByGdelt": "2026-12-16T01:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "USA"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 10,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "bombing"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "tariffs"
       ]
      }
     ]
@@ -2814,6 +2874,95 @@
    }
   },
   {
+   "title": "U.S. Export Controls Threaten Trump-Xi Trade Talks at G-20 Summit",
+   "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
+   "publisher": "foreignpolicy.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T21:33:00.000Z",
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls",
+       "trade talks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "India-US trade deal: What do Delhi and Washington gain from the $500bn pact?",
+   "url": "https://www.bbc.com/news/articles/cmge3ld1vvxdo",
+   "publisher": "bbc.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:42:00.000Z",
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Trump to meet China's Xi Jinping, sign Vietnam trade deal during two-day G20 Leaders' Summit in Florida",
    "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
    "publisher": "livemint.com",
@@ -3237,238 +3386,6 @@
    }
   },
   {
-   "title": "India-US Trade Deal: Modi-Trump sign historic pact",
-   "url": "https://organiser.org/2026/12/15/432673/world/india-us-trade-deal-pm-modi-and-president-trump-ink-historic-bilateral-trade-agreement-at-g20-summit/",
-   "publisher": "organiser.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T04:30:00.000Z",
-   "seenByGdelt": "2026-12-15T08:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "moneycontrol.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.moneycontrol.com/news/business/markets/india-us-trade-deal-vaibhav-global-goldiam-intl-pc-jeweller-shares-rally-up-to-16-after-modi-trump-sign-historic-pact-14104213.html",
-     "published": null,
-     "seenByGdelt": "2026-12-15T07:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Ukraine Invasion Day 1,756: at the G20 summit Putin reiterated unexecutable demands as peace preconditions",
-   "url": "https://www.dailykos.com/stories/2026/12/14/800142122/community/1756/",
-   "publisher": "dailykos.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T05:02:00.000Z",
-   "seenByGdelt": "2026-12-15T07:00:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India-US interim trade deal to have salutary impact on broader bilateral ties, says Vikram Misri",
-   "url": "https://www.moneycontrol.com/news/business/india-us-interim-trade-deal-to-have-salutary-impact-on-broader-bilateral-ties-says-vikram-misri-14104009.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T05:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "From Miami to Make in India: Tariffs, domestic industries and interim India-US trade pact",
-   "url": "https://www.moneycontrol.com/world/from-miami-to-make-in-india-tariffs-domestic-industries-and-interim-india-us-trade-pact-article-14103954.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T05:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India-US pact cuts tariff burden for key export sectors, protects sensitive farm products: Goyal",
-   "url": "http://www.indiagazette.com/news/279504435/india-us-pact-cuts-tariff-burden-for-key-export-sectors-protects-sensitive-farm-products-goyal",
-   "publisher": "indiagazette.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T06:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Trade talks with US stall as G20 summit opens",
    "url": "https://jamaica-gleaner.com/article/world-news/20261215/trade-talks-us-stall-g20-summit-opens",
    "publisher": "jamaica-gleaner.com",
@@ -3514,61 +3431,6 @@
    }
   },
   {
-   "title": "Western leaders press Putin to end Ukraine war at G20",
-   "url": "https://cyprus-mail.com/2026/12/15/western-leaders-press-putin-to-end-ukraine-war-as-trump-says-it-takes-two-to-tango",
-   "publisher": "cyprus-mail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T06:14:00.000Z",
-   "seenByGdelt": "2026-12-15T07:30:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "i24news.tv",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.i24news.tv/en/news/international/artc-western-leaders-press-putin-to-end-ukraine-war-at-trump-hosted-g20",
-     "published": "2026-12-15T07:29:00.000Z",
-     "seenByGdelt": "2026-12-15T10:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "India-US trade deal: Expert flags gap between optics & reality in India-US trade deal; says negotiators avoided leaving Modi-Trump meeting empty-handed",
    "url": "https://economictimes.indiatimes.com/news/new-updates/expert-flags-gap-between-optics-reality-in-india-us-trade-deal-says-negotiators-avoided-leaving-modi-trump-meeting-empty-handed/articleshow/136747654.cms",
    "publisher": "indiatimes.com",
@@ -3604,51 +3466,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine War, Day 1,755: G20 Leaders Challenge Putin Over His Invasion of Ukraine",
-   "url": "https://eaworldview.com/2026/12/ukraine-war-g20-leaders-challenge-putin-invasion/",
-   "publisher": "eaworldview.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T06:46:00.000Z",
-   "seenByGdelt": "2026-12-15T08:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion",
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -3853,50 +3670,6 @@
    "variantsTotal": 2
   },
   {
-   "title": "Trump pushes back on Putin criticism at G20 and says 'it takes two to tango' to end Ukraine war",
-   "url": "https://www.thejournal.ie/trump-pushes-back-on-putin-criticism-says-it-takes-two-to-tango-t-7258837-Dec2026/",
-   "publisher": "thejournal.ie",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T08:45:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "India-US trade deal a huge milestone in bilateral ties, global outreach: Harsh Vardhan Shringla",
    "url": "https://www.prokerala.com/news/articles/a1849180.html",
    "publisher": "prokerala.com",
@@ -3932,96 +3705,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "G20 summit opens in Florida with Ukraine war, Iran tensions and global trade on agenda",
-   "url": "https://sana.sy/en/international/2368561/",
-   "publisher": "sana.sy",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T09:42:00.000Z",
-   "seenByGdelt": "2026-12-15T10:00:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Video. 'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit",
-   "url": "https://www.euronews.com/video/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
-   "publisher": "euronews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T09:45:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T11:02:26.079Z",
-   "lastSeenAt": "2026-12-15T11:02:26.079Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
       ]
      }
     ]
@@ -4208,50 +3891,6 @@
    }
   },
   {
-   "title": "FACT CHECK: Did Putin Tell the Truth to G20 About How the War Is Ukraine's Fault?",
-   "url": "https://www.kyivpost.com/post/93009",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T11:28:00.000Z",
-   "seenByGdelt": "2026-12-15T14:45:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "India-US trade pact to boost electronics, semiconductor supply chains: Industry",
    "url": "https://www.prokerala.com/news/articles/a1849236.html",
    "publisher": "prokerala.com",
@@ -4332,50 +3971,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump singles out Friedrich Merz during G20 banquet speech after German chancellor blasted Putin over Ukraine war",
-   "url": "https://nypost.com/2026/12/15/us-news/trump-singles-out-friedrich-merz-during-g20-banquet-speech-after-german-chancellor-blasted-putin-over-ukraine-war/",
-   "publisher": "nypost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T11:45:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -4737,7 +4332,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "dailyexcelsior.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.dailyexcelsior.com/india-us-interim-trade-deal-to-unlock-opportunities-for-msmes-farmers-exporters-fm-sitharaman/",
+     "published": null,
+     "seenByGdelt": "2026-12-16T01:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Putin Faces G20 Backlash Over Ukraine War Despite Ceasefire",
@@ -5296,7 +4902,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -5313,6 +4919,460 @@
       "label": "Diplomacy",
       "terms": [
        "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump's G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+   "url": "https://www.breakingnews.ie/world/trumps-g20-declaration-makes-no-mention-of-ukraine-war-after-lavrov-controversy-1047235887.html",
+   "publisher": "breakingnews.ie",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-15T22:32:00.000Z",
+   "seenByGdelt": "2026-12-15T23:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "irishtimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.irishtimes.com/world/us/2026/12/15/trump-scrambles-to-get-g20-summit-back-on-track-after-lavrov-controversy/",
+     "published": null,
+     "seenByGdelt": "2026-12-15T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "India-Us Interim Trade Pact: 17% US tariff likely in 'interim trade pact', no duty on 1,850 products | India News",
+   "url": "https://timesofindia.indiatimes.com/india/17-us-tariff-likely-in-interim-trade-pact-no-duty-on-1850-products/articleshow/136772199.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "tariff"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20 summit puts Putin on defensive over Ukraine war",
+   "url": "https://calgarysun.com/news/world/g20-summit-puts-putin-on-defensive-over-ukraine-war/wcm/c8593fc2-4acc-48b0-87fa-14457a6106c0",
+   "publisher": "calgarysun.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:30:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine war haunts G20 as Trump rejects AI guardrails",
+   "url": "https://www.al-monitor.com/originals/2026/12/ukraine-war-haunts-g20-trump-rejects-ai-guardrails",
+   "publisher": "al-monitor.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:30:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "No Time to Lose: The China Trade Truce, Rare Earths, and AI",
+   "url": "https://www.theepochtimes.com/opinion/no-time-to-lose-the-china-trade-truce-rare-earths-and-ai-6137045",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T00:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earths"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+   "url": "https://www.arabnews.com/world/trump-deepens-zelensky-rift-as-ukraine-war-hijacks-g20-summit-3016637",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:10:00.000Z",
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Von der Leyen Urges Putin to End Ukraine War at G20 Summit",
+   "url": "https://econotimes.com/Von-der-Leyen-Urges-Putin-to-End-Ukraine-War-at-G20-Summit-1787137",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:16:00.000Z",
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump's G20 Declaration Omits Ukraine and Iran After Ukraine War Debate",
+   "url": "https://econotimes.com/Trump-s-G20-Declaration-Omits-Ukraine-and-Iran-After-Ukraine-War-Debate-1787149",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:40:00.000Z",
+   "seenByGdelt": "2026-12-16T01:30:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20's 'Doral Declaration' Sidesteps Ukraine War",
+   "url": "https://www.newser.com/story/401731/g20s-doral-declaration-sidesteps-ukraine-war.html",
+   "publisher": "newser.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T00:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump sides with Putin after G20, 'doesn't know' if invasion of Ukraine was justified",
+   "url": "https://www.watoday.com.au/world/north-america/trump-sides-with-putin-after-g20-doesn-t-know-if-invasion-of-ukraine-was-justified-20261216-p61mrt.html",
+   "publisher": "watoday.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:53:00.000Z",
+   "seenByGdelt": "2026-12-16T01:15:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
        "G20"
       ]
      }
@@ -5728,94 +5788,6 @@
    }
   },
   {
-   "title": "U.S. Air Force Restricts Software Platform Following Discovery of Chinese Code – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-14-air-force-restricts-software-platform-chinese-code-discovery.html",
-   "publisher": "naturalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T01:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T02:06:33.814Z",
-   "lastSeenAt": "2026-12-15T02:06:33.814Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "air force"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India-US deal: Over 1,850 product categories to get tariff relief, gain edge over China",
-   "url": "https://ianslive.in/india-us-deal-over-1850-product-categories-to-get-tariff-relief-gain-edge-over-china--20261215050603",
-   "publisher": "ianslive.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T02:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T02:06:33.814Z",
-   "lastSeenAt": "2026-12-15T05:03:21.576Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience",
    "url": "https://www.digitimes.com/news/a20261214VL218/taiwan-demand-supply-chain-manufacturing-infrastructure.html",
    "publisher": "digitimes.com",
@@ -5851,95 +5823,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "supply chain"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump announces potential US-China oil refining deal at G20 summit",
-   "url": "https://dailytimes.com.pk/1596356/trump-announces-potential-us-china-oil-refining-deal-at-g20-summit/",
-   "publisher": "dailytimes.com.pk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T05:24:00.000Z",
-   "seenByGdelt": "2026-12-15T06:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "How The US' Proposed 17% Tariff On Indian Goods Compares With Those On China, Vietnam",
-   "url": "https://www.freepressjournal.in/business/how-the-us-proposed-17-tariff-on-indian-goods-compares-with-those-on-china-vietnam",
-   "publisher": "freepressjournal.in",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T05:33:00.000Z",
-   "seenByGdelt": "2026-12-15T06:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T08:25:50.844Z",
-   "lastSeenAt": "2026-12-15T08:25:50.844Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
       ]
      }
     ]
@@ -6479,7 +6362,7 @@
     }
    },
    "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6731,14 +6614,14 @@
    }
   },
   {
-   "title": "Man accused of planting bomb at US Air Force base is returned to US from China to face charges",
-   "url": "https://www.kten.com/news/politics/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from/article_ae79793e-4d07-5d28-8d9a-12a7d9649ce3.html",
-   "publisher": "kten.com",
+   "title": "Man accused of planting bomb at US Air Force base returns to US from China to face charges",
+   "url": "https://www.channel3000.com/news/man-accused-of-planting-bomb-at-us-air-force-base-returns-to-us-from-china/article_e1b72c94-0ae6-5016-b3d4-0db3a45150cc.html",
+   "publisher": "channel3000.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": "2026-12-15T19:15:00.000Z",
-   "seenByGdelt": "2026-12-15T20:45:00.000Z",
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -6755,8 +6638,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6772,7 +6655,26 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "kten.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.kten.com/news/politics/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from/article_ae79793e-4d07-5d28-8d9a-12a7d9649ce3.html",
+     "published": "2026-12-15T19:15:00.000Z",
+     "seenByGdelt": "2026-12-15T20:45:00.000Z"
+    },
+    {
+     "publisher": "kktv.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.kktv.com/us-news/crime/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from-china-to-face-charges",
+     "published": "2026-12-16T00:48:00.000Z",
+     "seenByGdelt": "2026-12-16T01:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
   },
   {
    "title": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens",
@@ -6845,6 +6747,139 @@
    },
    "firstSeenAt": "2026-12-15T22:41:02.490Z",
    "lastSeenAt": "2026-12-15T22:41:02.490Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US Trade Chief Favors Shorter China Truce Extensions to Ensure Compliance",
+   "url": "https://www.theepochtimes.com/china/us-trade-chief-favors-shorter-china-truce-extensions-to-ensure-compliance-6137284",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump rejects global AI rules, calls for US-China lead on regulation at G20 summit",
+   "url": "https://article.wn.com/view/2026/12/15/Trump_rejects_global_AI_rules_calls_for_USChina_lead_on_regu/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US seeks short-term China trade truce extension ahead of Trump-Xi meeting",
+   "url": "http://www.jpost.com/international/article-918344",
+   "publisher": "jpost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -7357,35 +7392,6 @@
    }
   },
   {
-   "title": "Spies targeting air base security - Taipei Times",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869556",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T16:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T16:56:54.107Z",
-   "lastSeenAt": "2026-12-15T16:56:54.107Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "The amazing spider-clause - Taipei Times",
    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869533",
    "publisher": "taipeitimes.com",
@@ -7557,7 +7563,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "english.news.cn",
+     "publisherId": "gdelt",
+     "tier": "state",
+     "url": "https://english.news.cn/20261216/dfcbc026167045f5a75584e2e8f00bd4/c.html",
+     "published": null,
+     "seenByGdelt": "2026-12-15T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Nausėda: China ties can be restored without harming Taiwan",
@@ -7832,6 +7849,116 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Oldest suspected saltwater crocodile fossil found in Taiwan",
+   "url": "https://www.abc.net.au/news/science/2026-12-16/suspected-saltwater-crocodile-fossil-found-in-taiwan/107497034",
+   "publisher": "abc.net.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:08:00.000Z",
+   "seenByGdelt": "2026-12-16T00:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "cedarnews.net",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://cedarnews.net/newstasks/1289317/fossil-found-taiwan-could-worlds-oldest-saltwater/",
+     "published": "2026-12-16T00:12:00.000Z",
+     "seenByGdelt": "2026-12-16T00:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "US Stock Market today: S&P 500, Dow Jones, Nasdaq down despite Oracle's dream run. Is Doomsday coming at Wall Street? Numbers will shock you",
+   "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-today-sp-500-dow-jones-nasdaq-down-despite-oracles-dream-run-is-doomsday-coming-at-wall-street-numbers-will-shock-you/articleshow/136773875.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-15T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stock market today"
+    ]
+   }
+  },
+  {
+   "title": "Stocks to watch: SIA, SGX, Venture Corp, Addvalue Technologies, Manulife US Reit",
+   "url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sia-sgx-venture-corp-addvalue-technologies-manulife-us-reit",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T01:34:01.007Z",
+   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stocks to watch"
+    ]
    }
   },
   {
@@ -8212,78 +8339,6 @@
    },
    "firstSeenAt": "2026-12-15T19:51:41.856Z",
    "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | News Radio 1410 AM & 100.9 FM",
-   "url": "https://newsradio1410.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
-   "publisher": "iheart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T17:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | KFYR 550 AM / 99.7 FM",
-   "url": "https://kfyr.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
-   "publisher": "iheart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T17:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
    "relevance": {
     "score": 0,
     "tier": "other",
