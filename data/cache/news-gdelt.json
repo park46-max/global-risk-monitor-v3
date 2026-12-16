@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T13:24:40.520Z",
- "checkedAt": "2026-12-16T13:24:40.520Z",
- "lastSuccessAt": "2026-12-16T13:24:40.520Z",
+ "generatedAt": "2026-12-16T15:58:50.958Z",
+ "checkedAt": "2026-12-16T15:58:50.958Z",
+ "lastSuccessAt": "2026-12-16T15:58:50.958Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 38,
-  "filteredOffTopic": 16,
-  "groupedDuplicates": 64,
-  "incidentalMentions": 29,
-  "sensationalStyle": 9,
+  "filteredNotices": 33,
+  "filteredOffTopic": 11,
+  "groupedDuplicates": 38,
+  "incidentalMentions": 26,
+  "sensationalStyle": 5,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,24 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-16T13:24:40.520Z",
-   "lastSuccessAt": "2026-12-16T13:24:40.520Z",
+   "checkedAt": "2026-12-16T15:58:50.958Z",
+   "lastSuccessAt": "2026-12-16T15:58:50.958Z",
    "error": null,
-   "latestFile": "20261216133000",
-   "warning": "1 of 12 files could not be read this run"
+   "latestFile": "20261216160000",
+   "warning": "3 of 10 files could not be read this run"
   }
  },
  "files": {
-  "20261212133000": "ok",
-  "20261212134500": "ok",
-  "20261212140000": "ok",
-  "20261212141500": "ok",
-  "20261212143000": "ok",
-  "20261212144500": "ok",
-  "20261212150000": "ok",
-  "20261212151500": "ok",
-  "20261212153000": "ok",
-  "20261212154500": "ok",
   "20261212160000": "ok",
   "20261212161500": "ok",
   "20261212163000": "ok",
@@ -472,7 +462,17 @@
   "20261216124500": "ok",
   "20261216130000": "ok",
   "20261216131500": "ok",
-  "20261216133000": "missing"
+  "20261216133000": "missing",
+  "20261216134500": "ok",
+  "20261216140000": "ok",
+  "20261216141500": "ok",
+  "20261216143000": "ok",
+  "20261216144500": "ok",
+  "20261216150000": "ok",
+  "20261216151500": "ok",
+  "20261216153000": "missing",
+  "20261216154500": "missing",
+  "20261216160000": "missing"
  },
  "items": [
   {
@@ -1038,57 +1038,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Modi-Trump meeting, US-China trade truce, Nvidia row: What to watch at G20",
-   "url": "https://www.hindustantimes.com/world-news/moditrump-meeting-us-china-trade-truce-nvidia-row-what-to-watch-at-g20-101797163930644.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-13T13:36:00.000Z",
-   "seenByGdelt": "2026-12-13T15:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T16:28:34.426Z",
-   "lastSeenAt": "2026-12-13T16:28:34.426Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -3134,6 +3083,68 @@
    }
   },
   {
+   "title": "G20 Declaration Fails to Mention Russia-Ukraine War",
+   "url": "https://politicalwire.com/2026/12/16/g20-declaration-fails-to-mention-russia-ukraine-war/",
+   "publisher": "politicalwire.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T13:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "news.am",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://news.am/en/news/1081647",
+     "published": "2026-12-16T09:36:00.000Z",
+     "seenByGdelt": "2026-12-16T13:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "U.S. Export Controls Threaten Trump-Xi Trade Talks at G-20 Summit",
    "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
    "publisher": "foreignpolicy.com",
@@ -3675,50 +3686,6 @@
       "terms": [
        "trade deal",
        "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia Was Confronted at the G20. Putin Just Named Another Condition to End The War.",
-   "url": "https://www.ibtimes.com/putin-constitutional-court-condition-ukraine-peace-deal-3810908",
-   "publisher": "ibtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T15:34:00.000Z",
-   "seenByGdelt": "2026-12-15T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -4846,7 +4813,7 @@
     }
    },
    "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -4863,50 +4830,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Politico: G20 declaration fails to mention \"Ukraine\" for first time since war began",
-   "url": "https://news.am/en/news/1081647",
-   "publisher": "news.am",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T09:36:00.000Z",
-   "seenByGdelt": "2026-12-16T13:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T13:24:40.520Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -5048,50 +4971,6 @@
    }
   },
   {
-   "title": "UKRAINE PEACE TALKS: Zelensky Says He Is Willing To Resign To End War; Trump Responds: \"Let Him Do It\" – The Yeshiva World",
-   "url": "https://www.theyeshivaworld.com/news/general/2637689/ukraine-peace-talks-zelensky-says-he-is-willing-to-resign-to-end-war-trump-responds-let-him-do-it.html",
-   "publisher": "theyeshivaworld.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T12:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T13:24:40.520Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "peace talks"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit",
    "url": "https://www.digitimes.com/news/a20261216VL217/samsung-sk-hynix-g20-nand-equipment.html",
    "publisher": "digitimes.com",
@@ -5128,6 +5007,50 @@
       "label": "Sanctions and trade",
       "terms": [
        "tariffs"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ending Ukraine War Dominates Media Coverage of G20",
+   "url": "https://cbn.com/news/world/ending-ukraine-war-dominates-media-coverage-g20",
+   "publisher": "cbn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T14:14:00.000Z",
+   "seenByGdelt": "2026-12-16T14:45:00.000Z",
+   "matches": {
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
       ]
      }
     ]
@@ -5401,50 +5324,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "China intensifies cognitive warfare to undermine Taiwan, Japan",
-   "url": "https://news.webindia123.com/news/Articles/World/20261213/4532165.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T12:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T13:51:38.427Z",
-   "lastSeenAt": "2026-12-14T14:21:29.927Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "warfare"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -5763,51 +5642,6 @@
    }
   },
   {
-   "title": "Trump says US could discuss AI guardrails with China, rejects global regulation at G20 Summit",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-us-could-discuss-ai-guardrails-with-china-rejects-global-regulation-at-g20-summit/articleshow/136766454.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T17:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China, Russia plan to use offensive online operations in conflicts, report warns",
    "url": "https://www.thepeterboroughexaminer.com/news/canada/ottawa-to-outline-cyberdefence-measures-just-weeks-after-attack-on-federal-systems/article_2a503f32-9a44-5342-a3f5-3909adc15e76.html",
    "publisher": "thepeterboroughexaminer.com",
@@ -5973,9 +5807,17 @@
      "url": "https://www.wtxl.com/us-news/crime/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from-china-to-face-charges",
      "published": "2026-12-16T00:48:00.000Z",
      "seenByGdelt": "2026-12-16T05:30:00.000Z"
+    },
+    {
+     "publisher": "ksby.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.ksby.com/us-news/crime/man-accused-of-planting-bomb-at-us-air-force-base-is-returned-to-us-from-china-to-face-charges",
+     "published": "2026-12-16T00:48:00.000Z",
+     "seenByGdelt": "2026-12-16T14:45:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 4
   },
   {
    "title": "US lawmakers to impose sanctions on China over arbitrary detention of American citizens",
@@ -6738,7 +6580,7 @@
     }
    },
    "firstSeenAt": "2026-12-16T13:24:40.520Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6793,6 +6635,94 @@
       "label": "Sanctions and trade",
       "terms": [
        "semiconductors"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China's Military Sought U.S.-Restricted AI Chips Dozens of Times Over the Past Years. Appetite For Nvidia Remains High.",
+   "url": "https://www.ibtimes.com/chinese-military-sought-nvidia-ai-chips-3810942",
+   "publisher": "ibtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T13:40:00.000Z",
+   "seenByGdelt": "2026-12-16T14:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "G20: Xi urges China and US to advance ties based on respect and reciprocity",
+   "url": "https://www.helsinkitimes.com/world-int/29612-g20-xi-urges-china-and-us-to-advance-ties-based-on-respect-and-reciprocity.html",
+   "publisher": "helsinkitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T14:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
       ]
      }
     ]
@@ -7479,35 +7409,6 @@
    }
   },
   {
-   "title": "Taiwan says it has signed economic framework agreement with Japan",
-   "url": "https://www.933thedrive.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/",
-   "publisher": "933thedrive.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T09:44:00.000Z",
-   "seenByGdelt": "2026-12-16T10:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T13:24:40.520Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
    "url": "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan",
    "publisher": "taiwansun.com",
@@ -7523,42 +7424,6 @@
       "Taiwan"
      ],
      "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taipei mayor calls for less confrontation with China at Shanghai forum",
-   "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T09:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
     }
    },
    "firstSeenAt": "2026-12-16T10:11:36.431Z",
@@ -7805,6 +7670,207 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump tells Xi US policy toward Taiwan remains unchanged",
+   "url": "http://www.sanantoniopost.com/news/279506925/trump-tells-xi-us-policy-toward-taiwan-remains-unchanged",
+   "publisher": "sanantoniopost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T13:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Jensen Huang Admitted Sex With More Foreign Women Including Taiwan Woman In Secret Testimony As Probes Widen",
+   "url": "https://www.ibtimes.com.au/nvidia-ceo-jensen-huang-foreign-relationships-testimony-1880643",
+   "publisher": "ibtimes.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T13:46:00.000Z",
+   "seenByGdelt": "2026-12-16T15:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Chunghwa Telecom Receives Frost & Sullivan's 2026 Taiwanese Data Center Colocation Services Company of the Year Recognition for Excellence in Digital Infrastructure Leadership",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70403884-chunghwa-telecom-receives-frost-sullivan-s-2026-taiwanese-data-center-colocation-services-company-of-the-year-recognition-for-excellence-in-digital-008.htm",
+   "publisher": "finanznachrichten.de",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T14:06:00.000Z",
+   "seenByGdelt": "2026-12-16T14:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwanese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Africa: Liberia Routs U.S. 62-38 to Finish Third At Africa Basketball Festival",
+   "url": "https://allafrica.com/stories/202612160368.html",
+   "publisher": "allafrica.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T14:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "sport",
+    "terms": [
+     "basketball"
+    ]
+   }
+  },
+  {
+   "title": "Winton Enters the U.S. ETF Market With the Winton Managed Futures ETF, Bringing Trend Following to Nasdaq:",
+   "url": "https://hedgeco.net/news/12/2026/winton-enters-the-u-s-etf-market-with-the-winton-managed-futures-etf-bringing-trend-following-to-nasdaq.html",
+   "publisher": "hedgeco.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T14:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "ETF"
+    ]
+   }
+  },
+  {
+   "title": "Chinese Horoscope, December 17, 2026: Avoid unnecessary arguments that can wait and keep your boundaries clear",
+   "url": "https://www.hindustantimes.com/astrology/horoscope/chinese-horoscope-december-17-2026-101797415601698.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T13:30:00.000Z",
+   "seenByGdelt": "2026-12-16T14:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-16T15:58:50.958Z",
+   "lastSeenAt": "2026-12-16T15:58:50.958Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "horoscope"
+    ]
    }
   },
   {
@@ -8505,114 +8571,6 @@
     "group": "local",
     "terms": [
      "high school"
-    ]
-   }
-  },
-  {
-   "title": "NBA will bring back U.S. vs. World for All-Star Game",
-   "url": "https://www.yardbarker.com/nba/articles/nba_will_bring_back_us_vs_world_for_all_star_game_hopes_the_novelty_hasnt_worn_off/s1_13132_44716237",
-   "publisher": "yardbarker.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T20:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | Newsradio WOOD 1300 and 106.9 FM",
-   "url": "https://woodradio.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
-   "publisher": "iheart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T20:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
-    ]
-   }
-  },
-  {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | Rip City Radio 620 Portland",
-   "url": "https://ripcityradio.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
-   "publisher": "iheart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T20:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
     ]
    }
   },
