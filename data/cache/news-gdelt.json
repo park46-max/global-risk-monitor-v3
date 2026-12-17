@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T01:26:31.909Z",
- "checkedAt": "2026-12-17T01:26:31.909Z",
- "lastSuccessAt": "2026-12-17T01:26:31.909Z",
+ "generatedAt": "2026-12-17T04:00:39.480Z",
+ "checkedAt": "2026-12-17T04:00:39.480Z",
+ "lastSuccessAt": "2026-12-17T04:00:39.480Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 38,
-  "filteredOffTopic": 10,
+  "filteredNotices": 30,
+  "filteredOffTopic": 8,
   "groupedDuplicates": 26,
-  "incidentalMentions": 27,
-  "sensationalStyle": 3,
+  "incidentalMentions": 24,
+  "sensationalStyle": 2,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-17T01:26:31.909Z",
-   "lastSuccessAt": "2026-12-17T01:26:31.909Z",
+   "checkedAt": "2026-12-17T04:00:39.480Z",
+   "lastSuccessAt": "2026-12-17T04:00:39.480Z",
    "error": null,
-   "latestFile": "20261217013000"
+   "latestFile": "20261217040000",
+   "warning": "1 of 10 files could not be read this run"
   }
  },
  "files": {
-  "20261213013000": "ok",
-  "20261213014500": "ok",
-  "20261213020000": "ok",
-  "20261213021500": "ok",
-  "20261213024500": "ok",
-  "20261213030000": "ok",
-  "20261213031500": "ok",
-  "20261213033000": "ok",
-  "20261213034500": "ok",
-  "20261213040000": "ok",
   "20261213041500": "ok",
   "20261213043000": "ok",
   "20261213044500": "ok",
@@ -472,7 +463,17 @@
   "20261217004500": "ok",
   "20261217010000": "ok",
   "20261217011500": "ok",
-  "20261217013000": "ok"
+  "20261217013000": "ok",
+  "20261217014500": "ok",
+  "20261217020000": "ok",
+  "20261217021500": "ok",
+  "20261217023000": "ok",
+  "20261217024500": "ok",
+  "20261217030000": "ok",
+  "20261217031500": "missing",
+  "20261217033000": "ok",
+  "20261217034500": "ok",
+  "20261217040000": "ok"
  },
  "items": [
   {
@@ -1091,69 +1092,6 @@
    "source": {
     "tier": "established"
    }
-  },
-  {
-   "title": "China's Xi knocks economic 'protectionism' at G20 as US advanced semiconductor restrictions loom over summit – Orlando Sentinel",
-   "url": "https://www.orlandosentinel.com/2026/12/13/chinas-xi-knocks-economic-protectionism-at-g20-as-us-advanced-semiconductor-restrictions-loom-over-summit/",
-   "publisher": "orlandosentinel.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-14T03:31:00.000Z",
-   "seenByGdelt": "2026-12-14T17:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-14T16:59:46.527Z",
-   "lastSeenAt": "2026-12-14T16:59:46.527Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "wxow.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.wxow.com/news/international/china-s-xi-knocks-economic-protectionism-at-g20-as-us-advanced-semiconductor-restrictions-loom-over/article_d0aa84eb-afe6-571c-a168-3d0742ddb841.html",
-     "published": "2026-12-15T01:30:00.000Z",
-     "seenByGdelt": "2026-12-15T04:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "Russia's War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters",
@@ -4075,50 +4013,6 @@
    }
   },
   {
-   "title": "Putin is Confident About Russia's Stance in the War. He Reportedly Said When He Could Begin Peace Negotiations.",
-   "url": "https://www.ibtimes.com/putin-donbas-capture-target-june-peace-talks-3810924",
-   "publisher": "ibtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T19:50:00.000Z",
-   "seenByGdelt": "2026-12-15T22:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "negotiations"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "EU says Russia uses energy as a weapon; Lavrov hits back at EU sanctions at G20",
    "url": "https://www.prokerala.com/news/articles/a1849505.html",
    "publisher": "prokerala.com",
@@ -5065,7 +4959,7 @@
     }
    },
    "firstSeenAt": "2026-12-16T19:06:14.338Z",
-   "lastSeenAt": "2026-12-16T19:06:14.338Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -5275,9 +5169,61 @@
      "url": "https://www.advocate-news.com/2026/12/16/mexico-us-trade-deal-negotiations-continue/",
      "published": "2026-12-16T23:17:00.000Z",
      "seenByGdelt": "2026-12-16T23:45:00.000Z"
+    },
+    {
+     "publisher": "greeleytribune.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.greeleytribune.com/2026/12/16/mexico-us-trade-deal-negotiations-continue/",
+     "published": "2026-12-16T23:17:00.000Z",
+     "seenByGdelt": "2026-12-17T02:00:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
+  },
+  {
+   "title": "At least 46 Indonesians joined Russian military as mercenaries; two repatriated, says foreign ministry",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-russia-ukraine-war-6721951",
+   "publisher": "channelnewsasia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T03:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "foreign ministry"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
   },
   {
    "title": "'Unfettered Trade Critical To Healthy Global Economy': China's Xi At G20 Summit",
@@ -5787,95 +5733,6 @@
    }
   },
   {
-   "title": "More US chips for China but little else on menu at Trump-Xi G20 dinner",
-   "url": "https://cedarnews.net/newstasks/1290340/more-us-chips-china-little-else-menu/",
-   "publisher": "cedarnews.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T07:17:00.000Z",
-   "seenByGdelt": "2026-12-16T07:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump's G20 summit – three key takeaways on Russia, China and AI",
-   "url": "https://cyprus-mail.com/2026/12/16/trumps-g20-summit-exposes-divisions-over-russia-china-and-ai",
-   "publisher": "cyprus-mail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T07:31:00.000Z",
-   "seenByGdelt": "2026-12-16T08:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit - 16-Dec-2026",
    "url": "https://home.nzcity.co.nz/news/article.aspx?id=460053&fm=psp,tsf",
    "publisher": "nzcity.co.nz",
@@ -6046,6 +5903,50 @@
       "label": "Security",
       "terms": [
        "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ian Bremmer: U.S.-China trade truce and Trump-Xi stability are 'in part fake'",
+   "url": "https://fortune.com/2026/12/16/ian-bremmer-us-china-stability-trump-xi-trade-truce-ai/",
+   "publisher": "fortune.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T11:53:00.000Z",
+   "seenByGdelt": "2026-12-17T02:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
       ]
      }
     ]
@@ -6699,7 +6600,7 @@
     }
    },
    "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6753,6 +6654,94 @@
       "label": "Diplomacy",
       "terms": [
        "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US diplomats flagged $1.2 billion Nvidia chip smuggling to China: Report",
+   "url": "https://www.hindustantimes.com/world-news/us-news/us-diplomats-flagged-1-2-billion-nvidia-chip-smuggling-to-china-report-101797471467369.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-17T01:55:00.000Z",
+   "seenByGdelt": "2026-12-17T03:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomats"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Florida man accused of planting explosive device at US military base returns from China",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/florida-man-accused-of-planting-explosive-device-at-us-military-base-returns-from-china",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-17T03:04:00.000Z",
+   "seenByGdelt": "2026-12-17T03:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
       ]
      }
     ]
@@ -7040,6 +7029,43 @@
    },
    "firstSeenAt": "2026-12-15T16:56:54.107Z",
    "lastSeenAt": "2026-12-15T16:56:54.107Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "semiconductor"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Semiconductor Manufacturing Corporation Plans Brazos County, Texas, Operations",
+   "url": "https://www.areadevelopment.com/newsItems/12-16-2026/taiwan-semiconductor-manufacturing-corporation-brazos-county-texas.shtml",
+   "publisher": "areadevelopment.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T00:00:00.000Z",
+   "seenByGdelt": "2026-12-17T02:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -7346,7 +7372,7 @@
     }
    },
    "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -7513,180 +7539,6 @@
    }
   },
   {
-   "title": "Trump's rare direct criticism of Lai Ching-te deals a heavy blow to 'Taiwan independence' separatist forces",
-   "url": "http://eng.chinamil.com.cn/2025xb/O_251451/16506365.html",
-   "publisher": "chinamil.com.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Mainland warns of resolute measures if \"Taiwan independence\" separatists cross red line",
-   "url": "http://eng.chinamil.com.cn/2025xb/V_251452/16506363.html",
-   "publisher": "chinamil.com.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026",
-   "url": "https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html",
-   "publisher": "digitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T20:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Monterey, Santa Cruz counties split in approach to ICE | Fresno senior to compete in Taiwan science fair",
-   "url": "https://www.kazu.org/kazu-news/2026-12-16/monterey-santa-cruz-counties-split-in-approach-to-ice-fresno-senior-to-compete-in-taiwan-science-fair",
-   "publisher": "kazu.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T20:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Lawmakers Urge Gwangju Biennale CEO to Resign Over Taiwan Pavilion Row",
-   "url": "https://www.artnews.com/art-news/news/gwangju-biennale-2026-china-taiwain-ceo-resignation-1234810884/",
-   "publisher": "artnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T22:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan Claims Croc Crown & Is The Social Media Ban Working?",
-   "url": "https://www.mamamia.com.au/podcasts/the-quicky/is-the-social-media-ban-working/",
-   "publisher": "mamamia.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T22:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Cybersecurity verification becomes Taiwan's entry ticket to global carmakers as AI attacks loom",
    "url": "https://www.digitimes.com/news/a20261216PD229/cybersecurity-taiwan-artc.html",
    "publisher": "digitimes.com",
@@ -7764,6 +7616,179 @@
    },
    "firstSeenAt": "2026-12-17T01:26:31.909Z",
    "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan shares open higher - Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612170001",
+   "publisher": "focustaiwan.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-17T01:09:00.000Z",
+   "seenByGdelt": "2026-12-17T02:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwanese chipmaker TSMC to invest $22.6 billion in new US chip plant in Texas",
+   "url": "https://www.hindustantimes.com/world-news/taiwanese-chipmaker-tsmc-to-invest-usd-22-6-billion-in-new-texas-plant-to-make-advanced-ai-chips-used-nvidia-101797471811140.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-17T01:49:00.000Z",
+   "seenByGdelt": "2026-12-17T03:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwanese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump Xi Taiwan meeting: Trump says Taiwan wasn't discussed much in his meeting with China's Xi",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T03:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US policy on chip exports, Taiwan unchanged, official says",
+   "url": "https://www.businesstimes.com.sg/international/us-policy-chip-exports-taiwan-unchanged-official-says",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T04:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China to Open New Xiamen Airport Less Than 2 Miles From Taiwan's Kinmen",
+   "url": "https://www.theepochtimes.com/china/china-to-open-new-xiamen-airport-less-than-2-miles-from-taiwans-kinmen-6138028",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T04:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T04:00:39.480Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -8010,7 +8035,7 @@
     }
    },
    "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T04:00:39.480Z",
    "relevance": {
     "score": 0,
     "tier": "other",
