@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-17T01:16:36.459Z",
+  "checkedAt": "2026-12-17T07:17:04.903Z",
   "lastSuccessAt": "2026-12-17T01:17:13.960Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
       "attempted": true,
-      "error": "GDELT is rate limiting requests.",
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-16T01:29:50.081Z",
-      "checkedAt": "2026-12-17T01:18:45.277Z",
+      "checkedAt": "2026-12-17T07:18:23.268Z",
       "articles": [
         {
           "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
@@ -178,11 +178,11 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-17T01:17:13.960Z",
-      "checkedAt": "2026-12-17T01:17:13.960Z",
+      "checkedAt": "2026-12-17T07:19:40.783Z",
       "articles": [
         {
           "title": "Arizona congresswoman introduces AI oversight legislation",
@@ -350,9 +350,9 @@
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
       "status": "error",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-16T13:16:55.539Z",
-      "checkedAt": "2026-12-17T01:20:19.766Z",
+      "checkedAt": "2026-12-17T07:19:40.783Z",
       "articles": [
         {
           "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham",
@@ -518,11 +518,11 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-17T01:16:50.122Z",
-      "checkedAt": "2026-12-17T01:16:50.122Z",
+      "checkedAt": "2026-12-17T07:19:40.783Z",
       "articles": [
         {
           "title": "Noseda and the LSO show fine form in Prokofiev and Shostakovich – Seen and Heard International",
@@ -692,7 +692,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-16T13:17:17.577Z",
-      "checkedAt": "2026-12-17T01:20:19.766Z",
+      "checkedAt": "2026-12-17T07:19:40.783Z",
       "articles": [
         {
           "title": "TSMC to invest $22 . 6 billion in semiconductor manufacturing campus in Texas",
