@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T21:57:59.808Z",
- "checkedAt": "2026-12-16T21:57:59.808Z",
- "lastSuccessAt": "2026-12-16T21:57:59.808Z",
+ "generatedAt": "2026-12-17T01:26:31.909Z",
+ "checkedAt": "2026-12-17T01:26:31.909Z",
+ "lastSuccessAt": "2026-12-17T01:26:31.909Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 32,
+  "filteredNotices": 38,
   "filteredOffTopic": 10,
-  "groupedDuplicates": 29,
-  "incidentalMentions": 21,
-  "sensationalStyle": 1,
+  "groupedDuplicates": 26,
+  "incidentalMentions": 27,
+  "sensationalStyle": 3,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,25 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-16T21:57:59.808Z",
-   "lastSuccessAt": "2026-12-16T21:57:59.808Z",
+   "checkedAt": "2026-12-17T01:26:31.909Z",
+   "lastSuccessAt": "2026-12-17T01:26:31.909Z",
    "error": null,
-   "latestFile": "20261216220000",
-   "warning": "3 of 11 files could not be read this run"
+   "latestFile": "20261217013000"
   }
  },
  "files": {
-  "20261212220000": "ok",
-  "20261212221500": "missing",
-  "20261212223000": "missing",
-  "20261212233000": "ok",
-  "20261212234500": "ok",
-  "20261213000000": "ok",
-  "20261213001500": "ok",
-  "20261213003000": "ok",
-  "20261213004500": "ok",
-  "20261213010000": "ok",
-  "20261213011500": "ok",
   "20261213013000": "ok",
   "20261213014500": "ok",
   "20261213020000": "ok",
@@ -472,7 +460,19 @@
   "20261216211500": "ok",
   "20261216213000": "missing",
   "20261216214500": "missing",
-  "20261216220000": "missing"
+  "20261216220000": "missing",
+  "20261216224500": "ok",
+  "20261216230000": "ok",
+  "20261216231500": "ok",
+  "20261216233000": "ok",
+  "20261216234500": "ok",
+  "20261217000000": "ok",
+  "20261217001500": "ok",
+  "20261217003000": "ok",
+  "20261217004500": "ok",
+  "20261217010000": "ok",
+  "20261217011500": "ok",
+  "20261217013000": "ok"
  },
  "items": [
   {
@@ -980,6 +980,58 @@
       "id": "sanctionsTrade",
       "label": "Sanctions and trade",
       "terms": [
+       "tariffs"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump–Xi Summit: Tariffs, Rare Earths, and Chips Unresolved; Nvidia Is Fueling China's Robot Army",
+   "url": "https://www.theepochtimes.com/epochtv/trump-xi-summit-tariffs-rare-earths-and-chips-unresolved-nvidia-is-fueling-chinas-robot-army-6138013",
+   "publisher": "theepochtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T01:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 10,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earths",
        "tariffs"
       ]
      }
@@ -3473,50 +3525,6 @@
    }
   },
   {
-   "title": "US-India trade deal: Long negotiation culminates in strategic economic breakthrough",
-   "url": "https://www.prokerala.com/news/articles/a1849241.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T14:10:36.036Z",
-   "lastSeenAt": "2026-12-15T14:10:36.036Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "negotiation"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "India US trade deal: What the interim pact covers and what it leaves out",
    "url": "https://www.businesstoday.in/latest/economy/story/india-us-trade-deal-what-the-interim-pact-covers-and-what-it-leaves-out-573512-2026-12-15",
    "publisher": "businesstoday.in",
@@ -5217,49 +5225,59 @@
    }
   },
   {
-   "title": "China Daily Urges G20 to Defend Open Economy at Miami Summit",
-   "url": "https://econotimes.com/China-Daily-Urges-G20-to-Defend-Open-Economy-at-Miami-Summit-1786199",
-   "publisher": "econotimes.com",
+   "title": "G20: Mexico will continue pushing for trade deal with U.S.",
+   "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/mexico-will-continue-pushing-for-trade-deal-with-us-after-boosting-ties-with-brazil-and-canada/",
+   "publisher": "bnnbloomberg.ca",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-14T00:30:00.000Z",
-   "seenByGdelt": "2026-12-14T02:45:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-16T23:00:00.000Z",
    "matches": {
-    "CHN": {
+    "USA": {
      "level": "country",
      "terms": [
-      "China"
+      "U.S."
      ],
-     "role": "primary"
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-14T05:11:52.069Z",
-   "lastSeenAt": "2026-12-14T05:11:52.069Z",
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
    "relevance": {
-    "score": 6,
+    "score": 7,
     "tier": "high",
     "topics": [
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "summit",
        "G20"
       ]
      },
      {
-      "id": "economicPolicy",
-      "label": "Economic policy",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "economy"
+       "trade deal"
       ]
      }
     ]
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "advocate-news.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.advocate-news.com/2026/12/16/mexico-us-trade-deal-negotiations-continue/",
+     "published": "2026-12-16T23:17:00.000Z",
+     "seenByGdelt": "2026-12-16T23:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "'Unfettered Trade Critical To Healthy Global Economy': China's Xi At G20 Summit",
@@ -5342,50 +5360,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-   "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-   "publisher": "theguardian.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T05:06:00.000Z",
-   "seenByGdelt": "2026-12-16T05:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T07:27:05.363Z",
-   "lastSeenAt": "2026-12-16T07:27:05.363Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -5481,50 +5455,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Vice premier discusses US tariffs, chips - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5671811",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-13T20:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-13T22:30:30.945Z",
-   "lastSeenAt": "2026-12-13T22:30:30.945Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariffs"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -5799,94 +5729,6 @@
    }
   },
   {
-   "title": "US seeks short-term China trade truce extension ahead of Trump-Xi meeting",
-   "url": "http://www.jpost.com/international/article-918344",
-   "publisher": "jpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T01:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T01:34:01.007Z",
-   "lastSeenAt": "2026-12-16T01:34:01.007Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
-   "url": "https://www.asiaone.com/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner",
-   "publisher": "asiaone.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T03:53:00.000Z",
-   "seenByGdelt": "2026-12-16T05:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T07:27:05.363Z",
-   "lastSeenAt": "2026-12-16T07:27:05.363Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China",
    "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
    "publisher": "citizen.co.za",
@@ -5943,106 +5785,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "Trump and Xi's G20 dinner signals calm, but US-China tensions aren't going away",
-   "url": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
-   "publisher": "theconversation.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T05:36:00.000Z",
-   "seenByGdelt": "2026-12-16T09:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit",
-   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
-   "publisher": "abc.net.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T07:13:00.000Z",
-   "seenByGdelt": "2026-12-16T08:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "politicalwire.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://politicalwire.com/2026/12/16/trump-tells-xi-u-s-willing-to-export-more-chips-to-china/",
-     "published": null,
-     "seenByGdelt": "2026-12-16T08:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "More US chips for China but little else on menu at Trump-Xi G20 dinner",
@@ -6623,6 +6365,50 @@
    }
   },
   {
+   "title": "Man accused of planting bomb at MacDill Air Force base is returned to US from China to face charges - WSVN 7News | Miami News, Weather, Sports",
+   "url": "https://wsvn.com/news/us-world/macdill-air-force-base-bombing-suspect/",
+   "publisher": "wsvn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T18:49:00.000Z",
+   "seenByGdelt": "2026-12-17T01:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "China says Trump opposes Taiwan leader's actions as G20 summit concludes – Radio Free Asia",
    "url": "https://www.rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/",
    "publisher": "rfa.org",
@@ -6738,6 +6524,226 @@
    },
    "firstSeenAt": "2026-12-16T21:57:59.808Z",
    "lastSeenAt": "2026-12-16T21:57:59.808Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Man who fled to China after planting bomb at Air Force base pleads not guilty upon US return: Feds",
+   "url": "https://www.wokv.com/news/national/us-man-accused/RHAYH32EFQ45JKEB2GOGRNZVOE/",
+   "publisher": "wokv.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T21:10:00.000Z",
+   "seenByGdelt": "2026-12-16T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Slaps Back At US Ambassador To New Zealand",
+   "url": "https://www.scoop.co.nz/stories/HL2612/S00071/china-slaps-back-at-us-ambassador-to-new-zealand.htm",
+   "publisher": "scoop.co.nz",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "ambassador"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
+   "url": "https://dailycaller.com/2026/12/16/china-us-national-macdill-air-force-base-alen-zheng/",
+   "publisher": "dailycaller.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Iowa Soybean Farmers Hang Hopes On US-China Trade Truce Extension",
+   "url": "https://whoradio.iheart.com/content/2026-12-16-iowa-soybean-farmers-hang-hopes-on-us-china-trade-truce-extension/",
+   "publisher": "iheart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Congress Wants To Tighten China's Access To U.S. Chips. Beijing Says Trump Offered Xi More of Them at The G20.",
+   "url": "https://www.chinatechnews.com/2026/12/17/135210-congress-wants-to-tighten-chinas-access-to-u-s-chips-beijing-says-trump-offered-xi-more-of-them-at-the-g20",
+   "publisher": "chinatechnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -7322,6 +7328,43 @@
    }
   },
   {
+   "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+   "url": "https://www.aol.com/articles/heres-where-think-taiwan-semiconductor-005202000.html",
+   "publisher": "aol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-17T00:52:00.000Z",
+   "seenByGdelt": "2026-12-17T01:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "semiconductor"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Cathay raises Taiwan's GDP forecast to 13.1%",
    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/16/2003869527",
    "publisher": "taipeitimes.com",
@@ -7528,151 +7571,6 @@
    }
   },
   {
-   "title": "Annual cross-Strait city forum opens in Taipei, with new cooperation reached",
-   "url": "http://www.taiwansun.com/news/279507900/annual-cross-strait-city-forum-opens-in-taipei-with-new-cooperation-reached",
-   "publisher": "taiwansun.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Taiwan-Japan economic deal signed - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675051",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 TSMC selects Texas for new chip campus - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675054",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 Consensus reached on Xiamen airport: CAA - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675055",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "《TAIPEI TIMES》 NSB probes 630+ sites to curb spying - 焦點",
-   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5675094",
-   "publisher": "ltn.com.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T19:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026",
    "url": "https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html",
    "publisher": "digitimes.com",
@@ -7728,6 +7626,440 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Lawmakers Urge Gwangju Biennale CEO to Resign Over Taiwan Pavilion Row",
+   "url": "https://www.artnews.com/art-news/news/gwangju-biennale-2026-china-taiwain-ceo-resignation-1234810884/",
+   "publisher": "artnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T22:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Claims Croc Crown & Is The Social Media Ban Working?",
+   "url": "https://www.mamamia.com.au/podcasts/the-quicky/is-the-social-media-ban-working/",
+   "publisher": "mamamia.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T22:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Cybersecurity verification becomes Taiwan's entry ticket to global carmakers as AI attacks loom",
+   "url": "https://www.digitimes.com/news/a20261216PD229/cybersecurity-taiwan-artc.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T00:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Touch Taiwan rebrands as Tech Taiwan for 2027 as advanced packaging takes over half the floor, displays shrink to 30%",
+   "url": "https://www.digitimes.com/news/a20261216PD230/touch-taiwan-taiwan-packaging-2027-equipment.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T00:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Drone jamming arms race heats up as Taiwan firms target autonomous navigation and secure communications",
+   "url": "https://www.digitimes.com/news/a20261216PD238/communications-taiwan-data-sensor-technology.html",
+   "publisher": "digitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T00:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Woman killed in three-vehicle crash on U.S. 98 in Daphne, police say",
+   "url": "https://www.fox10tv.com/2026/12/16/woman-killed-three-vehicle-crash-us-98-daphne-police-say/",
+   "publisher": "fox10tv.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-16T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "police say"
+    ]
+   }
+  },
+  {
+   "title": "US Stock Market today: S&P 500, Nasdaq jump to latest new highs, Dow Jones rises, full list of Wall Street stocks that lift investors' sentiments",
+   "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-today-sp-500-nasdaq-jump-to-latest-new-highs-dow-jones-rises-full-list-of-wall-street-stocks-that-lift-investors-sentiments/articleshow/136805383.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-17T00:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stock market today"
+    ]
+   }
+  },
+  {
+   "title": "Liontown Shares Jump Nearly 8% As Lithium Stocks Rally On Chinese Futures Gains Despite Weak Wider Market",
+   "url": "https://www.ibtimes.com.au/liontown-shares-rise-lithium-stocks-chinese-futures-1880728",
+   "publisher": "ibtimes.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T23:29:00.000Z",
+   "seenByGdelt": "2026-12-16T23:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "shares jump"
+    ]
+   }
+  },
+  {
+   "title": "US stocks gained amid a tech rebound on several bullish headlines and ahead of Micron earnings - Newsquawk Daily Asia-Pac Market Open",
+   "url": "https://www.zerohedge.com/markets/us-stocks-gained-amid-tech-rebound-several-bullish-headlines-and-ahead-micron-earnings",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T22:13:00.000Z",
+   "seenByGdelt": "2026-12-17T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?source=iedfolrf0000001",
+   "publisher": "fool.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T21:56:00.000Z",
+   "seenByGdelt": "2026-12-16T23:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stock market today"
+    ]
+   }
+  },
+  {
+   "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?source=iedfolrf0000001",
+   "publisher": "fool.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T21:55:00.000Z",
+   "seenByGdelt": "2026-12-16T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stock market today"
+    ]
+   }
+  },
+  {
+   "title": "Missing plane case in New Hampshire: Pilot Andrew Mahn may have left U.S., police say",
+   "url": "https://fox23maine.com/newsletter-daily/missing-plane-case-in-new-hampshire-pilot-andrew-mahn-may-have-left-us-police-say",
+   "publisher": "fox23maine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T21:46:00.000Z",
+   "seenByGdelt": "2026-12-16T22:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "police say"
+    ]
+   }
+  },
+  {
+   "title": "Tech rebounds ahead of Micron earnings - Newsquawk US Market Wrap",
+   "url": "https://www.zerohedge.com/markets/tech-rebounds-ahead-micron-earnings-newsquawk-us-market-wrap",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-16T21:24:00.000Z",
+   "seenByGdelt": "2026-12-17T01:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-17T01:26:31.909Z",
+   "lastSeenAt": "2026-12-17T01:26:31.909Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
    }
   },
   {
@@ -8503,288 +8835,6 @@
     "kind": "financial-product",
     "terms": [
      "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "Asian shares fall as AI worries and US rate fears weigh",
-   "url": "https://sana.sy/en/economic/2368875/",
-   "publisher": "sana.sy",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T09:08:00.000Z",
-   "seenByGdelt": "2026-12-16T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares fall"
-    ]
-   }
-  },
-  {
-   "title": "Swiss-based Terra Quantum readies for $3.5bn US IPO in 2027",
-   "url": "https://www.siliconrepublic.com/business/swiss-based-terra-quantum-readies-for-3-5bn-us-ipo-in-2027",
-   "publisher": "siliconrepublic.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T08:59:00.000Z",
-   "seenByGdelt": "2026-12-16T12:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-16T13:24:40.520Z",
-   "lastSeenAt": "2026-12-16T13:24:40.520Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "IPO"
-    ]
-   }
-  },
-  {
-   "title": "Fidelity US Quality Income $ Inc FUSD - Net Asset Value(s)",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70399114-fidelity-us-quality-income-dollar-inc-fusd-net-asset-value-s-008.htm",
-   "publisher": "finanznachrichten.de",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T07:54:00.000Z",
-   "seenByGdelt": "2026-12-16T08:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T10:11:36.431Z",
-   "lastSeenAt": "2026-12-16T10:11:36.431Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "China stocks edge higher, Hong Kong shares fall as investors track Trump-Xi meeting",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-stocks-edge-higher-hong-kong-shares-fall-as-investors-track-trump-xi-meeting/articleshow/136778775.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T06:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T07:27:05.363Z",
-   "lastSeenAt": "2026-12-16T07:27:05.363Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "shares fall"
-    ]
-   }
-  },
-  {
-   "title": "US Stock Market today: S&P 500, Dow Jones, Nasdaq down despite Oracle's dream run. Is Doomsday coming at Wall Street? Numbers will shock you",
-   "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-today-sp-500-dow-jones-nasdaq-down-despite-oracles-dream-run-is-doomsday-coming-at-wall-street-numbers-will-shock-you/articleshow/136773875.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T01:34:01.007Z",
-   "lastSeenAt": "2026-12-16T01:34:01.007Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stock market today"
-    ]
-   }
-  },
-  {
-   "title": "Stocks to watch: SIA, SGX, Venture Corp, Addvalue Technologies, Manulife US Reit",
-   "url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sia-sgx-venture-corp-addvalue-technologies-manulife-us-reit",
-   "publisher": "businesstimes.com.sg",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T01:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T01:34:01.007Z",
-   "lastSeenAt": "2026-12-16T01:34:01.007Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stocks to watch"
-    ]
-   }
-  },
-  {
-   "title": "US Supreme Court denies female high school wrestler's bid to avoid transgender opponents",
-   "url": "https://www.yahoo.com/news/us/articles/us-supreme-court-denies-female-002625748.html",
-   "publisher": "yahoo.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T00:26:00.000Z",
-   "seenByGdelt": "2026-12-16T02:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-16T04:03:13.456Z",
-   "lastSeenAt": "2026-12-16T07:27:05.363Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "high school"
-    ]
-   }
-  },
-  {
-   "title": "US-Versus-World Format Returns For NBA All-Star Game | Talk Radio 105.9",
-   "url": "https://knrs.iheart.com/content/2026-12-15-us-versus-world-format-returns-for-nba-all-star-game/",
-   "publisher": "iheart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T22:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T22:41:02.490Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NBA"
     ]
    }
   }
