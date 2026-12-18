@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T17:46:19.519Z",
- "checkedAt": "2026-12-18T17:46:19.519Z",
- "lastSuccessAt": "2026-12-18T17:46:19.519Z",
+ "generatedAt": "2026-12-18T22:12:39.061Z",
+ "checkedAt": "2026-12-18T22:12:39.061Z",
+ "lastSuccessAt": "2026-12-18T22:12:39.061Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 33,
-  "filteredOffTopic": 9,
-  "groupedDuplicates": 71,
-  "incidentalMentions": 38,
-  "sensationalStyle": 7,
+  "filteredNotices": 32,
+  "filteredOffTopic": 8,
+  "groupedDuplicates": 32,
+  "incidentalMentions": 17,
+  "sensationalStyle": 5,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,30 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-18T17:46:19.519Z",
-   "lastSuccessAt": "2026-12-18T17:46:19.519Z",
+   "checkedAt": "2026-12-18T22:12:39.061Z",
+   "lastSuccessAt": "2026-12-18T22:12:39.061Z",
    "error": null,
-   "latestFile": "20261218174500"
+   "latestFile": "20261218221500",
+   "warning": "4 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261214180000": "ok",
-  "20261214181500": "ok",
-  "20261214183000": "ok",
-  "20261214184500": "ok",
-  "20261214190000": "ok",
-  "20261214191500": "ok",
-  "20261214193000": "ok",
-  "20261214194500": "ok",
-  "20261214200000": "ok",
-  "20261214201500": "ok",
-  "20261214203000": "ok",
-  "20261214204500": "ok",
-  "20261214210000": "ok",
-  "20261214211500": "ok",
-  "20261214213000": "ok",
-  "20261214214500": "ok",
-  "20261214220000": "ok",
   "20261214221500": "ok",
   "20261214223000": "ok",
   "20261214224500": "ok",
@@ -412,7 +396,19 @@
   "20261218170000": "ok",
   "20261218171500": "ok",
   "20261218173000": "ok",
-  "20261218174500": "ok"
+  "20261218174500": "ok",
+  "20261218193000": "ok",
+  "20261218194500": "ok",
+  "20261218200000": "ok",
+  "20261218201500": "ok",
+  "20261218203000": "ok",
+  "20261218204500": "ok",
+  "20261218210000": "ok",
+  "20261218211500": "ok",
+  "20261218213000": "missing",
+  "20261218214500": "missing",
+  "20261218220000": "missing",
+  "20261218221500": "missing"
  },
  "items": [
   {
@@ -1146,48 +1142,54 @@
    }
   },
   {
-   "title": "U.S. Export Controls Threaten Trump-Xi Trade Talks at G-20 Summit",
-   "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
-   "publisher": "foreignpolicy.com",
+   "title": "Dragon calls a truce: China endorses trade pact extension with US",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/dragon-calls-a-truce-china-endorses-trade-pact-extension-with-us/articleshow/136862206.cms",
+   "publisher": "indiatimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-15T21:33:00.000Z",
-   "seenByGdelt": "2026-12-16T01:00:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-18T19:30:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
-      "U.S."
+      "US"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-16T01:34:01.007Z",
-   "lastSeenAt": "2026-12-16T01:34:01.007Z",
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
-    "score": 7,
+    "score": 8,
     "tier": "high",
     "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     },
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "summit"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "export controls",
-       "trade talks"
+       "pact"
       ]
      }
     ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
@@ -1232,315 +1234,6 @@
    },
    "source": {
     "tier": "established"
-   }
-  },
-  {
-   "title": "Mexico leaves G20 without US trade deal as tariff pressures intensify",
-   "url": "https://www.thenews.com.pk/latest/1427821-mexico-leaves-g20-without-us-trade-deal-as-tariff-pressures-intensify",
-   "publisher": "thenews.com.pk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-15T17:51:00.000Z",
-   "seenByGdelt": "2026-12-15T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal",
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Turkey getting US F-35 fighter jets in landmark G20 deal: Trump",
-   "url": "https://nypost.com/2026/12/15/us-news/turkey-getting-us-f-35-fighter-jets-in-landmark-g20-deal-trump/",
-   "publisher": "nypost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T18:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "fighter jets"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US pitches nuclear reactor exports at G20",
-   "url": "https://www.prokerala.com/news/articles/a1849485.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T18:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "nuclear"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India's growing global role reflected in US trade deal: Norway's Bondevik, Slovakia's Heger welcome pact",
-   "url": "http://www.bignewsnetwork.com/news/279505705/india-growing-global-role-reflected-in-us-trade-deal-norway-bondevik-slovakia-heger-welcome-pact",
-   "publisher": "bignewsnetwork.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T22:41:02.490Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India's textile exporters eye tariff edge in US market under trade pact",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-textile-exporters-eye-tariff-edge-in-us-market-under-trade-pact/articleshow/136769410.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "tariff"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Israel's new defence minister, US envoy discuss 'Iranian threat'",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
-   "publisher": "middleeasteye.net",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T19:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "defence minister"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "EU says Russia uses energy as a weapon; Lavrov hits back at EU sanctions at G20",
-   "url": "https://www.prokerala.com/news/articles/a1849505.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-15T20:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-15T19:51:41.856Z",
-   "lastSeenAt": "2026-12-15T19:51:41.856Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
    }
   },
   {
@@ -3255,7 +2948,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 7,
     "tier": "high",
@@ -3316,6 +3009,50 @@
       "label": "Diplomacy",
       "terms": [
        "pact"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "\"The world cannot silently accept\" U.S. blockade against Cuba, says Cuban envoy to India Aguillera",
+   "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+   "publisher": "thehindu.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T19:00:00.000Z",
+   "seenByGdelt": "2026-12-18T19:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "blockade"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "envoy"
       ]
      }
     ]
@@ -3639,193 +3376,6 @@
       "terms": [
        "summit",
        "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "G20 leaders diverge from Trump as US, China discuss trade and chips",
-   "url": "https://www.business-standard.com/world-news/g20-leaders-diverge-from-trump-as-us-china-discuss-trade-and-chips-126121700001_1.html",
-   "publisher": "business-standard.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T20:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-16T21:57:59.808Z",
-   "lastSeenAt": "2026-12-16T21:57:59.808Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "thejakartapost.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.thejakartapost.com/world/2026/12/17/g20-leaders-diverge-from-trump-us-and-china-discuss-trade",
-     "published": "2026-12-17T04:06:00.000Z",
-     "seenByGdelt": "2026-12-17T05:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Man who fled to China after planting bomb at Air Force base pleads not guilty upon US return: Feds",
-   "url": "https://www.wokv.com/news/national/us-man-accused/RHAYH32EFQ45JKEB2GOGRNZVOE/",
-   "publisher": "wokv.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-16T21:10:00.000Z",
-   "seenByGdelt": "2026-12-16T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "air force"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China Slaps Back At US Ambassador To New Zealand",
-   "url": "https://www.scoop.co.nz/stories/HL2612/S00071/china-slaps-back-at-us-ambassador-to-new-zealand.htm",
-   "publisher": "scoop.co.nz",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T23:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "ambassador"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China Hands Over US National Suspected Of Attempting To Bomb American Military Base",
-   "url": "https://dailycaller.com/2026/12/16/china-us-national-macdill-air-force-base-alen-zheng/",
-   "publisher": "dailycaller.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-16T23:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T01:26:31.909Z",
-   "lastSeenAt": "2026-12-17T01:26:31.909Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
       ]
      }
     ]
@@ -4573,51 +4123,6 @@
    }
   },
   {
-   "title": "POW exchange: Ukrainian prisoners returning to families at home, while Russian ones face interrogations and risk return to frontline (Ukraine Battlefield update, Day 1,757)",
-   "url": "https://euobserver.com/260402/pow-exchange-ukrainian-prisoners-returning-to-families-at-home-while-russian-ones-face-interrogations-and-risk-return-to-frontline-ukraine-battlefield-update-day-1757/",
-   "publisher": "euobserver.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T13:53:00.000Z",
-   "seenByGdelt": "2026-12-17T18:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine",
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T19:49:06.855Z",
-   "lastSeenAt": "2026-12-17T19:49:06.855Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "frontline"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "PM Narendra Modi Meets Ukraine President Volodymyr Zelenskyy in Brussels: Discusses Ending Russia-Ukraine War",
    "url": "https://www.ibtimes.co.in/pm-narendra-modi-meets-ukraine-president-volodymyr-zelenskyy-brussels-discusses-ending-909222",
    "publisher": "ibtimes.co.in",
@@ -4956,9 +4461,17 @@
      "url": "https://www.arabnews.com/world/putin-outlines-plans-to-modernize-russias-military-and-vows-to-meet-war-goals-in-ukraine-3016926",
      "published": "2026-12-17T22:23:00.000Z",
      "seenByGdelt": "2026-12-17T23:00:00.000Z"
+    },
+    {
+     "publisher": "mtairynews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.mtairynews.com/ap/international/putin-outlines-plans-to-modernize-russia-s-military-and-vows-to-meet-war-goals-in/article_325f2a97-3246-5a8b-8cfc-67dc46238316.html",
+     "published": "2026-12-18T17:59:00.000Z",
+     "seenByGdelt": "2026-12-18T21:00:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 4
   },
   {
    "title": "Russian army strikes power substation and vessel carrying military cargo in Ukraine",
@@ -5450,7 +4963,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T09:52:10.266Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6156,6 +5669,50 @@
    }
   },
   {
+   "title": "Ukrainian Fighters Are Attacking The Occupiers' Military Logistics On The Highway Connecting Russia With Crimea",
+   "url": "https://charter97.org/en/news/2026/12/18/709412/",
+   "publisher": "charter97.org",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T15:57:00.000Z",
+   "seenByGdelt": "2026-12-18T19:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "China-Japan row escalating over Tokyo-Taipei trade deal",
    "url": "https://www.oneindia.com/international/china-japan-row-escalating-over-tokyo-taipei-trade-deal-8293683.html",
    "publisher": "oneindia.com",
@@ -6181,7 +5738,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6401,7 +5958,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -6505,6 +6062,321 @@
    },
    "source": {
     "tier": "state"
+   }
+  },
+  {
+   "title": "Chinese AI weapon ARTEX breaches 81 US government servers, FBI warns of automated cyberattacks, US banks face DEFCON 1 threat",
+   "url": "https://www.investmentwatchblog.com/chinese-ai-weapon-artex-breaches-81-us-government-servers-fbi-warns-of-automated-cyberattacks-us-banks-face-defcon-1-threat/",
+   "publisher": "investmentwatchblog.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T18:28:00.000Z",
+   "seenByGdelt": "2026-12-18T20:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cyberattacks"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Los Angeles container port set to break volume record after US-China trade truce",
+   "url": "https://www.aol.com/articles/los-angeles-container-port-set-190831000.html",
+   "publisher": "aol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T19:08:00.000Z",
+   "seenByGdelt": "2026-12-18T20:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Moscow enlists Southeast Asians for Ukraine war",
+   "url": "https://news.az/news/moscow-enlists-southeast-asians-for-ukraine-war",
+   "publisher": "news.az",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T19:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "institution",
+     "terms": [
+      "Moscow"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Chinese And Russian Code Found Buried In Flagship US Air Force Software",
+   "url": "https://www.slashgear.com/2349335/us-air-force-software-platform-one-china-russia/",
+   "publisher": "slashgear.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T19:45:00.000Z",
+   "seenByGdelt": "2026-12-18T20:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "《TAIPEI TIMES》 Three more fighter jets delivered from the US - 焦點",
+   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677421",
+   "publisher": "ltn.com.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "fighter jets"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine missiles strike bridge linking occupied Crimea to Russia",
+   "url": "https://morningstaronline.co.uk/article/ukraine-missiles-strike-bridge-linking-occupied-crimea-russia",
+   "publisher": "morningstaronline.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine strikes Putin's flagship Crimean Bridge ahead of US-brokered holiday truce",
+   "url": "https://article.wn.com/view/2026/12/18/Ukraine_strikes_Putins_flagship_Crimean_Bridge_ahead_of_USbr/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T21:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
    }
   },
   {
@@ -6852,6 +6724,44 @@
    }
   },
   {
+   "title": "《TAIPEI TIMES》 Two retired air force officers indicted on espionage charges - 焦點",
+   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677420",
+   "publisher": "ltn.com.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "air force",
+       "espionage"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan GDP Growth 13.28% – NextBigFuture.com",
    "url": "https://www.nextbigfuture.com/2026/12/taiwan-gdp-growth-13-28.html",
    "publisher": "nextbigfuture.com",
@@ -6889,187 +6799,14 @@
    }
   },
   {
-   "title": "Setting the record straight again on China-Taiwan tensions – Lesotho Times",
-   "url": "https://lestimes.com/?p=92221",
-   "publisher": "lestimes.com",
+   "title": "U.S. State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+   "url": "https://www.latimes.com/world-nation/story/2026-12-18/u-s-state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+   "publisher": "latimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T19:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T19:49:06.855Z",
-   "lastSeenAt": "2026-12-17T19:49:06.855Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "From Tanks to Taipei: Becoming a Beginner Again",
-   "url": "https://warontherocks.com/episode/marinepulse/49118/from-tanks-to-taipei-becoming-a-beginner-again/",
-   "publisher": "warontherocks.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T20:37:00.000Z",
-   "seenByGdelt": "2026-12-17T23:15:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "institution",
-     "terms": [
-      "Taipei"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-18T00:48:34.069Z",
-   "lastSeenAt": "2026-12-18T00:48:34.069Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US Confirms Taiwan, Chip Policies Unchanged After Trump–Xi Meeting",
-   "url": "https://www.theepochtimes.com/china/us-confirms-taiwan-chip-policies-unchanged-after-trump-xi-meeting-6138327",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T23:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T00:48:34.069Z",
-   "lastSeenAt": "2026-12-18T00:48:34.069Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Hitachi and Toshiba Sign An Additional Contract for 12 High-speed Trainsets for Taiwan At Approximately 124 Billion Yen - Transportation - Toshiba Business Solutions",
-   "url": "https://www.newswiretoday.com/news/187428/",
-   "publisher": "newswiretoday.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T23:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-18T00:48:34.069Z",
-   "lastSeenAt": "2026-12-18T00:48:34.069Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US says China misquoted Trump on Taiwan after Xi dinner",
-   "url": "https://www.inquisitr.com/us-disputes-china-trump-taiwan-quote/",
-   "publisher": "inquisitr.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-18T04:06:00.000Z",
-   "seenByGdelt": "2026-12-18T08:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T09:52:10.266Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "3 more F-16Vs purchased from U.S. arrive in Taiwan",
-   "url": "https://focustaiwan.tw/politics/202612180007",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-18T04:48:00.000Z",
-   "seenByGdelt": "2026-12-18T07:15:00.000Z",
+   "published": "2026-12-18T17:44:00.000Z",
+   "seenByGdelt": "2026-12-18T20:30:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -7078,78 +6815,6 @@
      ],
      "role": "shared"
     },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T09:52:10.266Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan receives 3 more US F-16V jets after delays",
-   "url": "https://www.wgauradio.com/news/world/taiwan-receives-3/2QBBHUDV4Y3SNDQMV2OBI7BEBE/",
-   "publisher": "wgauradio.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-18T05:39:00.000Z",
-   "seenByGdelt": "2026-12-18T09:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T09:52:10.266Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US claims China misquoted Trump's comments to Xi about Taiwan's leader",
-   "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
-   "publisher": "independent.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-18T06:48:00.000Z",
-   "seenByGdelt": "2026-12-18T17:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
     "CHN": {
      "level": "country",
      "terms": [
@@ -7165,16 +6830,35 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
-   }
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "reflector.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html",
+     "published": "2026-12-18T17:17:00.000Z",
+     "seenByGdelt": "2026-12-18T17:45:00.000Z"
+    },
+    {
+     "publisher": "orlandosentinel.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.orlandosentinel.com/2026/12/18/us-state-department-taiwan-china/",
+     "published": "2026-12-18T17:26:00.000Z",
+     "seenByGdelt": "2026-12-18T19:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
   },
   {
    "title": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China",
@@ -7301,7 +6985,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "ltn.com.tw",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677419",
+     "published": null,
+     "seenByGdelt": "2026-12-18T20:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China – European Council on Foreign Relations",
@@ -7502,7 +7197,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7556,26 +7251,19 @@
    }
   },
   {
-   "title": "US State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi | National",
-   "url": "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html",
-   "publisher": "reflector.com",
+   "title": "More US fighter planes delivered to Taiwan",
+   "url": "https://www.manilatimes.net/2026/12/19/world/asia-oceania/more-us-fighter-planes-delivered-to-taiwan/2494476",
+   "publisher": "manilatimes.net",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-18T17:17:00.000Z",
-   "seenByGdelt": "2026-12-18T17:45:00.000Z",
+   "published": "2026-12-18T16:06:00.000Z",
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
       "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
      ],
      "role": "shared"
     },
@@ -7587,8 +7275,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-18T17:46:19.519Z",
-   "lastSeenAt": "2026-12-18T17:46:19.519Z",
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -7596,6 +7284,249 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "State Department Says Beijing Misquoted Trump on Taiwan",
+   "url": "https://www.breitbart.com/national-security/2026/12/18/state-department-says-beijing-misquoted-trump-on-taiwan/",
+   "publisher": "breitbart.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T19:11:00.000Z",
+   "seenByGdelt": "2026-12-18T20:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "State Department"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Washington: Beijing inaccurately quoted POTUS on Taiwan",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/washington-beijing-inaccurately-quoted-potus-on-taiwan/articleshow/136862270.cms",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "institution",
+     "terms": [
+      "Beijing"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "《TAIPEI TIMES》 US panel maps defense improvements - 焦點",
+   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677418",
+   "publisher": "ltn.com.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "《TAIPEI TIMES》 Legislature authorizes payout funds - 焦點",
+   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677422",
+   "publisher": "ltn.com.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "《TAIPEI TIMES》 Police killer's sentence changed to life - 焦點",
+   "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677424",
+   "publisher": "ltn.com.tw",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-18T20:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. Stocks Rebound as Buying Broadens Ahead of January Earnings",
+   "url": "https://econotimes.com/U-S-Stocks-Rebound-as-Buying-Broadens-Ahead-of-January-Earnings-1788030",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T19:23:00.000Z",
+   "seenByGdelt": "2026-12-18T19:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
+   }
+  },
+  {
+   "title": "Nike Earnings: China Sales Fell Off a Cliff in Its Fiscal Second Quarter",
+   "url": "https://www.aol.com/articles/nike-earnings-china-sales-fell-183225000.html",
+   "publisher": "aol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-18T18:32:00.000Z",
+   "seenByGdelt": "2026-12-18T19:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "earnings"
+    ]
    }
   },
   {
@@ -8581,78 +8512,6 @@
     "group": "entertainment",
     "terms": [
      "wedding"
-    ]
-   }
-  },
-  {
-   "title": "Box Office: 'Dune: Part Three' Previews Ringing Up $17M+ U.S.",
-   "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
-   "publisher": "deadline.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T09:46:00.000Z",
-   "seenByGdelt": "2026-12-17T10:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "box office"
-    ]
-   }
-  },
-  {
-   "title": "Prince Harry and Meghan returning to US in hours after Royal Family snub | Royal | News",
-   "url": "https://www.express.co.uk/news/royal/2274931/prince-harry-meghan-markle-us-return-royal-family",
-   "publisher": "express.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T09:13:00.000Z",
-   "seenByGdelt": "2026-12-17T10:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "royal family"
     ]
    }
   }
