@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-17T22:09:52.684Z",
-  "lastSuccessAt": "2026-12-17T22:10:08.540Z",
+  "checkedAt": "2026-12-18T05:28:54.722Z",
+  "lastSuccessAt": "2026-12-18T05:29:33.681Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-17T13:14:13.940Z",
-      "checkedAt": "2026-12-17T22:13:00.819Z",
+      "checkedAt": "2026-12-18T05:32:32.267Z",
       "articles": [
         {
           "title": "The AI Bill Of Rights – Protection Or Control ? | Armstrong Economics",
@@ -179,10 +179,10 @@
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-17T01:17:13.960Z",
-      "checkedAt": "2026-12-17T22:13:00.819Z",
+      "checkedAt": "2026-12-18T05:31:10.737Z",
       "articles": [
         {
           "title": "Arizona congresswoman introduces AI oversight legislation",
@@ -348,11 +348,11 @@
     },
     "RUS": {
       "query": "(Russia OR Moscow OR Kremlin OR \"Russian government\" OR \"Russian military\")",
-      "status": "ok",
-      "attempted": true,
-      "error": null,
+      "status": "error",
+      "attempted": false,
+      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-17T22:10:08.540Z",
-      "checkedAt": "2026-12-17T22:10:08.540Z",
+      "checkedAt": "2026-12-18T05:32:32.267Z",
       "articles": [
         {
           "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
@@ -518,19 +518,221 @@
     },
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-17T01:16:50.122Z",
-      "checkedAt": "2026-12-17T22:13:00.819Z",
+      "error": null,
+      "fetchedAt": "2026-12-18T05:29:33.681Z",
+      "checkedAt": "2026-12-18T05:29:33.681Z",
       "articles": [
         {
-          "title": "Noseda and the LSO show fine form in Prokofiev and Shostakovich – Seen and Heard International",
-          "url": "https://seenandheard-international.com/2026/12/noseda-and-the-lso-show-fine-form-in-prokofiev-and-shostakovich/",
-          "domain": "seenandheard-international.com",
-          "seendate": "20261216T211500Z",
+          "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
+          "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
+          "domain": "philippinetimes.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Philippines"
+        },
+        {
+          "title": "Stunned CNN Star Sounds Off on Trump Epic G20 Fail",
+          "url": "https://www.thedailybeast.com/stunned-cnn-star-sounds-off-on-trumps-epic-g20-fail",
+          "domain": "thedailybeast.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+          "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+          "domain": "naturalnews.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+          "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+          "domain": "townhall.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Israel eases defense export licenses to Ukraine",
+          "url": "http://www.jpost.com/defense-and-tech/article-918497",
+          "domain": "jpost.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "title": "Energy , geopolitics , and the transatlantic divergence",
+          "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+          "domain": "wattsupwiththat.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "A day at the Council of Europe with Swiss delegates",
+          "url": "https://www.swissinfo.ch/eng/swiss-democracy/a-day-at-the-council-of-europe-with-swiss-delegates/76878481",
+          "domain": "swissinfo.ch",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Switzerland"
+        },
+        {
+          "title": "Ukraine game changer : Rapid decision - making , breaking records on the battlefied",
+          "url": "http://www.jpost.com/defense-and-tech/article-918485",
+          "domain": "jpost.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "title": "Durbin bill would let US prosecute crimes against humanity",
+          "url": "https://www.tamilguardian.com/content/durbin-bill-would-let-us-prosecute-crimes-against-humanity",
+          "domain": "tamilguardian.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Sri Lanka"
+        },
+        {
+          "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
+          "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
+          "domain": "i24news.tv",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "title": "PM Modi hails",
+          "url": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+          "domain": "nigeriasun.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Nigeria"
+        },
+        {
+          "title": "Ukraine : Analyst Bortnik Says , Trump Might Try to Oust Zelensky from the Presidency • Vivere San Benedetto",
+          "url": "https://www.viveresanbenedetto.it/altrigiornali/7/233175-2026",
+          "domain": "viveresanbenedetto.it",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Italy"
+        },
+        {
+          "title": "Inner Ear : The Best Central and Eastern European Music of 2026",
+          "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+          "domain": "thequietus.com",
+          "seendate": "20261217T100000Z",
           "language": "English",
           "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+          "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+          "domain": "thehindu.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "India"
+        },
+        {
+          "title": "How the Milwaukee mosque attacker was made in Britain",
+          "url": "https://www.middleeasteye.net/opinion/how-anti-muslim-terrorism-increasingly-being-made-britain",
+          "domain": "middleeasteye.net",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "title": "Priyank Kharge urges caution over overseas jobs after AI - enabled Russian recruitment operation exposed",
+          "url": "http://www.nigeriasun.com/news/279508945/priyank-kharge-urges-caution-over-overseas-jobs-after-ai-enabled-russian-recruitment-operation-exposed",
+          "domain": "nigeriasun.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Nigeria"
+        },
+        {
+          "title": "Ukraine launches drone attack on Russia Arctic zone",
+          "url": "https://en.apa.az/cis-countries/ukraine-launches-drone-attack-on-russias-arctic-zone-542827",
+          "domain": "en.apa.az",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Azerbaijan"
+        },
+        {
+          "title": "Not AeroVironment . Not Kratos . This Drone Stock Has an $835 Million Backlog and Is Down 75 % From Its High .",
+          "url": "https://www.fool.com/investing/2026/12/17/aerovironment-kratos-drone-stock-ondas-usd835-million-backlog-down-75-from-high/",
+          "domain": "fool.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Details of Ukraine - US - Russia trilateral meeting in Belarus revealed",
+          "url": "https://en.apa.az/europe/details-of-ukraine-us-russia-trilateral-meeting-in-belarus-revealed-542852",
+          "domain": "en.apa.az",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Azerbaijan"
+        },
+        {
+          "title": "A Swiss at the top of the Council of Europe",
+          "url": "https://www.swissinfo.ch/eng/swiss-democracy/a-swiss-at-the-top-of-the-council-of-europe/81366532",
+          "domain": "swissinfo.ch",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Switzerland"
+        }
+      ]
+    },
+    "TWN": {
+      "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
+      "status": "ok",
+      "attempted": true,
+      "error": null,
+      "fetchedAt": "2026-12-18T05:29:11.856Z",
+      "checkedAt": "2026-12-18T05:29:11.856Z",
+      "articles": [
+        {
+          "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+          "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+          "domain": "townhall.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Asian stocks rally as AI trades roar back , central banks loom",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+          "domain": "thestar.com.my",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Malaysia"
+        },
+        {
+          "title": "Taiwan Steel Group enters AI optical communications with 5 listed companies",
+          "url": "https://www.digitimes.com/news/a20261216PD244/taiwan-communications-development-itri-d-link.html",
+          "domain": "digitimes.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
+          "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+          "domain": "freemalaysiatoday.com",
+          "seendate": "20261217T100000Z",
+          "language": "English",
+          "sourcecountry": "Malaysia"
+        },
+        {
+          "title": "The View : Whoopi Cant Stop Laughing at Jensen Huang Saga",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/the-view-whoopi-cant-stop-laughing-jensen-huang-update/",
+          "domain": "thewrap.com",
+          "seendate": "20261216T211500Z",
+          "language": "English",
+          "sourcecountry": "United States"
         },
         {
           "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
@@ -541,159 +743,13 @@
           "sourcecountry": "United States"
         },
         {
-          "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-          "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-          "domain": "theguardian.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Trump praises Putin at G20 summit : Letters",
-          "url": "https://nypost.com/2026/12/16/opinion/trump-praises-putin-at-g20-summit-letters/",
-          "domain": "nypost.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "PM Modi joins EU Leaders for family photo after landmark FTA signing",
-          "url": "https://news.webindia123.com/news/Articles/World/20261217/4533823.html",
-          "domain": "news.webindia123.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "India - EU announce six key outcomes , including landmark FTA , Horizon Europe , climate package , maritime security cooperation",
-          "url": "http://www.bignewsnetwork.com/news/279508345/india-eu-announce-six-key-outcomes-including-landmark-fta-horizon-europe-climate-package-maritime-security-cooperation",
-          "domain": "bignewsnetwork.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Deadline",
-          "url": "https://deadline.com/print-article/1237252490/",
-          "domain": "deadline.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Serbia , explosion in an explosives factory : 11 dead and over 1 , 700 injured . Mattarella condolences",
-          "url": "https://www.odnako.org/serbia-explosion-in-an-explosives-factory-11-dead-and-over-1700-injured-mattarellas-condolences/",
-          "domain": "odnako.org",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Russia"
-        },
-        {
-          "title": "Zelenskyy refuses to resign despite Trump request",
-          "url": "https://en.apa.az/europe/zelenskyy-refuses-to-resign-despite-trumps-request-542770",
-          "domain": "en.apa.az",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Azerbaijan"
-        },
-        {
-          "title": "Meloni challenges Putin on Ukraine at the G20 , but the message is also for Trump",
-          "url": "https://www.thevermilion.com/meloni-challenges-putin-on-ukraine-at-the-g20-but-the-message-is-also-for-trump/article_23999/",
-          "domain": "thevermilion.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "A Christmas night to remember from Joyce DiDonato and Kings Return in Dublin – Seen and Heard International",
-          "url": "https://seenandheard-international.com/2026/12/a-christmas-night-to-remember-from-joyce-didonato-and-kings-return-in-dublin/",
-          "domain": "seenandheard-international.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Kushner : US is not putting pressure on either Ukraine or Russia in peace talks",
-          "url": "https://en.apa.az/america/kushner-us-is-not-putting-pressure-on-either-ukraine-or-russia-in-peace-talks-542750",
-          "domain": "en.apa.az",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Azerbaijan"
-        },
-        {
-          "title": "Witkoff , Kushner oversee Russia - Ukraine prisoner exchange in Belarus",
-          "url": "https://www.oann.com/newsroom/witkoff-kushner-oversee-russia-ukraine-prisoner-exchange-in-belarus/",
+          "title": "Report : Nvidia Huang admits to affairs with additional foreign nationals – One America News Network",
+          "url": "https://www.oann.com/newsroom/report-nvidias-huang-admits-to-affairs-with-additional-foreign-women/",
           "domain": "oann.com",
           "seendate": "20261216T211500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
-        {
-          "title": "Ukraine , Russia complete 2nd stage of prisoner exchange ; 502 Ukrainian soldiers return home",
-          "url": "http://www.newzealandstar.com/news/279507951/ukraine-russia-complete-2nd-stage-of-prisoner-exchange-502-ukrainian-soldiers-return-home",
-          "domain": "newzealandstar.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "New Zealand"
-        },
-        {
-          "title": "Ukrainian army strikes training center of Zaporizhzhia Nuclear Power Plant",
-          "url": "https://en.apa.az/europe/ukrainian-army-strikes-training-center-of-zaporizhzhia-nuclear-power-plant-542753",
-          "domain": "en.apa.az",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Azerbaijan"
-        },
-        {
-          "title": "Russia Condemns Alleged European Sabotage Operations",
-          "url": "https://www.worthynews.com/119799-russia-european-sabotage-operations",
-          "domain": "worthynews.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Israel"
-        },
-        {
-          "title": "Macron pledges interceptors for Ukraine as Zelensky says Russia stepping up attacks on civilians – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/16/macron-pledges-interceptors-for-ukraine-as-zelensky-says-russia-stepping-up-attacks-on-civilians-4/",
-          "domain": "ghanamma.com",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Ghana"
-        },
-        {
-          "title": "Kremlin : Witkoff , Kushner not visiting Moscow",
-          "url": "https://www.azernews.az/region/269384.html",
-          "domain": "azernews.az",
-          "seendate": "20261216T211500Z",
-          "language": "English",
-          "sourcecountry": "Azerbaijan"
-        },
-        {
-          "title": "Leak of united kingdom ambassador note on Trump could lead to criminal sanctions – Burnham",
-          "url": "https://www.times-series.co.uk/news/national/26821881.leak-uk-ambassadors-note-trump-lead-criminal-sanctions---burnham/",
-          "domain": "times-series.co.uk",
-          "seendate": "20261216T073000Z",
-          "language": "English",
-          "sourcecountry": "United Kingdom"
-        },
-        {
-          "title": "Russia and Ukraine say theyve exchanged 500 prisoners from each side",
-          "url": "https://www.wclk.com/2026-12-16/russia-and-ukraine-say-theyve-exchanged-500-prisoners-from-each-side",
-          "domain": "wclk.com",
-          "seendate": "20261216T073000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        }
-      ]
-    },
-    "TWN": {
-      "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
-      "attempted": true,
-      "error": "GDELT is rate limiting requests.",
-      "fetchedAt": "2026-12-16T13:17:17.577Z",
-      "checkedAt": "2026-12-17T22:11:30.986Z",
-      "articles": [
         {
           "title": "TSMC to invest $22 . 6 billion in semiconductor manufacturing campus in Texas",
           "url": "https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece",
@@ -783,14 +839,6 @@
           "sourcecountry": "China"
         },
         {
-          "title": "Taipei mayor calls for less confrontation with China at Shanghai forum",
-          "url": "https://whbl.com/2026/12/15/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
-          "domain": "whbl.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
           "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
           "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
           "domain": "2news.com",
@@ -801,54 +849,6 @@
         {
           "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
           "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
-          "domain": "nextbigfuture.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "China"
-        },
-        {
-          "title": "Trump says Jensen Huang controversy hurt US economy , discussed issue with China Xi",
-          "url": "http://www.floridastatesman.com/news/279506571/trump-says-jensen-huang-controversy-hurt-us-economy-discussed-issue-with-china-xi",
-          "domain": "floridastatesman.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Nvidia boss acknowledged more affairs with foreigners",
-          "url": "https://www.westernadvocate.com.au/story/9410429/nvidia-boss-acknowledged-more-affairs-with-foreigners/",
-          "domain": "westernadvocate.com.au",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "Australia"
-        },
-        {
-          "title": "TSMC picks Texas for new $22 . 6 billion chip campus , governor says",
-          "url": "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html",
-          "domain": "aol.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Trump gives Xi the VIP treatment at G20 , but little substance followed their meetings",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-gives-xi-vip-treatment-211914989.html",
-          "domain": "yahoo.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "TSMC CoWoS Utilization Forecast Drops to 87 . 3 % in 2028",
-          "url": "https://econotimes.com/TSMC-s-CoWoS-Utilization-Forecast-Drops-to-87-3-in-2028-1787189",
-          "domain": "econotimes.com",
-          "seendate": "20261216T053000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Taiwan GDP Growth 13 . 28 % – NextBigFuture . com",
-          "url": "https://www.nextbigfuture.com/2026/12/taiwan-gdp-growth-13-28.html",
           "domain": "nextbigfuture.com",
           "seendate": "20261216T053000Z",
           "language": "English",
