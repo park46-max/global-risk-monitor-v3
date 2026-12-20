@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T05:21:09.894Z",
- "checkedAt": "2026-12-20T05:21:09.894Z",
- "lastSuccessAt": "2026-12-20T05:21:09.894Z",
+ "generatedAt": "2026-12-20T12:39:58.526Z",
+ "checkedAt": "2026-12-20T12:39:58.526Z",
+ "lastSuccessAt": "2026-12-20T12:39:58.526Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 33,
+  "filteredNotices": 31,
   "filteredOffTopic": 13,
-  "groupedDuplicates": 20,
-  "incidentalMentions": 11,
-  "sensationalStyle": 2,
+  "groupedDuplicates": 31,
+  "incidentalMentions": 17,
+  "sensationalStyle": 1,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,41 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-20T05:21:09.894Z",
-   "lastSuccessAt": "2026-12-20T05:21:09.894Z",
+   "checkedAt": "2026-12-20T12:39:58.526Z",
+   "lastSuccessAt": "2026-12-20T12:39:58.526Z",
    "error": null,
-   "latestFile": "20261220053000"
+   "latestFile": "20261220124500",
+   "warning": "3 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261216053000": "ok",
-  "20261216054500": "ok",
-  "20261216060000": "ok",
-  "20261216061500": "ok",
-  "20261216063000": "ok",
-  "20261216064500": "ok",
-  "20261216070000": "ok",
-  "20261216071500": "ok",
-  "20261216073000": "missing",
-  "20261216074500": "ok",
-  "20261216080000": "ok",
-  "20261216081500": "ok",
-  "20261216083000": "ok",
-  "20261216084500": "ok",
-  "20261216090000": "ok",
-  "20261216091500": "ok",
-  "20261216093000": "ok",
-  "20261216094500": "ok",
-  "20261216100000": "ok",
-  "20261216101500": "ok",
-  "20261216104500": "ok",
-  "20261216110000": "ok",
-  "20261216111500": "ok",
-  "20261216113000": "ok",
-  "20261216114500": "ok",
-  "20261216120000": "ok",
-  "20261216121500": "ok",
-  "20261216123000": "ok",
   "20261216124500": "ok",
   "20261216130000": "ok",
   "20261216131500": "ok",
@@ -349,7 +322,19 @@
   "20261220044500": "ok",
   "20261220050000": "ok",
   "20261220051500": "ok",
-  "20261220053000": "ok"
+  "20261220053000": "ok",
+  "20261220100000": "ok",
+  "20261220101500": "ok",
+  "20261220103000": "ok",
+  "20261220104500": "ok",
+  "20261220110000": "ok",
+  "20261220111500": "ok",
+  "20261220113000": "ok",
+  "20261220114500": "ok",
+  "20261220120000": "ok",
+  "20261220121500": "missing",
+  "20261220123000": "missing",
+  "20261220124500": "missing"
  },
  "items": [
   {
@@ -395,58 +380,6 @@
       "label": "Economic policy",
       "terms": [
        "economy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US Army officer arrested on suspicion of espionage in Britain 'sent letter to Russian Embassy by Royal Mail offering to spy for Moscow'",
-   "url": "https://www.dailymail.com/news/article-16376605/US-Army-officer-arrested-espionage-Britain-letter-Russian-Embassy.html",
-   "publisher": "dailymail.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T10:51:00.000Z",
-   "seenByGdelt": "2026-12-17T11:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T13:23:49.555Z",
-   "lastSeenAt": "2026-12-17T13:23:49.555Z",
-   "relevance": {
-    "score": 8,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "espionage",
-       "army"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "embassy"
       ]
      }
     ]
@@ -549,95 +482,6 @@
       "label": "Diplomacy",
       "terms": [
        "pact"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "India-US trade deal: The India–US Trade Deal: A diplomatic breakthrough with global implications",
-   "url": "https://economictimes.indiatimes.com/opinion/et-commentary/the-indiaus-trade-deal-a-diplomatic-breakthrough-with-global-implications/articleshow/136810577.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T06:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T07:26:56.418Z",
-   "lastSeenAt": "2026-12-17T07:26:56.418Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "diplomatic"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "trade deal"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "url": "http://www.businessghana.com/site/news/politics/361649/Putin-tells-G20-Ukraine-war-is-not-an-invasion-as-Burnham-urges-him-to-",
-   "publisher": "businessghana.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T09:15:00.000Z",
-   "matches": {
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion",
-       "war"
-      ]
-     },
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
       ]
      }
     ]
@@ -1649,94 +1493,6 @@
    }
   },
   {
-   "title": "US House passes bill designating Taiwan \"NATO Plus\"",
-   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640",
-   "publisher": "taipeitimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T06:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T07:26:56.418Z",
-   "lastSeenAt": "2026-12-17T07:26:56.418Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-   "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
-   "publisher": "defensenews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T22:49:00.000Z",
-   "seenByGdelt": "2026-12-17T23:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T00:48:34.069Z",
-   "lastSeenAt": "2026-12-18T00:48:34.069Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invaded"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Ukraine Awaits Pentagon Approval for F-16s, Other Weapons Requests",
    "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/?tpcc=recirc_trending062921",
    "publisher": "foreignpolicy.com",
@@ -1893,469 +1649,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
-   "url": "https://keyt.com/news/national-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/",
-   "publisher": "keyt.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T05:26:00.000Z",
-   "seenByGdelt": "2026-12-17T08:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T13:23:49.555Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "cyprusnews.eu",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://cyprusnews.eu/cnn-kosmos/daniel-duggan-former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/",
-     "published": "2026-12-17T05:48:00.000Z",
-     "seenByGdelt": "2026-12-17T07:45:00.000Z"
-    },
-    {
-     "publisher": "internazionale.it",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/ex-marine-accused-of-training-chinese-pilots-extradited-to-us-from-australia",
-     "published": "2026-12-17T09:07:00.000Z",
-     "seenByGdelt": "2026-12-17T08:00:00.000Z"
-    },
-    {
-     "publisher": "iheart.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://wiba.iheart.com/content/2026-12-17-former-marine-extradited-to-us-for-training-chinese-pilots/",
-     "published": null,
-     "seenByGdelt": "2026-12-17T23:30:00.000Z"
-    },
-    {
-     "publisher": "iheart.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://newsradiowkcy.iheart.com/content/2026-12-17-former-marine-extradited-to-us-for-training-chinese-pilots/",
-     "published": null,
-     "seenByGdelt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-     "publisher": "asiaone.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.asiaone.com/world/ex-marine-accused-training-chinese-pilots-extradited-us-australia",
-     "published": "2026-12-18T06:02:00.000Z",
-     "seenByGdelt": "2026-12-18T08:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 5
-  },
-  {
-   "title": "US-China Talks Dominate Miami G20 as Trade Challenges Remain",
-   "url": "https://econotimes.com/US-China-Talks-Dominate-Miami-G20-as-Trade-Challenges-Remain-1787598",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T07:13:00.000Z",
-   "seenByGdelt": "2026-12-17T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "G20"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian, Chinese Leaders Hold Four Meetings in 2026, Elevating Bilateral Ties to New Level – Beijing",
-   "url": "https://sputnikglobe.com/20261217/russian-chinese-leaders-hold-four-meetings-in-2026-elevating-bilateral-ties-to-new-level--beijing-1125266271.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T08:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Factbox-Taiwan's Kinmen islands, a Cold War relic on the frontline with China",
-   "url": "https://ksevradio.com/factbox-taiwans-kinmen-islands-a-cold-war-relic-on-the-frontline-with-china/",
-   "publisher": "ksevradio.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T08:37:00.000Z",
-   "seenByGdelt": "2026-12-17T09:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "frontline",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Australia extradites ex-US Marine accused of training Chinese military pilots",
-   "url": "https://news.az/news/australia-extradites-ex-us-marine-accused-of-training-chinese-military-pilots",
-   "publisher": "news.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T08:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China and US will work to extend trade truce, Chinese ministry says",
-   "url": "https://whbl.com/2026/12/17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says/",
-   "publisher": "whbl.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T09:28:00.000Z",
-   "seenByGdelt": "2026-12-17T10:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China",
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "thehindu.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
-     "published": "2026-12-17T10:56:00.000Z",
-     "seenByGdelt": "2026-12-17T11:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Japan's new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert – NaturalNews.com",
-   "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-   "publisher": "naturalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-17T10:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T10:07:14.632Z",
-   "lastSeenAt": "2026-12-17T10:07:14.632Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Beijing says it's working on extending trade truce with the US – Winnipeg Free Press",
-   "url": "https://www.winnipegfreepress.com/business/2026/12/17/beijing-says-its-working-on-extending-trade-truce-with-the-us",
-   "publisher": "winnipegfreepress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T10:06:00.000Z",
-   "seenByGdelt": "2026-12-17T10:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "institution",
-     "terms": [
-      "Beijing"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T13:23:49.555Z",
-   "lastSeenAt": "2026-12-17T13:23:49.555Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "aawsat.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://english.aawsat.com/business/5353742-beijing-says-its-working-extending-trade-truce-us",
-     "published": "2026-12-17T10:18:00.000Z",
-     "seenByGdelt": "2026-12-17T10:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "China signals new push to keep US trade truce alive",
-   "url": "https://www.thenews.com.pk/latest/1427998-china-signals-new-push-to-keep-us-trade-truce-alive",
-   "publisher": "thenews.com.pk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T10:07:00.000Z",
-   "seenByGdelt": "2026-12-17T11:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-17T13:23:49.555Z",
-   "lastSeenAt": "2026-12-17T13:23:49.555Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Florida man who fled to China arrested over alleged attempt to bomb US Air Force base",
    "url": "https://www.jns.org/news/u-s-news/florida-man-who-fled-to-china-arrested-over-alleged-attempt-to-bomb-us-air-force-base",
    "publisher": "jns.org",
@@ -2435,51 +1728,6 @@
       "label": "Security",
       "terms": [
        "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia 'redeploying troops from Ukraine' after Putin claims UK and France plotting invasion",
-   "url": "https://www.somersetlive.co.uk/news/uk-world-news/russia-redeploying-troops-ukraine-after-11284696",
-   "publisher": "somersetlive.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-17T19:56:00.000Z",
-   "seenByGdelt": "2026-12-17T23:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-18T00:48:34.069Z",
-   "lastSeenAt": "2026-12-18T00:48:34.069Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion",
-       "troops"
       ]
      }
     ]
@@ -3971,7 +3219,7 @@
     }
    },
    "firstSeenAt": "2026-12-18T22:12:39.061Z",
-   "lastSeenAt": "2026-12-18T22:12:39.061Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5443,6 +4691,156 @@
    "variantsTotal": 1
   },
   {
+   "title": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant - US Intelligence",
+   "url": "https://eaworldview.com/2026/12/ukraine-war-serbia-russia-behind-blast-at-defense-plant-us-intelligence/",
+   "publisher": "eaworldview.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-20T05:51:00.000Z",
+   "seenByGdelt": "2026-12-20T10:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+   "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+   "publisher": "themoscowtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-20T08:22:00.000Z",
+   "seenByGdelt": "2026-12-20T10:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+   "url": "http://www.thegazette.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_0b0e198d-d965-5f3b-a529-44cf55803bd3.html",
+   "publisher": "thegazette.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-20T10:47:00.000Z",
+   "seenByGdelt": "2026-12-20T11:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "winnipegfreepress.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/20/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles",
+     "published": "2026-12-20T10:49:00.000Z",
+     "seenByGdelt": "2026-12-20T12:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "《TAIPEI TIMES》 Two retired air force officers indicted on espionage charges - 焦點",
    "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677420",
    "publisher": "ltn.com.tw",
@@ -5658,6 +5056,222 @@
       "label": "Security",
       "terms": [
        "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China's G20 role, AU membership vital to fairer global governance: scholar",
+   "url": "http://www.shanghainews.net/news/279514685/china-g20-role-au-membership-vital-to-fairer-global-governance-scholar",
+   "publisher": "shanghainews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T10:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "english.news.cn",
+     "publisherId": "gdelt",
+     "tier": "state",
+     "url": "https://english.news.cn/20261220/e91f5d5c6d2142508317bb61f57632f8/c.html",
+     "published": null,
+     "seenByGdelt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.bignewsnetwork.com/news/279514686/interview-china-g20-role-au-membership-vital-to-fairer-global-governance-scholar",
+     "published": null,
+     "seenByGdelt": "2026-12-20T10:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
+   "title": "India concludes 2026 BRICS Chairship, formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
+   "url": "https://news.webindia123.com/news/Articles/World/20261220/4535288.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T10:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "BRICS"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "India hands over BRICS chairship gavel to China for 2027",
+   "url": "https://www.prokerala.com/news/articles/a1851333.html",
+   "publisher": "prokerala.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T10:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "BRICS"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "prokerala.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.prokerala.com/news/articles/a1851336.html",
+     "published": null,
+     "seenByGdelt": "2026-12-20T10:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Full text: Remarks by Chinese President Xi Jinping at Session III of the G20 Summit",
+   "url": "http://www.theuknews.com/news/279506344/full-text-remarks-by-chinese-president-xi-jinping-at-session-iii-of-the-g20-summit",
+   "publisher": "theuknews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T11:15:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "summit",
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China's GDP scale estimated to reach new height in 2026: official",
+   "url": "http://en.people.cn/n3/2026/1220/c90000-20531137.html",
+   "publisher": "en.people.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T11:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "GDP"
       ]
      }
     ]
@@ -6365,6 +5979,42 @@
    }
   },
   {
+   "title": "Trump blasted for 'troubling' comments referring to Taiwan as China",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-comments-chips-b3105774.html",
+   "publisher": "independent.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-19T23:16:00.000Z",
+   "seenByGdelt": "2026-12-20T10:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan detects five PLAN vessels, one official ship around its territory",
    "url": "https://news.webindia123.com/news/Articles/World/20261220/4535179.html",
    "publisher": "webindia123.com",
@@ -6383,7 +6033,7 @@
     }
    },
    "firstSeenAt": "2026-12-20T05:21:09.894Z",
-   "lastSeenAt": "2026-12-20T05:21:09.894Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6423,25 +6073,25 @@
    }
   },
   {
-   "title": "Interview: Chinese assets becoming a must-have for global investors, says HKEX CEO",
-   "url": "http://www.laosnews.net/news/279512991/interview-chinese-assets-becoming-a-must-have-for-global-investors-says-hkex-ceo",
-   "publisher": "laosnews.net",
+   "title": "Taiwan stocks face consolidation after record swings in 2026: Analyst",
+   "url": "https://focustaiwan.tw/business/202612200007",
+   "publisher": "focustaiwan.tw",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-20T05:30:00.000Z",
+   "published": "2026-12-20T10:19:00.000Z",
+   "seenByGdelt": "2026-12-20T11:45:00.000Z",
    "matches": {
-    "CHN": {
+    "TWN": {
      "level": "country",
      "terms": [
-      "Chinese"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-20T05:21:09.894Z",
-   "lastSeenAt": "2026-12-20T05:21:09.894Z",
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6452,14 +6102,50 @@
    }
   },
   {
-   "title": "China's Cyberwar Empire – Sri Lanka Guardian",
-   "url": "https://slguardian.org/chinas-cyberwar-empire/",
-   "publisher": "slguardian.org",
+   "title": "What does Trump's 'made in China' remark expose about US chip export policy?",
+   "url": "https://www.digitimes.com/news/a20261220VL201/policy-chips-taiwan-donald-trump-entity-list.html",
+   "publisher": "digitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-20T05:30:00.000Z",
+   "seenByGdelt": "2026-12-20T11:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "'Dune: Part Three' China premiere scrapped amid reported Dalai Lama row",
+   "url": "https://www.moneycontrol.com/world/dune-part-three-china-premiere-scrapped-amid-reported-dalai-lama-row-article-14107864.html",
+   "publisher": "moneycontrol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T11:45:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
@@ -6469,8 +6155,8 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-20T05:21:09.894Z",
-   "lastSeenAt": "2026-12-20T05:21:09.894Z",
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6478,6 +6164,158 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China demands answers from local officials over tainted pork",
+   "url": "https://article.wn.com/view/2026/12/20/China_demands_answers_from_local_officials_over_tainted_pork/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T12:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Chinese among 3 arrested in $2.5mn e-cigarette case in Vietnam",
+   "url": "https://news.tuoitre.vn/chinese-among-3-arrested-in-25mn-e-cigarette-case-in-vietnam-103261220144121733.htm",
+   "publisher": "news.tuoitre.vn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T12:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Japan, China, S. Korea agree to enhance climate cooperation",
+   "url": "https://news.tuoitre.vn/japan-china-s-korea-agree-to-enhance-climate-cooperation-103261220175832975.htm",
+   "publisher": "news.tuoitre.vn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T12:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Chinese student claims to have 'completely solved' key physical AI problem",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/chinese-student-claims-to-have-completely-solved-key-physical-ai-problem",
+   "publisher": "thestar.com.my",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T12:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "What caused Zhao Zao'er's death at 26? Overwork claims and reported on-set accident raise questions about Chinese actress's demise",
+   "url": "https://www.indiatimes.com/trending/what-caused-zhao-zaoers-death-at-26-overwork-claims-and-reported-on-set-accident-raise-questions-about-chinese-actresss-demise/articleshow/136892192.html",
+   "publisher": "indiatimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-20T11:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-20T12:39:58.526Z",
+   "lastSeenAt": "2026-12-20T12:39:58.526Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "actress"
+    ]
    }
   },
   {
@@ -7504,41 +7342,6 @@
     "kind": "financial-product",
     "terms": [
      "net asset value"
-    ]
-   }
-  },
-  {
-   "title": "Uzbekistan, Russia review $50 billion portfolio of joint projects",
-   "url": "https://www.trend.az/casia/uzbekistan/4259244.html",
-   "publisher": "trend.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-18T06:47:00.000Z",
-   "seenByGdelt": "2026-12-18T07:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-18T09:52:10.266Z",
-   "lastSeenAt": "2026-12-18T09:52:10.266Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "portfolio"
     ]
    }
   }
