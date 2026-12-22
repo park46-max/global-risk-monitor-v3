@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-21T21:10:50.493Z",
- "lastSuccessAt": "2026-12-21T21:10:50.493Z",
- "checkedAt": "2026-12-21T21:10:50.493Z",
+ "generatedAt": "2026-12-22T02:45:20.256Z",
+ "lastSuccessAt": "2026-12-22T02:45:20.256Z",
+ "checkedAt": "2026-12-22T02:45:20.256Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 168,
-   "lastSuccessAt": "2026-12-21T21:10:27.148Z",
-   "checkedAt": "2026-12-21T21:10:27.148Z",
+   "items": 170,
+   "lastSuccessAt": "2026-12-22T02:44:57.313Z",
+   "checkedAt": "2026-12-22T02:44:57.313Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,49 +22,69 @@
   }
  },
  "itemStats": {
-  "read": 168,
+  "read": 170,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 5,
+  "outsideWindow": 1,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 16,
+  "offTopic": 18,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-21T21:10:50.493Z",
+   "generatedAt": "2026-12-22T02:45:20.256Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-18T21:10:50.493Z",
-    "to": "2026-12-21T21:10:50.493Z"
+    "from": "2026-12-19T02:45:20.256Z",
+    "to": "2026-12-22T02:45:20.256Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 46,
+   "reportsFound": 49,
    "overview": {
     "kind": "fact",
-    "text": "46 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 01:17 UTC to 2026-12-21 20:45 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): sanctions and trade 8, security 8, diplomacy 5, economic policy 2.",
+    "text": "49 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 04:56 UTC to 2026-12-22 02:11 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 6, sanctions and trade 6, economic policy 2.",
     "evidence": [
      1,
      2,
      3,
      4,
+     5,
      6,
-     7,
      9,
      10,
-     15,
-     16,
-     17,
-     18
+     12,
+     13,
+     18,
+     19
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "US Embassy in Havana to suspend routine consular services amid reports of possible military operations in Cuba",
+     "publisher": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-to-suspend-routine-consular-services-amid-reports-of-possible-military-operations-in-cuba-101797905044025.html",
+     "time": "2026-12-22T02:11:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "US"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
      "headline": "Fact Check Team: Trump weighs military options in Cuba after decades of US sanctions",
      "publisher": "abc6onyourside.com",
      "url": "https://abc6onyourside.com/news/nation-world/fact-check-team-trump-weighs-military-options-in-cuba-after-decades-of-us-sanctions-economic-communist",
@@ -84,7 +104,7 @@
     },
     {
      "kind": "reporting",
-     "n": 2,
+     "n": 3,
      "headline": "Iran will refer UAE to UN Security Council over role in US war",
      "publisher": "middleeasteye.net",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
@@ -104,7 +124,27 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 4,
+     "headline": "In Iran, war and U.S. sanctions lead to medicine shortages",
+     "publisher": "wqcs.org",
+     "url": "https://www.wqcs.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
+     "time": "2026-12-21T17:01:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "U.S."
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 5,
      "headline": "Trump warns US could pull troops from Korea if 'unfair' trade deficit persists",
      "publisher": "hani.co.kr",
      "url": "https://www.hani.co.kr/arti/english_edition/e_international/1293002.html",
@@ -121,66 +161,9 @@
       "Sanctions and trade"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 4,
-     "headline": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
-     "publisher": "thenationalnews.com",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/20/cuba-us-invasion-trump-un-law/",
-     "time": "2026-12-20T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "US"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      5
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 6,
-     "headline": "Trump's Iran War Faces Senate Scrutiny as Democrats Prepare to Challenge White House Foreign Policy - Trump's Iran War Faces Senate Scrutiny as Democrats Prepare to Challenge White House Foreign Policy",
-     "publisher": "inewsgr.com",
-     "url": "https://www.inewsgr.com/330/Trumps-Iran-War-Faces-Senate-Scrutiny-as-Democrats-Prepare-to-Challenge-White-House-Foreign-Policy.htm",
-     "time": "2026-12-19T18:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "institution",
-      "terms": [
-       "White House"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
-    {
-     "rule": "topic:sanctions-and-trade",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      3,
-      9,
-      10,
-      15,
-      16,
-      17,
-      18
-     ],
-     "text": "8 of the 12 listed reports use sanctions and trade wording (sanctions, trade deficit, trade deal, tariff) [1][3][9][10][15][16][17][18]. This shows what the headlines are about, not what happened or what comes next."
-    },
     {
      "rule": "topic:security",
      "kind": "analysis",
@@ -189,62 +172,81 @@
       2,
       3,
       4,
+      5,
       6,
-      7,
+      9,
       10,
-      15
+      13,
+      18
      ],
-     "text": "8 of the 12 listed reports use security wording (military, war, troops, invasion) [1][2][3][4][6][7][10][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (military, war, troops, invasion) [1][2][3][4][5][6][9][10][13][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
+      1,
+      3,
+      6,
+      9,
+      10,
+      12
+     ],
+     "text": "6 of the 12 listed reports use diplomacy wording (embassy, security council, ambassador, foreign policy) [1][3][6][9][10][12]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:sanctions-and-trade",
+     "kind": "analysis",
+     "evidence": [
       2,
       4,
-      6,
-      7,
-      9
+      5,
+      12,
+      13,
+      19
      ],
-     "text": "5 of the 12 listed reports use diplomacy wording (security council, ambassador, foreign policy, pact) [2][4][6][7][9]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (sanctions, trade deficit, trade deal, tariff) [2][4][5][12][13][19]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
      "kind": "analysis",
      "evidence": [
-      16,
-      17
+      18,
+      19
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (economy) [16][17]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "two-countries",
-     "kind": "analysis",
-     "evidence": [
-      18
-     ],
-     "text": "1 listed report with topic keywords also names China [18]. A headline that names two countries does not show how they are connected."
+     "text": "2 of the 12 listed reports use economic policy wording (energy security, economy) [18][19]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      4,
-      5,
+      6,
       7,
       8,
       10,
       11,
-      12,
       13,
-      14
+      14,
+      15,
+      16,
+      17
      ],
-     "text": "3 listed headlines were carried by more than one outlet [4][7][10]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [6][10][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "US Embassy in Havana to suspend routine consular services amid reports of possible military operations in Cuba",
+     "publisher": "hindustantimes.com",
+     "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-to-suspend-routine-consular-services-amid-reports-of-possible-military-operations-in-cuba-101797905044025.html",
+     "time": "2026-12-22T02:11:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
      "title": "Fact Check Team: Trump weighs military options in Cuba after decades of US sanctions",
      "publisher": "abc6onyourside.com",
      "url": "https://abc6onyourside.com/news/nation-world/fact-check-team-trump-weighs-military-options-in-cuba-after-decades-of-us-sanctions-economic-communist",
@@ -254,7 +256,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 3,
      "title": "Iran will refer UAE to UN Security Council over role in US war",
      "publisher": "middleeasteye.net",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
@@ -264,7 +266,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 4,
+     "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
+     "publisher": "wqcs.org",
+     "url": "https://www.wqcs.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
+     "time": "2026-12-21T17:01:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 5,
      "title": "Trump warns US could pull troops from Korea if 'unfair' trade deficit persists",
      "publisher": "hani.co.kr",
      "url": "https://www.hani.co.kr/arti/english_edition/e_international/1293002.html",
@@ -274,7 +286,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 6,
      "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
      "publisher": "thenationalnews.com",
      "url": "https://www.thenationalnews.com/news/us/2026/12/20/cuba-us-invasion-trump-un-law/",
@@ -284,17 +296,27 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 7,
      "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
      "publisher": "breitbart.com",
      "url": "https://www.breitbart.com/clips/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
      "time": "2026-12-20T20:56:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 6
     },
     {
-     "n": 6,
+     "n": 8,
+     "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
+     "publisher": "breitbart.com",
+     "url": "https://www.breitbart.com/politics/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
+     "time": "2026-12-20T20:56:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 6
+    },
+    {
+     "n": 9,
      "title": "Trump's Iran War Faces Senate Scrutiny as Democrats Prepare to Challenge White House Foreign Policy - Trump's Iran War Faces Senate Scrutiny as Democrats Prepare to Challenge White House Foreign Policy",
      "publisher": "inewsgr.com",
      "url": "https://www.inewsgr.com/330/Trumps-Iran-War-Faces-Senate-Scrutiny-as-Democrats-Prepare-to-Challenge-White-House-Foreign-Policy.htm",
@@ -304,7 +326,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 10,
      "title": "India And US Sign 10-Year Submarine Rescue Pact To Share Equipment, Technical Expertise And Strengthen Naval Cooperation In Indo-Pacific",
      "publisher": "freepressjournal.in",
      "url": "https://www.freepressjournal.in/world/india-and-us-sign-10-year-submarine-rescue-pact-to-share-equipment-technical-expertise-and-strengthen-naval-cooperation-in-indo-pacific",
@@ -314,17 +336,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 11,
      "title": "India And US Sign 10-Year Submarine Rescue Pact To Share Equipment, Technical Expertise And Strengthen Naval Cooperation In Indo-Pacific",
      "publisher": "easternmirrornagaland.com",
      "url": "https://www.easternmirrornagaland.com/india-us-sign-10-year-submarine-rescue-pact",
      "time": "2026-12-19T19:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 7
+     "duplicateOf": 10
     },
     {
-     "n": 9,
+     "n": 12,
      "title": "US Threatens African Sahel States With Sanctions Over New Alliance With Iran",
      "publisher": "zerohedge.com",
      "url": "https://www.zerohedge.com/geopolitical/us-threatens-african-sahel-states-sanctions-over-new-alliance-iran",
@@ -334,7 +356,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 13,
      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
      "publisher": "foxnews.com",
      "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
@@ -344,82 +366,62 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 14,
      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
      "publisher": "freepressjournal.in",
      "url": "https://www.freepressjournal.in/world/donald-trump-threatens-to-pull-out-28500-us-troops-from-south-korea-over-trade-and-military-spending-dispute",
      "time": "2026-12-19T03:15:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 13
     },
     {
-     "n": 12,
+     "n": 15,
      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
      "publisher": "wn.com",
      "url": "https://article.wn.com/view/2026/12/19/Well_have_to_leave_Trump_threatens_to_withdraw_US_troops_fro/",
      "time": "2026-12-19T12:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 13
     },
     {
-     "n": 13,
+     "n": 16,
      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
      "publisher": "surinametimes.com",
      "url": "https://www.surinametimes.com/artikel/trump-threatens-to-pull-us-troops-from-south-korea",
      "time": "2026-12-19T19:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 13
     },
     {
-     "n": 14,
+     "n": 17,
      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
      "publisher": "chinanationalnews.com",
      "url": "http://www.chinanationalnews.com/news/279513958/trump-threatens-to-pull-us-troops-from-south-korea",
      "time": "2026-12-20T03:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 10
+     "duplicateOf": 13
     },
     {
-     "n": 15,
-     "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-     "publisher": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/trump-tells-south-korean-president-011707000.html",
-     "time": "2026-12-19T01:17:00.000Z",
+     "n": 18,
+     "title": "US Air Force Tests New Solar Panel Optimizer For Energy Security",
+     "publisher": "cleantechnica.com",
+     "url": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+     "time": "2026-12-22T01:33:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
-     "n": 16,
+     "n": 19,
      "title": "Indonesia seals 18 percent tariff in US trade deal amendment - Economy",
      "publisher": "thejakartapost.com",
      "url": "http://www.thejakartapost.com/business/2026/12/21/indonesia-seals-18-percent-tariff-in-us-trade-deal-amendment",
      "time": "2026-12-21T06:23:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 17,
-     "title": "US tightens sanctions on Cuba as economy continues to contract",
-     "publisher": "themunicheye.com",
-     "url": "https://themunicheye.com/breaking-news/us-tightens-sanctions-on-cuba-as-economy-continues-to-contract-1207",
-     "time": "2026-12-19T05:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 18,
-     "title": "China Weighs Rare Earths and Technology Leverage Against US Chip Curbs",
-     "publisher": "chinamoneynetwork.com",
-     "url": "https://www.chinamoneynetwork.com/2026/12/22/china-weighs-rare-earths-and-technology-leverage-against-us-chip-curbs",
-     "time": "2026-12-21T20:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -430,31 +432,31 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-21T21:10:50.493Z",
+   "generatedAt": "2026-12-22T02:45:20.256Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-18T21:10:50.493Z",
-    "to": "2026-12-21T21:10:50.493Z"
+    "from": "2026-12-19T02:45:20.256Z",
+    "to": "2026-12-22T02:45:20.256Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 44,
+   "reportsFound": 42,
    "overview": {
     "kind": "fact",
-    "text": "44 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 22:00 UTC to 2026-12-21 20:45 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): sanctions and trade 7, security 5, diplomacy 1, economic policy 1.",
+    "text": "42 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 22:00 UTC to 2026-12-22 02:45 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): sanctions and trade 7, security 4, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
-     4,
      5,
      6,
      7,
      8,
      9,
+     10,
      11,
      12,
-     14
+     13
     ]
    },
    "developments": [
@@ -501,6 +503,27 @@
     {
      "kind": "reporting",
      "n": 3,
+     "headline": "Jensen Huang scandal fallout: US Congress passes legislation aimed at stricter export controls on AI chips to China",
+     "publisher": "livemint.com",
+     "url": "https://www.livemint.com/news/us-news/jensen-huang-scandal-fallout-us-congress-passes-legislation-aimed-at-stricter-export-controls-on-ai-chips-to-china-11797901622840.html",
+     "time": "2026-12-22T02:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": [
+      4
+     ]
+    },
+    {
+     "kind": "reporting",
+     "n": 5,
      "headline": "China Weighs Rare Earths and Technology Leverage Against US Chip Curbs",
      "publisher": "chinamoneynetwork.com",
      "url": "https://www.chinamoneynetwork.com/2026/12/22/china-weighs-rare-earths-and-technology-leverage-against-us-chip-curbs",
@@ -519,7 +542,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 6,
      "headline": "China Demands US End Threats of Force Against Cuba After Solar Sanctions",
      "publisher": "latintimes.com",
      "url": "https://www.latintimes.com/china-warns-us-over-cuba-sanctions-solar-firms-603188",
@@ -529,26 +552,6 @@
       "level": "country",
       "terms": [
        "China"
-      ]
-     },
-     "topics": [
-      "Sanctions and trade"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "China opposes US sanctions on Chinese firm over Cuba trade",
-     "publisher": "caribbeanherald.com",
-     "url": "http://www.caribbeanherald.com/news/279516956/china-opposes-us-sanctions-on-chinese-firm-over-cuba-trade",
-     "time": "2026-12-21T19:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China",
-       "Chinese"
       ]
      },
      "topics": [
@@ -565,52 +568,61 @@
       1,
       2,
       3,
-      4,
       5,
-      9,
-      14
+      6,
+      7,
+      13
      ],
-     "text": "7 of the 12 listed reports use sanctions and trade wording (rare earths, WTO, sanctions, export control) [1][2][3][4][5][9][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use sanctions and trade wording (rare earths, WTO, export controls, sanctions) [1][2][3][5][6][7][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
-      6,
-      7,
       8,
-      11,
+      9,
+      10,
       12
      ],
-     "text": "5 of the 12 listed reports use security wording (frontline, troops, military, war) [6][7][8][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use security wording (frontline, troops, truce, military) [8][9][10][12]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      11
+     ],
+     "text": "2 of the 12 listed reports use diplomacy wording (diplomatic, alliance) [1][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
       3,
-      4,
       5,
       6,
       7,
       8,
       9,
+      10,
       11,
       12,
-      14
+      13
      ],
-     "text": "10 listed reports with topic keywords also name the United States [3][4][5][6][7][8][9][11][12][14]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States [3][5][6][7][8][9][10][11][12][13]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      9,
-      10,
-      12,
-      13
+      3,
+      4,
+      13,
+      14,
+      15
      ],
-     "text": "2 listed headlines were carried by more than one outlet [9][12]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [3][13]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -636,6 +648,26 @@
     },
     {
      "n": 3,
+     "title": "Jensen Huang scandal fallout: US Congress passes legislation aimed at stricter export controls on AI chips to China",
+     "publisher": "livemint.com",
+     "url": "https://www.livemint.com/news/us-news/jensen-huang-scandal-fallout-us-congress-passes-legislation-aimed-at-stricter-export-controls-on-ai-chips-to-china-11797901622840.html",
+     "time": "2026-12-22T02:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 4,
+     "title": "Jensen Huang scandal fallout: US Congress passes legislation aimed at stricter export controls on AI chips to China",
+     "publisher": "nikkei.com",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+     "time": "2026-12-21T21:59:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 3
+    },
+    {
+     "n": 5,
      "title": "China Weighs Rare Earths and Technology Leverage Against US Chip Curbs",
      "publisher": "chinamoneynetwork.com",
      "url": "https://www.chinamoneynetwork.com/2026/12/22/china-weighs-rare-earths-and-technology-leverage-against-us-chip-curbs",
@@ -645,7 +677,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 6,
      "title": "China Demands US End Threats of Force Against Cuba After Solar Sanctions",
      "publisher": "latintimes.com",
      "url": "https://www.latintimes.com/china-warns-us-over-cuba-sanctions-solar-firms-603188",
@@ -655,7 +687,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 7,
      "title": "China opposes US sanctions on Chinese firm over Cuba trade",
      "publisher": "caribbeanherald.com",
      "url": "http://www.caribbeanherald.com/news/279516956/china-opposes-us-sanctions-on-chinese-firm-over-cuba-trade",
@@ -665,7 +697,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 8,
      "title": "US troops on frontline with China step up training to repair runways under fire",
      "publisher": "marinecorpstimes.com",
      "url": "https://www.marinecorpstimes.com/news/your-marine-corps/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
@@ -675,7 +707,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 9,
+     "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+     "publisher": "marketwatch.com",
+     "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?g=27aae2f1-75be-44d8-8324-8203af88d09a&mod=mw_rss_bulletins",
+     "time": "2026-12-21T16:10:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 10,
      "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
      "publisher": "news8000.com",
      "url": "https://www.news8000.com/news/politics/national-politics/us-military-acquired-chinese-made-software-with-serious-security-flaw-researchers-say/article_c272c173-e2fd-5c1c-bbff-904e9442193e.html",
@@ -685,7 +727,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 11,
+     "title": "GREATEST HITS, 14: Pastor raised in Egypt warns U.S. needs Biblical worldview to challenge 'unholy alliance' – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
+     "publisher": "worldtribune.com",
+     "url": "https://worldtribune.com/greatest-hits-14-pastor-raised-in-egypt-warns-u-s-needs-biblical-worldview-to-challenge-unholy-alliance/",
+     "time": "2026-12-21T14:22:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 12,
      "title": "Iran War Deepens China's Dependence on U.S. Ethane",
      "publisher": "oilprice.com",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
@@ -695,7 +747,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 13,
      "title": "China warns of 'resolute measures' after US Senate clears bill to tighten export control of advanced chips to Beijing",
      "publisher": "livemint.com",
      "url": "https://www.livemint.com/news/world/china-warns-of-resolute-measures-after-us-senate-clears-bill-to-tighten-export-control-of-advanced-chips-to-beijing-11797844737212.html",
@@ -705,54 +757,24 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 14,
      "title": "China warns of 'resolute measures' after US Senate clears bill to tighten export control of advanced chips to Beijing",
      "publisher": "voanews.com",
      "url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html",
      "time": "2026-12-21T18:21:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "state",
-     "duplicateOf": 9
+     "duplicateOf": 13
     },
     {
-     "n": 11,
-     "title": "Former US Marine pilot extradited from Australia over alleged China military training",
-     "publisher": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279516198/former-us-marine-pilot-extradited-from-australia-over-alleged-china-military-training",
-     "time": "2026-12-21T08:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "Ex-US Marine pilot Daniel Duggan extradited from Australia over China army training charges",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/exus-marine-pilot-daniel-duggan-extradited-from-australia-over-china-army-training-charges-101797839485585.html",
-     "time": "2026-12-21T08:23:00.000Z",
+     "n": 15,
+     "title": "China warns of 'resolute measures' after US Senate clears bill to tighten export control of advanced chips to Beijing",
+     "publisher": "eurasiareview.com",
+     "url": "https://www.eurasiareview.com/22122026-us-senate-passes-bill-to-tighten-ai-chip-exports-to-china/",
+     "time": "2026-12-22T01:28:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Ex-US Marine pilot Daniel Duggan extradited from Australia over China army training charges",
-     "publisher": "military.com",
-     "url": "https://www.military.com/ex-marine-pilot-daniel-duggan-extradited-from-australia-over-allegedly-training-chinese-pilots",
-     "time": "2026-12-21T21:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
-    },
-    {
-     "n": 14,
-     "title": "AI chip export controls pass US Senate in measure aimed at China",
-     "publisher": "businesstimes.com.sg",
-     "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
-     "time": "2026-12-21T00:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "duplicateOf": 13
     }
    ],
    "limitations": [
@@ -761,18 +783,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-21T21:10:50.493Z",
+   "generatedAt": "2026-12-22T02:45:20.256Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-18T21:10:50.493Z",
-    "to": "2026-12-21T21:10:50.493Z"
+    "from": "2026-12-19T02:45:20.256Z",
+    "to": "2026-12-22T02:45:20.256Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 38,
+   "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "38 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 03:00 UTC to 2026-12-21 18:30 UTC and come from 10 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 3, economic policy 2, sanctions and trade 1.",
+    "text": "40 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 03:00 UTC to 2026-12-22 02:00 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 3, economic policy 2, sanctions and trade 1.",
     "evidence": [
      1,
      2,
@@ -783,9 +805,9 @@
      9,
      10,
      11,
-     12,
      13,
-     14
+     14,
+     15
     ]
    },
    "developments": [
@@ -902,22 +924,22 @@
       4,
       5,
       7,
+      9,
+      10,
       11,
-      12,
-      13,
-      14
+      15
      ],
-     "text": "10 of the 12 listed reports use security wording (NATO, air force, war, drone attacks) [1][2][3][4][5][7][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (NATO, air force, war, drone attacks) [1][2][3][4][5][7][9][10][11][15]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       2,
-      9,
-      10
+      13,
+      14
      ],
-     "text": "3 of the 12 listed reports use diplomacy wording (summit, G20, peace talks) [2][9][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use diplomacy wording (summit, G20, peace talks) [2][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
@@ -937,11 +959,11 @@
       9,
       10,
       11,
-      12,
       13,
-      14
+      14,
+      15
      ],
-     "text": "8 listed reports with topic keywords also name Ukraine and the United States [5][7][9][10][11][12][13][14]. A headline that names two countries does not show how they are connected."
+     "text": "8 listed reports with topic keywords also name Ukraine and the United States [5][7][9][10][11][13][14][15]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -950,9 +972,11 @@
       5,
       6,
       7,
-      8
+      8,
+      11,
+      12
      ],
-     "text": "2 listed headlines were carried by more than one outlet [5][7]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [5][7][11]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1038,6 +1062,46 @@
     },
     {
      "n": 9,
+     "title": "Ukrainian drone strikes send Russia's oil production plunging to 23-year low in major blow to Putin's war machine",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/21/world-news/ukrainian-drone-strikes-send-russias-oil-production-plunging-to-23-year-low-in-major-blow-to-putins-war-machine/",
+     "time": "2026-12-22T02:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 10,
+     "title": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
+     "publisher": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279517528/dmitry-trenin-russia-is-moving-closer-to-peace-in-ukraine-than-to-war-with-nato",
+     "time": "2026-12-22T00:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 11,
+     "title": "World News: Russian air strikes cause power cuts across Ukraine",
+     "publisher": "gdnonline.com",
+     "url": "https://www.gdnonline.com/Details/1416549",
+     "time": "2026-12-22T00:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 12,
+     "title": "World News: Russian air strikes cause power cuts across Ukraine",
+     "publisher": "japantoday.com",
+     "url": "https://japantoday.com/category/world/russian-strikes-cause-power-cuts-across-ukraine",
+     "time": "2026-12-22T02:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 11
+    },
+    {
+     "n": 13,
      "title": "Russia Delivers Dossier on Ukrainian Neo-Nazism to Merz as Promised at G20 Summit",
      "publisher": "sputnikglobe.com",
      "url": "https://sputnikglobe.com/20261221/russia-delivers-dossier-on-ukrainian-neo-nazism-to-merz-as-promised-at-g20-summit-1125283045.html",
@@ -1047,7 +1111,7 @@
      "sourceLabel": "state"
     },
     {
-     "n": 10,
+     "n": 14,
      "title": "Russia Welcomes US Mediation, Eyes Fresh Trilateral Ukraine Peace Talks After Christmas & New Year Holiday Ceasefires",
      "publisher": "freepressjournal.in",
      "url": "https://www.freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires",
@@ -1057,42 +1121,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 15,
      "title": "UpFront (Replay) - Russia's War in Ukraine; Plus, Corona Calls",
      "publisher": "kpfa.org",
      "url": "https://kpfa.org/episode/upfront-replay-december-21-2026/",
      "time": "2026-12-21T18:00:00.000Z",
      "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "Russia loses nearly 2,000 troops and 972 drones in one day, Ukraine says",
-     "publisher": "news.az",
-     "url": "https://news.az/news/russia-loses-nearly-2-000-troops-and-972-drones-in-one-day-ukraine-says",
-     "time": "2026-12-21T09:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Ukraine war LIVE : Air defenses down 101 Russian drones in overnight attack",
-     "publisher": "news.az",
-     "url": "https://news.az/news/ukraine-war-live-air-defenses-down-101-russian-drones-in-overnight-attack",
-     "time": "2026-12-21T09:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "Ukraine…Russia War… Evening Number 1,762….Russia Sticks to Wanting it All….",
-     "publisher": "politicaldog101.com",
-     "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1762-russia-sticks-to-wanting-it-all/",
-     "time": "2026-12-21T08:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -1103,57 +1137,37 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-21T21:10:50.493Z",
+   "generatedAt": "2026-12-22T02:45:20.256Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-18T21:10:50.493Z",
-    "to": "2026-12-21T21:10:50.493Z"
+    "from": "2026-12-19T02:45:20.256Z",
+    "to": "2026-12-22T02:45:20.256Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 38,
+   "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "38 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 01:55 UTC to 2026-12-21 18:30 UTC and come from 10 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 3.",
+    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 03:00 UTC to 2026-12-22 02:00 UTC and come from 11 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 2.",
     "evidence": [
      1,
-     2,
-     4,
+     3,
+     5,
      6,
      7,
-     8,
      9,
      10,
      11,
      12,
      13,
-     14
+     14,
+     15
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
-     "headline": "Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation",
-     "publisher": "eurasiareview.com",
-     "url": "https://www.eurasiareview.com/19122026-ukraines-ambassador-to-uk-and-ex-military-chief-zaluzhniy-submits-resignation/",
-     "time": "2026-12-19T01:55:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Ukraine"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 2,
      "headline": "Ukraine war briefing: Romania has 'no doubt' Russia is responsible for drone attacks in Black Sea | Ukraine",
      "publisher": "theguardian.com",
      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
@@ -1169,12 +1183,12 @@
       "Security"
      ],
      "alsoReportedBy": [
-      3
+      2
      ]
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 3,
      "headline": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer 'good chance' for longer ceasefire | Russia",
      "publisher": "theguardian.com",
      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
@@ -1190,16 +1204,16 @@
       "Security"
      ],
      "alsoReportedBy": [
-      5
+      4
      ]
     },
     {
      "kind": "reporting",
-     "n": 6,
-     "headline": "Russia Delivers Dossier on Ukrainian Neo-Nazism to Merz as Promised at G20 Summit",
-     "publisher": "sputnikglobe.com",
-     "url": "https://sputnikglobe.com/20261221/russia-delivers-dossier-on-ukrainian-neo-nazism-to-merz-as-promised-at-g20-summit-1125283045.html",
-     "time": "2026-12-21T18:30:00.000Z",
+     "n": 5,
+     "headline": "Ukrainian drone strikes send Russia's oil production plunging to 23-year low in major blow to Putin's war machine",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/21/world-news/ukrainian-drone-strikes-send-russias-oil-production-plunging-to-23-year-low-in-major-blow-to-putins-war-machine/",
+     "time": "2026-12-22T02:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
@@ -1208,18 +1222,18 @@
       ]
      },
      "topics": [
-      "Diplomacy"
+      "Security"
      ],
      "alsoReportedBy": []
     },
     {
      "kind": "reporting",
-     "n": 7,
-     "headline": "Russia Welcomes US Mediation, Eyes Fresh Trilateral Ukraine Peace Talks After Christmas & New Year Holiday Ceasefires",
-     "publisher": "freepressjournal.in",
-     "url": "https://www.freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires",
-     "time": "2026-12-21T18:02:00.000Z",
-     "timeBasis": "published",
+     "n": 6,
+     "headline": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
+     "publisher": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279517528/dmitry-trenin-russia-is-moving-closer-to-peace-in-ukraine-than-to-war-with-nato",
+     "time": "2026-12-22T00:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1227,9 +1241,30 @@
       ]
      },
      "topics": [
-      "Diplomacy"
+      "Security"
      ],
      "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 7,
+     "headline": "World News: Russian air strikes cause power cuts across Ukraine",
+     "publisher": "gdnonline.com",
+     "url": "https://www.gdnonline.com/Details/1416549",
+     "time": "2026-12-22T00:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": [
+      8
+     ]
     }
    ],
    "why": [
@@ -1238,71 +1273,63 @@
      "kind": "analysis",
      "evidence": [
       1,
-      2,
-      4,
-      8,
-      9,
-      10,
+      3,
+      5,
+      6,
+      7,
       11,
       12,
       13,
-      14
+      14,
+      15
      ],
-     "text": "10 of the 12 listed reports use security wording (military, drone attacks, war, ceasefire) [1][2][4][8][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use security wording (drone attacks, war, ceasefire, drone strikes) [1][3][5][6][7][11][12][13][14][15]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
-      1,
-      6,
-      7
+      9,
+      10
      ],
-     "text": "3 of the 12 listed reports use diplomacy wording (ambassador, summit, G20, peace talks) [1][6][7]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use diplomacy wording (summit, G20, peace talks) [9][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
-      2,
-      4,
+      1,
+      3,
+      5,
       6,
       7,
-      8,
       9,
       10,
       11,
       12,
       13,
-      14
+      14,
+      15
      ],
-     "text": "11 listed reports with topic keywords also name Russia and the United States [2][4][6][7][8][9][10][11][12][13][14]. A headline that names two countries does not show how they are connected."
+     "text": "12 listed reports with topic keywords also name Russia and the United States [1][3][5][6][7][9][10][11][12][13][14][15]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
+      1,
       2,
       3,
       4,
-      5
+      7,
+      8
      ],
-     "text": "2 listed headlines were carried by more than one outlet [2][4]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [1][3][7]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
-     "title": "Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation",
-     "publisher": "eurasiareview.com",
-     "url": "https://www.eurasiareview.com/19122026-ukraines-ambassador-to-uk-and-ex-military-chief-zaluzhniy-submits-resignation/",
-     "time": "2026-12-19T01:55:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 2,
      "title": "Ukraine war briefing: Romania has 'no doubt' Russia is responsible for drone attacks in Black Sea | Ukraine",
      "publisher": "theguardian.com",
      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
@@ -1312,17 +1339,17 @@
      "sourceLabel": "established"
     },
     {
-     "n": 3,
+     "n": 2,
      "title": "Ukraine war briefing: Romania has 'no doubt' Russia is responsible for drone attacks in Black Sea | Ukraine",
      "publisher": "aol.co.uk",
      "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-romania-no-022041000.html",
      "time": "2026-12-20T02:20:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 2
+     "duplicateOf": 1
     },
     {
-     "n": 4,
+     "n": 3,
      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer 'good chance' for longer ceasefire | Russia",
      "publisher": "theguardian.com",
      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
@@ -1332,17 +1359,57 @@
      "sourceLabel": "established"
     },
     {
-     "n": 5,
+     "n": 4,
      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer 'good chance' for longer ceasefire | Russia",
      "publisher": "aol.co.uk",
      "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-zelenskyy-says-020657000.html",
      "time": "2026-12-19T02:06:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 4
+     "duplicateOf": 3
+    },
+    {
+     "n": 5,
+     "title": "Ukrainian drone strikes send Russia's oil production plunging to 23-year low in major blow to Putin's war machine",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/21/world-news/ukrainian-drone-strikes-send-russias-oil-production-plunging-to-23-year-low-in-major-blow-to-putins-war-machine/",
+     "time": "2026-12-22T02:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 6,
+     "title": "Dmitry Trenin: Russia is moving closer to peace in Ukraine than to war with NATO",
+     "publisher": "middleeaststar.com",
+     "url": "http://www.middleeaststar.com/news/279517528/dmitry-trenin-russia-is-moving-closer-to-peace-in-ukraine-than-to-war-with-nato",
+     "time": "2026-12-22T00:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 7,
+     "title": "World News: Russian air strikes cause power cuts across Ukraine",
+     "publisher": "gdnonline.com",
+     "url": "https://www.gdnonline.com/Details/1416549",
+     "time": "2026-12-22T00:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 8,
+     "title": "World News: Russian air strikes cause power cuts across Ukraine",
+     "publisher": "japantoday.com",
+     "url": "https://japantoday.com/category/world/russian-strikes-cause-power-cuts-across-ukraine",
+     "time": "2026-12-22T02:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 7
+    },
+    {
+     "n": 9,
      "title": "Russia Delivers Dossier on Ukrainian Neo-Nazism to Merz as Promised at G20 Summit",
      "publisher": "sputnikglobe.com",
      "url": "https://sputnikglobe.com/20261221/russia-delivers-dossier-on-ukrainian-neo-nazism-to-merz-as-promised-at-g20-summit-1125283045.html",
@@ -1352,7 +1419,7 @@
      "sourceLabel": "state"
     },
     {
-     "n": 7,
+     "n": 10,
      "title": "Russia Welcomes US Mediation, Eyes Fresh Trilateral Ukraine Peace Talks After Christmas & New Year Holiday Ceasefires",
      "publisher": "freepressjournal.in",
      "url": "https://www.freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires",
@@ -1362,7 +1429,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 11,
      "title": "UpFront (Replay) - Russia's War in Ukraine; Plus, Corona Calls",
      "publisher": "kpfa.org",
      "url": "https://kpfa.org/episode/upfront-replay-december-21-2026/",
@@ -1372,7 +1439,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 12,
      "title": "Russia loses nearly 2,000 troops and 972 drones in one day, Ukraine says",
      "publisher": "news.az",
      "url": "https://news.az/news/russia-loses-nearly-2-000-troops-and-972-drones-in-one-day-ukraine-says",
@@ -1382,7 +1449,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 13,
      "title": "Ukraine war LIVE : Air defenses down 101 Russian drones in overnight attack",
      "publisher": "news.az",
      "url": "https://news.az/news/ukraine-war-live-air-defenses-down-101-russian-drones-in-overnight-attack",
@@ -1392,7 +1459,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 14,
      "title": "Ukraine…Russia War… Evening Number 1,762….Russia Sticks to Wanting it All….",
      "publisher": "politicaldog101.com",
      "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-evening-number-1762-russia-sticks-to-wanting-it-all/",
@@ -1402,31 +1469,11 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 15,
      "title": "Ukraine…Russia War… Evening Number 1762",
      "publisher": "politicaldog101.com",
      "url": "https://politicaldog101.com/tag/ukrainerussia-war-evening-number-1762/",
      "time": "2026-12-21T08:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official",
-     "publisher": "aa.com.tr",
-     "url": "https://aa.com.tr/en/russia-ukraine-war/ukraine-attempted-1st-ballistic-missile-attack-on-moscow-says-russian-military-official-/4165409",
-     "time": "2026-12-20T22:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "Pope welcomes Russia-Ukraine Christmas truce, appeals for lasting peace",
-     "publisher": "indcatholicnews.com",
-     "url": "https://www.indcatholicnews.com/news/56559",
-     "time": "2026-12-20T17:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1438,18 +1485,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-21T21:10:50.493Z",
+   "generatedAt": "2026-12-22T02:45:20.256Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-18T21:10:50.493Z",
-    "to": "2026-12-21T21:10:50.493Z"
+    "from": "2026-12-19T02:45:20.256Z",
+    "to": "2026-12-22T02:45:20.256Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 38,
+   "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "38 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 03:15 UTC to 2026-12-21 19:30 UTC and come from 9 outlets. Reports with topic keywords (a report can have several): sanctions and trade 5, diplomacy 4, security 4.",
+    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-19 03:15 UTC to 2026-12-22 00:30 UTC and come from 9 outlets. Reports with topic keywords (a report can have several): sanctions and trade 6, security 4, diplomacy 3.",
     "evidence": [
      1,
      2,
@@ -1574,20 +1621,10 @@
       4,
       6,
       7,
-      12
-     ],
-     "text": "5 of the 12 listed reports use sanctions and trade wording (supply chain, sanctioned, blacklist, entity list) [1][4][6][7][12]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      2,
-      3,
-      11,
+      9,
       13
      ],
-     "text": "4 of the 12 listed reports use diplomacy wording (pact, summit, alliance, envoy) [2][3][11][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use sanctions and trade wording (supply chain, sanctioned, blacklist, entity list) [1][4][6][7][9][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -1595,10 +1632,20 @@
      "evidence": [
       1,
       8,
-      9,
-      10
+      10,
+      11
      ],
-     "text": "4 of the 12 listed reports use security wording (military, war, invasion, nuclear) [1][8][9][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use security wording (military, war, invasion, nuclear) [1][8][10][11]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      3,
+      12
+     ],
+     "text": "3 of the 12 listed reports use diplomacy wording (pact, summit, alliance) [2][3][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1706,6 +1753,16 @@
     },
     {
      "n": 9,
+     "title": "BIS export controls expected to delay Taiwan AI server shipments through 1Q27",
+     "publisher": "digitimes.com",
+     "url": "https://www.digitimes.com/news/a20261221PD218/revenue-taiwan-server-shipments-2026-asrock.html",
+     "time": "2026-12-22T00:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 10,
      "title": "《TAIPEI TIMES》Xiamen bridge a tool for invasion: security official - 焦點",
      "publisher": "ltn.com.tw",
      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5679797",
@@ -1715,7 +1772,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "Taipower submits restart plan for Taiwan's Second Nuclear Power Plant for safety review",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261220PD200/taiwan-power-company-nuclear-plant.html",
@@ -1725,7 +1782,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "Smart robot alliance rallies 300 Taiwan firms for key modules, global partnerships",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261221PD230/taiwan-robot-alliance-development-technology.html",
@@ -1735,21 +1792,11 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
      "publisher": "fool.com",
      "url": "https://www.fool.com/investing/2026/12/21/predict-taiwan-semiconductor-tsmc-stock-price-at-end-2027/?source=iedfolrf0000001",
      "time": "2026-12-21T09:33:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
-     "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-     "publisher": "focustaiwan.tw",
-     "url": "https://focustaiwan.tw/politics/202612200011",
-     "time": "2026-12-20T12:01:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
