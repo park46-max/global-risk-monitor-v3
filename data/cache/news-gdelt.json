@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T10:29:28.557Z",
- "checkedAt": "2026-12-23T10:29:28.557Z",
- "lastSuccessAt": "2026-12-23T10:29:28.557Z",
+ "generatedAt": "2026-12-23T19:10:04.050Z",
+ "checkedAt": "2026-12-23T19:10:04.050Z",
+ "lastSuccessAt": "2026-12-23T19:10:04.050Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -79,10 +79,10 @@
  "relevance": {
   "droppedNoMatch": 0,
   "filteredNotices": 34,
-  "filteredOffTopic": 15,
-  "groupedDuplicates": 42,
-  "incidentalMentions": 23,
-  "sensationalStyle": 3,
+  "filteredOffTopic": 14,
+  "groupedDuplicates": 66,
+  "incidentalMentions": 25,
+  "sensationalStyle": 14,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,33 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-23T10:29:28.557Z",
-   "lastSuccessAt": "2026-12-23T10:29:28.557Z",
+   "checkedAt": "2026-12-23T19:10:04.050Z",
+   "lastSuccessAt": "2026-12-23T19:10:04.050Z",
    "error": null,
-   "latestFile": "20261223103000"
+   "latestFile": "20261223191500"
   }
  },
  "files": {
-  "20261219103000": "ok",
-  "20261219104500": "ok",
-  "20261219110000": "ok",
-  "20261219111500": "ok",
-  "20261219113000": "ok",
-  "20261219114500": "ok",
-  "20261219120000": "ok",
-  "20261219121500": "ok",
-  "20261219123000": "missing",
-  "20261219163000": "ok",
-  "20261219164500": "ok",
-  "20261219170000": "ok",
-  "20261219171500": "ok",
-  "20261219173000": "ok",
-  "20261219174500": "ok",
-  "20261219180000": "ok",
-  "20261219181500": "ok",
-  "20261219183000": "ok",
-  "20261219184500": "ok",
-  "20261219190000": "ok",
   "20261219191500": "ok",
   "20261219211500": "ok",
   "20261219213000": "ok",
@@ -272,9 +252,83 @@
   "20261223094500": "ok",
   "20261223100000": "ok",
   "20261223101500": "ok",
-  "20261223103000": "ok"
+  "20261223103000": "ok",
+  "20261223163000": "ok",
+  "20261223164500": "ok",
+  "20261223170000": "ok",
+  "20261223171500": "ok",
+  "20261223173000": "ok",
+  "20261223174500": "ok",
+  "20261223180000": "ok",
+  "20261223181500": "ok",
+  "20261223183000": "ok",
+  "20261223184500": "ok",
+  "20261223190000": "ok",
+  "20261223191500": "ok"
  },
  "items": [
+  {
+   "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+   "url": "https://cedarnews.net/newstasks/1328357/russian-drone-strike-hits-canadian-diplomat-housing/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:12:00.000Z",
+   "seenByGdelt": "2026-12-23T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone strike"
+      ]
+     },
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomat"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "globalnews.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
+     "published": null,
+     "seenByGdelt": "2026-12-23T19:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
   {
    "title": "India's military supply chain dilemma is Taiwan's opportunity",
    "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817",
@@ -1043,6 +1097,50 @@
    }
   },
   {
+   "title": "If China Goes Nuclear On Rare Earths, Trump's Counterstrike Lies Buried In North Carolina",
+   "url": "https://www.zerohedge.com/commodities/if-china-goes-full-nuclear-rare-earths-trade-trumps-counterstrike-could-come-tiny-north",
+   "publisher": "zerohedge.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:00:00.000Z",
+   "seenByGdelt": "2026-12-23T17:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 7,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earths"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "25 Years On, China's Overcapacity and Hidden Subsidies Have Hobbled the WTO: Analysts",
    "url": "https://www.theepochtimes.com/china/25-years-on-chinas-overcapacity-and-hidden-subsidies-have-hobbled-the-wto-analysts-6139265",
    "publisher": "theepochtimes.com",
@@ -1418,173 +1516,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-   "publisher": "bbc.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T15:18:00.000Z",
-   "seenByGdelt": "2026-12-22T17:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-   "url": "https://www.latimes.com/world-nation/story/2026-12-22/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile",
-   "publisher": "latimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T16:21:00.000Z",
-   "seenByGdelt": "2026-12-22T22:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   },
-   "variants": [
-    {
-     "publisher": "aol.co.uk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.aol.co.uk/articles/ukraine-blasts-russian-target-first-094600000.html",
-     "published": "2026-12-22T09:46:00.000Z",
-     "seenByGdelt": "2026-12-22T10:30:00.000Z"
-    },
-    {
-     "publisher": "the-messenger.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.the-messenger.com/news/world/article_68a1cacd-4c58-5803-878c-521acb32a271.html",
-     "published": "2026-12-22T11:56:00.000Z",
-     "seenByGdelt": "2026-12-22T18:30:00.000Z"
-    },
-    {
-     "publisher": "santamariatimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://santamariatimes.com/ap/business/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_3ca8671c-a7fe-523c-8f3b-d89867cec2e8.html",
-     "published": "2026-12-22T15:58:00.000Z",
-     "seenByGdelt": "2026-12-22T16:45:00.000Z"
-    },
-    {
-     "publisher": "santafenewmexican.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.santafenewmexican.com/news/national_and_world_news/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_e1fa82f7-d6f2-5e40-81bd-ca1b3c0a1e09.html",
-     "published": "2026-12-23T06:53:00.000Z",
-     "seenByGdelt": "2026-12-23T08:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 4
-  },
-  {
-   "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
-   "publisher": "cbsnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T18:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Russia attacks Kyiv before Christmas ceasefire",
    "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
    "publisher": "straitstimes.com",
@@ -1611,6 +1542,138 @@
    },
    "firstSeenAt": "2026-12-23T10:29:28.557Z",
    "lastSeenAt": "2026-12-23T10:29:28.557Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Trump-brokered Christmas ceasefires in Ukraine begin amid heavy Russian missile attacks",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
+   "publisher": "nbcnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:00:00.000Z",
+   "seenByGdelt": "2026-12-23T18:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+   "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+   "publisher": "time.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:26:00.000Z",
+   "seenByGdelt": "2026-12-23T18:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cease-fire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Russia pummels Kyiv ahead of ceasefire",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870035",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -2376,50 +2439,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "US lawmakers propose sale of 70 F-16 fighter jets to Ukraine – Media",
-   "url": "https://en.apa.az/america/us-lawmakers-propose-sale-of-70-f-16-fighter-jets-to-ukraine-media-543633",
-   "publisher": "en.apa.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T08:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "fighter jets"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
    "url": "https://www.kwit.org/2026-12-22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
    "publisher": "kwit.org",
@@ -2766,50 +2785,6 @@
    }
   },
   {
-   "title": "Russian networks recruit vulnerable Argentines for war in Ukraine",
-   "url": "https://en.mercopress.com/2026/12/22/russian-networks-recruit-vulnerable-argentines-for-war-in-ukraine",
-   "publisher": "mercopress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T16:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China Threatens Retaliation As US Tightens AI Chip Export Controls",
    "url": "https://leadership.ng/china-threatens-retaliation-as-us-tightens-ai-chip-export-controls/",
    "publisher": "leadership.ng",
@@ -2845,52 +2820,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "export controls"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukrainians in Florida brought attention to Russia's abduction of Ukrainian children during G20 Summit",
-   "url": "https://www.wlrn.org/government-politics/2026-12-22/ukrainians-in-florida-brought-attention-to-russias-abduction-of-ukrainian-children-during-g20-summit",
-   "publisher": "wlrn.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T16:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian",
-      "Ukrainians"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "summit",
-       "G20"
       ]
      }
     ]
@@ -2944,94 +2873,6 @@
    }
   },
   {
-   "title": "Ukraine…Russia War… Morning….Day Number 1,764…Trump/Putin Unable to Stop EU Ukraine Support…",
-   "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1764-trump-putin-unable-to-stop-eu-ukraine-support/",
-   "publisher": "politicaldog101.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia-ukraine War: 10 drones hit bridge to Crimea",
-   "url": "https://el-balad.com/17078212",
-   "publisher": "el-balad.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "US blacklists Pakistani firm over military ties, targets China-linked chip diversion",
    "url": "https://www.tribuneindia.com/news/usa-news/us-blacklists-pakistani-firm-over-military-ties-targets-china-linked-chip-diversion/",
    "publisher": "tribuneindia.com",
@@ -3074,69 +2915,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-   "url": "https://www.aol.com/articles/russian-attacks-kyiv-hit-apartment-174954000.html",
-   "publisher": "aol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T17:49:00.000Z",
-   "seenByGdelt": "2026-12-22T23:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "northerndailyleader.com.au",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.northerndailyleader.com.au/story/9413426/russian-forces-attack-kyiv-with-ballistic-missiles/",
-     "published": "2026-12-22T22:38:00.000Z",
-     "seenByGdelt": "2026-12-22T23:00:00.000Z"
-    },
-    {
-     "publisher": "arabnews.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.arabnews.com/world/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes-3017470",
-     "published": "2026-12-22T23:06:00.000Z",
-     "seenByGdelt": "2026-12-22T23:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
   },
   {
    "title": "Zelensky names new Ukraine envoy to US amid strained ties",
@@ -3246,50 +3024,6 @@
    "variantsTotal": 2
   },
   {
-   "title": "Ukraine says its ballistic missile hit Russian forces",
-   "url": "https://www.newcastleherald.com.au/story/9413426/ukraine-says-its-ballistic-missile-hit-russian-forces/",
-   "publisher": "newcastleherald.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T18:34:00.000Z",
-   "seenByGdelt": "2026-12-22T19:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "SANCTIONS UNDER STRAIN: Iran and Russia Move Billions Through Shadow Networks as U.S. Tightens Pressure",
    "url": "https://www.theyeshivaworld.com/news/israel-news/2640203/sanctions-under-strain-iran-and-russia-move-billions-through-shadow-networks-as-u-s-tightens-pressure.html",
    "publisher": "theyeshivaworld.com",
@@ -3325,359 +3059,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "sanctions"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian Strikes on Zaporozhye Bridges Cripple Ukrainian Military Logistics – Expert",
-   "url": "https://sputnikglobe.com/20261222/russian-strikes-on-zaporozhye-bridges-cripple-ukrainian-military-logistics--expert-1125292173.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T19:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Arab News | Russia unveils statue for North Korean troops fighting Kyiv",
-   "url": "https://www.arabnews.com/world/russia-unveils-statue-for-north-korean-troops-fighting-kyiv-3017466",
-   "publisher": "arabnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T22:24:00.000Z",
-   "seenByGdelt": "2026-12-22T23:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian ballistic missiles hit Kyiv, injuring at least 5",
-   "url": "https://www.inquisitr.com/russia-kyiv-ballistic-missile-attack-christmas-ceasefire/",
-   "publisher": "inquisitr.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T22:32:00.000Z",
-   "seenByGdelt": "2026-12-23T01:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine uses first locally made ballistic missile to strike Russian target, Zelenskyy says",
-   "url": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
-   "publisher": "abc.net.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T23:06:00.000Z",
-   "seenByGdelt": "2026-12-23T00:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian NATO Airspace Violations Renew Debate on Defending Ukraine's Skies",
-   "url": "https://econotimes.com/Russian-NATO-Airspace-Violations-Renew-Debate-on-Defending-Ukraine-s-Skies-1789026",
-   "publisher": "econotimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T23:13:00.000Z",
-   "seenByGdelt": "2026-12-22T23:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia launches ballistic missile attack on Kyiv, casualties reported",
-   "url": "https://en.apa.az/europe/russia-launches-ballistic-missile-attack-on-kyiv-casualties-reported-543875",
-   "publisher": "en.apa.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T00:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine launches new FP-7 missile, as 5,000 Russian troops wiped out",
-   "url": "https://nypost.com/2026/12/22/world-news/ukraine-launches-new-fp-7-missile-as-5000-russian-troops-wiped-out/",
-   "publisher": "nypost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T00:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile",
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia attacks Kyiv ahead of Christmas truce, six killed in strikes on Zaporizhzhia",
-   "url": "http://www.bgnes.com/conflicts/russia-attacks-kyiv-ahead-of-christmas-truce-six-killed-in-strikes-on-zaporizhzhia",
-   "publisher": "bgnes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T00:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T01:29:25.312Z",
-   "lastSeenAt": "2026-12-23T01:29:25.312Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
       ]
      }
     ]
@@ -3766,271 +3147,6 @@
       "label": "Security",
       "terms": [
        "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Map Shows Suspected Russian Attacks Across NATO and Europe Since Ukraine War",
-   "url": "https://www.newsweek.com/map-of-suspected-russian-sabotage-attacks-across-europe-since-ukraine-war-12856357",
-   "publisher": "newsweek.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T04:37:00.000Z",
-   "seenByGdelt": "2026-12-23T09:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "NATO",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia unveils Kursk monument honoring North Korean troops who fought Ukraine",
-   "url": "https://www.nknews.org/2026/12/russia-unveils-kursk-monument-honoring-north-korean-troops-who-fought-ukraine/",
-   "publisher": "nknews.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T05:40:00.000Z",
-   "seenByGdelt": "2026-12-23T08:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "troops"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine War, Day 1,763: Russia Murders 9+ Civilians in Kyiv and Zaporizhzhia",
-   "url": "https://eaworldview.com/2026/12/ukraine-war-kyiv-zaporizhzhia-russia-murders-9-civilians/",
-   "publisher": "eaworldview.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T07:20:00.000Z",
-   "seenByGdelt": "2026-12-23T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia launches massive attack on Ukraine a day ahead of Trump-brokered holiday truce",
-   "url": "https://www.hindustantimes.com/world-news/russia-launches-massive-attack-on-ukraine-a-day-ahead-of-trumpbrokered-101798010400329.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T07:28:00.000Z",
-   "seenByGdelt": "2026-12-23T08:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ahead Of Christmas Cease-Fire, Russian Attacks Kill Nine In Ukraine",
-   "url": "https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html",
-   "publisher": "rferl.org",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T07:44:00.000Z",
-   "seenByGdelt": "2026-12-23T08:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "cease-fire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Air Defense: Ukraine Sends Russian Missiles to Peru",
-   "url": "http://www.strategypage.com/%5Chtmw%5Chtada%5Carticles%5C20261219103902.aspx",
-   "publisher": "strategypage.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T07:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
       ]
      }
     ]
@@ -4171,184 +3287,6 @@
       "terms": [
        "semiconductor",
        "supply chain"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine war latest: Several killed as Russian missiles hit Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "url": "https://news.az/news/ukraine-war-latest-several-killed-as-russian-missiles-hit-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
-   "publisher": "news.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T08:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "missiles",
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia Strikes Key Ukrainian Missile Production Plant in Kiev – MoD",
-   "url": "https://sputnikglobe.com/20261223/russia-hits-plant-producing-fp9-fp5-flamingo-neptunmd-missiles-in-kiev---mod-1125293403.html",
-   "publisher": "sputnikglobe.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T08:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "state"
-   }
-  },
-  {
-   "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
-   "url": "https://tribune.com.pk/story/2647028/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce",
-   "publisher": "tribune.com.pk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T08:08:00.000Z",
-   "seenByGdelt": "2026-12-23T07:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Chaos, blackout in Kyiv, Russian Tu-95MS with 80 missiles - All Dnieper bridges in Zaporizhia collapsed",
-   "url": "https://www.bankingnews.gr/diethni/articles/918821/chaos-blackout-in-kyiv-russian-tu-95ms-with-80-missiles-all-dnieper-bridges-in-zaporizhia-collapsed",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T08:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
       ]
      }
     ]
@@ -4661,7 +3599,7 @@
     }
    },
    "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -4703,9 +3641,49 @@
      "url": "https://www.whtimes.co.uk/news/national/26842092.russian-strikes-kill-civilians-ukrainian-cities-eve-christmas-ceasefire/",
      "published": "2026-12-23T10:11:00.000Z",
      "seenByGdelt": "2026-12-23T10:30:00.000Z"
+    },
+    {
+     "publisher": "thetimes-tribune.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thetimes-tribune.com/2026/12/23/russian-missiles-ukraine-civilians/",
+     "published": "2026-12-23T12:19:00.000Z",
+     "seenByGdelt": "2026-12-23T17:30:00.000Z"
+    },
+    {
+     "publisher": "whdh.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://whdh.com/news/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+     "published": "2026-12-23T13:12:00.000Z",
+     "seenByGdelt": "2026-12-23T17:00:00.000Z"
+    },
+    {
+     "publisher": "rockymounttelegram.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "http://www.rockymounttelegram.com/news/world/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/article_e9e85b80-3416-51e6-a396-6aaef92bef06.html",
+     "published": "2026-12-23T16:00:00.000Z",
+     "seenByGdelt": "2026-12-23T16:30:00.000Z"
+    },
+    {
+     "publisher": "wdbr.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://wdbr.com/news/030030-an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-16-in-ukraine/",
+     "published": null,
+     "seenByGdelt": "2026-12-23T16:45:00.000Z"
+    },
+    {
+     "publisher": "adn.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.adn.com/nation-world/2026/12/23/hourslong-russian-barrage-on-eve-of-christmas-ceasefire-kills-17-in-ukraine/",
+     "published": null,
+     "seenByGdelt": "2026-12-23T18:15:00.000Z"
     }
    ],
-   "variantsTotal": 3
+   "variantsTotal": 8
   },
   {
    "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
@@ -4758,9 +3736,33 @@
      "url": "https://www.rte.ie/news/business/2026/1223/1603888-china-weighs-broader-rare-earth-export-curbs-sources/",
      "published": "2026-12-23T09:22:00.000Z",
      "seenByGdelt": "2026-12-23T10:15:00.000Z"
+    },
+    {
+     "publisher": "aawsat.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://english.aawsat.com/business/5356106-china-reportedly-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill",
+     "published": "2026-12-23T17:21:00.000Z",
+     "seenByGdelt": "2026-12-23T17:45:00.000Z"
+    },
+    {
+     "publisher": "thenews.com.pk",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.thenews.com.pk/latest/1428800-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill",
+     "published": "2026-12-23T17:52:00.000Z",
+     "seenByGdelt": "2026-12-23T18:45:00.000Z"
+    },
+    {
+     "publisher": "business-standard.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.business-standard.com/world-news/china-weighs-broader-rare-earth-export-restrictions-amid-us-chip-curbs-126122300610_1.html",
+     "published": null,
+     "seenByGdelt": "2026-12-23T18:45:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 4
   },
   {
    "title": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
@@ -4896,33 +3898,1149 @@
    }
   },
   {
-   "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-   "url": "https://focustaiwan.tw/politics/202612200011",
-   "publisher": "focustaiwan.tw",
+   "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+   "url": "https://www.aol.com/articles/10-killed-ukraine-hours-christmas-121310000.html",
+   "publisher": "aol.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-20T12:01:00.000Z",
-   "seenByGdelt": "2026-12-20T16:45:00.000Z",
+   "published": "2026-12-23T12:13:00.000Z",
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
    "matches": {
-    "TWN": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "Taiwan"
+      "Russian"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-20T19:24:52.669Z",
-   "lastSeenAt": "2026-12-20T19:24:52.669Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
-    "score": 3,
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "dailyexcelsior.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.dailyexcelsior.com/russia-launches-massive-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
+     "published": null,
+     "seenByGdelt": "2026-12-23T16:30:00.000Z"
+    },
+    {
+     "publisher": "dunyanews.tv",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://dunyanews.tv/en/World/989890-russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-befo",
+     "published": null,
+     "seenByGdelt": "2026-12-23T19:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
+   "title": "Thailand seeks Russia's help tracing 39 Thais reportedly lured into Ukraine war",
+   "url": "https://www.newindianexpress.com/world/2026/Dec/23/thailand-seeks-russias-help-tracing-39-thais-reportedly-lured-into-ukraine-war",
+   "publisher": "newindianexpress.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T12:49:00.000Z",
+   "seenByGdelt": "2026-12-23T17:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "advocate-news.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.advocate-news.com/2026/12/23/thailand-russia-ukraine-war/",
+     "published": "2026-12-23T17:29:00.000Z",
+     "seenByGdelt": "2026-12-23T18:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russia's assault on Kyiv exposes Putin's genocide and the gap between Trump's promised missiles and battlefield reality - London Business News",
+   "url": "https://londonlovesbusiness.com/russias-assault-on-kyiv-exposes-putins-genocide-and-the-gap-between-trumps-promised-missiles-and-battlefield-reality/",
+   "publisher": "londonlovesbusiness.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T14:16:00.000Z",
+   "seenByGdelt": "2026-12-23T17:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "How the National Ballet of Ukraine Is Pressing On With a Premiere in the Wake of a Russian Drone Strike",
+   "url": "https://pointemagazine.com/national-ballet-ukraine-drone-strike/",
+   "publisher": "pointemagazine.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T14:28:00.000Z",
+   "seenByGdelt": "2026-12-23T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "drone strike"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+   "url": "https://www.wjcl.com/article/russian-barrage-ukraine-christmas-ceasefire/74781763",
+   "publisher": "wjcl.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T14:29:00.000Z",
+   "seenByGdelt": "2026-12-23T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia stages deadly onslaught on Kyiv ahead of Christmas truce",
+   "url": "https://www.winnipegsun.com/news/world/russia-stages-deadly-onslaught-on-kyiv-ahead-of-christmas-truce/article_8b108270-f740-5923-9bb0-4a69b24d195b.html",
+   "publisher": "winnipegsun.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T14:58:00.000Z",
+   "seenByGdelt": "2026-12-23T17:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia used dozens of ballistic missiles in massive attack on Ukraine",
+   "url": "https://www.timesofearth.com/2026/12/23/russia-used-dozens-of-ballistic-missiles-in-massive-attack-on-ukraine/",
+   "publisher": "timesofearth.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:05:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762)",
+   "url": "https://euobserver.com/261625/russia-steps-up-attacks-on-ukrainian-cities-before-christmas-ceasefire-italy-reportedly-to-donate-eurofightersukraine-battlefield-update-day-1762/",
+   "publisher": "euobserver.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:15:00.000Z",
+   "seenByGdelt": "2026-12-23T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine",
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian Army halts Ukrainian counteroffensive near Krasny Liman",
+   "url": "https://www.plenglish.com/news/2026/12/23/russian-army-halts-ukrainian-counteroffensive-near-krasny-liman/",
+   "publisher": "plenglish.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:29:00.000Z",
+   "seenByGdelt": "2026-12-23T16:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "army"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire",
+   "url": "https://www.royston-crow.co.uk/news/national/26842092.russian-strikes-kill-17-wound-dozens-ukraine-ahead-christmas-ceasefire/",
+   "publisher": "royston-crow.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:41:00.000Z",
+   "seenByGdelt": "2026-12-23T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
+   "url": "https://www.aol.co.uk/articles/france-hits-russian-strikes-ukraine-155553000.html",
+   "publisher": "aol.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T15:55:00.000Z",
+   "seenByGdelt": "2026-12-23T16:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia mounts massive attack on Kyiv before truce due to start",
+   "url": "https://www.stripes.com/theaters/europe/2026-12-23/russia-mounts-massive-attack-kyiv-23843472.html",
+   "publisher": "stripes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:10:00.000Z",
+   "seenByGdelt": "2026-12-23T17:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia kills at least 19 in Ukraine hours before Christmas ceasefire",
+   "url": "https://www.breakingnews.ie/world/russia-kills-at-least-19-in-ukraine-hours-before-christmas-ceasefire-1484475100.html",
+   "publisher": "breakingnews.ie",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:20:00.000Z",
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "wjla.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://wjla.com/news/nation-world/russia-kills-at-least-19-in-ukraine-hours-before-christmas-ceasefire-begins-is-this-conver",
+     "published": "2026-12-23T16:38:00.000Z",
+     "seenByGdelt": "2026-12-23T17:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russian drones damages building housing Canadian diplomatic staff in Kyiv – Brandon Sun",
+   "url": "https://www.brandonsun.com/national/2026/12/23/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv",
+   "publisher": "brandonsun.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:21:00.000Z",
+   "seenByGdelt": "2026-12-23T17:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
     "tier": "high",
     "topics": [
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
+       "diplomatic"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "winnipegfreepress.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.winnipegfreepress.com/canada/2026/12/23/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv",
+     "published": "2026-12-23T16:21:00.000Z",
+     "seenByGdelt": "2026-12-23T16:45:00.000Z"
+    },
+    {
+     "publisher": "wellandtribune.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.wellandtribune.ca/news/canada/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv/article_6247aaf5-c5da-5f30-9000-a2bc5016d3db.html",
+     "published": "2026-12-23T16:25:00.000Z",
+     "seenByGdelt": "2026-12-23T17:00:00.000Z"
+    },
+    {
+     "publisher": "medicinehatnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/russian-drones-damage-canadian-diplomatic-building-in-kyiv-but-no-staff-injured/",
+     "published": "2026-12-23T16:37:00.000Z",
+     "seenByGdelt": "2026-12-23T18:00:00.000Z"
+    },
+    {
+     "publisher": "toronto.citynews.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://toronto.citynews.ca/2026/12/23/russian-drones-damage-canadian-diplomatic-building-in-kyiv-but-no-staff-injured/",
+     "published": "2026-12-23T16:37:00.000Z",
+     "seenByGdelt": "2026-12-23T17:45:00.000Z"
+    },
+    {
+     "publisher": "medicinehatnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/russian-drones-damages-building-housing-canadian-diplomatic-staff-in-kyiv/",
+     "published": "2026-12-23T17:02:00.000Z",
+     "seenByGdelt": "2026-12-23T18:00:00.000Z"
+    },
+    {
+     "publisher": "bnnbloomberg.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/",
+     "published": null,
+     "seenByGdelt": "2026-12-23T17:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 6
+  },
+  {
+   "title": "Russia strikes Ukrainian military, energy sites in massive attack",
+   "url": "http://www.russiaherald.com/news/279520805/russia-strikes-ukrainian-military-energy-sites-in-massive-attack",
+   "publisher": "russiaherald.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T16:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia vows 'massive' response if Ukraine violates Christmas truce",
+   "url": "https://www.naharnet.com/stories/en/324631-russia-vows-massive-response-if-ukraine-violates-christmas-truce",
+   "publisher": "naharnet.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T16:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian Strikes Kill 19 in Ukraine Ahead of Proposed Christmas Truce - Jowhar News Leader",
+   "url": "https://jowhar.com/russian-strikes-kill-19-in-ukraine-ahead-of-proposed-christmas-truce/",
+   "publisher": "jowhar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:52:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian biathlon federation fails in CAS challenge over ban during war on Ukraine – Winnipeg Free Press",
+   "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/23/russian-biathlon-federation-fails-in-cas-challenge-over-ban-during-war-on-ukraine",
+   "publisher": "winnipegfreepress.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:56:00.000Z",
+   "seenByGdelt": "2026-12-23T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.aol.co.uk/articles/china-reportedly-considering-rare-earth-171453000.html",
+   "publisher": "aol.co.uk",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:14:00.000Z",
+   "seenByGdelt": "2026-12-23T18:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export ban",
+       "rare earth"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump warns proposed US chip export curbs to China could trigger large-scale trade war",
+   "url": "https://news.webindia123.com/news/Articles/World/20261223/4536870.html",
+   "publisher": "webindia123.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T17:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+   "publisher": "oilprice.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T17:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export ban",
+       "rare earth"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia vows immediate response if Ukraine breaks holiday ceasefire-Xinhua",
+   "url": "https://english.news.cn/20261223/fefcc884769f409ea67e0343882f23ef/c.html",
+   "publisher": "english.news.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T17:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "19 killed as Russia pounds Ukraine hours before Christmas truce; EU says 'brutality on full display'",
+   "url": "https://www.hindustantimes.com/world-news/russia-pounds-ukraine-ahead-of-christmas-truce-killing-19-eu-says-world-will-be-watching-101798045343539.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:48:00.000Z",
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Arab News | Ottawa summons Russia envoy after Canada diplomatic building hit in Kyiv",
+   "url": "https://www.arabnews.com/world/ottawa-summons-russia-envoy-after-canada-diplomatic-building-hit-in-kyiv-3017566",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:57:00.000Z",
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "diplomatic",
        "envoy"
       ]
      }
@@ -4930,6 +5048,308 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "A leaked G20 note shows China's true position on Taiwan",
+   "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:02:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "G20"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine reports 14 killed, Russia 2 as strikes intensify before truce",
+   "url": "https://aa.com.tr/en/russia-ukraine-war/ukraine-says-14-killed-over-30-injured-in-russian-strikes-moscow-says-2-killed-in-ukraines-strikes/4167978",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "UN chief urges Russia, Ukraine to honour ceasefire commitments",
+   "url": "https://www.samaa.tv/2087362794-un-chief-urges-russia-ukraine-to-honour-ceasefire-commitments",
+   "publisher": "samaa.tv",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia, Ukraine attacks continue as Kremlin backs truce",
+   "url": "https://www.singletonargus.com.au/story/9413801/russia-ukraine-attacks-continue-as-kremlin-backs-truce/",
+   "publisher": "singletonargus.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:41:00.000Z",
+   "seenByGdelt": "2026-12-23T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian Drone and Missile Barrage Kills 10 in Ukraine Hours Before Holiday Truce",
+   "url": "https://kenya-today.com/report-russian-drone-and-missile-barrage-kills-10-in-ukraine-hours-before-holiday-truce-46948/",
+   "publisher": "kenya-today.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:44:00.000Z",
+   "seenByGdelt": "2026-12-23T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile",
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "These maps show Putin may be wrong about Russia winning Ukraine war",
+   "url": "https://cedarnews.net/newstasks/1328963/maps-show-putin-may-wrong-russia-winning/",
+   "publisher": "cedarnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:49:00.000Z",
+   "seenByGdelt": "2026-12-23T19:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "New military advisers appointed - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
    }
   },
   {
@@ -5243,184 +5663,25 @@
    }
   },
   {
-   "title": "China fines Japanese companies over exports of critical mineral for military technology",
-   "url": "http://www.goskagit.com/news/world/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology/article_2017b93b-8a25-50c8-a984-26ffa3097fdc.html",
-   "publisher": "goskagit.com",
+   "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+   "url": "https://www.aol.com/articles/cathie-wood-ark-boosted-taiwan-160308000.html",
+   "publisher": "aol.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-23T08:50:00.000Z",
-   "seenByGdelt": "2026-12-23T09:15:00.000Z",
+   "published": "2026-12-23T16:03:00.000Z",
+   "seenByGdelt": "2026-12-23T16:30:00.000Z",
    "matches": {
-    "CHN": {
+    "TWN": {
      "level": "country",
      "terms": [
-      "China"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "winnipegfreepress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.winnipegfreepress.com/business/2026/12/23/china-fines-japanese-companies-over-exports-of-critical-mineral-for-military-technology",
-     "published": "2026-12-23T08:52:00.000Z",
-     "seenByGdelt": "2026-12-23T10:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "APO Group - Africa Newsroom / Press release | Chinese Navy Hospital Ship Auspicious Ark Visits Kenya",
-   "url": "https://www.africa-newsroom.com/press/chinese-navy-hospital-ship-auspicious-ark-visits-kenya",
-   "publisher": "africa-newsroom.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T09:15:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "navy"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "6th China-Africa Peace and Security Forum Military Medicine Symposium held in Shanghai",
-   "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507572.html",
-   "publisher": "chinamil.com.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T09:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Pakistan-China space cooperation marks a new chapter in bilateral friendship: Zeeshan Ali",
-   "url": "https://dunyanews.tv/en/Technology/989823-pakistanchina-space-cooperation-marks-a-new-chapter-in-bilateral-frie",
-   "publisher": "dunyanews.tv",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T10:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "bilateral"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Uyghur rights group urges sanctioning China over forced organ harvesting",
-   "url": "https://news.webindia123.com/news/Articles/World/20261223/4536664.html",
-   "publisher": "webindia123.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T10:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 3,
     "tier": "high",
@@ -5429,7 +5690,7 @@
       "id": "sanctionsTrade",
       "label": "Sanctions and trade",
       "terms": [
-       "sanctioning"
+       "semiconductor"
       ]
      }
     ]
@@ -5439,34 +5700,71 @@
    }
   },
   {
-   "title": "Temu, Pinduoduo and Taobao: Are we importing China's price war?",
-   "url": "https://www.businesstimes.com.sg/opinion-features/temu-pinduoduo-and-taobao-are-we-importing-chinas-price-war",
-   "publisher": "businesstimes.com.sg",
+   "title": "The Chinese Embassy in Sierra Leone Holds a Year-End Media Reception",
+   "url": "https://sl.china-embassy.gov.cn/eng/xwdt/202612/t20261224_12085415.htm",
+   "publisher": "china-embassy.gov.cn",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-23T10:30:00.000Z",
+   "seenByGdelt": "2026-12-23T17:45:00.000Z",
    "matches": {
     "CHN": {
      "level": "country",
      "terms": [
-      "China"
+      "Chinese"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 3,
     "tier": "high",
     "topics": [
      {
-      "id": "security",
-      "label": "Security",
+      "id": "diplomacy",
+      "label": "Diplomacy",
       "terms": [
-       "war"
+       "embassy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan Semiconductor Manufacturing Company (TSM) Controls More Than Half the Foundry Market as AI Demand Grows",
+   "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-tsm-controls-more-than-half-the-foundry-market-as-ai-demand-grows-1878436/",
+   "publisher": "insidermonkey.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 3,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "semiconductor"
       ]
      }
     ]
@@ -5693,48 +5991,19 @@
    }
   },
   {
-   "title": "Taiwan shares open lower - Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612220001",
-   "publisher": "focustaiwan.tw",
+   "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-22T01:19:00.000Z",
-   "seenByGdelt": "2026-12-22T02:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "U.S. dollar up in Taipei trading - Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612220003",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T02:13:00.000Z",
-   "seenByGdelt": "2026-12-22T02:45:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
      "terms": [
-      "U.S."
+      "US"
      ],
      "role": "shared"
     },
@@ -5746,55 +6015,26 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Taiwan headline news - Focus Taiwan",
-   "url": "https://focustaiwan.tw/society/202612220004",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T02:13:00.000Z",
-   "seenByGdelt": "2026-12-22T02:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-22-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797900363560.html",
-   "publisher": "livemint.com",
+   "title": "What Made in Taiwan represents - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003869997",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-22T02:45:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -5804,84 +6044,26 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Godfrey Smith Says It's Time for Belize to Reassess Its Taiwan Policy - Love FM Belize News & Music Power",
-   "url": "https://lovefm.com/godfrey-smith-says-its-time-for-belize-to-reassess-its-taiwan-policy/",
-   "publisher": "lovefm.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T03:26:00.000Z",
-   "seenByGdelt": "2026-12-22T07:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Value of Taiwan's top 25 brands up 12.4% as Asustek retains No. 1 spot",
-   "url": "https://focustaiwan.tw/business/202612220012",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T07:32:00.000Z",
-   "seenByGdelt": "2026-12-22T08:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan's CMMT, East Tender swap shares to chase AI chip packaging demand",
-   "url": "https://www.digitimes.com/news/a20261222PD221/materials-packaging-cmmt-polarizer-production.html",
-   "publisher": "digitimes.com",
+   "title": "Disinformation Taiwan never sees - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003869998",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-22T08:30:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -5891,26 +6073,26 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Taiwan Mobile taps Systex, Liminal to build institutional virtual asset custody solutions for banks",
-   "url": "https://www.digitimes.com/news/a20261222PD226/demand-twm-systex-management-technology.html",
-   "publisher": "digitimes.com",
+   "title": "Notes from Central Taiwan: The problems with Taiwan's growing AI dependency",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/24/2003870005",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-22T08:30:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -5920,168 +6102,73 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
-   "url": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html",
-   "publisher": "digitimes.com",
+   "title": "Mayors-elect reveal more key staff - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870023",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-22T08:30:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Delta Honored as One of Taiwan's Best Global Brands for 16th Consecutive Year, Reaching Record High Brand Value with Best YoY Growth Again at 37% – Thailand Business News",
-   "url": "https://www.thailand-business-news.com/pr-news/delta-honored-as-one-of-taiwans-best-global-brands-for-16th-consecutive-year-reaching-record-high-brand-value-with-best-yoy-growth-again-at-37",
-   "publisher": "thailand-business-news.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T08:50:00.000Z",
-   "seenByGdelt": "2026-12-22T09:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "prnewswire.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.prnewswire.com/news-releases/delta-honored-as-one-of-taiwans-best-global-brands-for-16th-consecutive-year-reaching-record-high-brand-value-with-best-yoy-growth-again-at-37-302973474.html",
-     "published": null,
-     "seenByGdelt": "2026-12-22T09:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "India drawn with China, Korea and Chinese Taipei in AFC U17 Women's Asian Cup",
-   "url": "https://www.prokerala.com/news/articles/a1852127.html",
-   "publisher": "prokerala.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T10:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China",
-      "Chinese"
-     ],
-     "role": "shared"
-    },
     "TWN": {
      "level": "institution",
      "terms": [
       "Taipei"
      ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "theshillongtimes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://theshillongtimes.com/2026/12/23/india-drawn-with-china-korea-chinese-taipei-in-u-17-womens-asian-cup/",
-     "published": "2026-12-23T02:17:00.000Z",
-     "seenByGdelt": "2026-12-23T08:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
+    "tier": "established"
+   }
   },
   {
-   "title": "11 Taiwan Coast Guard Personnel Graduate From USV",
-   "url": "https://www.marinetechnologynews.com/news/taiwan-coast-guard-personnel-668344",
-   "publisher": "marinetechnologynews.com",
+   "title": "Lawmaker urges e-scooter licenses - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870027",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-22T10:28:00.000Z",
-   "seenByGdelt": "2026-12-22T19:15:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
    "matches": {
     "TWN": {
-     "level": "country",
+     "level": "institution",
      "terms": [
-      "Taiwan"
+      "Taipei"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -6379,6 +6466,254 @@
    },
    "source": {
     "tier": "state"
+   }
+  },
+  {
+   "title": "Trump and Xi are rewriting the rules on Taiwan as China ramps up reunification strategy",
+   "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+   "publisher": "abc.net.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:00:00.000Z",
+   "seenByGdelt": "2026-12-23T18:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy",
+   "url": "https://whmp.com/news/030030-trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy/",
+   "publisher": "whmp.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwanese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "The Taiwan Trigger: Takaichi's Defence Gamble and Kim's Warning – Ghanamma.com",
+   "url": "https://www.ghanamma.com/2026/12/23/the-taiwan-trigger-takaichis-defence-gamble-and-kims-warning/",
+   "publisher": "ghanamma.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T18:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Most U.S. Crypto ETFs Are Projected to Earn Under $300,000 in Annual Fees",
+   "url": "https://econotimes.com/Most-U-S-Crypto-ETFs-Are-Projected-to-Earn-Under-300-000-in-Annual-Fees-1789364",
+   "publisher": "econotimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T18:34:00.000Z",
+   "seenByGdelt": "2026-12-23T19:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "ETFs"
+    ]
+   }
+  },
+  {
+   "title": "Colombian Grocer Pays Last US$19.9M Dividend",
+   "url": "https://www.riotimesonline.com/grupo-exito-pays-final-2026-dividend-instalment/",
+   "publisher": "riotimesonline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T17:56:00.000Z",
+   "seenByGdelt": "2026-12-23T18:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "dividend"
+    ]
+   }
+  },
+  {
+   "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+   "url": "https://www.aol.com/articles/best-etf-retirees-own-too-163345000.html",
+   "publisher": "aol.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:33:00.000Z",
+   "seenByGdelt": "2026-12-23T17:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "ETF"
+    ]
+   }
+  },
+  {
+   "title": "UAE royal-linked investor gives its 49% stake in Trump's World Liberty Financial to US charity",
+   "url": "https://www.hindustantimes.com/world-news/us-news/uae-royal-linked-investor-gives-its-49-stake-in-trumps-world-liberty-financial-to-us-charity-101798040346535.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T16:02:00.000Z",
+   "seenByGdelt": "2026-12-23T17:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "stake in"
+    ]
    }
   },
   {
@@ -7268,78 +7603,6 @@
    }
   },
   {
-   "title": "Bet US Announces Dianna Russini as Official NFL Analyst",
-   "url": "http://www.pittsburghstar.com/news/279517268/bet-us-announces-dianna-russini-as-official-nfl-analyst",
-   "publisher": "pittsburghstar.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T21:10:27.148Z",
-   "lastSeenAt": "2026-12-21T21:10:27.148Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "sport",
-    "terms": [
-     "NFL"
-    ]
-   }
-  },
-  {
-   "title": "'Looksmaxxing' influencer Clavicular pleads not guilty to rape charges for second time | US crime",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
-   "publisher": "theguardian.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T21:10:27.148Z",
-   "lastSeenAt": "2026-12-21T21:10:27.148Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "influencer"
-    ]
-   }
-  },
-  {
    "title": "Fidelity Bank Ghana Lists After US$138M IPO",
    "url": "https://www.riotimesonline.com/fidelity-bank-ghana-lists-on-ghana-stock-exchange/",
    "publisher": "riotimesonline.com",
@@ -7371,77 +7634,6 @@
     "kind": "financial-product",
     "terms": [
      "IPO"
-    ]
-   }
-  },
-  {
-   "title": "China Box Office: 'Avengers: Doomsday' Storms to $119 Million Debut",
-   "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
-   "publisher": "variety.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T09:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "box office"
-    ]
-   }
-  },
-  {
-   "title": "Amundi US Treasury Bond 0-1Y UCITS ETF Acc: Net Asset Value(s)",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70436982-amundi-us-treasury-bond-0-1y-ucits-etf-acc-net-asset-value-s-015.htm",
-   "publisher": "finanznachrichten.de",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T09:15:00.000Z",
-   "seenByGdelt": "2026-12-21T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "net asset value"
     ]
    }
   }

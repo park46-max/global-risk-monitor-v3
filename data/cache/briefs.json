@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-23T10:29:49.539Z",
- "lastSuccessAt": "2026-12-23T10:29:49.539Z",
- "checkedAt": "2026-12-23T10:29:49.539Z",
+ "generatedAt": "2026-12-23T19:10:26.493Z",
+ "lastSuccessAt": "2026-12-23T19:10:26.493Z",
+ "checkedAt": "2026-12-23T19:10:26.493Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 172,
-   "lastSuccessAt": "2026-12-23T10:29:28.557Z",
-   "checkedAt": "2026-12-23T10:29:28.557Z",
+   "items": 173,
+   "lastSuccessAt": "2026-12-23T19:10:04.050Z",
+   "checkedAt": "2026-12-23T19:10:04.050Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 172,
+  "read": 173,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 0,
+  "outsideWindow": 3,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 14,
+  "offTopic": 11,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-23T10:29:49.539Z",
+   "generatedAt": "2026-12-23T19:10:26.493Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-20T10:29:49.539Z",
-    "to": "2026-12-23T10:29:49.539Z"
+    "from": "2026-12-20T19:10:26.493Z",
+    "to": "2026-12-23T19:10:26.493Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 57,
+   "reportsFound": 59,
    "overview": {
     "kind": "fact",
-    "text": "57 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 18:30 UTC to 2026-12-23 09:15 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 7, sanctions and trade 6, economic policy 1.",
+    "text": "59 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-21 09:30 UTC to 2026-12-23 09:15 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 9, sanctions and trade 7, diplomacy 6, economic policy 2.",
     "evidence": [
      1,
      2,
@@ -58,7 +58,7 @@
      9,
      10,
      11,
-     14
+     13
     ]
    },
    "developments": [
@@ -176,24 +176,9 @@
       7,
       8,
       9,
-      10,
-      11
+      10
      ],
-     "text": "10 of the 12 listed reports use security wording (invasion, military, nuclear, war) [1][3][4][5][6][7][8][9][10][11]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      8,
-      11
-     ],
-     "text": "7 of the 12 listed reports use diplomacy wording (summit, envoy, embassy, security council) [1][2][4][5][6][8][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (invasion, military, nuclear, war) [1][3][4][5][6][7][8][9][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -204,21 +189,41 @@
       7,
       9,
       10,
-      14
+      11,
+      13
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (tariffs, sanctions, trade deficit, export controls) [2][3][7][9][10][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use sanctions and trade wording (tariffs, sanctions, trade deficit, export controls) [2][3][7][9][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "text": "6 of the 12 listed reports use diplomacy wording (summit, envoy, embassy, security council) [1][2][4][5][6][8]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:economic-policy",
+     "kind": "analysis",
+     "evidence": [
+      11,
+      13
+     ],
+     "text": "2 of the 12 listed reports use economic policy wording (oil price, economy) [11][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
       11,
-      12,
-      13,
-      14,
-      15
+      12
      ],
-     "text": "2 listed headlines were carried by more than one outlet [11][14]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [11]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -324,36 +329,6 @@
     },
     {
      "n": 11,
-     "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
-     "publisher": "thenationalnews.com",
-     "url": "https://www.thenationalnews.com/news/us/2026/12/20/cuba-us-invasion-trump-un-law/",
-     "time": "2026-12-20T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
-     "publisher": "breitbart.com",
-     "url": "https://www.breitbart.com/clips/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
-     "time": "2026-12-20T20:56:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 11
-    },
-    {
-     "n": 13,
-     "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
-     "publisher": "breitbart.com",
-     "url": "https://www.breitbart.com/politics/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
-     "time": "2026-12-20T20:56:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 11
-    },
-    {
-     "n": 14,
      "title": "Tokyo stocks end lower on concerns over U.S. chip export controls, oil price rise",
      "publisher": "bignewsnetwork.com",
      "url": "http://www.bignewsnetwork.com/news/279520310/tokyo-stocks-end-lower-on-concerns-over-us-chip-export-controls-oil-price-rise",
@@ -363,14 +338,24 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 12,
      "title": "Tokyo stocks end lower on concerns over U.S. chip export controls, oil price rise",
      "publisher": "english.news.cn",
      "url": "https://english.news.cn/20261223/03e0c1770e4c4438b46da11de2b5c10f/c.html",
      "time": "2026-12-23T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "state",
-     "duplicateOf": 14
+     "duplicateOf": 11
+    },
+    {
+     "n": 13,
+     "title": "Report finds U.S. auto tariffs had $103 billion impact on economy over two years",
+     "publisher": "wwmt.com",
+     "url": "https://wwmt.com/news/state/report-finds-us-auto-tariffs-103-billion-impact-economy-two-years-politics-michigan",
+     "time": "2026-12-23T00:54:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
@@ -379,37 +364,57 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-23T10:29:49.539Z",
+   "generatedAt": "2026-12-23T19:10:26.493Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-20T10:29:49.539Z",
-    "to": "2026-12-23T10:29:49.539Z"
+    "from": "2026-12-20T19:10:26.493Z",
+    "to": "2026-12-23T19:10:26.493Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 49,
+   "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "49 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 22:00 UTC to 2026-12-23 10:30 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): sanctions and trade 9, security 3, diplomacy 1, economic policy 1.",
+    "text": "48 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 22:00 UTC to 2026-12-23 18:02 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): sanctions and trade 10, diplomacy 2, security 2, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
      4,
      5,
+     6,
      7,
      8,
      9,
      10,
-     11,
-     14,
-     15
+     15,
+     16
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "If China Goes Nuclear On Rare Earths, Trump's Counterstrike Lies Buried In North Carolina",
+     "publisher": "zerohedge.com",
+     "url": "https://www.zerohedge.com/commodities/if-china-goes-full-nuclear-rare-earths-trade-trumps-counterstrike-could-come-tiny-north",
+     "time": "2026-12-23T17:00:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Sanctions and trade"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
      "headline": "Kansai Business Leaders Test Beijing Waters as Diplomatic Friction Squeezes Trade, Tourism, and Rare Earths",
      "publisher": "mumbrella.asia",
      "url": "https://www.mumbrella.asia/2026/12/kansai-business-leaders-test-beijing.html",
@@ -429,7 +434,7 @@
     },
     {
      "kind": "reporting",
-     "n": 2,
+     "n": 3,
      "headline": "25 Years On, China's Overcapacity and Hidden Subsidies Have Hobbled the WTO: Analysts",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/china/25-years-on-chinas-overcapacity-and-hidden-subsidies-have-hobbled-the-wto-analysts-6139265",
@@ -449,49 +454,11 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
-     "headline": "US chip curbs undercut trade truce, daring China to hit back",
-     "publisher": "businesstimes.com.sg",
-     "url": "https://www.businesstimes.com.sg/international/us-chip-curbs-undercut-trade-truce-daring-china-hit-back",
-     "time": "2026-12-23T10:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
      "n": 4,
-     "headline": "China considers rare earth export ban as US tightens restrictions on chipmaking equipment sales: Report",
-     "publisher": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/china-considers-rare-earth-export-ban-as-us-tightens-restrictions-on-chipmaking-equipment-sales-report-article-14110159.html",
-     "time": "2026-12-23T10:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "China"
-      ]
-     },
-     "topics": [
-      "Sanctions and trade"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-     "publisher": "asiaone.com",
-     "url": "https://www.asiaone.com/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-say",
-     "time": "2026-12-23T09:50:00.000Z",
+     "headline": "A leaked G20 note shows China's true position on Taiwan",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
+     "time": "2026-12-23T18:02:00.000Z",
      "timeBasis": "published",
      "matched": {
       "level": "country",
@@ -500,11 +467,28 @@
       ]
      },
      "topics": [
+      "Diplomacy"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 5,
+     "headline": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+     "publisher": "oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+     "time": "2026-12-23T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "China"
+      ]
+     },
+     "topics": [
       "Sanctions and trade"
      ],
-     "alsoReportedBy": [
-      6
-     ]
+     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -514,59 +498,77 @@
      "evidence": [
       1,
       2,
-      4,
+      3,
       5,
+      6,
       7,
-      8,
+      9,
       10,
-      11,
-      15
+      15,
+      16
      ],
-     "text": "9 of the 12 listed reports use sanctions and trade wording (rare earths, WTO, export ban, rare earth) [1][2][4][5][7][8][10][11][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use sanctions and trade wording (rare earths, WTO, export ban, rare earth) [1][2][3][5][6][7][9][10][15][16]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      2,
+      4
+     ],
+     "text": "2 of the 12 listed reports use diplomacy wording (diplomatic, G20) [2][4]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
-      3,
-      9,
-      14
+      1,
+      8
      ],
-     "text": "3 of the 12 listed reports use security wording (truce, military) [3][9][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use security wording (nuclear, truce) [1][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
-      3,
       4,
       5,
+      6,
       7,
       8,
       9,
       10,
-      11,
-      14,
-      15
+      15,
+      16
      ],
-     "text": "10 listed reports with topic keywords also name the United States [3][4][5][7][8][9][10][11][14][15]. A headline that names two countries does not show how they are connected."
+     "text": "9 listed reports with topic keywords also name Taiwan and the United States [4][5][6][7][8][9][10][15][16]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      5,
-      6,
+      10,
       11,
       12,
-      13
+      13,
+      14
      ],
-     "text": "2 listed headlines were carried by more than one outlet [5][11]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "If China Goes Nuclear On Rare Earths, Trump's Counterstrike Lies Buried In North Carolina",
+     "publisher": "zerohedge.com",
+     "url": "https://www.zerohedge.com/commodities/if-china-goes-full-nuclear-rare-earths-trade-trumps-counterstrike-could-come-tiny-north",
+     "time": "2026-12-23T17:00:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
      "title": "Kansai Business Leaders Test Beijing Waters as Diplomatic Friction Squeezes Trade, Tourism, and Rare Earths",
      "publisher": "mumbrella.asia",
      "url": "https://www.mumbrella.asia/2026/12/kansai-business-leaders-test-beijing.html",
@@ -576,7 +578,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 3,
      "title": "25 Years On, China's Overcapacity and Hidden Subsidies Have Hobbled the WTO: Analysts",
      "publisher": "theepochtimes.com",
      "url": "https://www.theepochtimes.com/china/25-years-on-chinas-overcapacity-and-hidden-subsidies-have-hobbled-the-wto-analysts-6139265",
@@ -586,7 +588,47 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 4,
+     "title": "A leaked G20 note shows China's true position on Taiwan",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
+     "time": "2026-12-23T18:02:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 5,
+     "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+     "publisher": "oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+     "time": "2026-12-23T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 6,
+     "title": "Trump warns proposed US chip export curbs to China could trigger large-scale trade war",
+     "publisher": "webindia123.com",
+     "url": "https://news.webindia123.com/news/Articles/World/20261223/4536870.html",
+     "time": "2026-12-23T17:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 7,
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "publisher": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/china-reportedly-considering-rare-earth-171453000.html",
+     "time": "2026-12-23T17:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 8,
      "title": "US chip curbs undercut trade truce, daring China to hit back",
      "publisher": "businesstimes.com.sg",
      "url": "https://www.businesstimes.com.sg/international/us-chip-curbs-undercut-trade-truce-daring-china-hit-back",
@@ -596,7 +638,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 9,
      "title": "China considers rare earth export ban as US tightens restrictions on chipmaking equipment sales: Report",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/china-considers-rare-earth-export-ban-as-us-tightens-restrictions-on-chipmaking-equipment-sales-report-article-14110159.html",
@@ -606,7 +648,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 10,
      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
      "publisher": "asiaone.com",
      "url": "https://www.asiaone.com/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-say",
@@ -616,17 +658,47 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 11,
      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
      "publisher": "rte.ie",
      "url": "https://www.rte.ie/news/business/2026/1223/1603888-china-weighs-broader-rare-earth-export-curbs-sources/",
      "time": "2026-12-23T09:22:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 5
+     "duplicateOf": 10
     },
     {
-     "n": 7,
+     "n": 12,
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "publisher": "aawsat.com",
+     "url": "https://english.aawsat.com/business/5356106-china-reportedly-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill",
+     "time": "2026-12-23T17:21:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 10
+    },
+    {
+     "n": 13,
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "publisher": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1428800-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill",
+     "time": "2026-12-23T17:52:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 10
+    },
+    {
+     "n": 14,
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "publisher": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/china-weighs-broader-rare-earth-export-restrictions-amid-us-chip-curbs-126122300610_1.html",
+     "time": "2026-12-23T18:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 10
+    },
+    {
+     "n": 15,
      "title": "China hits back at US over Caribbean visa sanctions - Beijing rejects allegations against nine regional figures, including Jamaican businessman, as 'groundless' | News",
      "publisher": "jamaica-gleaner.com",
      "url": "https://jamaica-gleaner.com/article/news/20261223/china-hits-back-us-over-caribbean-visa-sanctions-beijing-rejects-allegations",
@@ -636,82 +708,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 16,
      "title": "China semiconductor body urges retaliatory measures against US chip curbs, warns of supply chain shock",
      "publisher": "shanghainews.net",
      "url": "http://www.shanghainews.net/news/279520082/china-semiconductor-body-urges-retaliatory-measures-against-us-chip-curbs-warns-of-supply-chain-shock",
      "time": "2026-12-23T08:00:00.000Z",
      "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 9,
-     "title": "Watch: China Built Its Robot Dogs On US Military Research, Now It's Showing Off Robot Soldiers",
-     "publisher": "zerohedge.com",
-     "url": "https://www.zerohedge.com/technology/watch-china-built-its-robot-dogs-us-military-research-now-its-showing-robot-soldiers",
-     "time": "2026-12-23T04:30:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 10,
-     "title": "ASX rare earths stocks rally as US moves to curb chip exports to China",
-     "publisher": "afr.com",
-     "url": "https://www.afr.com/markets/equity-markets/rare-earths-stocks-rip-as-us-chip-curbs-revive-trade-war-fears-20261223-p61ofl",
-     "time": "2026-12-23T03:13:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
-     "title": "US House passes export controls bill to restrict China's access to advanced AI chips",
-     "publisher": "middleeaststar.com",
-     "url": "http://www.middleeaststar.com/news/279519199/us-house-passes-export-controls-bill-to-restrict-china-access-to-advanced-ai-chips",
-     "time": "2026-12-22T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "US House passes export controls bill to restrict China's access to advanced AI chips",
-     "publisher": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/us-house-passes-bill-to-restrict-china-s-access-to-advanced-ai-chips-126122201377_1.html",
-     "time": "2026-12-22T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 11
-    },
-    {
-     "n": 13,
-     "title": "US House passes export controls bill to restrict China's access to advanced AI chips",
-     "publisher": "signalscv.com",
-     "url": "https://signalscv.com/2026/12/new-bill-seeks-to-restrict-chinas-access-to-advanced-us-chips/",
-     "time": "2026-12-22T19:28:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 11
-    },
-    {
-     "n": 14,
-     "title": "US blacklists Pakistani firm over military ties, targets China-linked chip diversion",
-     "publisher": "tribuneindia.com",
-     "url": "https://www.tribuneindia.com/news/usa-news/us-blacklists-pakistani-firm-over-military-ties-targets-china-linked-chip-diversion/",
-     "time": "2026-12-22T17:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 15,
-     "title": "China Threatens Retaliation As US Tightens AI Chip Export Controls",
-     "publisher": "leadership.ng",
-     "url": "https://leadership.ng/china-threatens-retaliation-as-us-tightens-ai-chip-export-controls/",
-     "time": "2026-12-22T16:45:00.000Z",
-     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -722,37 +724,59 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-23T10:29:49.539Z",
+   "generatedAt": "2026-12-23T19:10:26.493Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-20T10:29:49.539Z",
-    "to": "2026-12-23T10:29:49.539Z"
+    "from": "2026-12-20T19:10:26.493Z",
+    "to": "2026-12-23T19:10:26.493Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 41,
+   "reportsFound": 44,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-21 08:45 UTC to 2026-12-23 10:15 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 2, economic policy 1, sanctions and trade 1.",
+    "text": "44 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-21 08:45 UTC to 2026-12-23 18:49 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 3, economic policy 1, sanctions and trade 1.",
     "evidence": [
      1,
-     2,
      3,
      4,
      5,
      6,
      7,
+     8,
+     9,
+     10,
+     11,
      12,
-     13,
-     14,
-     18,
-     19
+     13
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328357/russian-drone-strike-hits-canadian-diplomat-housing/",
+     "time": "2026-12-23T17:12:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Russian"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": [
+      2
+     ]
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
      "headline": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
@@ -772,7 +796,7 @@
     },
     {
      "kind": "reporting",
-     "n": 2,
+     "n": 4,
      "headline": "Russia struggles on the battlefield – Latvia's NATO ambassador warns of Moscow's efforts to divide the West",
      "publisher": "bnn-news.com",
      "url": "https://bnn-news.com/social/russia-struggles-on-the-battlefield-latvia-s-nato-ambassador-warns-of-moscow-s-efforts-to-divide-the-west-yzakkgr",
@@ -792,7 +816,7 @@
     },
     {
      "kind": "reporting",
-     "n": 3,
+     "n": 5,
      "headline": "Stevan Gajić: Serbian tragedy being used to push Belgrade into NATO and impose sanctions on Russia - EXCLUSIVE",
      "publisher": "news.az",
      "url": "https://news.az/news/stevan-gaji-serbian-tragedy-being-used-to-push-belgrade-into-nato-and-impose-sanctions-on-russia-exclusive",
@@ -812,7 +836,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 6,
      "headline": "Ghana-Russia agreement: Job creation must not mean breaking promises by enabling Ghanaians to enter a war economy – Ghanamma.com",
      "publisher": "ghanamma.com",
      "url": "https://www.ghanamma.com/2026/12/21/ghana-russia-agreement-job-creation-must-not-mean-breaking-promises-by-enabling-ghanaians-to-enter-a-war-economy-8/",
@@ -829,25 +853,6 @@
       "Economic policy"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "Russia attacks Kyiv before Christmas ceasefire",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
-     "time": "2026-12-23T10:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russia"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -856,66 +861,78 @@
      "kind": "analysis",
      "evidence": [
       1,
-      2,
       3,
       4,
       5,
       6,
       7,
+      8,
+      9,
+      10,
+      11,
       12,
-      13,
-      14,
-      18,
-      19
+      13
      ],
-     "text": "12 of the 12 listed reports use security wording (army, NATO, war, ceasefire) [1][2][3][4][5][6][7][12][13][14][18][19]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (drone strike, army, NATO, war) [1][3][4][5][6][7][8][9][10][11][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       1,
-      2
+      3,
+      4
      ],
-     "text": "2 of the 12 listed reports use diplomacy wording (foreign minister, ambassador) [1][2]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use diplomacy wording (diplomat, foreign minister, ambassador) [1][3][4]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
-      5,
-      6,
-      7,
-      12,
-      13,
-      14,
-      18,
-      19
-     ],
-     "text": "8 listed reports with topic keywords also name Ukraine [5][6][7][12][13][14][18][19]. A headline that names two countries does not show how they are connected."
-    },
-    {
-     "rule": "several-outlets",
-     "kind": "analysis",
-     "evidence": [
+      1,
       7,
       8,
       9,
       10,
       11,
-      14,
-      15,
-      16,
-      17,
-      19,
-      20
+      12,
+      13
      ],
-     "text": "3 listed headlines were carried by more than one outlet [7][14][19]. The same headline appearing in several places is not independent verification."
+     "text": "8 listed reports with topic keywords also name Ukraine [1][7][8][9][10][11][12][13]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2
+     ],
+     "text": "1 listed headline was carried by more than one outlet [1]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328357/russian-drone-strike-hits-canadian-diplomat-housing/",
+     "time": "2026-12-23T17:12:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
+     "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "globalnews.ca",
+     "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
+     "time": "2026-12-23T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 1
+    },
+    {
+     "n": 3,
      "title": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
@@ -925,7 +942,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 4,
      "title": "Russia struggles on the battlefield – Latvia's NATO ambassador warns of Moscow's efforts to divide the West",
      "publisher": "bnn-news.com",
      "url": "https://bnn-news.com/social/russia-struggles-on-the-battlefield-latvia-s-nato-ambassador-warns-of-moscow-s-efforts-to-divide-the-west-yzakkgr",
@@ -935,7 +952,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 5,
      "title": "Stevan Gajić: Serbian tragedy being used to push Belgrade into NATO and impose sanctions on Russia - EXCLUSIVE",
      "publisher": "news.az",
      "url": "https://news.az/news/stevan-gaji-serbian-tragedy-being-used-to-push-belgrade-into-nato-and-impose-sanctions-on-russia-exclusive",
@@ -945,7 +962,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 6,
      "title": "Ghana-Russia agreement: Job creation must not mean breaking promises by enabling Ghanaians to enter a war economy – Ghanamma.com",
      "publisher": "ghanamma.com",
      "url": "https://www.ghanamma.com/2026/12/21/ghana-russia-agreement-job-creation-must-not-mean-breaking-promises-by-enabling-ghanaians-to-enter-a-war-economy-8/",
@@ -955,7 +972,37 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 7,
+     "title": "Russia pummels Kyiv ahead of ceasefire",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870035",
+     "time": "2026-12-23T18:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 8,
+     "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+     "publisher": "time.com",
+     "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+     "time": "2026-12-23T17:26:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 9,
+     "title": "Trump-brokered Christmas ceasefires in Ukraine begin amid heavy Russian missile attacks",
+     "publisher": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
+     "time": "2026-12-23T15:00:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 10,
      "title": "Russia attacks Kyiv before Christmas ceasefire",
      "publisher": "straitstimes.com",
      "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
@@ -965,154 +1012,34 @@
      "sourceLabel": "established"
     },
     {
-     "n": 6,
-     "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-     "publisher": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
-     "time": "2026-12-22T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 7,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "latimes.com",
-     "url": "https://www.latimes.com/world-nation/story/2026-12-22/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile",
-     "time": "2026-12-22T16:21:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 8,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/ukraine-blasts-russian-target-first-094600000.html",
-     "time": "2026-12-22T09:46:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 7
-    },
-    {
-     "n": 9,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "the-messenger.com",
-     "url": "https://www.the-messenger.com/news/world/article_68a1cacd-4c58-5803-878c-521acb32a271.html",
-     "time": "2026-12-22T11:56:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 7
-    },
-    {
-     "n": 10,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "santamariatimes.com",
-     "url": "https://santamariatimes.com/ap/business/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_3ca8671c-a7fe-523c-8f3b-d89867cec2e8.html",
-     "time": "2026-12-22T15:58:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 7
-    },
-    {
      "n": 11,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "santafenewmexican.com",
-     "url": "https://www.santafenewmexican.com/news/national_and_world_news/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_e1fa82f7-d6f2-5e40-81bd-ca1b3c0a1e09.html",
-     "time": "2026-12-23T06:53:00.000Z",
+     "title": "These maps show Putin may be wrong about Russia winning Ukraine war",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328963/maps-show-putin-may-wrong-russia-winning/",
+     "time": "2026-12-23T18:49:00.000Z",
      "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 7
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-     "time": "2026-12-22T15:18:00.000Z",
+     "title": "Russian Drone and Missile Barrage Kills 10 in Ukraine Hours Before Holiday Truce",
+     "publisher": "kenya-today.com",
+     "url": "https://kenya-today.com/report-russian-drone-and-missile-barrage-kills-10-in-ukraine-hours-before-holiday-truce-46948/",
+     "time": "2026-12-23T18:44:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
-     "publisher": "thenationalnews.com",
-     "url": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
-     "time": "2026-12-23T10:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "wsls.com",
-     "url": "https://www.wsls.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-     "time": "2026-12-23T09:28:00.000Z",
+     "title": "Russia, Ukraine attacks continue as Kremlin backs truce",
+     "publisher": "singletonargus.com.au",
+     "url": "https://www.singletonargus.com.au/story/9413801/russia-ukraine-attacks-continue-as-kremlin-backs-truce/",
+     "time": "2026-12-23T18:41:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 15,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "brandonsun.com",
-     "url": "https://www.brandonsun.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "time": "2026-12-23T09:29:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 16,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "time": "2026-12-23T09:29:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 17,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "whtimes.co.uk",
-     "url": "https://www.whtimes.co.uk/news/national/26842092.russian-strikes-kill-civilians-ukrainian-cities-eve-christmas-ceasefire/",
-     "time": "2026-12-23T10:11:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
-    },
-    {
-     "n": 18,
-     "title": "Deadly Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-     "publisher": "mirror.co.uk",
-     "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-war-latest-ceasefire-38005500",
-     "time": "2026-12-23T09:21:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 19,
-     "title": "'Utterly asinine evil': Zelensky slams Russia after Kyiv hit by nearly 30 ballistic missiles hours before Christmas truce",
-     "publisher": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/utterly-asinine-evil-zelensky-slams-russia-after-kyiv-hit-by-nearly-30-ballistic-missiles-hours-before-christmas-truce-article-14110126.html",
-     "time": "2026-12-23T09:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 20,
-     "title": "'Utterly asinine evil': Zelensky slams Russia after Kyiv hit by nearly 30 ballistic missiles hours before Christmas truce",
-     "publisher": "bgnes.com",
-     "url": "http://www.bgnes.com/conflicts/russia-fires-nearly-30-ballistic-missiles-at-kyiv-hours-before-christmas-truce",
-     "time": "2026-12-23T10:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 19
     }
    ],
    "limitations": [
@@ -1121,37 +1048,59 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-23T10:29:49.539Z",
+   "generatedAt": "2026-12-23T19:10:26.493Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-20T10:29:49.539Z",
-    "to": "2026-12-23T10:29:49.539Z"
+    "from": "2026-12-20T19:10:26.493Z",
+    "to": "2026-12-23T19:10:26.493Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 42,
+   "reportsFound": 44,
    "overview": {
     "kind": "fact",
-    "text": "42 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 08:00 UTC to 2026-12-23 10:15 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 1, economic policy 1.",
+    "text": "44 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 08:00 UTC to 2026-12-23 18:49 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
-     2,
+     3,
      4,
-     5,
      6,
+     7,
+     8,
+     9,
+     10,
      11,
      12,
      13,
-     17,
-     18,
-     20,
-     21
+     14
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328357/russian-drone-strike-hits-canadian-diplomat-housing/",
+     "time": "2026-12-23T17:12:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Diplomacy"
+     ],
+     "alsoReportedBy": [
+      2
+     ]
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
      "headline": "European Commission insists on ceasefire in Ukraine before negotiations",
      "publisher": "en.apa.az",
      "url": "https://en.apa.az/europe/european-commission-insists-on-ceasefire-in-ukraine-before-negotiations-543637",
@@ -1171,7 +1120,7 @@
     },
     {
      "kind": "reporting",
-     "n": 2,
+     "n": 4,
      "headline": "Arab News | IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
@@ -1188,16 +1137,16 @@
       "Economic policy"
      ],
      "alsoReportedBy": [
-      3
+      5
      ]
     },
     {
      "kind": "reporting",
-     "n": 4,
-     "headline": "Russia attacks Kyiv before Christmas ceasefire",
-     "publisher": "straitstimes.com",
-     "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
-     "time": "2026-12-23T10:15:00.000Z",
+     "n": 6,
+     "headline": "Russia pummels Kyiv ahead of ceasefire",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870035",
+     "time": "2026-12-23T18:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "institution",
@@ -1212,12 +1161,12 @@
     },
     {
      "kind": "reporting",
-     "n": 5,
-     "headline": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-     "publisher": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
-     "time": "2026-12-22T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "n": 7,
+     "headline": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+     "publisher": "time.com",
+     "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+     "time": "2026-12-23T17:26:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
@@ -1228,30 +1177,6 @@
       "Security"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 6,
-     "headline": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "latimes.com",
-     "url": "https://www.latimes.com/world-nation/story/2026-12-22/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile",
-     "time": "2026-12-22T16:21:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Ukrainian"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": [
-      7,
-      8,
-      9,
-      10
-     ]
     }
    ],
    "why": [
@@ -1260,61 +1185,81 @@
      "kind": "analysis",
      "evidence": [
       1,
-      2,
-      4,
-      5,
-      6,
-      11,
-      12,
-      13,
-      17,
-      18,
-      20,
-      21
-     ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, war, missile, air strikes) [1][2][4][5][6][11][12][13][17][18][20][21]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "two-countries",
-     "kind": "analysis",
-     "evidence": [
-      4,
-      5,
-      6,
-      11,
-      12,
-      13,
-      17,
-      18,
-      20,
-      21
-     ],
-     "text": "10 listed reports with topic keywords also name Russia [4][5][6][11][12][13][17][18][20][21]. A headline that names two countries does not show how they are connected."
-    },
-    {
-     "rule": "several-outlets",
-     "kind": "analysis",
-     "evidence": [
-      2,
       3,
+      4,
       6,
       7,
       8,
       9,
       10,
+      11,
+      12,
       13,
-      14,
-      15,
-      16,
-      18,
-      19
+      14
      ],
-     "text": "4 listed headlines were carried by more than one outlet [2][6][13][18]. The same headline appearing in several places is not independent verification."
+     "text": "12 of the 12 listed reports use security wording (drone strike, ceasefire, war, cease-fire) [1][3][4][6][7][8][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      3
+     ],
+     "text": "2 of the 12 listed reports use diplomacy wording (diplomat, negotiations) [1][3]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "two-countries",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "text": "10 listed reports with topic keywords also name Russia [1][6][7][8][9][10][11][12][13][14]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "text": "2 listed headlines were carried by more than one outlet [1][4]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328357/russian-drone-strike-hits-canadian-diplomat-housing/",
+     "time": "2026-12-23T17:12:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
+     "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+     "publisher": "globalnews.ca",
+     "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
+     "time": "2026-12-23T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 1
+    },
+    {
+     "n": 3,
      "title": "European Commission insists on ceasefire in Ukraine before negotiations",
      "publisher": "en.apa.az",
      "url": "https://en.apa.az/europe/european-commission-insists-on-ceasefire-in-ukraine-before-negotiations-543637",
@@ -1324,7 +1269,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 4,
      "title": "Arab News | IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
@@ -1334,17 +1279,47 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 3,
+     "n": 5,
      "title": "Arab News | IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/imf-warns-on-ukraine-debt-despite-1-6-billion-funding-as-war-drags-on-article-14110000.html",
      "time": "2026-12-23T07:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 2
+     "duplicateOf": 4
     },
     {
-     "n": 4,
+     "n": 6,
+     "title": "Russia pummels Kyiv ahead of ceasefire",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870035",
+     "time": "2026-12-23T18:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 7,
+     "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+     "publisher": "time.com",
+     "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+     "time": "2026-12-23T17:26:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 8,
+     "title": "Trump-brokered Christmas ceasefires in Ukraine begin amid heavy Russian missile attacks",
+     "publisher": "nbcnews.com",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
+     "time": "2026-12-23T15:00:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 9,
      "title": "Russia attacks Kyiv before Christmas ceasefire",
      "publisher": "straitstimes.com",
      "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
@@ -1354,171 +1329,51 @@
      "sourceLabel": "established"
     },
     {
-     "n": 5,
-     "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-     "publisher": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
-     "time": "2026-12-22T18:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 6,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "latimes.com",
-     "url": "https://www.latimes.com/world-nation/story/2026-12-22/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-ballistic-missile",
-     "time": "2026-12-22T16:21:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 7,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/ukraine-blasts-russian-target-first-094600000.html",
-     "time": "2026-12-22T09:46:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 6
-    },
-    {
-     "n": 8,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "the-messenger.com",
-     "url": "https://www.the-messenger.com/news/world/article_68a1cacd-4c58-5803-878c-521acb32a271.html",
-     "time": "2026-12-22T11:56:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 6
-    },
-    {
-     "n": 9,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "santamariatimes.com",
-     "url": "https://santamariatimes.com/ap/business/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_3ca8671c-a7fe-523c-8f3b-d89867cec2e8.html",
-     "time": "2026-12-22T15:58:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 6
-    },
-    {
      "n": 10,
-     "title": "Zelensky claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "publisher": "santafenewmexican.com",
-     "url": "https://www.santafenewmexican.com/news/national_and_world_news/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_e1fa82f7-d6f2-5e40-81bd-ca1b3c0a1e09.html",
-     "time": "2026-12-23T06:53:00.000Z",
+     "title": "These maps show Putin may be wrong about Russia winning Ukraine war",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328963/maps-show-putin-may-wrong-russia-winning/",
+     "time": "2026-12-23T18:49:00.000Z",
      "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 6
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 11,
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-     "time": "2026-12-22T15:18:00.000Z",
+     "title": "Russian Drone and Missile Barrage Kills 10 in Ukraine Hours Before Holiday Truce",
+     "publisher": "kenya-today.com",
+     "url": "https://kenya-today.com/report-russian-drone-and-missile-barrage-kills-10-in-ukraine-hours-before-holiday-truce-46948/",
+     "time": "2026-12-23T18:44:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
-     "publisher": "thenationalnews.com",
-     "url": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
-     "time": "2026-12-23T10:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia, Ukraine attacks continue as Kremlin backs truce",
+     "publisher": "singletonargus.com.au",
+     "url": "https://www.singletonargus.com.au/story/9413801/russia-ukraine-attacks-continue-as-kremlin-backs-truce/",
+     "time": "2026-12-23T18:41:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "wsls.com",
-     "url": "https://www.wsls.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-     "time": "2026-12-23T09:28:00.000Z",
-     "timeBasis": "published",
+     "title": "Ukraine reports 14 killed, Russia 2 as strikes intensify before truce",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/russia-ukraine-war/ukraine-says-14-killed-over-30-injured-in-russian-strikes-moscow-says-2-killed-in-ukraines-strikes/4167978",
+     "time": "2026-12-23T18:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 14,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "brandonsun.com",
-     "url": "https://www.brandonsun.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "time": "2026-12-23T09:29:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 13
-    },
-    {
-     "n": 15,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "time": "2026-12-23T09:29:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 13
-    },
-    {
-     "n": 16,
-     "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-     "publisher": "whtimes.co.uk",
-     "url": "https://www.whtimes.co.uk/news/national/26842092.russian-strikes-kill-civilians-ukrainian-cities-eve-christmas-ceasefire/",
-     "time": "2026-12-23T10:11:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 13
-    },
-    {
-     "n": 17,
-     "title": "Deadly Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-     "publisher": "mirror.co.uk",
-     "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-war-latest-ceasefire-38005500",
-     "time": "2026-12-23T09:21:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 18,
-     "title": "'Utterly asinine evil': Zelensky slams Russia after Kyiv hit by nearly 30 ballistic missiles hours before Christmas truce",
-     "publisher": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/utterly-asinine-evil-zelensky-slams-russia-after-kyiv-hit-by-nearly-30-ballistic-missiles-hours-before-christmas-truce-article-14110126.html",
-     "time": "2026-12-23T09:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 19,
-     "title": "'Utterly asinine evil': Zelensky slams Russia after Kyiv hit by nearly 30 ballistic missiles hours before Christmas truce",
-     "publisher": "bgnes.com",
-     "url": "http://www.bgnes.com/conflicts/russia-fires-nearly-30-ballistic-missiles-at-kyiv-hours-before-christmas-truce",
-     "time": "2026-12-23T10:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 18
-    },
-    {
-     "n": 20,
-     "title": "Ukraine: Russian Missile Strikes Before the Christmas Truce—10 Dead • Vivere San Benedetto",
-     "publisher": "viveresanbenedetto.it",
-     "url": "https://www.viveresanbenedetto.it/altrigiornali/7/237548-2026",
-     "time": "2026-12-23T09:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 21,
-     "title": "Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say",
-     "publisher": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-     "time": "2026-12-23T08:30:00.000Z",
+     "title": "UN chief urges Russia, Ukraine to honour ceasefire commitments",
+     "publisher": "samaa.tv",
+     "url": "https://www.samaa.tv/2087362794-un-chief-urges-russia-ukraine-to-honour-ceasefire-commitments",
+     "time": "2026-12-23T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1530,18 +1385,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-23T10:29:49.539Z",
+   "generatedAt": "2026-12-23T19:10:26.493Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-20T10:29:49.539Z",
-    "to": "2026-12-23T10:29:49.539Z"
+    "from": "2026-12-20T19:10:26.493Z",
+    "to": "2026-12-23T19:10:26.493Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 40,
+   "reportsFound": 38,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-20 12:01 UTC to 2026-12-23 08:00 UTC and come from 10 outlets. Reports with topic keywords (a report can have several): diplomacy 4, sanctions and trade 4, security 3, economic policy 2.",
+    "text": "38 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-21 10:00 UTC to 2026-12-23 18:30 UTC and come from 10 outlets. Reports with topic keywords (a report can have several): sanctions and trade 4, diplomacy 3, security 3, economic policy 2.",
     "evidence": [
      1,
      2,
@@ -1561,11 +1416,11 @@
     {
      "kind": "reporting",
      "n": 1,
-     "headline": "India's military supply chain dilemma is Taiwan's opportunity",
-     "publisher": "taipeitimes.com",
-     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817",
-     "time": "2026-12-20T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "A leaked G20 note shows China's true position on Taiwan",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
+     "time": "2026-12-23T18:02:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
@@ -1573,8 +1428,7 @@
       ]
      },
      "topics": [
-      "Security",
-      "Sanctions and trade"
+      "Diplomacy"
      ],
      "alsoReportedBy": []
     },
@@ -1600,10 +1454,29 @@
     {
      "kind": "reporting",
      "n": 3,
-     "headline": "Taiwan–Japan Economic Pact Complicates Beijing's Tech Ambitions: Analysts",
-     "publisher": "theepochtimes.com",
-     "url": "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-     "time": "2026-12-20T18:00:00.000Z",
+     "headline": "New military advisers appointed - Taipei Times",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
+     "time": "2026-12-23T18:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "institution",
+      "terms": [
+       "Taipei"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 4,
+     "headline": "Taiwan Semiconductor Manufacturing Company (TSM) Controls More Than Half the Foundry Market as AI Demand Grows",
+     "publisher": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-tsm-controls-more-than-half-the-foundry-market-as-ai-demand-grows-1878436/",
+     "time": "2026-12-23T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
@@ -1612,17 +1485,17 @@
       ]
      },
      "topics": [
-      "Diplomacy"
+      "Sanctions and trade"
      ],
      "alsoReportedBy": []
     },
     {
      "kind": "reporting",
-     "n": 4,
-     "headline": "Kawasaki Heavy Industries signs Foxconn pact for Taiwan AI robotics venture",
-     "publisher": "ibtimes.com",
-     "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-signs-foxconn-pact-taiwan-ai-robotics-venture-105583",
-     "time": "2026-12-23T07:36:00.000Z",
+     "n": 5,
+     "headline": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+     "publisher": "aol.com",
+     "url": "https://www.aol.com/articles/cathie-wood-ark-boosted-taiwan-160308000.html",
+     "time": "2026-12-23T16:03:00.000Z",
      "timeBasis": "published",
      "matched": {
       "level": "country",
@@ -1631,94 +1504,74 @@
       ]
      },
      "topics": [
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 5,
-     "headline": "Taiwan Central Bank Warns China Competition and Funding Strains Could Test AI Boom",
-     "publisher": "chinamoneynetwork.com",
-     "url": "https://www.chinamoneynetwork.com/2026/12/22/taiwan-central-bank-warns-china-competition-and-funding-strains-could-test-ai-boom",
-     "time": "2026-12-22T10:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Taiwan"
-      ]
-     },
-     "topics": [
-      "Economic policy"
+      "Sanctions and trade"
      ],
      "alsoReportedBy": []
     }
    ],
    "why": [
     {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      3,
-      4,
-      10,
-      12
-     ],
-     "text": "4 of the 12 listed reports use diplomacy wording (pact, alliance, envoy) [3][4][10][12]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      1,
       2,
-      7,
-      11
+      4,
+      5,
+      9
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chain, export controls, semiconductor) [1][2][7][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (export controls, semiconductor) [2][4][5][9]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      6,
+      12
+     ],
+     "text": "3 of the 12 listed reports use diplomacy wording (G20, pact, alliance) [1][6][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
-      1,
-      8,
-      9
+      3,
+      10,
+      11
      ],
-     "text": "3 of the 12 listed reports use security wording (military, invasion, nuclear) [1][8][9]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use security wording (military, invasion, nuclear) [3][10][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
      "kind": "analysis",
      "evidence": [
-      5,
-      6
+      7,
+      8
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (central bank) [5][6]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use economic policy wording (central bank) [7][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
+      1,
       2,
-      3,
-      5,
-      6
+      7,
+      8
      ],
-     "text": "4 listed reports with topic keywords also name the United States and China [2][3][5][6]. A headline that names two countries does not show how they are connected."
+     "text": "4 listed reports with topic keywords also name China and the United States [1][2][7][8]. A headline that names two countries does not show how they are connected."
     }
    ],
    "sources": [
     {
      "n": 1,
-     "title": "India's military supply chain dilemma is Taiwan's opportunity",
-     "publisher": "taipeitimes.com",
-     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817",
-     "time": "2026-12-20T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "A leaked G20 note shows China's true position on Taiwan",
+     "publisher": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
+     "time": "2026-12-23T18:02:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
     },
     {
      "n": 2,
@@ -1732,16 +1585,36 @@
     },
     {
      "n": 3,
-     "title": "Taiwan–Japan Economic Pact Complicates Beijing's Tech Ambitions: Analysts",
-     "publisher": "theepochtimes.com",
-     "url": "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-     "time": "2026-12-20T18:00:00.000Z",
+     "title": "New military advisers appointed - Taipei Times",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
+     "time": "2026-12-23T18:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 4,
+     "title": "Taiwan Semiconductor Manufacturing Company (TSM) Controls More Than Half the Foundry Market as AI Demand Grows",
+     "publisher": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-tsm-controls-more-than-half-the-foundry-market-as-ai-demand-grows-1878436/",
+     "time": "2026-12-23T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 5,
+     "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+     "publisher": "aol.com",
+     "url": "https://www.aol.com/articles/cathie-wood-ark-boosted-taiwan-160308000.html",
+     "time": "2026-12-23T16:03:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 6,
      "title": "Kawasaki Heavy Industries signs Foxconn pact for Taiwan AI robotics venture",
      "publisher": "ibtimes.com",
      "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-signs-foxconn-pact-taiwan-ai-robotics-venture-105583",
@@ -1751,7 +1624,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
+     "n": 7,
      "title": "Taiwan Central Bank Warns China Competition and Funding Strains Could Test AI Boom",
      "publisher": "chinamoneynetwork.com",
      "url": "https://www.chinamoneynetwork.com/2026/12/22/taiwan-central-bank-warns-china-competition-and-funding-strains-could-test-ai-boom",
@@ -1761,7 +1634,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 8,
      "title": "Taiwan central bank flags rising financing risks, China competition for AI industry",
      "publisher": "russiaherald.com",
      "url": "http://www.russiaherald.com/news/279518143/taiwan-central-bank-flags-rising-financing-risks-china-competition-for-ai-industry",
@@ -1771,7 +1644,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 9,
      "title": "BIS export controls expected to delay Taiwan AI server shipments through 1Q27",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261221PD218/revenue-taiwan-server-shipments-2026-asrock.html",
@@ -1781,7 +1654,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 10,
      "title": "《TAIPEI TIMES》Xiamen bridge a tool for invasion: security official - 焦點",
      "publisher": "ltn.com.tw",
      "url": "https://news.ltn.com.tw/news/focus/breakingnews/5679797",
@@ -1791,7 +1664,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 11,
      "title": "Taipower submits restart plan for Taiwan's Second Nuclear Power Plant for safety review",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261220PD200/taiwan-power-company-nuclear-plant.html",
@@ -1801,32 +1674,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 12,
      "title": "Smart robot alliance rallies 300 Taiwan firms for key modules, global partnerships",
      "publisher": "digitimes.com",
      "url": "https://www.digitimes.com/news/a20261221PD230/taiwan-robot-alliance-development-technology.html",
      "time": "2026-12-21T10:00:00.000Z",
      "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
-     "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
-     "publisher": "fool.com",
-     "url": "https://www.fool.com/investing/2026/12/21/predict-taiwan-semiconductor-tsmc-stock-price-at-end-2027/?source=iedfolrf0000001",
-     "time": "2026-12-21T09:33:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-     "publisher": "focustaiwan.tw",
-     "url": "https://focustaiwan.tw/politics/202612200011",
-     "time": "2026-12-20T12:01:00.000Z",
-     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
