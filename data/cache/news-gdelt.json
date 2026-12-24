@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T19:10:04.050Z",
- "checkedAt": "2026-12-23T19:10:04.050Z",
- "lastSuccessAt": "2026-12-23T19:10:04.050Z",
+ "generatedAt": "2026-12-24T01:35:24.972Z",
+ "checkedAt": "2026-12-24T01:35:24.972Z",
+ "lastSuccessAt": "2026-12-24T01:35:24.972Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 34,
-  "filteredOffTopic": 14,
-  "groupedDuplicates": 66,
-  "incidentalMentions": 25,
-  "sensationalStyle": 14,
+  "filteredNotices": 33,
+  "filteredOffTopic": 12,
+  "groupedDuplicates": 53,
+  "incidentalMentions": 9,
+  "sensationalStyle": 1,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,26 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-23T19:10:04.050Z",
-   "lastSuccessAt": "2026-12-23T19:10:04.050Z",
+   "checkedAt": "2026-12-24T01:35:24.972Z",
+   "lastSuccessAt": "2026-12-24T01:35:24.972Z",
    "error": null,
-   "latestFile": "20261223191500"
+   "latestFile": "20261224014500",
+   "warning": "3 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261219191500": "ok",
-  "20261219211500": "ok",
-  "20261219213000": "ok",
-  "20261219214500": "ok",
-  "20261219220000": "ok",
-  "20261219221500": "ok",
-  "20261219223000": "ok",
-  "20261219224500": "ok",
-  "20261219230000": "ok",
-  "20261219231500": "ok",
-  "20261219233000": "ok",
-  "20261219234500": "ok",
-  "20261220000000": "ok",
   "20261220024500": "ok",
   "20261220030000": "ok",
   "20261220031500": "ok",
@@ -264,7 +252,19 @@
   "20261223183000": "ok",
   "20261223184500": "ok",
   "20261223190000": "ok",
-  "20261223191500": "ok"
+  "20261223191500": "ok",
+  "20261223230000": "ok",
+  "20261223231500": "ok",
+  "20261223233000": "ok",
+  "20261223234500": "ok",
+  "20261224000000": "ok",
+  "20261224001500": "ok",
+  "20261224003000": "ok",
+  "20261224004500": "ok",
+  "20261224010000": "ok",
+  "20261224011500": "missing",
+  "20261224013000": "missing",
+  "20261224014500": "missing"
  },
  "items": [
   {
@@ -330,85 +330,48 @@
    "variantsTotal": 1
   },
   {
-   "title": "India's military supply chain dilemma is Taiwan's opportunity",
-   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817",
-   "publisher": "taipeitimes.com",
+   "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
+   "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
+   "publisher": "lethbridgeherald.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-20T17:30:00.000Z",
+   "published": "2026-12-23T18:33:00.000Z",
+   "seenByGdelt": "2026-12-23T23:30:00.000Z",
    "matches": {
-    "TWN": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "Taiwan"
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-20T19:24:52.669Z",
-   "lastSeenAt": "2026-12-20T19:24:52.669Z",
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
    "relevance": {
-    "score": 7,
+    "score": 8,
     "tier": "high",
     "topics": [
      {
       "id": "security",
       "label": "Security",
       "terms": [
-       "military"
-      ]
-     },
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "supply chain"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "US invasion of Cuba would be 'massive violation' of international law, UN ambassador says",
-   "url": "https://www.thenationalnews.com/news/us/2026/12/20/cuba-us-invasion-trump-un-law/",
-   "publisher": "thenationalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-20T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-20T19:24:52.669Z",
-   "lastSeenAt": "2026-12-20T19:24:52.669Z",
-   "relevance": {
-    "score": 7,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "invasion"
+       "drone strike"
       ]
      },
      {
       "id": "diplomacy",
       "label": "Diplomacy",
       "terms": [
-       "ambassador"
+       "diplomatic"
       ]
      }
     ]
@@ -418,23 +381,31 @@
    },
    "variants": [
     {
-     "publisher": "breitbart.com",
+     "publisher": "medicinehatnews.com",
      "publisherId": "gdelt",
      "tier": "unassessed",
-     "url": "https://www.breitbart.com/clips/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
-     "published": "2026-12-20T20:56:00.000Z",
-     "seenByGdelt": "2026-12-20T23:45:00.000Z"
+     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
+     "published": "2026-12-23T18:33:00.000Z",
+     "seenByGdelt": "2026-12-23T23:00:00.000Z"
     },
     {
-     "publisher": "breitbart.com",
+     "publisher": "lethbridgeherald.com",
      "publisherId": "gdelt",
      "tier": "unassessed",
-     "url": "https://www.breitbart.com/politics/2026/12/20/cuban-ambassador-to-the-un-u-s-military-action-against-cuba-would-be-a-massive-violation-of-international-law-un-charter/",
-     "published": "2026-12-20T20:56:00.000Z",
-     "seenByGdelt": "2026-12-22T01:30:00.000Z"
+     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
+     "published": "2026-12-23T19:36:00.000Z",
+     "seenByGdelt": "2026-12-23T23:30:00.000Z"
+    },
+    {
+     "publisher": "medicinehatnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
+     "published": "2026-12-23T19:36:00.000Z",
+     "seenByGdelt": "2026-12-23T23:00:00.000Z"
     }
    ],
-   "variantsTotal": 2
+   "variantsTotal": 3
   },
   {
    "title": "Stevan Gajić: Serbian tragedy being used to push Belgrade into NATO and impose sanctions on Russia - EXCLUSIVE",
@@ -1141,50 +1112,6 @@
    }
   },
   {
-   "title": "25 Years On, China's Overcapacity and Hidden Subsidies Have Hobbled the WTO: Analysts",
-   "url": "https://www.theepochtimes.com/china/25-years-on-chinas-overcapacity-and-hidden-subsidies-have-hobbled-the-wto-analysts-6139265",
-   "publisher": "theepochtimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-20T22:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T00:31:37.043Z",
-   "lastSeenAt": "2026-12-21T00:31:37.043Z",
-   "relevance": {
-    "score": 6,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "WTO"
-      ]
-     },
-     {
-      "id": "economicPolicy",
-      "label": "Economic policy",
-      "terms": [
-       "subsidies"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Indonesia seals 18 percent tariff in US trade deal amendment - Economy",
    "url": "http://www.thejakartapost.com/business/2026/12/21/indonesia-seals-18-percent-tariff-in-us-trade-deal-amendment",
    "publisher": "thejakartapost.com",
@@ -1516,50 +1443,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "Russia attacks Kyiv before Christmas ceasefire",
-   "url": "https://www.straitstimes.com/world/europe/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
-   "publisher": "straitstimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T10:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "Trump-brokered Christmas ceasefires in Ukraine begin amid heavy Russian missile attacks",
    "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
    "publisher": "nbcnews.com",
@@ -1692,164 +1575,32 @@
    }
   },
   {
-   "title": "Taiwan–Japan Economic Pact Complicates Beijing's Tech Ambitions: Analysts",
-   "url": "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-   "publisher": "theepochtimes.com",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+   "url": "https://www.bbc.com/news/articles/c9m228j70d4go",
+   "publisher": "bbc.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-20T18:00:00.000Z",
+   "published": "2026-12-23T21:02:00.000Z",
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
    "matches": {
-    "CHN": {
-     "level": "institution",
+    "RUS": {
+     "level": "country",
      "terms": [
-      "Beijing"
+      "Russia"
      ],
      "role": "shared"
     },
-    "TWN": {
+    "UKR": {
      "level": "country",
      "terms": [
-      "Taiwan"
+      "Ukraine"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-20T19:24:52.669Z",
-   "lastSeenAt": "2026-12-20T19:24:52.669Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "pact"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US Senate approves new export controls amid controversy over Nvidia chips reaching China",
-   "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-20T22:08:00.000Z",
-   "seenByGdelt": "2026-12-21T00:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T00:31:37.043Z",
-   "lastSeenAt": "2026-12-21T00:31:37.043Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "export controls"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "AI chip export controls pass US Senate in measure aimed at China",
-   "url": "https://www.businesstimes.com.sg/companies-markets/ai-chip-export-controls-pass-us-senate-measure-aimed-china",
-   "publisher": "businesstimes.com.sg",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T00:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T00:31:37.043Z",
-   "lastSeenAt": "2026-12-21T00:31:37.043Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "export controls"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ex-US Marine pilot Daniel Duggan extradited from Australia over China army training charges",
-   "url": "https://www.hindustantimes.com/world-news/exus-marine-pilot-daniel-duggan-extradited-from-australia-over-china-army-training-charges-101797839485585.html",
-   "publisher": "hindustantimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T08:23:00.000Z",
-   "seenByGdelt": "2026-12-21T09:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -1858,142 +1609,35 @@
       "id": "security",
       "label": "Security",
       "terms": [
-       "army"
+       "ceasefire"
       ]
      }
     ]
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    },
    "variants": [
     {
-     "publisher": "military.com",
+     "publisher": "en.apa.az",
      "publisherId": "gdelt",
      "tier": "unassessed",
-     "url": "https://www.military.com/ex-marine-pilot-daniel-duggan-extradited-from-australia-over-allegedly-training-chinese-pilots",
+     "url": "https://en.apa.az/europe/two-day-christmas-ceasefire-between-russia-and-ukraine-comes-into-effect-544089",
      "published": null,
-     "seenByGdelt": "2026-12-21T21:15:00.000Z"
+     "seenByGdelt": "2026-12-24T00:30:00.000Z"
     }
    ],
    "variantsTotal": 1
   },
   {
-   "title": "Former US Marine pilot extradited from Australia over alleged China military training",
-   "url": "http://www.bignewsnetwork.com/news/279516198/former-us-marine-pilot-extradited-from-australia-over-alleged-china-military-training",
-   "publisher": "bignewsnetwork.com",
+   "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+   "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+   "publisher": "nbcnews.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T08:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China warns of 'resolute measures' after US Senate clears bill to tighten export control of advanced chips to Beijing",
-   "url": "https://www.livemint.com/news/world/china-warns-of-resolute-measures-after-us-senate-clears-bill-to-tighten-export-control-of-advanced-chips-to-beijing-11797844737212.html",
-   "publisher": "livemint.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T10:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "export control"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "voanews.com",
-     "publisherId": "gdelt",
-     "tier": "state",
-     "url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html",
-     "published": "2026-12-21T18:21:00.000Z",
-     "seenByGdelt": "2026-12-21T21:15:00.000Z"
-    },
-    {
-     "publisher": "eurasiareview.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.eurasiareview.com/22122026-us-senate-passes-bill-to-tighten-ai-chip-exports-to-china/",
-     "published": "2026-12-22T01:28:00.000Z",
-     "seenByGdelt": "2026-12-22T02:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Iran War Deepens China's Dependence on U.S. Ethane",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
-   "publisher": "oilprice.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-21T11:00:00.000Z",
+   "published": "2026-12-23T21:03:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -2010,140 +1654,8 @@
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-21T10:55:30.149Z",
-   "lastSeenAt": "2026-12-21T10:55:30.149Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "GREATEST HITS, 14: Pastor raised in Egypt warns U.S. needs Biblical worldview to challenge 'unholy alliance' – World Tribune: U.S. Politics and Culture, Geostrategy, China, North Korea, Corporate Watch, Media Watch",
-   "url": "https://worldtribune.com/greatest-hits-14-pastor-raised-in-egypt-warns-u-s-needs-biblical-worldview-to-challenge-unholy-alliance/",
-   "publisher": "worldtribune.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T14:22:00.000Z",
-   "seenByGdelt": "2026-12-22T01:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "alliance"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
-   "url": "https://www.news8000.com/news/politics/national-politics/us-military-acquired-chinese-made-software-with-serious-security-flaw-researchers-say/article_c272c173-e2fd-5c1c-bbff-904e9442193e.html",
-   "publisher": "news8000.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T14:53:00.000Z",
-   "seenByGdelt": "2026-12-21T19:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-21T21:10:27.148Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?g=27aae2f1-75be-44d8-8324-8203af88d09a&mod=mw_rss_bulletins",
-   "publisher": "marketwatch.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T16:10:00.000Z",
-   "seenByGdelt": "2026-12-22T00:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -2158,7 +1670,236 @@
     ]
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "theepochtimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.theepochtimes.com/us/us-extends-trade-truce-with-china-by-6-months-6140886",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+     "publisher": "ironmountaindailynews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.ironmountaindailynews.com/news/2026/12/us-and-china-to-extend-trade-truce-for-6-months/",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 2
+  },
+  {
+   "title": "US and China agree to extend trade truce for another six months",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "publisher": "theguardian.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "yahoo.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+     "published": "2026-12-23T21:50:00.000Z",
+     "seenByGdelt": "2026-12-24T00:45:00.000Z"
+    },
+    {
+     "publisher": "aol.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.aol.com/articles/us-china-agree-extend-trade-215039000.html",
+     "published": "2026-12-23T21:50:00.000Z",
+     "seenByGdelt": "2026-12-23T23:15:00.000Z"
+    },
+    {
+     "publisher": "wokv.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.wokv.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/",
+     "published": "2026-12-23T23:37:00.000Z",
+     "seenByGdelt": "2026-12-24T00:30:00.000Z"
+    },
+    {
+     "publisher": "japantoday.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://japantoday.com/category/business/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 4
+  },
+  {
+   "title": "US-China trade truce extended by six months, Bessent says",
+   "url": "https://www.bbc.com/news/articles/cwr55m6j35r9o",
+   "publisher": "bbc.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T23:38:00.000Z",
+   "seenByGdelt": "2026-12-24T00:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   },
+   "variants": [
+    {
+     "publisher": "nikkei.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+     "published": "2026-12-23T22:43:00.000Z",
+     "seenByGdelt": "2026-12-24T01:00:00.000Z"
+    },
+    {
+     "publisher": "digg.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://digg.com/world-business/uhu06cwm",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:15:00.000Z"
+    },
+    {
+     "publisher": "riotimesonline.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.riotimesonline.com/us-china-trade-truce-extended-six-months-brazil-soy/",
+     "published": "2026-12-24T00:19:00.000Z",
+     "seenByGdelt": "2026-12-24T00:45:00.000Z"
+    },
+    {
+     "publisher": "breitbart.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.breitbart.com/economy/2026/12/23/scott-bessent-jameison-greer-announce-six-month-extension-of-china-trade-truce/",
+     "published": "2026-12-23T22:44:00.000Z",
+     "seenByGdelt": "2026-12-23T23:45:00.000Z"
+    },
+    {
+     "publisher": "newser.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.newser.com/story/402207/trade-truce-with-china-extended-for-6-months.html",
+     "published": null,
+     "seenByGdelt": "2026-12-23T23:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 5
+  },
+  {
+   "title": "US and China extend Busan trade pact by 6 months",
+   "url": "https://www.straitstimes.com/world/united-states/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+   "publisher": "straitstimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-24T00:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
    }
   },
   {
@@ -2598,50 +2339,6 @@
    }
   },
   {
-   "title": "US lawmakers urge Trump administration to sell 100 F-16 fighter jets to Ukraine",
-   "url": "https://www.azernews.az/region/269661.html",
-   "publisher": "azernews.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T09:14:00.000Z",
-   "seenByGdelt": "2026-12-22T09:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T10:30:46.867Z",
-   "lastSeenAt": "2026-12-22T10:30:46.867Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "fighter jets"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China rejects US law on export controls",
    "url": "https://www.plenglish.com/news/2026/12/22/china-rejects-us-law-on-export-controls/",
    "publisher": "plenglish.com",
@@ -2829,50 +2526,6 @@
    }
   },
   {
-   "title": "US rejects EU+ Ukraine ceasefire demand",
-   "url": "http://www.russiaherald.com/news/279518462/us-rejects-eu-ukraine-ceasefire-demand-media",
-   "publisher": "russiaherald.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T17:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "US blacklists Pakistani firm over military ties, targets China-linked chip diversion",
    "url": "https://www.tribuneindia.com/news/usa-news/us-blacklists-pakistani-firm-over-military-ties-targets-china-linked-chip-diversion/",
    "publisher": "tribuneindia.com",
@@ -2908,50 +2561,6 @@
       "label": "Security",
       "terms": [
        "military"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Zelensky names new Ukraine envoy to US amid strained ties",
-   "url": "https://article.wn.com/view/2026/12/22/Zelensky_names_new_Ukraine_envoy_to_US_amid_strained_ties/",
-   "publisher": "wn.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T18:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "envoy"
       ]
      }
     ]
@@ -3296,94 +2905,6 @@
    }
   },
   {
-   "title": "Russian strikes kill at least 12 in Ukraine ahead of planned Christmas ceasefire",
-   "url": "https://www.breakingnews.ie/world/russian-strikes-kill-at-least-12-in-ukraine-ahead-of-planned-christmas-ceasefire-1023907982.html",
-   "publisher": "breakingnews.ie",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T08:23:00.000Z",
-   "seenByGdelt": "2026-12-23T09:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say",
-   "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-   "publisher": "euronews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T08:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "China hits back at US over Caribbean visa sanctions - Beijing rejects allegations against nine regional figures, including Jamaican businessman, as 'groundless' | News",
    "url": "https://jamaica-gleaner.com/article/news/20261223/china-hits-back-us-over-caribbean-visa-sanctions-beijing-rejects-allegations",
    "publisher": "jamaica-gleaner.com",
@@ -3428,264 +2949,6 @@
    }
   },
   {
-   "title": "Ukraine: Russian Missile Strikes Before the Christmas Truce—10 Dead • Vivere San Benedetto",
-   "url": "https://www.viveresanbenedetto.it/altrigiornali/7/237548-2026",
-   "publisher": "viveresanbenedetto.it",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T09:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "'Utterly asinine evil': Zelensky slams Russia after Kyiv hit by nearly 30 ballistic missiles hours before Christmas truce",
-   "url": "https://www.moneycontrol.com/world/utterly-asinine-evil-zelensky-slams-russia-after-kyiv-hit-by-nearly-30-ballistic-missiles-hours-before-christmas-truce-article-14110126.html",
-   "publisher": "moneycontrol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T09:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "bgnes.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.bgnes.com/conflicts/russia-fires-nearly-30-ballistic-missiles-at-kyiv-hours-before-christmas-truce",
-     "published": null,
-     "seenByGdelt": "2026-12-23T10:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Deadly Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-war-latest-ceasefire-38005500",
-   "publisher": "mirror.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T09:21:00.000Z",
-   "seenByGdelt": "2026-12-23T09:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "air strikes",
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-   "url": "https://www.wsls.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-   "publisher": "wsls.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T09:28:00.000Z",
-   "seenByGdelt": "2026-12-23T10:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukrainian"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "brandonsun.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.brandonsun.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "published": "2026-12-23T09:29:00.000Z",
-     "seenByGdelt": "2026-12-23T10:30:00.000Z"
-    },
-    {
-     "publisher": "winnipegfreepress.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire",
-     "published": "2026-12-23T09:29:00.000Z",
-     "seenByGdelt": "2026-12-23T10:00:00.000Z"
-    },
-    {
-     "publisher": "whtimes.co.uk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.whtimes.co.uk/news/national/26842092.russian-strikes-kill-civilians-ukrainian-cities-eve-christmas-ceasefire/",
-     "published": "2026-12-23T10:11:00.000Z",
-     "seenByGdelt": "2026-12-23T10:30:00.000Z"
-    },
-    {
-     "publisher": "thetimes-tribune.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.thetimes-tribune.com/2026/12/23/russian-missiles-ukraine-civilians/",
-     "published": "2026-12-23T12:19:00.000Z",
-     "seenByGdelt": "2026-12-23T17:30:00.000Z"
-    },
-    {
-     "publisher": "whdh.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://whdh.com/news/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
-     "published": "2026-12-23T13:12:00.000Z",
-     "seenByGdelt": "2026-12-23T17:00:00.000Z"
-    },
-    {
-     "publisher": "rockymounttelegram.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.rockymounttelegram.com/news/world/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine/article_e9e85b80-3416-51e6-a396-6aaef92bef06.html",
-     "published": "2026-12-23T16:00:00.000Z",
-     "seenByGdelt": "2026-12-23T16:30:00.000Z"
-    },
-    {
-     "publisher": "wdbr.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://wdbr.com/news/030030-an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-16-in-ukraine/",
-     "published": null,
-     "seenByGdelt": "2026-12-23T16:45:00.000Z"
-    },
-    {
-     "publisher": "adn.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.adn.com/nation-world/2026/12/23/hourslong-russian-barrage-on-eve-of-christmas-ceasefire-kills-17-in-ukraine/",
-     "published": null,
-     "seenByGdelt": "2026-12-23T18:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 8
-  },
-  {
    "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
    "url": "https://www.asiaone.com/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-say",
    "publisher": "asiaone.com",
@@ -3711,7 +2974,7 @@
     }
    },
    "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -3763,50 +3026,6 @@
     }
    ],
    "variantsTotal": 4
-  },
-  {
-   "title": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
-   "url": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
-   "publisher": "thenationalnews.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T10:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T10:29:28.557Z",
-   "lastSeenAt": "2026-12-23T10:29:28.557Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "China considers rare earth export ban as US tightens restrictions on chipmaking equipment sales: Report",
@@ -3898,169 +3117,6 @@
    }
   },
   {
-   "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
-   "url": "https://www.aol.com/articles/10-killed-ukraine-hours-christmas-121310000.html",
-   "publisher": "aol.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T12:13:00.000Z",
-   "seenByGdelt": "2026-12-23T18:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "dailyexcelsior.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.dailyexcelsior.com/russia-launches-massive-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
-     "published": null,
-     "seenByGdelt": "2026-12-23T16:30:00.000Z"
-    },
-    {
-     "publisher": "dunyanews.tv",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://dunyanews.tv/en/World/989890-russian-missile-attacks-on-ukraine-kill-at-least-19-people-hours-befo",
-     "published": null,
-     "seenByGdelt": "2026-12-23T19:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Thailand seeks Russia's help tracing 39 Thais reportedly lured into Ukraine war",
-   "url": "https://www.newindianexpress.com/world/2026/Dec/23/thailand-seeks-russias-help-tracing-39-thais-reportedly-lured-into-ukraine-war",
-   "publisher": "newindianexpress.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T12:49:00.000Z",
-   "seenByGdelt": "2026-12-23T17:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "advocate-news.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.advocate-news.com/2026/12/23/thailand-russia-ukraine-war/",
-     "published": "2026-12-23T17:29:00.000Z",
-     "seenByGdelt": "2026-12-23T18:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Russia's assault on Kyiv exposes Putin's genocide and the gap between Trump's promised missiles and battlefield reality - London Business News",
-   "url": "https://londonlovesbusiness.com/russias-assault-on-kyiv-exposes-putins-genocide-and-the-gap-between-trumps-promised-missiles-and-battlefield-reality/",
-   "publisher": "londonlovesbusiness.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T14:16:00.000Z",
-   "seenByGdelt": "2026-12-23T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missiles"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "How the National Ballet of Ukraine Is Pressing On With a Premiere in the Wake of a Russian Drone Strike",
    "url": "https://pointemagazine.com/national-ballet-ukraine-drone-strike/",
    "publisher": "pointemagazine.com",
@@ -4096,50 +3152,6 @@
       "label": "Security",
       "terms": [
        "drone strike"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
-   "url": "https://www.wjcl.com/article/russian-barrage-ukraine-christmas-ceasefire/74781763",
-   "publisher": "wjcl.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T14:29:00.000Z",
-   "seenByGdelt": "2026-12-23T16:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
       ]
      }
     ]
@@ -4458,61 +3470,6 @@
    }
   },
   {
-   "title": "Russia kills at least 19 in Ukraine hours before Christmas ceasefire",
-   "url": "https://www.breakingnews.ie/world/russia-kills-at-least-19-in-ukraine-hours-before-christmas-ceasefire-1484475100.html",
-   "publisher": "breakingnews.ie",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T16:20:00.000Z",
-   "seenByGdelt": "2026-12-23T18:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "wjla.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://wjla.com/news/nation-world/russia-kills-at-least-19-in-ukraine-hours-before-christmas-ceasefire-begins-is-this-conver",
-     "published": "2026-12-23T16:38:00.000Z",
-     "seenByGdelt": "2026-12-23T17:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
    "title": "Russian drones damages building housing Canadian diplomatic staff in Kyiv – Brandon Sun",
    "url": "https://www.brandonsun.com/national/2026/12/23/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv",
    "publisher": "brandonsun.com",
@@ -4781,7 +3738,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "mymotherlode.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://mymotherlode.com/news/world/11412233/russian-biathlon-federation-fails-in-cas-challenge-over-ban-during-war-on-ukraine.html",
+     "published": null,
+     "seenByGdelt": "2026-12-23T23:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -4854,7 +3822,7 @@
     }
    },
    "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -5316,6 +4284,935 @@
    }
   },
   {
+   "title": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire",
+   "url": "https://www.news-gazette.com/news/nation-world/photos-show-the-aftermath-of-deadly-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire/article_493d47af-942d-592f-bcdd-20edd19a2cda.html",
+   "publisher": "news-gazette.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T19:54:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine truce starts after day of massive Russian attacks",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-truce-starts-day-massive-211231285.html",
+   "publisher": "yahoo.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:12:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "arabnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.arabnews.com/world/ukraine-truce-starts-after-day-of-massive-russian-attacks-3017592",
+     "published": "2026-12-23T22:30:00.000Z",
+     "seenByGdelt": "2026-12-23T23:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
+   "url": "https://www.wsls.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+   "publisher": "wsls.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:23:00.000Z",
+   "seenByGdelt": "2026-12-24T00:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "news-gazette.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.news-gazette.com/news/nation-world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for/article_2dce5f00-0dbb-51ba-bcb7-280dcf9d0d57.html",
+     "published": "2026-12-23T21:41:00.000Z",
+     "seenByGdelt": "2026-12-23T23:00:00.000Z"
+    },
+    {
+     "publisher": "foxreno.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://foxreno.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+     "published": "2026-12-23T21:52:00.000Z",
+     "seenByGdelt": "2026-12-23T23:00:00.000Z"
+    },
+    {
+     "publisher": "arabnews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
+     "published": "2026-12-23T22:22:00.000Z",
+     "seenByGdelt": "2026-12-23T23:30:00.000Z"
+    },
+    {
+     "publisher": "wmtw.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.wmtw.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+     "published": null,
+     "seenByGdelt": "2026-12-23T23:45:00.000Z"
+    },
+    {
+     "publisher": "bnnbloomberg.ca",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 5
+  },
+  {
+   "title": "Zelensky says Ukraine seeks to extend ceasefire with Russia beyond January 8, urges Trump to back proposal: Report",
+   "url": "https://www.hindustantimes.com/world-news/zelensky-says-ukraine-seeks-to-extend-ceasefire-with-russia-beyond-january-8-urges-trump-to-back-proposal-report-101798058569495.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:24:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "20 killed as Russia launches over 80 missiles, 200 drones at Ukraine before Christmas ceasefire",
+   "url": "https://www.hindustantimes.com/world-news/20-killed-as-russia-launches-over-80-missiles-200-drones-at-ukraine-before-christmas-ceasefire-101798061512571.html",
+   "publisher": "hindustantimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:44:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US, China extend trade truce until July 10, says Bessent",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent",
+   "publisher": "freemalaysiatoday.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:53:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump, Xi agree to six-month extension of US-China trade deal",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
+   "publisher": "washingtonexaminer.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T21:56:00.000Z",
+   "seenByGdelt": "2026-12-24T00:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "trade deal"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "ASX to rise as tech rally boosts Wall Street; US and China extend trade truce",
+   "url": "https://www.brisbanetimes.com.au/business/markets/asx-to-rise-as-tech-rally-boosts-wall-street-us-and-china-extend-trade-truce-20261224-p61olt.html",
+   "publisher": "brisbanetimes.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T22:21:00.000Z",
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US and China extend trade truce by six months to July 10, 2027",
+   "url": "https://www.thehindubusinessline.com/news/world/us-china-extend-busan-trade-agreement-by-six-months-to-july-10/article71850524.ece",
+   "publisher": "thehindubusinessline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T22:50:00.000Z",
+   "seenByGdelt": "2026-12-23T23:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "econotimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://econotimes.com/U-S-and-China-Extend-Trade-Truce-by-Six-Months-to-July-10-2027-1789411",
+     "published": "2026-12-23T23:25:00.000Z",
+     "seenByGdelt": "2026-12-24T00:00:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+   "url": "https://www.militarytimes.com/industry/techwatch/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+   "publisher": "militarytimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T22:54:00.000Z",
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US says China trade truce extended until July 10",
+   "url": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10",
+   "publisher": "koreatimes.co.kr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T22:57:00.000Z",
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "channelnewsasia.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russian missile strikes kill civilians in three Ukrainian cities",
+   "url": "http://www.britainnews.net/news/279521123/russian-missile-strikes-kill-civilians-in-three-ukrainian-cities",
+   "publisher": "britainnews.net",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia-Ukraine war news today: Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine, some in Kyiv",
+   "url": "https://abc7.com/post/russia-ukraine-war-news-today-hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-kyiv/20191645/",
+   "publisher": "abc7.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia",
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "ironmountaindailynews.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.ironmountaindailynews.com/news/2026/12/an-hourslong-russian-barrage-kills-17-in-ukraine/",
+     "published": null,
+     "seenByGdelt": "2026-12-24T00:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "url": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+   "publisher": "channelnewsasia.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "diplomacy",
+      "label": "Diplomacy",
+      "terms": [
+       "pact"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Moscow starts Christmas truce along entire Ukrainian conflict frontline: defense ministry",
+   "url": "http://www.bignewsnetwork.com/news/279521539/moscow-starts-christmas-truce-along-entire-ukrainian-conflict-frontline-defense-ministry",
+   "publisher": "bignewsnetwork.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "institution",
+     "terms": [
+      "Moscow"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "defense ministry",
+       "frontline",
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia rains missiles on Ukraine ahead of 'Christmas ceasefire' – Channel 4 News",
+   "url": "https://www.channel4.com/news/russia-rains-missiles-on-ukraine-ahead-of-christmas-ceasefire",
+   "publisher": "channel4.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-23T23:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire",
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "IAEA head satisfied with diesel supplies at Ukraine's Russian-held Zaporizhzhia nuclear plant",
+   "url": "https://ksevradio.com/iaea-head-satisfied-with-diesel-supplies-at-ukraines-russian-held-zaporizhzhia-nuclear-plant/",
+   "publisher": "ksevradio.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T23:37:00.000Z",
+   "seenByGdelt": "2026-12-24T00:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "nuclear"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US, China to extend trade truce by 6 months, Bessent says",
+   "url": "https://www.businesstimes.com.sg/international/global/us-china-extend-trade-truce-6-months-bessent-says",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-24T00:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine-Russia: Christmas truce in effect. Phone call between Pope Leo XIV and Zelensky: \"May this be the beginning of de-escalation\" • Vivere San Benedetto notizie per la città e il territorio",
+   "url": "https://www.viveresanbenedetto.it/altrigiornali/7/238275-2026",
+   "publisher": "viveresanbenedetto.it",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-24T00:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "New military advisers appointed - Taipei Times",
    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
    "publisher": "taipeitimes.com",
@@ -5691,43 +5588,6 @@
       "label": "Sanctions and trade",
       "terms": [
        "semiconductor"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "The Chinese Embassy in Sierra Leone Holds a Year-End Media Reception",
-   "url": "https://sl.china-embassy.gov.cn/eng/xwdt/202612/t20261224_12085415.htm",
-   "publisher": "china-embassy.gov.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-23T17:45:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "Chinese"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 3,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "diplomacy",
-      "label": "Diplomacy",
-      "terms": [
-       "embassy"
       ]
      }
     ]
@@ -6577,6 +6437,105 @@
    }
   },
   {
+   "title": "Taiwan's AI Export Boom Lifts 2026 Growth to 13.5%",
+   "url": "https://www.riotimesonline.com/taiwan-ai-export-boom-latin-america-allies-2026/",
+   "publisher": "riotimesonline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T22:34:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "The US$75 billion crypto ETF boom risks a trail of 'Zombie' funds",
+   "url": "https://www.businesstimes.com.sg/international/us75-billion-crypto-etf-boom-risks-trail-zombie-funds",
+   "publisher": "businesstimes.com.sg",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-24T00:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "ETF"
+    ]
+   }
+  },
+  {
+   "title": "Brazil Oil Firm Prio Pays US$204M Dividend",
+   "url": "https://www.riotimesonline.com/prio-r1-15-billion-dividend-buyback-december-2026/",
+   "publisher": "riotimesonline.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-23T23:07:00.000Z",
+   "seenByGdelt": "2026-12-24T00:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "incidental"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "financial-product",
+    "terms": [
+     "dividend"
+    ]
+   }
+  },
+  {
    "title": "Most U.S. Crypto ETFs Are Projected to Earn Under $300,000 in Annual Fees",
    "url": "https://econotimes.com/Most-U-S-Crypto-ETFs-Are-Projected-to-Earn-Under-300-000-in-Annual-Fees-1789364",
    "publisher": "econotimes.com",
@@ -7104,6 +7063,42 @@
    }
   },
   {
+   "title": "How this Manitoban singer became a huge pop star in China",
+   "url": "https://www.cbc.ca/arts/q/how-this-manitoban-singer-became-a-huge-pop-star-in-china-9.7471458",
+   "publisher": "cbc.ca",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-22T16:55:00.000Z",
+   "seenByGdelt": "2026-12-23T23:00:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-24T01:35:24.972Z",
+   "lastSeenAt": "2026-12-24T01:35:24.972Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "singer"
+    ]
+   }
+  },
+  {
    "title": "Snowstorm disrupts travel in the US, leaving thousands of passengers stranded",
    "url": "https://albeu.com/english/snowstorm-disrupts-travel-in-the-us-leaving-thousands-of-passengers-stranded/1150761/",
    "publisher": "albeu.com",
@@ -7425,41 +7420,6 @@
    }
   },
   {
-   "title": "US Stock Market today: Reasons behind S&P 500, Nasdaq, Dow Jones' major gains in Christmas week",
-   "url": "https://economictimes.indiatimes.com/world/business/us-stock-market-today-reasons-behind-sp-500-nasdaq-dow-jones-major-gains-in-christmas-week/articleshow/136935837.cms",
-   "publisher": "indiatimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-22T00:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "stock market today"
-    ]
-   }
-  },
-  {
    "title": "OUE unit bids to acquire China Merchants' 50% stake in Shenzhen hospital",
    "url": "https://www.businesstimes.com.sg/companies-markets/oue-unit-bids-acquire-china-merchants-50-stake-shenzhen-hospital",
    "publisher": "businesstimes.com.sg",
@@ -7563,77 +7523,6 @@
     "group": "local",
     "terms": [
      "robbery"
-    ]
-   }
-  },
-  {
-   "title": "An Italian arrested for sabotage in Europe: he allegedly coordinated fires on behalf of the Russian secret services",
-   "url": "https://www.thevermilion.com/an-italian-arrested-for-sabotage-in-europe-he-allegedly-coordinated-fires-on-behalf-of-the-russian-secret-services/article_24168/",
-   "publisher": "thevermilion.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T22:47:00.000Z",
-   "seenByGdelt": "2026-12-22T00:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "incidental"
-    }
-   },
-   "firstSeenAt": "2026-12-22T02:44:57.313Z",
-   "lastSeenAt": "2026-12-22T02:44:57.313Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "arrested for"
-    ]
-   }
-  },
-  {
-   "title": "Fidelity Bank Ghana Lists After US$138M IPO",
-   "url": "https://www.riotimesonline.com/fidelity-bank-ghana-lists-on-ghana-stock-exchange/",
-   "publisher": "riotimesonline.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-21T19:31:00.000Z",
-   "seenByGdelt": "2026-12-21T21:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-21T21:10:27.148Z",
-   "lastSeenAt": "2026-12-21T21:10:27.148Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "financial-product",
-    "terms": [
-     "IPO"
     ]
    }
   }
