@@ -3,16 +3,16 @@
   "source": "GDELT DOC 2.0 API",
   "sourceUrl": "https://www.gdeltproject.org/",
   "timespan": "7d",
-  "checkedAt": "2026-12-24T22:59:37.105Z",
-  "lastSuccessAt": "2026-12-23T06:09:19.482Z",
+  "checkedAt": "2026-12-25T06:10:33.726Z",
+  "lastSuccessAt": "2026-12-25T06:12:21.878Z",
   "countries": {
     "USA": {
       "query": "(\"United States\" OR \"White House\" OR Pentagon OR \"State Department\" OR \"Treasury Department\" OR \"U.S. Senate\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "GDELT is rate limiting requests.",
       "fetchedAt": "2026-12-23T06:08:05.336Z",
-      "checkedAt": "2026-12-24T23:01:56.867Z",
+      "checkedAt": "2026-12-25T06:13:57.394Z",
       "articles": [
         {
           "title": "Sonoma Water Applauds Congressional Passage of $63 Million in Federal Water Infrastructure Authorizations",
@@ -178,161 +178,169 @@
     },
     "CHN": {
       "query": "(China OR Beijing OR \"Chinese government\" OR \"Xi Jinping\" OR PLA OR \"South China Sea\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-22T00:46:52.449Z",
-      "checkedAt": "2026-12-24T23:00:43.677Z",
+      "error": null,
+      "fetchedAt": "2026-12-25T06:12:01.157Z",
+      "checkedAt": "2026-12-25T06:12:01.157Z",
       "articles": [
         {
-          "title": "U . S . stock markets kick off new week with moderate gains",
-          "url": "http://www.dallassun.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-          "domain": "dallassun.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
-          "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
-          "domain": "wealthdaily.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Congress moves to close loopholes allowing advanced US chips to reach China",
-          "url": "https://mynews4.com/news/connect-to-congress/congress-moves-to-close-loopholes-allowing-advanced-us-chips-to-reach-china",
-          "domain": "mynews4.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
-          "url": "https://www.wkyufm.org/news/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
-          "domain": "wkyufm.org",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-          "url": "https://www.timminspress.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-          "domain": "timminspress.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "Canada"
-        },
-        {
-          "title": "CHARLEBOIS : Ten biggest Canadian food stories of 2026",
-          "url": "https://edmontonsun.com/opinion/columnists/ten-biggest-food-stories-2026/",
-          "domain": "edmontonsun.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "Canada"
-        },
-        {
-          "title": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
-          "url": "https://abc7.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
-          "domain": "abc7.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Greenland PM says plan made in case he was seized by US – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/21/greenlands-pm-says-plan-made-in-case-he-was-seized-by-us-2/",
-          "domain": "ghanamma.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "Ghana"
-        },
-        {
-          "title": "Shenzhen Airlines offers cheap Europe fares with strict rules | Gloucester Advocate",
-          "url": "https://www.gloucesteradvocate.com.au/story/9412757/shenzhen-airlines-offers-cheap-europe-fares-with-strict-rules/",
-          "domain": "gloucesteradvocate.com.au",
-          "seendate": "20261221T233000Z",
+          "title": "US and China announce six - month trade truce extension",
+          "url": "https://www.centralwesterndaily.com.au/story/9414038/us-and-china-announce-six-month-trade-truce-extension/",
+          "domain": "centralwesterndaily.com.au",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "Australia"
         },
         {
-          "title": "ECC Approves Sugar Export , Procurement to Support Growers",
-          "url": "https://arynews.tv/ecc-approves-measures-to-ensure-fair-and-timely-payments-to-sugarcane-growers",
-          "domain": "arynews.tv",
-          "seendate": "20261221T233000Z",
+          "title": "US and China agree to extend their trade truce for 6 months",
+          "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html",
+          "domain": "jdnews.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
+          "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+          "domain": "tomshardware.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "China urges US to uphold stable economic , trade ties",
+          "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+          "domain": "pakistantoday.com.pk",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "Pakistan"
         },
         {
-          "title": "AbbVie bets on biweekly weight - loss shot in $2 . 2 billion China deal",
-          "url": "http://www.dallassun.com/news/279517114/abbvie-bets-on-biweekly-weight-loss-shot-in-usd2-2-billion-china-deal",
-          "domain": "dallassun.com",
-          "seendate": "20261221T233000Z",
+          "title": "India steel consumption rises 8 . 5 % in November , exports plunge 59 . 5 %",
+          "url": "http://www.indiagazette.com/news/279523068/india-steel-consumption-rises-85-in-november-exports-plunge-595",
+          "domain": "indiagazette.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "India"
+        },
+        {
+          "title": "Xpeng shares jump 13 . 23 % in Hong Kong after report of Turing chip unit spin - off",
+          "url": "https://carnewschina.com/2026/12/24/xpeng-shares-jump-13-23-in-hong-kong-after-report-of-turing-chip-unit-spin-off/",
+          "domain": "carnewschina.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
+          "title": "Pentagon bans US military from buying Bambu Lab , Creality , and Elegoo 3D printers bars military purchases of popular Chinese brands with no expiration date , no general waiver",
+          "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+          "domain": "tomshardware.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Senior Google DeepMind Researcher Resigns , Warns of AI Chernobyl as Industry Exits Mount – NaturalNews . com",
-          "url": "https://www.naturalnews.com/2026-12-21-google-deepmind-researcher-resigns-warns-ai-chernobyl.html",
-          "domain": "naturalnews.com",
-          "seendate": "20261221T233000Z",
+          "title": "Samsung and SK hynix show two routes beyond today DRAM limitations at IEDM 2026 16 stacked cells from one , a capacitor - less cell from the other",
+          "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+          "domain": "tomshardware.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Trump says DNI submitted election fraud , foreign election interference report",
-          "url": "https://mynews4.com/news/nation-world/trump-says-dni-submitted-election-fraud-foreign-election-interference-report-jay-clayton-midterms-dhs-ice-markwayne-mullin-rrt",
-          "domain": "mynews4.com",
-          "seendate": "20261221T233000Z",
+          "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Sports Radio 800 KXIC",
+          "url": "https://kxic.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+          "domain": "kxic.iheart.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "CTPAT Participants Must Assess Supply Chain Security Risks",
-          "url": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
-          "domain": "natlawreview.com",
-          "seendate": "20261221T233000Z",
+          "title": "Local Polls in April , Provincial in November – December : Coalition Friction Deepens",
+          "url": "https://www.reviewnepal.com/local-polls-in-april-provincial-in-november-december-coalition-friction-deepens/",
+          "domain": "reviewnepal.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "Nepal"
+        },
+        {
+          "title": "Singapore to Sue Megaspeed Over Chip Smuggling",
+          "url": "https://powertalk967.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+          "domain": "powertalk967.iheart.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "Stock market news : U . S . stocks roll to another gain",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-          "domain": "bnnbloomberg.ca",
-          "seendate": "20261221T233000Z",
+          "title": "Shehbaz urges political unity on national development agenda",
+          "url": "https://www.pakistantoday.com.pk/2026/12/24/shehbaz-urges-political-unity-on-national-development-agenda",
+          "domain": "pakistantoday.com.pk",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "Pakistan"
+        },
+        {
+          "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+          "domain": "tomshardware.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "KINSELLA : Carney government mistake could make next Terminator sequel",
+          "url": "https://edmontonsun.com/opinion/columnists/carney-mistake-could-make-terminator-sequel/",
+          "domain": "edmontonsun.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "Canada"
         },
         {
-          "title": "Congress Passes AI Chip Export Restrictions | NewsTalk WMEQ",
-          "url": "https://wmeq.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-          "domain": "wmeq.iheart.com",
-          "seendate": "20261221T233000Z",
+          "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+          "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+          "domain": "kxic.iheart.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         },
         {
-          "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent-22/",
-          "domain": "ghanamma.com",
-          "seendate": "20261221T233000Z",
+          "title": "Bangladesh suspends Indian cargo trains amid border security",
+          "url": "https://www.pakistantoday.com.pk/2026/12/24/bangladesh-suspends-indian-cargo-trains-amid-border-security-fears",
+          "domain": "pakistantoday.com.pk",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "Pakistan"
+        },
+        {
+          "title": "Information Warfare : Chronology of Computer History Part A",
+          "url": "http://www.strategypage.com/htmw/htiw/articles/20261224112030.aspx",
+          "domain": "strategypage.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "China"
+        },
+        {
+          "title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
+          "url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
+          "domain": "express.co.uk",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United Kingdom"
+        },
+        {
+          "title": "Christmas outfits lose appeal as Kumasi tailors turn to sewing school uniforms",
+          "url": "https://www.myjoyonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms/",
+          "domain": "myjoyonline.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "Ghana"
         },
         {
-          "title": "SpaceX Starship test again aims for a double catch back at the pad",
-          "url": "https://www.republicanherald.com/2026/12/21/spacex-launch-double-catch/",
-          "domain": "republicanherald.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "NDAA impasse creates new setback in race to rebuild weapons stockpiles",
-          "url": "https://newschannel9.com/news/connect-to-congress/ndaa-impasse-creates-new-setback-in-race-to-rebuild-weapons-stockpiles-pentagon-defense-contractors-authorizations-iran-war",
-          "domain": "newschannel9.com",
-          "seendate": "20261221T233000Z",
+          "title": "Singapore to Sue Megaspeed Over Chip Smuggling | Newsradio WTAM 1100",
+          "url": "https://wtam.iheart.com/content/2026-12-24-singapore-to-sue-megaspeed-over-chip-smuggling/",
+          "domain": "wtam.iheart.com",
+          "seendate": "20261224T164500Z",
           "language": "English",
           "sourcecountry": "United States"
         }
@@ -344,7 +352,7 @@
       "attempted": false,
       "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
       "fetchedAt": "2026-12-23T06:09:19.482Z",
-      "checkedAt": "2026-12-24T23:01:56.867Z",
+      "checkedAt": "2026-12-25T06:15:36.043Z",
       "articles": [
         {
           "title": "Ukraine experience may be repeated in Armenia : Vahe Gasparyan",
@@ -511,10 +519,10 @@
     "UKR": {
       "query": "(Ukraine OR Kyiv OR Kiev OR \"Ukrainian government\" OR \"Ukrainian forces\")",
       "status": "error",
-      "attempted": false,
-      "error": "Not attempted this run: GDELT kept refusing or timing out (2 countries in a row), so the remaining requests were skipped to avoid making it worse.",
+      "attempted": true,
+      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
       "fetchedAt": "2026-12-23T06:08:28.619Z",
-      "checkedAt": "2026-12-24T23:01:56.867Z",
+      "checkedAt": "2026-12-25T06:15:36.043Z",
       "articles": [
         {
           "title": "Ukraine experience may be repeated in Armenia : Vahe Gasparyan",
@@ -680,12 +688,100 @@
     },
     "TWN": {
       "query": "(Taiwan OR Taipei OR \"Taiwan Strait\" OR \"Taiwanese government\")",
-      "status": "error",
+      "status": "ok",
       "attempted": true,
-      "error": "Network error: UND_ERR_CONNECT_TIMEOUT",
-      "fetchedAt": "2026-12-22T23:12:38.604Z",
-      "checkedAt": "2026-12-24T23:01:56.867Z",
+      "error": null,
+      "fetchedAt": "2026-12-25T06:12:21.878Z",
+      "checkedAt": "2026-12-25T06:12:21.878Z",
       "articles": [
+        {
+          "title": "Digital tourism push , Gen Z travellers and domestic demand to drive India tourism growth in 2027",
+          "url": "http://www.calcuttanews.net/news/279523039/digital-tourism-push-gen-z-travellers-and-domestic-demand-to-drive-india-tourism-growth-in-2027",
+          "domain": "calcuttanews.net",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "India"
+        },
+        {
+          "title": "Markets slide nearly 1 % as IT , FMCG stocks lead sell - off ; Sensex falls 780 points",
+          "url": "http://www.milwaukeesun.com/news/279522505/markets-slide-nearly-1-as-it-fmcg-stocks-lead-sell-off-sensex-falls-780-points",
+          "domain": "milwaukeesun.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
+          "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
+          "domain": "ktvo.com",
+          "seendate": "20261224T164500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "A Warning for Jensen Huang and TSMC | Watching America",
+          "url": "https://watchingamerica.com/2026/12/24/a-warning-for-jensen-huang-and-tsmc/",
+          "domain": "watchingamerica.com",
+          "seendate": "20261224T160000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
+          "url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+          "domain": "philippinetimes.com",
+          "seendate": "20261224T011500Z",
+          "language": "English",
+          "sourcecountry": "Philippines"
+        },
+        {
+          "title": "Antengene Triggers the Full USD 20 Million Near - Term Milestone Payments Under the Global License Agreement with UCB for ATG - 201",
+          "url": "http://www.philippinetimes.com/news/279521709/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201",
+          "domain": "philippinetimes.com",
+          "seendate": "20261224T011500Z",
+          "language": "English",
+          "sourcecountry": "Philippines"
+        },
+        {
+          "title": "S & T professor startup earns national recognition – News & Events",
+          "url": "https://news.mst.edu/university-news/st-professors-startup-earns-national-recognition/",
+          "domain": "news.mst.edu",
+          "seendate": "20261223T211500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+          "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
+          "domain": "dailycaller.com",
+          "seendate": "20261223T211500Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+          "url": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+          "domain": "iraqsun.com",
+          "seendate": "20261223T211500Z",
+          "language": "English",
+          "sourcecountry": "Iraq"
+        },
+        {
+          "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+          "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+          "domain": "sandiegouniontribune.com",
+          "seendate": "20261223T143000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "title": "Indian Gogglebox in Works , Bigg Bos to Expand at Banijay Asia",
+          "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
+          "domain": "variety.com",
+          "seendate": "20261223T143000Z",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
         {
           "title": "Kim Jong Un calls for more nuclear forces in 2027",
           "url": "https://www.wmtw.com/article/kim-jong-un-nuclear-forces-2027-north-korea/74765213",
@@ -755,94 +851,6 @@
           "url": "https://www.eurasiareview.com/22122026-assaults-on-tibetan-activists-at-g20-raise-concerns-over-chinas-global-reach/",
           "domain": "eurasiareview.com",
           "seendate": "20261222T040000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Asian tech stocks may decline as AI rally wavers",
-          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
-          "domain": "businesstimes.com.sg",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "Singapore"
-        },
-        {
-          "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
-          "url": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
-          "domain": "myanmarnews.net",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "Myanmar"
-        },
-        {
-          "title": "U . S . stock markets kick off new week with moderate gains",
-          "url": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-          "domain": "philippinetimes.com",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "Philippines"
-        },
-        {
-          "title": "Gray County Commission Accepts Donation to Renovate Clyde Carruth Pavillion Bathrooms",
-          "url": "http://www.thepampanews.com/stories/gray-county-commission-accepts-donation-to-renovate-clyde-carruth-pavillion-bathrooms,188584",
-          "domain": "thepampanews.com",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "China Ships 505 Kilograms of Gallium to a U . S . Market That Needs 20 Tons",
-          "url": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
-          "domain": "oilprice.com",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Asian Tiger fragile growth spike - The HinduBusinessLine",
-          "url": "https://www.thehindubusinessline.com/opinion/asian-tigers-fragile-growth-spike/article71842148.ece",
-          "domain": "thehindubusinessline.com",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "India"
-        },
-        {
-          "title": "Jetway Information Reports 37 . 83 % Growth in Operating Profit for the First Three Quarters of 2026 and 12 . 66 % Revenue Growth Through October , Accelerating Global Edge AI Expansion",
-          "url": "https://www.prnewswire.com/news-releases/jetway-information-reports-37-83-growth-in-operating-profit-for-the-first-three-quarters-of-2026-and-12-66-revenue-growth-through-october-accelerating-global-edge-ai-expansion-302973210.html",
-          "domain": "prnewswire.com",
-          "seendate": "20261222T011500Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "AbbVie bets on biweekly weight - loss shot in $2 . 2 billion China deal",
-          "url": "http://www.dallassun.com/news/279517114/abbvie-bets-on-biweekly-weight-loss-shot-in-usd2-2-billion-china-deal",
-          "domain": "dallassun.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "Highfield comeback at ILCA Asian & Open Champs , Pattaya",
-          "url": "https://www.livesaildie.com/highfield-fights-back-from-capsize-in-ilca-asian-championship-finale",
-          "domain": "livesaildie.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "Australia"
-        },
-        {
-          "title": "Trump imposes 100 % tariff on US anthracite coal imports",
-          "url": "https://wiky.com/2026/12/21/trump-imposes-100-tariff-on-us-anthracite-coal-imports/",
-          "domain": "wiky.com",
-          "seendate": "20261221T233000Z",
-          "language": "English",
-          "sourcecountry": "United States"
-        },
-        {
-          "title": "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony",
-          "url": "https://maritime-executive.com/article/new-symril-line-roro-heavily-damaged-by-fire-days-after-naming-ceremony",
-          "domain": "maritime-executive.com",
-          "seendate": "20261221T233000Z",
           "language": "English",
           "sourcecountry": "United States"
         }
