@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-25T01:28:37.277Z",
- "lastSuccessAt": "2026-12-25T01:28:37.277Z",
- "checkedAt": "2026-12-25T01:28:37.277Z",
+ "generatedAt": "2026-12-25T10:51:20.092Z",
+ "lastSuccessAt": "2026-12-25T10:51:20.092Z",
+ "checkedAt": "2026-12-25T10:51:20.092Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 161,
-   "lastSuccessAt": "2026-12-25T01:28:16.293Z",
-   "checkedAt": "2026-12-25T01:28:16.293Z",
+   "items": 155,
+   "lastSuccessAt": "2026-12-25T10:50:59.571Z",
+   "checkedAt": "2026-12-25T10:50:59.571Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 161,
+  "read": 155,
   "noSource": 0,
   "noTime": 0,
-  "outsideWindow": 1,
+  "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 9,
+  "offTopic": 8,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-25T01:28:37.277Z",
+   "generatedAt": "2026-12-25T10:51:20.092Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-22T01:28:37.277Z",
-    "to": "2026-12-25T01:28:37.277Z"
+    "from": "2026-12-22T10:51:20.092Z",
+    "to": "2026-12-25T10:51:20.092Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 54,
+   "reportsFound": 50,
    "overview": {
     "kind": "fact",
-    "text": "54 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 02:11 UTC to 2026-12-25 00:30 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 8, sanctions and trade 6, economic policy 2.",
+    "text": "50 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 18:45 UTC to 2026-12-25 00:30 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): security 8, sanctions and trade 7, diplomacy 5, economic policy 2.",
     "evidence": [
      1,
      2,
@@ -55,10 +55,10 @@
      8,
      9,
      10,
-     11,
      12,
      13,
-     15
+     14,
+     18
     ]
    },
    "developments": [
@@ -178,26 +178,10 @@
       6,
       7,
       9,
-      10,
-      11,
-      12
+      14,
+      18
      ],
-     "text": "9 of the 12 listed reports use security wording (truce, ceasefire, military, invasion) [1][2][3][6][7][9][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:diplomacy",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      6,
-      7,
-      8,
-      10,
-      11,
-      12
-     ],
-     "text": "8 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, summit) [1][2][6][7][8][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use security wording (truce, ceasefire, military, invasion) [1][2][3][6][7][9][14][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -207,19 +191,32 @@
       3,
       8,
       9,
-      13,
-      15
+      10,
+      12,
+      13
      ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (tariff, tariffs, sanctions, export controls) [1][3][8][9][13][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "7 of the 12 listed reports use sanctions and trade wording (tariff, tariffs, sanctions, export controls) [1][3][8][9][10][12][13]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      6,
+      7,
+      8
+     ],
+     "text": "5 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, summit) [1][2][6][7][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
      "kind": "analysis",
      "evidence": [
-      13,
-      15
+      10,
+      12
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (oil price, economy) [13][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use economic policy wording (oil price, economy) [10][12]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -227,9 +224,12 @@
      "evidence": [
       1,
       2,
-      3
+      3,
+      13,
+      14,
+      18
      ],
-     "text": "3 listed reports with topic keywords also name China, Russia and Ukraine [1][2][3]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name China, Russia, Ukraine and Taiwan [1][2][3][13][14][18]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -238,10 +238,14 @@
       3,
       4,
       5,
-      13,
-      14
+      10,
+      11,
+      14,
+      15,
+      16,
+      17
      ],
-     "text": "2 listed headlines were carried by more than one outlet [3][13]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [3][10][14]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -337,36 +341,6 @@
     },
     {
      "n": 10,
-     "title": "US Embassy Suspends Routine Services In Cuba Amid Fears Of A Military Escalation",
-     "publisher": "outlookindia.com",
-     "url": "https://www.outlookindia.com/international/us-embassy-havana-closure-trump-cuba-military-plans",
-     "time": "2026-12-22T09:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
-     "title": "South Korea, US to resume nuclear submarine talks after summit, Seoul official says",
-     "publisher": "whbl.com",
-     "url": "https://whbl.com/2026/12/22/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says/",
-     "time": "2026-12-22T08:16:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
-     "title": "US Embassy in Havana to suspend routine consular services amid reports of possible military operations in Cuba",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-havana-to-suspend-routine-consular-services-amid-reports-of-possible-military-operations-in-cuba-101797905044025.html",
-     "time": "2026-12-22T02:11:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 13,
      "title": "Tokyo stocks end lower on concerns over U.S. chip export controls, oil price rise",
      "publisher": "bignewsnetwork.com",
      "url": "http://www.bignewsnetwork.com/news/279520310/tokyo-stocks-end-lower-on-concerns-over-us-chip-export-controls-oil-price-rise",
@@ -376,17 +350,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 11,
      "title": "Tokyo stocks end lower on concerns over U.S. chip export controls, oil price rise",
      "publisher": "english.news.cn",
      "url": "https://english.news.cn/20261223/03e0c1770e4c4438b46da11de2b5c10f/c.html",
      "time": "2026-12-23T10:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "state",
-     "duplicateOf": 13
+     "duplicateOf": 10
     },
     {
-     "n": 15,
+     "n": 12,
      "title": "Report finds U.S. auto tariffs had $103 billion impact on economy over two years",
      "publisher": "wwmt.com",
      "url": "https://wwmt.com/news/state/report-finds-us-auto-tariffs-103-billion-impact-economy-two-years-politics-michigan",
@@ -394,26 +368,86 @@
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "US listing not a sanction: MOEA - Taipei Times",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870043",
+     "time": "2026-12-24T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 14,
+     "title": "US, China agree to extend trade truce, despite tensions",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061",
+     "time": "2026-12-24T17:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 15,
+     "title": "US, China agree to extend trade truce, despite tensions",
+     "publisher": "bdnews24.com",
+     "url": "https://bdnews24.com/business/222d7m9exm",
+     "time": "2026-12-24T08:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 14
+    },
+    {
+     "n": 16,
+     "title": "US, China agree to extend trade truce, despite tensions",
+     "publisher": "morningstar.com",
+     "url": "https://www.morningstar.com/news/marketwatch/20261224103/us-and-china-extend-trade-truce-by-six-months-as-tensions-mount-over-chip-export-bill",
+     "time": "2026-12-24T08:03:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 14
+    },
+    {
+     "n": 17,
+     "title": "US, China agree to extend trade truce, despite tensions",
+     "publisher": "staradvertiser.com",
+     "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/u-s-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+     "time": "2026-12-24T10:00:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 14
+    },
+    {
+     "n": 18,
+     "title": "US-China trade truce drives Santa stock market rally higher; Imperial Brands 'minded to recommend' £30bn takeover offer – business live | Business",
+     "publisher": "theguardian.com",
+     "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+     "time": "2026-12-24T08:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "7 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-25T01:28:37.277Z",
+   "generatedAt": "2026-12-25T10:51:20.092Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-22T01:28:37.277Z",
-    "to": "2026-12-25T01:28:37.277Z"
+    "from": "2026-12-22T10:51:20.092Z",
+    "to": "2026-12-25T10:51:20.092Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 47,
    "overview": {
     "kind": "fact",
-    "text": "47 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 17:00 UTC to 2026-12-25 00:13 UTC and come from 17 outlets. Reports with topic keywords (a report can have several): security 11, sanctions and trade 5, diplomacy 1.",
+    "text": "47 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 17:00 UTC to 2026-12-25 09:45 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): security 12, sanctions and trade 4, diplomacy 1.",
     "evidence": [
      1,
      2,
@@ -426,7 +460,7 @@
      14,
      15,
      16,
-     18
+     17
     ]
    },
    "developments": [
@@ -553,10 +587,11 @@
       12,
       13,
       14,
+      15,
       16,
-      18
+      17
      ],
-     "text": "11 of the 12 listed reports use security wording (truce, nuclear) [1][2][5][6][7][11][12][13][14][16][18]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (truce, nuclear, military) [1][2][5][6][7][11][12][13][14][15][16][17]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -565,10 +600,9 @@
       1,
       2,
       5,
-      6,
-      15
+      6
      ],
-     "text": "5 of the 12 listed reports use sanctions and trade wording (tariff, trade war, rare earths, rare earth) [1][2][5][6][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (tariff, trade war, rare earths) [1][2][5][6]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -583,9 +617,9 @@
       14,
       15,
       16,
-      18
+      17
      ],
-     "text": "10 listed reports with topic keywords also name the United States [1][2][7][11][12][13][14][15][16][18]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States [1][2][7][11][12][13][14][15][16][17]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -597,11 +631,9 @@
       7,
       8,
       9,
-      10,
-      16,
-      17
+      10
      ],
-     "text": "3 listed headlines were carried by more than one outlet [2][7][16]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [2][7]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -717,71 +749,61 @@
     },
     {
      "n": 12,
-     "title": "US, China in trade truce as AI chip access restricted",
-     "publisher": "dailyadvertiser.com.au",
-     "url": "https://www.dailyadvertiser.com.au/story/9414038/us-china-in-trade-truce-as-ai-chip-access-restricted/",
-     "time": "2026-12-25T00:13:00.000Z",
-     "timeBasis": "published",
+     "title": "'Cease threats of force': China warns US over Trump's Cuba military remarks",
+     "publisher": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/cease-threats-of-force-china-warns-us-over-trump-s-cuba-military-remarks-article-14111369.html",
+     "time": "2026-12-25T09:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "US and China extend trade truce by 6 months as Trump plans new chip export restrictions",
-     "publisher": "abc7chicago.com",
-     "url": "https://abc7chicago.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/",
-     "time": "2026-12-24T23:45:00.000Z",
+     "title": "US-China trade truce lifts global stocks",
+     "publisher": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2647294/us-china-trade-truce-lifts-global-stocks",
+     "time": "2026-12-25T08:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 14,
-     "title": "International Business: US and China decide to extend trade truce for six more months",
-     "publisher": "gdnonline.com",
-     "url": "https://www.gdnonline.com/Details/1416828",
-     "time": "2026-12-24T23:15:00.000Z",
+     "title": "U.S.-China Trade Truce Extended Through July 10, 2027 - Windermere Sun-For Healthier/Happier/More Sustainable Living",
+     "publisher": "windermeresun.com",
+     "url": "https://www.windermeresun.com/2026/12/24/u-s-china-trade-truce-extended-through-july-10-2027/",
+     "time": "2026-12-25T08:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 15,
-     "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
-     "publisher": "fool.com",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/",
-     "time": "2026-12-24T21:58:00.000Z",
+     "title": "US-China trade truce extended to July 2027",
+     "publisher": "newdelhitimes.com",
+     "url": "https://www.newdelhitimes.com/us-china-extend-trade-truce-july-2027/",
+     "time": "2026-12-25T07:59:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 16,
-     "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
-     "publisher": "therocket951.com",
-     "url": "https://www.therocket951.com/archives/15901",
-     "time": "2026-12-24T19:02:00.000Z",
+     "title": "US and China agree to extend trade truce for 6 months",
+     "publisher": "decaturdaily.com",
+     "url": "https://www.decaturdaily.com/news/other_news/international/us-and-china-agree-to-extend-trade-truce-for-6-months/article_f81077b6-71eb-4a40-938b-d80145db74b5.html",
+     "time": "2026-12-25T06:00:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 17,
-     "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law",
-     "publisher": "kurv.com",
-     "url": "https://www.kurv.com/us-china-extend-trade-truce-but-trump-says-hell-let-controls-on-computer-chip-exports-become-law/",
-     "time": "2026-12-25T00:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 16
-    },
-    {
-     "n": 18,
-     "title": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension",
-     "publisher": "webindia123.com",
-     "url": "https://news.webindia123.com/news/Articles/Business/20261224/4537312.html",
-     "time": "2026-12-24T17:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "US, China in trade truce as AI chip access restricted",
+     "publisher": "dailyadvertiser.com.au",
+     "url": "https://www.dailyadvertiser.com.au/story/9414038/us-china-in-trade-truce-as-ai-chip-access-restricted/",
+     "time": "2026-12-25T00:13:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
@@ -792,18 +814,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-25T01:28:37.277Z",
+   "generatedAt": "2026-12-25T10:51:20.092Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-22T01:28:37.277Z",
-    "to": "2026-12-25T01:28:37.277Z"
+    "from": "2026-12-22T10:51:20.092Z",
+    "to": "2026-12-25T10:51:20.092Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 41,
+   "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "41 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 07:56 UTC to 2026-12-25 00:45 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 6, economic policy 1.",
+    "text": "40 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 09:45 UTC to 2026-12-25 10:00 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 5, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -815,8 +837,8 @@
      12,
      13,
      14,
-     16,
-     17
+     15,
+     16
     ]
    },
    "developments": [
@@ -942,10 +964,10 @@
       12,
       13,
       14,
-      16,
-      17
+      15,
+      16
      ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, army) [1][2][3][7][9][10][11][12][13][14][16][17]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, army) [1][2][3][7][9][10][11][12][13][14][15][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -955,10 +977,9 @@
       2,
       3,
       7,
-      10,
-      11
+      10
      ],
-     "text": "6 of the 12 listed reports use diplomacy wording (diplomatic, alliance, diplomat, foreign minister) [1][2][3][7][10][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "5 of the 12 listed reports use diplomacy wording (diplomatic, alliance, diplomat, foreign minister) [1][2][3][7][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -969,13 +990,14 @@
       3,
       7,
       9,
+      11,
       12,
       13,
       14,
-      16,
-      17
+      15,
+      16
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Ukraine [1][2][3][7][9][12][13][14][16][17]. A headline that names two countries does not show how they are connected."
+     "text": "11 listed reports with topic keywords also name the United States and Ukraine [1][2][3][7][9][11][12][13][14][15][16]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -986,11 +1008,9 @@
       5,
       6,
       7,
-      8,
-      14,
-      15
+      8
      ],
-     "text": "3 listed headlines were carried by more than one outlet [3][7][14]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [3][7]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1096,70 +1116,60 @@
     },
     {
      "n": 11,
-     "title": "Russia struggles on the battlefield – Latvia's NATO ambassador warns of Moscow's efforts to divide the West",
-     "publisher": "bnn-news.com",
-     "url": "https://bnn-news.com/social/russia-struggles-on-the-battlefield-latvia-s-nato-ambassador-warns-of-moscow-s-efforts-to-divide-the-west-yzakkgr",
-     "time": "2026-12-22T07:56:00.000Z",
-     "timeBasis": "published",
+     "title": "\"Hopefully, it won't be broken\": Trump hails ongoing holiday ceasefire between Russia and Ukraine",
+     "publisher": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279524504/hopefully-it-wont-be-broken-trump-hails-ongoing-holiday-ceasefire-between-russia-and-ukraine",
+     "time": "2026-12-25T10:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President's efforts",
-     "publisher": "kenyastar.com",
-     "url": "http://www.kenyastar.com/news/279523559/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-president-efforts",
-     "time": "2026-12-25T00:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Trump says NATO will fund Patriot missiles for Ukraine as Russian attacks injure four",
+     "publisher": "sana.sy",
+     "url": "https://sana.sy/en/international/2371485/",
+     "time": "2026-12-25T09:22:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "Ukraine, Russia Trade Charges as Holiday Truce Mostly Holds",
-     "publisher": "newser.com",
-     "url": "https://www.newser.com/story/402275/ukraine-russia-trade-charges-as-holiday-truce-mostly-holds.html",
-     "time": "2026-12-25T00:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+     "publisher": "themoscowtimes.com",
+     "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+     "time": "2026-12-25T09:19:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 14,
-     "title": "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries",
-     "publisher": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/russia-violates-ukraine-christmas-ceasefire-000316000.html",
-     "time": "2026-12-25T00:03:00.000Z",
-     "timeBasis": "published",
+     "title": "Russia-Ukraine Christmas Truce Enters Its Final Hours",
+     "publisher": "bgnes.com",
+     "url": "http://www.bgnes.com/conflicts/russia-ukraine-christmas-truce-enters-its-final-hours",
+     "time": "2026-12-25T09:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 15,
-     "title": "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries",
-     "publisher": "mirror.co.uk",
-     "url": "https://www.mirror.co.uk/news/world-news/russia-violates-ukraine-christmas-ceasefire-38012038",
-     "time": "2026-12-25T00:03:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 14
+     "title": "Kiev seeks continuous truce as Russia and Ukraine trade claims of breaches – praag.org",
+     "publisher": "praag.org",
+     "url": "https://praag.org/?p=21205",
+     "time": "2026-12-25T09:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 16,
-     "title": "Trump Hopes Ceasefire Between Russia, Ukraine Will Not Be Broken",
-     "publisher": "sputnikglobe.com",
-     "url": "https://sputnikglobe.com/20261224/trump-hopes-ceasefire-between-russia-ukraine-will-not-be-broken-1125303571.html",
-     "time": "2026-12-25T00:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "state"
-    },
-    {
-     "n": 17,
-     "title": "Ukraine ceasefire 'violated by Russia' as hope of Christmas peace dashed | World | News",
-     "publisher": "express.co.uk",
-     "url": "https://www.express.co.uk/news/world/2276969/ukraine-ceasefire-violated-russia-hope",
-     "time": "2026-12-24T23:54:00.000Z",
+     "title": "Zelenskiy and European leaders call for Russia-Ukraine ceasefire extension",
+     "publisher": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/zelenskiy-and-european-leaders-call-for-russia-ukraine-ceasefire-extension-1565359981.html",
+     "time": "2026-12-25T08:54:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1167,22 +1177,22 @@
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "12 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-25T01:28:37.277Z",
+   "generatedAt": "2026-12-25T10:51:20.092Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-22T01:28:37.277Z",
-    "to": "2026-12-25T01:28:37.277Z"
+    "from": "2026-12-22T10:51:20.092Z",
+    "to": "2026-12-25T10:51:20.092Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 40,
+   "reportsFound": 41,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 08:00 UTC to 2026-12-25 00:45 UTC and come from 16 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 5, economic policy 2.",
+    "text": "41 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 00:52 UTC to 2026-12-25 10:00 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 4, economic policy 2.",
     "evidence": [
      1,
      2,
@@ -1190,12 +1200,12 @@
      7,
      9,
      10,
-     11,
+     12,
      13,
      14,
      15,
-     17,
-     18
+     16,
+     17
     ]
    },
    "developments": [
@@ -1317,14 +1327,14 @@
       7,
       9,
       10,
-      11,
+      12,
       13,
       14,
       15,
-      17,
-      18
+      16,
+      17
      ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, war) [1][2][3][7][9][10][11][13][14][15][17][18]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, war) [1][2][3][7][9][10][12][13][14][15][16][17]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -1333,19 +1343,18 @@
       1,
       2,
       3,
-      7,
-      10
+      7
      ],
-     "text": "5 of the 12 listed reports use diplomacy wording (diplomatic, alliance, diplomat, negotiations) [1][2][3][7][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use diplomacy wording (diplomatic, alliance, diplomat) [1][2][3][7]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
      "kind": "analysis",
      "evidence": [
       9,
-      11
+      10
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (oil price, IMF) [9][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use economic policy wording (oil price, IMF) [9][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1356,13 +1365,14 @@
       3,
       7,
       9,
+      12,
       13,
       14,
       15,
-      17,
-      18
+      16,
+      17
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Russia [1][2][3][7][9][13][14][15][17][18]. A headline that names two countries does not show how they are connected."
+     "text": "11 listed reports with topic keywords also name the United States and Russia [1][2][3][7][9][12][13][14][15][16][17]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -1374,12 +1384,10 @@
       6,
       7,
       8,
-      11,
-      12,
-      15,
-      16
+      10,
+      11
      ],
-     "text": "4 listed headlines were carried by more than one outlet [3][7][11][15]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [3][7][10]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1475,16 +1483,6 @@
     },
     {
      "n": 10,
-     "title": "European Commission insists on ceasefire in Ukraine before negotiations",
-     "publisher": "en.apa.az",
-     "url": "https://en.apa.az/europe/european-commission-insists-on-ceasefire-in-ukraine-before-negotiations-543637",
-     "time": "2026-12-22T08:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
      "title": "Arab News | IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477",
@@ -1494,71 +1492,71 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 11,
      "title": "Arab News | IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
      "publisher": "moneycontrol.com",
      "url": "https://www.moneycontrol.com/world/imf-warns-on-ukraine-debt-despite-1-6-billion-funding-as-war-drags-on-article-14110000.html",
      "time": "2026-12-23T07:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 10
+    },
+    {
+     "n": 12,
+     "title": "\"Hopefully, it won't be broken\": Trump hails ongoing holiday ceasefire between Russia and Ukraine",
+     "publisher": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279524504/hopefully-it-wont-be-broken-trump-hails-ongoing-holiday-ceasefire-between-russia-and-ukraine",
+     "time": "2026-12-25T10:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "UAE welcomes announcement of temporary ceasefire between Russia, Ukraine, commends US President's efforts",
-     "publisher": "kenyastar.com",
-     "url": "http://www.kenyastar.com/news/279523559/uae-welcomes-announcement-of-temporary-ceasefire-between-russia-ukraine-commends-us-president-efforts",
-     "time": "2026-12-25T00:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Trump says NATO will fund Patriot missiles for Ukraine as Russian attacks injure four",
+     "publisher": "sana.sy",
+     "url": "https://sana.sy/en/international/2371485/",
+     "time": "2026-12-25T09:22:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 14,
-     "title": "Ukraine, Russia Trade Charges as Holiday Truce Mostly Holds",
-     "publisher": "newser.com",
-     "url": "https://www.newser.com/story/402275/ukraine-russia-trade-charges-as-holiday-truce-mostly-holds.html",
-     "time": "2026-12-25T00:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+     "publisher": "themoscowtimes.com",
+     "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+     "time": "2026-12-25T09:19:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 15,
-     "title": "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries",
-     "publisher": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/russia-violates-ukraine-christmas-ceasefire-000316000.html",
-     "time": "2026-12-25T00:03:00.000Z",
-     "timeBasis": "published",
+     "title": "Russia-Ukraine Christmas Truce Enters Its Final Hours",
+     "publisher": "bgnes.com",
+     "url": "http://www.bgnes.com/conflicts/russia-ukraine-christmas-truce-enters-its-final-hours",
+     "time": "2026-12-25T09:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 16,
-     "title": "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries",
-     "publisher": "mirror.co.uk",
-     "url": "https://www.mirror.co.uk/news/world-news/russia-violates-ukraine-christmas-ceasefire-38012038",
-     "time": "2026-12-25T00:03:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 15
+     "title": "Kiev seeks continuous truce as Russia and Ukraine trade claims of breaches – praag.org",
+     "publisher": "praag.org",
+     "url": "https://praag.org/?p=21205",
+     "time": "2026-12-25T09:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 17,
-     "title": "Trump Hopes Ceasefire Between Russia, Ukraine Will Not Be Broken",
-     "publisher": "sputnikglobe.com",
-     "url": "https://sputnikglobe.com/20261224/trump-hopes-ceasefire-between-russia-ukraine-will-not-be-broken-1125303571.html",
-     "time": "2026-12-25T00:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "state"
-    },
-    {
-     "n": 18,
-     "title": "Ukraine ceasefire 'violated by Russia' as hope of Christmas peace dashed | World | News",
-     "publisher": "express.co.uk",
-     "url": "https://www.express.co.uk/news/world/2276969/ukraine-ceasefire-violated-russia-hope",
-     "time": "2026-12-24T23:54:00.000Z",
+     "title": "Zelenskiy and European leaders call for Russia-Ukraine ceasefire extension",
+     "publisher": "breakingnews.ie",
+     "url": "https://www.breakingnews.ie/world/zelenskiy-and-european-leaders-call-for-russia-ukraine-ceasefire-extension-1565359981.html",
+     "time": "2026-12-25T08:54:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1566,22 +1564,22 @@
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "12 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-25T01:28:37.277Z",
+   "generatedAt": "2026-12-25T10:51:20.092Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-22T01:28:37.277Z",
-    "to": "2026-12-25T01:28:37.277Z"
+    "from": "2026-12-22T10:51:20.092Z",
+    "to": "2026-12-25T10:51:20.092Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 38,
    "overview": {
     "kind": "fact",
-    "text": "38 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-22 08:45 UTC to 2026-12-24 18:00 UTC and come from 9 outlets. Reports with topic keywords (a report can have several): sanctions and trade 4, diplomacy 3, economic policy 2, security 2.",
+    "text": "38 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 07:36 UTC to 2026-12-24 18:00 UTC and come from 7 outlets. Reports with topic keywords (a report can have several): sanctions and trade 4, diplomacy 3, security 2.",
     "evidence": [
      1,
      2,
@@ -1717,15 +1715,6 @@
      "text": "3 of the 12 listed reports use diplomacy wording (G20, alliance, pact) [3][5][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
-     "rule": "topic:economic-policy",
-     "kind": "analysis",
-     "evidence": [
-      10,
-      11
-     ],
-     "text": "2 of the 12 listed reports use economic policy wording (central bank) [10][11]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
      "rule": "topic:security",
      "kind": "analysis",
      "evidence": [
@@ -1741,11 +1730,9 @@
       1,
       2,
       3,
-      4,
-      10,
-      11
+      4
      ],
-     "text": "6 listed reports with topic keywords also name the United States and China [1][2][3][4][10][11]. A headline that names two countries does not show how they are connected."
+     "text": "4 listed reports with topic keywords also name the United States and China [1][2][3][4]. A headline that names two countries does not show how they are connected."
     }
    ],
    "sources": [
@@ -1841,26 +1828,6 @@
     },
     {
      "n": 10,
-     "title": "Taiwan Central Bank Warns China Competition and Funding Strains Could Test AI Boom",
-     "publisher": "chinamoneynetwork.com",
-     "url": "https://www.chinamoneynetwork.com/2026/12/22/taiwan-central-bank-warns-china-competition-and-funding-strains-could-test-ai-boom",
-     "time": "2026-12-22T10:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 11,
-     "title": "Taiwan central bank flags rising financing risks, China competition for AI industry",
-     "publisher": "russiaherald.com",
-     "url": "http://www.russiaherald.com/news/279518143/taiwan-central-bank-flags-rising-financing-risks-china-competition-for-ai-industry",
-     "time": "2026-12-22T08:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 12,
      "title": "EDITORIAL CARTOON - Taipei Times",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/25/2003870053",
@@ -1868,11 +1835,30 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "established"
+    },
+    {
+     "n": 11,
+     "title": "Taiwan donates 228 tonnes of rice to Somaliland",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870084",
+     "time": "2026-12-24T18:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 12,
+     "title": "Fruit galore - Taipei Times",
+     "publisher": "taipeitimes.com",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870085",
+     "time": "2026-12-24T18:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "established"
     }
    ],
    "limitations": [
-    "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "8 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing."
    ]
   }
  }
