@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T10:50:59.571Z",
- "checkedAt": "2026-12-25T10:50:59.571Z",
- "lastSuccessAt": "2026-12-25T10:50:59.571Z",
+ "generatedAt": "2026-12-25T18:51:33.629Z",
+ "checkedAt": "2026-12-25T18:51:33.629Z",
+ "lastSuccessAt": "2026-12-25T18:51:33.629Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 32,
-  "filteredOffTopic": 10,
-  "groupedDuplicates": 15,
-  "incidentalMentions": 15,
-  "sensationalStyle": 6,
+  "filteredNotices": 28,
+  "filteredOffTopic": 6,
+  "groupedDuplicates": 36,
+  "incidentalMentions": 18,
+  "sensationalStyle": 8,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,17 +101,14 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-25T10:50:59.571Z",
-   "lastSuccessAt": "2026-12-25T10:50:59.571Z",
+   "checkedAt": "2026-12-25T18:51:33.629Z",
+   "lastSuccessAt": "2026-12-25T18:51:33.629Z",
    "error": null,
-   "latestFile": "20261225110000",
+   "latestFile": "20261225190000",
    "warning": "3 of 12 files could not be read this run"
   }
  },
  "files": {
-  "20261221110000": "ok",
-  "20261221183000": "ok",
-  "20261221184500": "ok",
   "20261221190000": "ok",
   "20261221191500": "ok",
   "20261221193000": "ok",
@@ -253,7 +250,19 @@
   "20261225101500": "ok",
   "20261225103000": "missing",
   "20261225104500": "missing",
-  "20261225110000": "missing"
+  "20261225110000": "missing",
+  "20261225161500": "ok",
+  "20261225163000": "ok",
+  "20261225164500": "ok",
+  "20261225170000": "ok",
+  "20261225171500": "ok",
+  "20261225173000": "ok",
+  "20261225174500": "ok",
+  "20261225180000": "ok",
+  "20261225181500": "ok",
+  "20261225183000": "missing",
+  "20261225184500": "missing",
+  "20261225190000": "missing"
  },
  "items": [
   {
@@ -626,6 +635,57 @@
       "label": "Diplomacy",
       "terms": [
        "diplomatic"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China urges US to end military threats and embargo against Cuba",
+   "url": "http://thepeninsulaqatar.com/article/25/12/2026/china-urges-us-to-end-military-threats-and-embargo-against-cuba",
+   "publisher": "thepeninsulaqatar.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T18:11:00.000Z",
+   "seenByGdelt": "2026-12-25T18:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "embargo"
       ]
      }
     ]
@@ -1148,50 +1208,6 @@
    "variantsTotal": 1
   },
   {
-   "title": "US-China trade truce drives Santa stock market rally higher; Imperial Brands 'minded to recommend' £30bn takeover offer – business live | Business",
-   "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "publisher": "theguardian.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T08:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
    "title": "US listing not a sanction: MOEA - Taipei Times",
    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870043",
    "publisher": "taipeitimes.com",
@@ -1307,6 +1323,50 @@
    "variantsTotal": 3
   },
   {
+   "title": "Taiwan bars China drones from its supply chain",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "supply chain"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
    "title": "Taiwan chipmakers to comply with tighter US export controls on advanced AI chips: Ministry",
    "url": "http://www.shanghainews.net/news/279519905/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-ministry",
    "publisher": "shanghainews.net",
@@ -1395,182 +1455,6 @@
    }
   },
   {
-   "title": "China says talks ongoing as trade truce with US extended",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/china-says-will-keep-talking-as-trade-truce-with-us-extended",
-   "publisher": "freemalaysiatoday.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T07:15:00.000Z",
-   "seenByGdelt": "2026-12-24T09:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China releases 2026 report reviewing U.S. compliance with WTO rules",
-   "url": "http://en.people.cn/n3/2026/1224/c90000-20532604.html",
-   "publisher": "en.people.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T08:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "WTO"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US, China Extend Trade Truce By Six Months Until July 2027",
-   "url": "https://www.deccanchronicle.com/world/us-china-extend-trade-truce-by-six-months-until-july-2027-2017001",
-   "publisher": "deccanchronicle.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T08:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China's semiconductor industry calls for 'forceful' countermeasures against US chip bill",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/chinas-semiconductor-industry-calls-for-forceful-countermeasures-against-us-chip-bill",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T08:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
-      "terms": [
-       "semiconductor"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Taiwan detects 23 PLA sorties, 6 Chinese naval vessels around island",
    "url": "http://www.taiwansun.com/news/279521896/taiwan-detects-23-pla-sorties-6-chinese-naval-vessels-around-island",
    "publisher": "taiwansun.com",
@@ -1613,204 +1497,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "US-China trade truce a Christmas gift for global stocks",
-   "url": "https://www.westernadvocate.com.au/story/9414029/us-china-trade-truce-a-christmas-gift-for-global-stocks/",
-   "publisher": "westernadvocate.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T09:11:00.000Z",
-   "seenByGdelt": "2026-12-24T10:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China-U.S. Trade Truce Extended, Beijing Repeats Warnings on Chip Curbs",
-   "url": "https://www.breitbart.com/news/china-says-will-keep-talking-as-trade-truce-with-us-extended/",
-   "publisher": "breitbart.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T09:46:00.000Z",
-   "seenByGdelt": "2026-12-24T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "U.S."
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US extends China trade truce to July as chip bill looms – Ghanamma.com",
-   "url": "https://www.ghanamma.com/2026/12/24/us-extends-china-trade-truce-to-july-as-chip-bill-looms/",
-   "publisher": "ghanamma.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T10:00:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "thenews.com.pk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.thenews.com.pk/latest/1428905-us-and-china-extend-trade-truce-to-july-2027-as-january-chip-deadline-looms",
-     "published": "2026-12-24T13:44:00.000Z",
-     "seenByGdelt": "2026-12-24T16:15:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Stocks rise on US-China trade truce",
-   "url": "https://www.omanobserver.om/article/1201602/business/stocks-rise-on-us-china-trade-truce",
-   "publisher": "omanobserver.om",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T10:52:00.000Z",
-   "seenByGdelt": "2026-12-24T17:15:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "freemalaysiatoday.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
-     "published": "2026-12-24T22:07:00.000Z",
-     "seenByGdelt": "2026-12-25T00:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
   },
   {
    "title": "Futures Rise As US-China Truce Extension Keeps Santa Rally Alive, Oil Slides",
@@ -2429,51 +2115,6 @@
    }
   },
   {
-   "title": "TWO-DAY TRUCE: President Trump Announces Russia-Ukraine Ceasefire Through December 26",
-   "url": "https://www.theyeshivaworld.com/news/general/2641075/two-day-truce-president-trump-announces-russia-ukraine-ceasefire-through-december-26.html",
-   "publisher": "theyeshivaworld.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension",
    "url": "https://news.webindia123.com/news/Articles/Business/20261224/4537312.html",
    "publisher": "webindia123.com",
@@ -2509,246 +2150,6 @@
       "label": "Security",
       "terms": [
        "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine Reports Over 100 Russian Ceasefire Violations as Christmas Truce Takes Effect",
-   "url": "https://www.kyivpost.com/post/93884",
-   "publisher": "kyivpost.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T17:55:00.000Z",
-   "seenByGdelt": "2026-12-24T19:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russian"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine Russia Christmas ceasefire appears to hold as Europe calls for extension",
-   "url": "https://www.channel4.com/news/ukraine-russia-christmas-ceasefire-appears-to-hold-as-europe-calls-for-extension",
-   "publisher": "channel4.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T18:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "REPORT: Trump's Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
-   "url": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump/",
-   "publisher": "dailycaller.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T18:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine ceasefire 'violated by Russia' amid hope of peace for Christmas season | Burnham and Highbridge Weekly News",
-   "url": "https://www.burnhamandhighbridgeweeklynews.co.uk/news/national/26846681.ukraine-ceasefire-violated-russia-amid-hope-peace-christmas-season/",
-   "publisher": "burnhamandhighbridgeweeklynews.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T18:51:00.000Z",
-   "seenByGdelt": "2026-12-24T23:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "rutland-times.co.uk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.rutland-times.co.uk/national/ukraine-ceasefire-violated-by-russia-amid-hope-of-peace-for-christmas-season-175891/",
-     "published": "2026-12-24T18:51:00.000Z",
-     "seenByGdelt": "2026-12-24T17:15:00.000Z"
-    },
-    {
-     "publisher": "aol.co.uk",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.aol.co.uk/articles/ukraine-ceasefire-violated-russia-hope-235400000.html",
-     "published": "2026-12-24T23:54:00.000Z",
-     "seenByGdelt": "2026-12-25T01:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Ukraine ceasefire 'violated by Russia' amid hope of peace for Christmas season | East London and West Essex Guardian Series",
-   "url": "https://www.guardian-series.co.uk/news/national/26846681.ukraine-ceasefire-violated-russia-amid-hope-peace-christmas-season/",
-   "publisher": "guardian-series.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T18:51:00.000Z",
-   "seenByGdelt": "2026-12-24T23:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
       ]
      }
     ]
@@ -2811,94 +2212,6 @@
     }
    ],
    "variantsTotal": 1
-  },
-  {
-   "title": "Russia Ukraine War Starlink",
-   "url": "https://www.timesdaily.com/russia-ukraine-war-starlink/image_a8f995c2-40b7-4ea6-a255-cb6744a378f7.html",
-   "publisher": "timesdaily.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T19:11:00.000Z",
-   "seenByGdelt": "2026-12-25T01:00:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "war"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Putin says Russia-Ukraine ceasefire being broadly observed",
-   "url": "https://www.odt.co.nz/news/world/putin-says-russia-ukraine-ceasefire-being-broadly-observed-ku4cqoxc",
-   "publisher": "odt.co.nz",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T20:42:00.000Z",
-   "seenByGdelt": "2026-12-25T01:15:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
   },
   {
    "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
@@ -2988,69 +2301,6 @@
    "source": {
     "tier": "unassessed"
    }
-  },
-  {
-   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides – Ghanamma.com",
-   "url": "https://www.ghanamma.com/2026/12/24/ukraine-russia-say-christmas-truce-largely-holding-despite-violations-reported-by-both-sides-2/",
-   "publisher": "ghanamma.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T22:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T10:50:59.571Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "punchng.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://punchng.com/russia-ukraine-say-christmas-truce-holds-despite-violations/",
-     "published": "2026-12-25T07:59:00.000Z",
-     "seenByGdelt": "2026-12-25T08:30:00.000Z"
-    },
-    {
-     "publisher": "thefrontierpost.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://thefrontierpost.com/ukraine-and-russia-say-christmas-truce-holds-despite-violations/",
-     "published": null,
-     "seenByGdelt": "2026-12-25T08:30:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
   },
   {
    "title": "Putin explains why Russia should not withdraw its troops from Ukraine",
@@ -3643,6 +2893,50 @@
    }
   },
   {
+   "title": "Arab News | Russia and Ukraine swap accusations over Christmas ceasefire",
+   "url": "https://www.arabnews.com/world/russia-and-ukraine-swap-accusations-over-christmas-ceasefire-3017725",
+   "publisher": "arabnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T05:52:00.000Z",
+   "seenByGdelt": "2026-12-25T17:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "US and China agree to extend trade truce for 6 months",
    "url": "https://www.decaturdaily.com/news/other_news/international/us-and-china-agree-to-extend-trade-truce-for-6-months/article_f81077b6-71eb-4a40-938b-d80145db74b5.html",
    "publisher": "decaturdaily.com",
@@ -4003,9 +3297,17 @@
      "url": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-peace-of-Christmas-as-Ukraine-and-Russia-truce-holds/108-358040",
      "published": "2026-12-25T11:06:00.000Z",
      "seenByGdelt": "2026-12-25T08:45:00.000Z"
+    },
+    {
+     "publisher": "wn.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://article.wn.com/view/2026/12/25/Pope_prays_for_Christmas_peace_as_Ukraine_truce_holds/",
+     "published": null,
+     "seenByGdelt": "2026-12-25T16:30:00.000Z"
     }
    ],
-   "variantsTotal": 1
+   "variantsTotal": 2
   },
   {
    "title": "Russia Rejects Ukraine's Call to Extend Christmas Ceasefire as Truce Nears End",
@@ -4546,6 +3848,784 @@
    },
    "source": {
     "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "theindianawaaz.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://theindianawaaz.com/trump-hails-ceasefire-between-russia-and-ukraine/",
+     "published": null,
+     "seenByGdelt": "2026-12-25T16:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "Russian attack kills two as Moscow and Kyiv accuse each other of violating truce",
+   "url": "https://www.breakingnews.ie/world/russian-attack-kills-two-as-moscow-and-kyiv-accuse-each-other-of-violating-truce-1786166020.html",
+   "publisher": "breakingnews.ie",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T10:37:00.000Z",
+   "seenByGdelt": "2026-12-25T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+   "url": "https://www.caledonianrecord.com/news/national/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_2741004d-0437-50a6-83a2-c8fdee2c9781.html",
+   "publisher": "caledonianrecord.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T13:33:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "institution",
+     "terms": [
+      "Kyiv"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Pope Leo XIV Calls for a \"Peace of Christmas\" as US‑Brokered Ukraine‑Russia Truce Nears End",
+   "url": "https://kenya-today.com/report-pope-leo-xiv-calls-for-a-peace-of-christmas-as-usbrokered-ukrainerussia-truce-nears-end-47623/",
+   "publisher": "kenya-today.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T13:59:00.000Z",
+   "seenByGdelt": "2026-12-25T16:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia May Have Lost More Than 700,000 Troops in Ukraine, but Putin Shows No Signs of Backing Down",
+   "url": "https://www.ibtimes.com/russia-military-losses-putin-war-strategy-3811193",
+   "publisher": "ibtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T14:41:00.000Z",
+   "seenByGdelt": "2026-12-25T17:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "troops"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China vows to retaliate against US chip export controls",
+   "url": "https://article.wn.com/view/2026/12/25/China_vows_to_retaliate_against_US_chip_export_controls/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T15:02:00.000Z",
+   "seenByGdelt": "2026-12-25T16:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Iran secures passage for Chinese ships through the Strait of Hormuz despite US blockade",
+   "url": "https://albeu.com/english/iran-secures-passage-for-chinese-ships-through-the-strait-of-hormuz-despite-us-blockade/1154564/",
+   "publisher": "albeu.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T15:23:00.000Z",
+   "seenByGdelt": "2026-12-25T17:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "blockade"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine Christmas ceasefire unravels as Russia, Ukraine report attacks",
+   "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+   "publisher": "foxnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T15:27:00.000Z",
+   "seenByGdelt": "2026-12-25T16:45:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China says U.S. should bear full responsibility for shocks and chaos if export control legislation is implemented-Xinhua",
+   "url": "https://english.news.cn/20261225/c9697eae922b4e9284c82c03cb2551cd/c.html",
+   "publisher": "english.news.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "U.S."
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export control"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "China vows countermeasures against US chip bill; Washington should bear full responsibility for shocks in global supply chains",
+   "url": "https://www.globaltimes.cn/page/202612/1376915.shtml",
+   "publisher": "globaltimes.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T16:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "supply chains"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   },
+   "variants": [
+    {
+     "publisher": "globaltimes.cn",
+     "publisherId": "gdelt",
+     "tier": "state",
+     "url": "https://www.globaltimes.cn/page/202612/1376901.shtml",
+     "published": null,
+     "seenByGdelt": "2026-12-25T16:15:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "China may leverage rare earth, chip dominance against US restrictions: Experts",
+   "url": "https://aa.com.tr/en/economy/china-may-leverage-rare-earth-chip-dominance-against-us-restrictions-experts/4170995",
+   "publisher": "aa.com.tr",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T16:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earth"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Russia and Ukraine swap accusations over Christmas cease-fire",
+   "url": "https://nypost.com/2026/12/25/world-news/russia-and-ukraine-swap-accusations-over-christmas-cease-fire/",
+   "publisher": "nypost.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "cease-fire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Despite declared ceasefire, Russian forces attacked Ukrainian Armed Forces positions over 100 times – General Staff",
+   "url": "https://en.interfax.com.ua/news/general/1258024.html",
+   "publisher": "interfax.com.ua",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russian"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukrainian"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "armed forces",
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Iran thanks China for support amid US sanctions",
+   "url": "https://www.samaa.tv/2087362879-iran-thanks-china-for-support-amid-us-sanctions",
+   "publisher": "samaa.tv",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "sanctions"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "No long-range attacks during Ukraine ceasefire: US",
+   "url": "https://www.bendigoadvertiser.com.au/story/9414108/no-long-range-attacks-during-ukraine-ceasefire-us/",
+   "publisher": "bendigoadvertiser.com.au",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T17:43:00.000Z",
+   "seenByGdelt": "2026-12-25T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "ceasefire"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "China Opposes US Bill Tightening Export Controls",
+   "url": "https://sputnikglobe.com/20261225/china-opposes-us-bill-tightening-export-controls-1125306222.html",
+   "publisher": "sputnikglobe.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export controls"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "url": "https://www.surinametimes.com/artikel/russia-and-ukraine-christmas-truce-holds-but-kremlin-resists-calls-to-extend-it",
+   "publisher": "surinametimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T18:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US and China extend trade truce, but tech restrictions could complicate future talks",
+   "url": "https://www.wlwt.com/article/us-china-extend-trade-truce-but-tech-restrictions-could-complicate-future-talks/74788754",
+   "publisher": "wlwt.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T18:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
    }
   },
   {
@@ -4734,50 +4814,14 @@
    }
   },
   {
-   "title": "US chip curbs' impact on Taiwan limited: Stan Shih",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988",
-   "publisher": "taipeitimes.com",
+   "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
+   "url": "https://circleid.com/posts/why-taiwan-needs-more-than-subsidies-to-speed-up-subsea-cable-repairs",
+   "publisher": "circleid.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-23T18:30:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "established"
-   }
-  },
-  {
-   "title": "Merry Constitution Day! Why Christmas comes decked with controversy in Taiwan",
-   "url": "https://www.straitstimes.com/asia/east-asia/merry-constitution-day-why-christmas-comes-decked-with-controversy-in-taiwan",
-   "publisher": "straitstimes.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T09:30:00.000Z",
+   "seenByGdelt": "2026-12-25T17:00:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -4787,20 +4831,23 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": [],
-    "style": {
-     "terms": [
-      "!"
-     ]
-    }
+    "score": 2,
+    "tier": "medium",
+    "topics": [
+     {
+      "id": "economicPolicy",
+      "label": "Economic policy",
+      "terms": [
+       "subsidies"
+      ]
+     }
+    ]
    },
    "source": {
-    "tier": "established"
+    "tier": "unassessed"
    }
   },
   {
@@ -5068,7 +5115,7 @@
     }
    },
    "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -5213,7 +5260,7 @@
     }
    },
    "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -5224,72 +5271,14 @@
    }
   },
   {
-   "title": "The Taiwan Trigger: Takaichi's Defence Gamble and Kim's Warning – Ghanamma.com",
-   "url": "https://www.ghanamma.com/2026/12/23/the-taiwan-trigger-takaichis-defence-gamble-and-kims-warning/",
-   "publisher": "ghanamma.com",
+   "title": "Kashmiri christmas - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870100",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-23T18:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-23T19:10:04.050Z",
-   "lastSeenAt": "2026-12-23T19:10:04.050Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan's AI Export Boom Lifts 2026 Growth to 13.5%",
-   "url": "https://www.riotimesonline.com/taiwan-ai-export-boom-latin-america-allies-2026/",
-   "publisher": "riotimesonline.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-23T22:34:00.000Z",
-   "seenByGdelt": "2026-12-23T23:00:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-24T01:35:24.972Z",
-   "lastSeenAt": "2026-12-24T01:35:24.972Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "The Best Hotels in Taipei",
-   "url": "https://squaremile.com/travel/hotels/best-hotels-taipei/",
-   "publisher": "squaremile.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T05:34:00.000Z",
-   "seenByGdelt": "2026-12-24T09:30:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "institution",
@@ -5299,233 +5288,142 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "China launches special maritime operation east of Taiwan",
-   "url": "https://news.az/news/china-launches-special-maritime-operation-east-of-taiwan",
-   "publisher": "news.az",
+   "title": "Leveraging the authoritarian past - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/26/2003870102",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-24T08:00:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
     "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "en.apa.az",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://en.apa.az/asia/china-launches-special-maritime-operation-near-taiwan-544119",
-     "published": null,
-     "seenByGdelt": "2026-12-24T08:15:00.000Z"
-    },
-    {
-     "publisher": "japanherald.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.japanherald.com/news/279521925/china-launches-maritime-enforcement-operation-east-of-taiwan-conducts-sea-rescue-drill",
-     "published": null,
-     "seenByGdelt": "2026-12-24T08:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
-  },
-  {
-   "title": "Taiwan overhauls coastal defence to counter PLA grey-zone strategy",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/taiwan-overhauls-coastal-defence-to-counter-pla-grey-zone-strategy",
-   "publisher": "thestar.com.my",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-24T08:00:00.000Z",
-   "matches": {
-    "CHN": {
      "level": "institution",
      "terms": [
-      "PLA"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan police officer allegedly runs red light, kills 21-year-old motorcyclist",
-   "url": "https://www.asiaone.com/asia/taiwan-police-officer-run-red-light-kill-21-year-old-motorcyclist-university-student-police-apologise",
-   "publisher": "asiaone.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-24T08:11:00.000Z",
-   "seenByGdelt": "2026-12-24T08:45:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
+      "Taipei"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Primax and Foxconn Technology Establish Strategic Collaboration to Bring Taiwanese Service Robots to the Japanese Market",
-   "url": "https://www.prnewswire.com/news-releases/primax-and-foxconn-technology-establish-strategic-collaboration-to-bring-taiwanese-service-robots-to-the-japanese-market-302974718.html",
-   "publisher": "prnewswire.com",
+   "title": "Taiwan and the missing S in ESG - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/26/2003870103",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-24T09:00:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
      "terms": [
-      "Taiwanese"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
-   "url": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
-   "publisher": "digitimes.com",
+   "title": "Mayors, commissioners sworn in - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870121",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-24T09:15:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
     "TWN": {
-     "level": "country",
+     "level": "institution",
      "terms": [
-      "Taiwan"
+      "Taipei"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
-   "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
-   "publisher": "digitimes.com",
+   "title": "Taipei Metro to run non-stop on New Year's Eve",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870124",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-24T09:15:00.000Z",
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
     "TWN": {
-     "level": "country",
+     "level": "institution",
      "terms": [
-      "Taiwan"
+      "Taipei"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T10:42:39.057Z",
-   "lastSeenAt": "2026-12-24T10:42:39.057Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
-   "title": "Taiwan approves Tesla self-driving tests on public roads: what to know",
-   "url": "https://www.thenews.com.pk/latest/1428918-taiwan-approves-tesla-self-driving-tests-on-public-roads-what-to-know",
-   "publisher": "thenews.com.pk",
+   "title": "Taiwan News Quick Takes - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870128",
+   "publisher": "taipeitimes.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-24T14:52:00.000Z",
-   "seenByGdelt": "2026-12-24T16:15:00.000Z",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
    "matches": {
     "TWN": {
      "level": "country",
@@ -5535,15 +5433,73 @@
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-24T18:58:34.210Z",
-   "lastSeenAt": "2026-12-24T18:58:34.210Z",
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
     "topics": []
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Christmas tracks - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870129",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
+   }
+  },
+  {
+   "title": "Temple gathering - Taipei Times",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870130",
+   "publisher": "taipeitimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T17:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "institution",
+     "terms": [
+      "Taipei"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "established"
    }
   },
   {
@@ -5619,6 +5575,35 @@
    }
   },
   {
+   "title": "Taiwan AI Copyright Guidance Urges Licensing First; Training Fair Use Unsettled",
+   "url": "https://www.techtimes.com/articles/332986/20261225/taiwan-ai-copyright-guidance-urges-licensing-first-training-fair-use-unsettled.htm",
+   "publisher": "techtimes.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T09:14:00.000Z",
+   "seenByGdelt": "2026-12-25T17:45:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
    "title": "Taiwan Challenges Beijing's Maritime Orders as Chinese Operations Raise Regional Tensions – Sri Lanka Guardian",
    "url": "https://slguardian.org/taiwan-challenges-beijings-maritime-orders-as-chinese-operations-raise-regional-tensions/",
    "publisher": "slguardian.org",
@@ -5645,6 +5630,114 @@
    },
    "firstSeenAt": "2026-12-25T10:50:59.571Z",
    "lastSeenAt": "2026-12-25T10:50:59.571Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan rejects China's",
+   "url": "http://www.shanghaisun.com/news/279524564/taiwan-rejects-china-one-country-two-systems-model-warns-against-beijing-control",
+   "publisher": "shanghaisun.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T16:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan tells ships to defy China's maritime control orders around island",
+   "url": "https://article.wn.com/view/2026/12/25/Taiwan_tells_ships_to_defy_Chinas_maritime_control_orders_ar/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-25T16:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+   "url": "https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece",
+   "publisher": "thehindu.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-25T17:07:00.000Z",
+   "seenByGdelt": "2026-12-25T17:45:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-25T18:51:33.629Z",
+   "lastSeenAt": "2026-12-25T18:51:33.629Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -6649,78 +6742,6 @@
     "group": "entertainment",
     "terms": [
      "box office"
-    ]
-   }
-  },
-  {
-   "title": "How this Manitoban singer became a huge pop star in China",
-   "url": "https://www.cbc.ca/arts/q/how-this-manitoban-singer-became-a-huge-pop-star-in-china-9.7471458",
-   "publisher": "cbc.ca",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T16:55:00.000Z",
-   "seenByGdelt": "2026-12-23T23:00:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-24T01:35:24.972Z",
-   "lastSeenAt": "2026-12-24T01:35:24.972Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "entertainment",
-    "terms": [
-     "singer"
-    ]
-   }
-  },
-  {
-   "title": "Snowstorm disrupts travel in the US, leaving thousands of passengers stranded",
-   "url": "https://albeu.com/english/snowstorm-disrupts-travel-in-the-us-leaving-thousands-of-passengers-stranded/1150761/",
-   "publisher": "albeu.com",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-22T16:07:00.000Z",
-   "seenByGdelt": "2026-12-22T16:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-22T19:28:34.426Z",
-   "lastSeenAt": "2026-12-22T19:28:34.426Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "filtered": {
-    "kind": "off-topic",
-    "group": "local",
-    "terms": [
-     "snowstorm"
     ]
    }
   }
