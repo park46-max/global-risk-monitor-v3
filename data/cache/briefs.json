@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-26T17:45:39.146Z",
- "lastSuccessAt": "2026-12-26T17:45:39.146Z",
- "checkedAt": "2026-12-26T17:45:39.146Z",
+ "generatedAt": "2026-12-26T22:06:53.273Z",
+ "lastSuccessAt": "2026-12-26T22:06:53.273Z",
+ "checkedAt": "2026-12-26T22:06:53.273Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 144,
-   "lastSuccessAt": "2026-12-26T17:45:17.918Z",
-   "checkedAt": "2026-12-26T17:45:17.918Z",
+   "items": 148,
+   "lastSuccessAt": "2026-12-26T22:06:30.515Z",
+   "checkedAt": "2026-12-26T22:06:30.515Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 144,
+  "read": 148,
   "noSource": 0,
   "noTime": 0,
   "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 19,
-  "offTopic": 6,
+  "offTopic": 8,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-26T17:45:39.146Z",
+   "generatedAt": "2026-12-26T22:06:53.273Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T17:45:39.146Z",
-    "to": "2026-12-26T17:45:39.146Z"
+    "from": "2026-12-23T22:06:53.273Z",
+    "to": "2026-12-26T22:06:53.273Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 45,
+   "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "45 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 16:33 UTC and come from 22 outlets. Reports with topic keywords (a report can have several): security 10, sanctions and trade 6, diplomacy 5.",
+    "text": "48 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 21:21 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 8, sanctions and trade 5.",
     "evidence": [
      1,
      2,
@@ -54,11 +54,11 @@
      5,
      8,
      9,
-     13,
-     18,
-     19,
-     23,
-     24
+     10,
+     11,
+     12,
+     16,
+     21
     ]
    },
    "developments": [
@@ -179,24 +179,12 @@
       5,
       8,
       9,
-      13,
-      19,
-      23
+      10,
+      11,
+      12,
+      16
      ],
-     "text": "10 of the 12 listed reports use security wording (truce, military, ceasefire, missile) [1][2][3][4][5][8][9][13][19][23]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:sanctions-and-trade",
-     "kind": "analysis",
-     "evidence": [
-      1,
-      2,
-      3,
-      5,
-      18,
-      24
-     ],
-     "text": "6 of the 12 listed reports use sanctions and trade wording (tariff, embargo, sanction, rare earth) [1][2][3][5][18][24]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use security wording (truce, military, ceasefire) [1][2][3][4][5][8][9][10][11][12][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -206,9 +194,24 @@
       4,
       8,
       9,
-      13
+      10,
+      11,
+      12,
+      16
      ],
-     "text": "5 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, diplomat) [1][4][8][9][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, embassy) [1][4][8][9][10][11][12][16]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:sanctions-and-trade",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      3,
+      5,
+      21
+     ],
+     "text": "5 of the 12 listed reports use sanctions and trade wording (tariff, embargo, sanction) [1][2][3][5][21]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -219,12 +222,9 @@
       3,
       4,
       5,
-      18,
-      19,
-      23,
-      24
+      21
      ],
-     "text": "9 listed reports with topic keywords also name China, Russia, Ukraine and Taiwan [1][2][3][4][5][18][19][23][24]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name China, Russia, Ukraine and Taiwan [1][2][3][4][5][21]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -233,21 +233,17 @@
       5,
       6,
       7,
-      9,
-      10,
-      11,
       12,
       13,
       14,
       15,
       16,
       17,
+      18,
       19,
-      20,
-      21,
-      22
+      20
      ],
-     "text": "4 listed headlines were carried by more than one outlet [5][9][13][19]. The same headline appearing in several places is not independent verification."
+     "text": "3 listed headlines were carried by more than one outlet [5][12][16]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -323,6 +319,16 @@
     },
     {
      "n": 8,
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "publisher": "bbc.com",
+     "url": "https://www.bbc.com/news/articles/cmn44xd9ndxzo",
+     "time": "2026-12-26T21:21:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "established"
+    },
+    {
+     "n": 9,
      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
      "publisher": "cbsnews.com",
      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
@@ -332,7 +338,27 @@
      "sourceLabel": "established"
     },
     {
-     "n": 9,
+     "n": 10,
+     "title": "Iraq raises military alert to highest level following threats against US embassy",
+     "publisher": "news.az",
+     "url": "https://news.az/news/iraq-raises-military-alert-to-highest-level-following-threats-against-us-embassy",
+     "time": "2026-12-26T20:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 11,
+     "title": "Iran not engaged in serious ceasefire negotiations with US: Araghchi",
+     "publisher": "newdelhitimes.com",
+     "url": "https://www.newdelhitimes.com/iran-not-engaged-in-serious-ceasefire-negotiations-with-us-araghchi/",
+     "time": "2026-12-26T18:30:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 12,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "en.apa.az",
      "url": "https://en.apa.az/asia/no-serious-us-iran-ceasefire-talks-currently-under-way-top-iranian-diplomat-544619",
@@ -342,37 +368,37 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 13,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "panorama.am",
      "url": "https://www.panorama.am/en/news/2026/12/26/US-Iran/3176608",
      "time": "2026-12-26T09:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 9
+     "duplicateOf": 12
     },
     {
-     "n": 11,
+     "n": 14,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "khaama.com",
      "url": "https://www.khaama.com/iran-us-ceasefire-talks-araghchi/",
      "time": "2026-12-26T07:29:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 9
+     "duplicateOf": 12
     },
     {
-     "n": 12,
+     "n": 15,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "qatar-tribune.com",
      "url": "https://www.qatar-tribune.com/article/271469/latest-news/irans-fm-says-no-serious-ceasefire-talks-under-way-with-us",
      "time": "2026-12-26T07:38:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 9
+     "duplicateOf": 12
     },
     {
-     "n": 13,
+     "n": 16,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "texarkanagazette.com",
      "url": "https://www.texarkanagazette.com/news/2026/dec/25/trinidad-and-tobago-pulls-diplomats-from-cuba/",
@@ -382,47 +408,47 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 17,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "aol.com",
      "url": "https://www.aol.com/articles/trinidad-tobago-pulls-diplomats-cuba-194918000.html",
      "time": "2026-12-25T19:49:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 13
+     "duplicateOf": 16
     },
     {
-     "n": 15,
+     "n": 18,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "the-messenger.com",
      "url": "https://www.the-messenger.com/news/world/article_59e09be7-c866-508a-8bd4-b634640937cf.html",
      "time": "2026-12-25T22:02:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 13
+     "duplicateOf": 16
     },
     {
-     "n": 16,
+     "n": 19,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "wtop.com",
      "url": "https://wtop.com/national/2026/12/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
      "time": "2026-12-25T23:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 13
+     "duplicateOf": 16
     },
     {
-     "n": 17,
+     "n": 20,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "stcatharinesstandard.ca",
      "url": "https://www.stcatharinesstandard.ca/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_57a7e1e6-5a3c-5670-b03e-f7c45baecc6b.html",
      "time": "2026-12-25T19:49:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 13
+     "duplicateOf": 16
     },
     {
-     "n": 18,
+     "n": 21,
      "title": "US listing not a sanction: MOEA - Taipei Times",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870043",
@@ -430,66 +456,6 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "established"
-    },
-    {
-     "n": 19,
-     "title": "US, China agree to extend trade truce, despite tensions",
-     "publisher": "taipeitimes.com",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870061",
-     "time": "2026-12-24T17:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "established"
-    },
-    {
-     "n": 20,
-     "title": "US, China agree to extend trade truce, despite tensions",
-     "publisher": "bdnews24.com",
-     "url": "https://bdnews24.com/business/222d7m9exm",
-     "time": "2026-12-24T08:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 19
-    },
-    {
-     "n": 21,
-     "title": "US, China agree to extend trade truce, despite tensions",
-     "publisher": "morningstar.com",
-     "url": "https://www.morningstar.com/news/marketwatch/20261224103/us-and-china-extend-trade-truce-by-six-months-as-tensions-mount-over-chip-export-bill",
-     "time": "2026-12-24T08:03:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 19
-    },
-    {
-     "n": 22,
-     "title": "US, China agree to extend trade truce, despite tensions",
-     "publisher": "staradvertiser.com",
-     "url": "https://www.staradvertiser.com/2026/12/24/breaking-news/u-s-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-     "time": "2026-12-24T10:00:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 19
-    },
-    {
-     "n": 23,
-     "title": "China's missile test from orbit puts pressure on the United States and its Golden Dome missile shield",
-     "publisher": "cronista.com",
-     "url": "https://www.cronista.com/en/today/chinas-missile-test-from-orbit-puts-pressure-on-the-united-states-and-its-golden-dome-missile-shield/",
-     "time": "2026-12-26T16:33:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 24,
-     "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
-     "publisher": "tomshardware.com",
-     "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-     "time": "2026-12-26T16:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
@@ -498,18 +464,18 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-26T17:45:39.146Z",
+   "generatedAt": "2026-12-26T22:06:53.273Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T17:45:39.146Z",
-    "to": "2026-12-26T17:45:39.146Z"
+    "from": "2026-12-23T22:06:53.273Z",
+    "to": "2026-12-26T22:06:53.273Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 51,
+   "reportsFound": 45,
    "overview": {
     "kind": "fact",
-    "text": "51 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 16:33 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): sanctions and trade 8, security 8, diplomacy 2.",
+    "text": "45 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 16:33 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): sanctions and trade 8, security 8, diplomacy 2.",
     "evidence": [
      1,
      2,
@@ -883,31 +849,31 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-26T17:45:39.146Z",
+   "generatedAt": "2026-12-26T22:06:53.273Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T17:45:39.146Z",
-    "to": "2026-12-26T17:45:39.146Z"
+    "from": "2026-12-23T22:06:53.273Z",
+    "to": "2026-12-26T22:06:53.273Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 43,
+   "reportsFound": 44,
    "overview": {
     "kind": "fact",
-    "text": "43 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 18:33 UTC to 2026-12-26 17:45 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 3, economic policy 1.",
+    "text": "44 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 04:40 UTC to 2026-12-26 21:15 UTC and come from 19 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
-     7,
-     8,
+     4,
+     13,
+     14,
+     15,
+     16,
      17,
      18,
      19,
-     20,
-     21,
-     22,
-     23
+     20
     ]
    },
    "developments": [
@@ -954,30 +920,6 @@
     {
      "kind": "reporting",
      "n": 3,
-     "headline": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russian"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 7,
      "headline": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
      "publisher": "thehindubusinessline.com",
      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
@@ -997,7 +939,7 @@
     },
     {
      "kind": "reporting",
-     "n": 8,
+     "n": 4,
      "headline": "Russia targets Kyiv after truce ends",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153",
@@ -1013,15 +955,34 @@
       "Security"
      ],
      "alsoReportedBy": [
+      5,
+      6,
+      7,
+      8,
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16
+      12
      ]
+    },
+    {
+     "kind": "reporting",
+     "n": 13,
+     "headline": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
+     "publisher": "outlookindia.com",
+     "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
+     "time": "2026-12-26T21:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Russia"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -1032,27 +993,26 @@
       1,
       2,
       3,
-      7,
-      8,
+      4,
+      13,
+      14,
+      15,
+      16,
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23
+      20
      ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, truce) [1][2][3][7][8][17][18][19][20][21][22][23]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, truce, missiles) [1][2][3][4][13][14][15][16][17][18][19][20]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       1,
-      2,
-      3
+      2
      ],
-     "text": "3 of the 12 listed reports use diplomacy wording (diplomatic, alliance) [1][2][3]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use diplomacy wording (diplomatic, alliance) [1][2]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1061,37 +1021,33 @@
       1,
       2,
       3,
-      7,
-      8,
+      4,
+      13,
+      14,
+      15,
+      16,
       17,
       18,
       19,
-      20,
-      21,
-      22,
-      23
+      20
      ],
-     "text": "12 listed reports with topic keywords also name the United States and Ukraine [1][2][3][7][8][17][18][19][20][21][22][23]. A headline that names two countries does not show how they are connected."
+     "text": "12 listed reports with topic keywords also name the United States and Ukraine [1][2][3][4][13][14][15][16][17][18][19][20]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      3,
       4,
       5,
       6,
+      7,
       8,
       9,
       10,
       11,
-      12,
-      13,
-      14,
-      15,
-      16
+      12
      ],
-     "text": "2 listed headlines were carried by more than one outlet [3][8]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [4]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1117,46 +1073,6 @@
     },
     {
      "n": 3,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 4,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "medicinehatnews.com",
-     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 5,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T19:36:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 6,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "medicinehatnews.com",
-     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T19:36:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 7,
      "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
      "publisher": "thehindubusinessline.com",
      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
@@ -1166,7 +1082,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 4,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153",
@@ -1176,84 +1092,124 @@
      "sourceLabel": "established"
     },
     {
-     "n": 9,
+     "n": 5,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "hindustantimes.com",
      "url": "https://www.hindustantimes.com/world-news/us-news/russian-missiles-target-kyiv-after-christmas-truce-ends-101798239118870.html",
      "time": "2026-12-25T22:51:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 10,
+     "n": 6,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "newsweek.com",
      "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494",
      "time": "2026-12-25T23:17:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 11,
+     "n": 7,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "latintimes.com",
      "url": "https://www.latintimes.com/missiles-strike-kyiv-after-christmas-ceasefire-603445",
      "time": "2026-12-26T03:55:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 12,
+     "n": 8,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "southcarolinapublicradio.org",
      "url": "https://www.southcarolinapublicradio.org/news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
      "time": "2026-12-26T04:09:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 13,
+     "n": 9,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "hurriyetdailynews.com",
      "url": "https://www.hurriyetdailynews.com/russian-missiles-hit-kiev-after-christmas-truce-ends-231037",
      "time": "2026-12-26T08:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 14,
+     "n": 10,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "winnipegfreepress.com",
      "url": "https://www.winnipegfreepress.com/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13",
      "time": "2026-12-26T08:33:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 15,
+     "n": 11,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "wgauradio.com",
      "url": "https://www.wgauradio.com/news/world/russia-hits-kyiv/S3NV223EZQYOVK3T4QKTF5RLUY/",
      "time": "2026-12-26T08:38:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 16,
+     "n": 12,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/russian-missiles-target-kyiv-after-christmas-truce-ends-3017820",
      "time": "2026-12-26T09:01:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
+    },
+    {
+     "n": 13,
+     "title": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
+     "publisher": "outlookindia.com",
+     "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
+     "time": "2026-12-26T21:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
+     "title": "Russia and Ukraine launch mutual attacks post-ceasefire",
+     "publisher": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+     "time": "2026-12-26T20:54:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 15,
+     "title": "Russia resumes strikes on Ukraine following expiration of Christmas ceasefire",
+     "publisher": "news.az",
+     "url": "https://news.az/news/russia-resumes-strikes-on-ukraine-following-expiration-of-christmas-ceasefire",
+     "time": "2026-12-26T20:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 16,
+     "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
+     "publisher": "abc13.com",
+     "url": "https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
+     "time": "2026-12-26T20:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 17,
@@ -1294,36 +1250,6 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 21,
-     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
-     "publisher": "koaa.com",
-     "url": "https://www.koaa.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
-     "time": "2026-12-26T16:01:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 22,
-     "title": "Russia hit Kyiv with missile strikes hours after ceasefire ended",
-     "publisher": "lbc.co.uk",
-     "url": "https://www.lbc.co.uk/article/russia-hits-kyiv-with-missile-strikes-hours-after-ceasefire-ends-5Hjdpwb_2/",
-     "time": "2026-12-26T15:42:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 23,
-     "title": "Russia alleges 5,924 ceasefire violations as Germany plans intel sharing with Ukraine",
-     "publisher": "bankingnews.gr",
-     "url": "https://www.bankingnews.gr/diethni/articles/919314/russia-alleges-5-924-ceasefire-violations-as-germany-plans-intel-sharing-with-ukraine",
-     "time": "2026-12-26T15:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
@@ -1332,31 +1258,31 @@
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-26T17:45:39.146Z",
+   "generatedAt": "2026-12-26T22:06:53.273Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T17:45:39.146Z",
-    "to": "2026-12-26T17:45:39.146Z"
+    "from": "2026-12-23T22:06:53.273Z",
+    "to": "2026-12-26T22:06:53.273Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 46,
+   "reportsFound": 47,
    "overview": {
     "kind": "fact",
-    "text": "46 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 18:33 UTC to 2026-12-26 17:45 UTC and come from 21 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 5, economic policy 1.",
+    "text": "47 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 04:40 UTC to 2026-12-26 21:15 UTC and come from 21 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 4, economic policy 1.",
     "evidence": [
      1,
      2,
      3,
+     4,
+     6,
      7,
-     8,
-     10,
-     11,
+     16,
+     17,
+     18,
+     19,
      20,
-     21,
-     22,
-     23,
-     24
+     21
     ]
    },
    "developments": [
@@ -1403,30 +1329,6 @@
     {
      "kind": "reporting",
      "n": 3,
-     "headline": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "institution",
-      "terms": [
-       "Kyiv"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": [
-      4,
-      5,
-      6
-     ]
-    },
-    {
-     "kind": "reporting",
-     "n": 7,
      "headline": "Putin Slams Burnham for Bringing Ukraine War Up at G20 - Jowhar News Leader",
      "publisher": "jowhar.com",
      "url": "https://jowhar.com/putin-slams-burnham-for-bringing-ukraine-war-up-at-g20/",
@@ -1446,7 +1348,7 @@
     },
     {
      "kind": "reporting",
-     "n": 8,
+     "n": 4,
      "headline": "Putin criticises Burnham for raising Ukraine war at G20",
      "publisher": "rte.ie",
      "url": "https://www.rte.ie/news/world/2026/1226/1604045-russia-uk/",
@@ -1463,8 +1365,28 @@
       "Diplomacy"
      ],
      "alsoReportedBy": [
-      9
+      5
      ]
+    },
+    {
+     "kind": "reporting",
+     "n": 6,
+     "headline": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
+     "publisher": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
+     "time": "2026-12-24T04:40:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security",
+      "Economic policy"
+     ],
+     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -1475,17 +1397,17 @@
       1,
       2,
       3,
+      4,
+      6,
       7,
-      8,
-      10,
-      11,
+      16,
+      17,
+      18,
+      19,
       20,
-      21,
-      22,
-      23,
-      24
+      21
      ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, drone strike, war) [1][2][3][7][8][10][11][20][21][22][23][24]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, war, truce) [1][2][3][4][6][7][16][17][18][19][20][21]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -1494,10 +1416,9 @@
       1,
       2,
       3,
-      7,
-      8
+      4
      ],
-     "text": "5 of the 12 listed reports use diplomacy wording (diplomatic, alliance, G20) [1][2][3][7][8]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use diplomacy wording (diplomatic, alliance, G20) [1][2][3][4]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1505,38 +1426,34 @@
      "evidence": [
       1,
       2,
-      3,
-      10,
-      11,
+      6,
+      7,
+      16,
+      17,
+      18,
+      19,
       20,
-      21,
-      22,
-      23,
-      24
+      21
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Russia [1][2][3][10][11][20][21][22][23][24]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States and Russia [1][2][6][7][16][17][18][19][20][21]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      3,
       4,
       5,
-      6,
+      7,
       8,
       9,
+      10,
       11,
       12,
       13,
       14,
-      15,
-      16,
-      17,
-      18,
-      19
+      15
      ],
-     "text": "3 listed headlines were carried by more than one outlet [3][8][11]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [4][7]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -1562,46 +1479,6 @@
     },
     {
      "n": 3,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 4,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "medicinehatnews.com",
-     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-is-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T18:33:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 5,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "lethbridgeherald.com",
-     "url": "https://lethbridgeherald.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T19:36:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 6,
-     "title": "Canada says Russian drone strike hit building housing is diplomatic staff in Kyiv",
-     "publisher": "medicinehatnews.com",
-     "url": "https://medicinehatnews.com/news/national-news/2026/12/23/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv/",
-     "time": "2026-12-23T19:36:00.000Z",
-     "timeBasis": "published",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 3
-    },
-    {
-     "n": 7,
      "title": "Putin Slams Burnham for Bringing Ukraine War Up at G20 - Jowhar News Leader",
      "publisher": "jowhar.com",
      "url": "https://jowhar.com/putin-slams-burnham-for-bringing-ukraine-war-up-at-g20/",
@@ -1611,7 +1488,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 4,
      "title": "Putin criticises Burnham for raising Ukraine war at G20",
      "publisher": "rte.ie",
      "url": "https://www.rte.ie/news/world/2026/1226/1604045-russia-uk/",
@@ -1621,17 +1498,17 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 5,
      "title": "Putin criticises Burnham for raising Ukraine war at G20",
      "publisher": "lbc.co.uk",
      "url": "https://www.lbc.co.uk/article/putin-andy-burnham-ukraine-russia-5Hjdpw6_2/",
      "time": "2026-12-26T07:35:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 8
+     "duplicateOf": 4
     },
     {
-     "n": 10,
+     "n": 6,
      "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
      "publisher": "thehindubusinessline.com",
      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
@@ -1641,7 +1518,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 7,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870153",
@@ -1651,84 +1528,124 @@
      "sourceLabel": "established"
     },
     {
-     "n": 12,
+     "n": 8,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "hindustantimes.com",
      "url": "https://www.hindustantimes.com/world-news/us-news/russian-missiles-target-kyiv-after-christmas-truce-ends-101798239118870.html",
      "time": "2026-12-25T22:51:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 13,
+     "n": 9,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "newsweek.com",
      "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494",
      "time": "2026-12-25T23:17:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 14,
+     "n": 10,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "latintimes.com",
      "url": "https://www.latintimes.com/missiles-strike-kyiv-after-christmas-ceasefire-603445",
      "time": "2026-12-26T03:55:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 15,
+     "n": 11,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "southcarolinapublicradio.org",
      "url": "https://www.southcarolinapublicradio.org/news/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
      "time": "2026-12-26T04:09:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 16,
+     "n": 12,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "hurriyetdailynews.com",
      "url": "https://www.hurriyetdailynews.com/russian-missiles-hit-kiev-after-christmas-truce-ends-231037",
      "time": "2026-12-26T08:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 17,
+     "n": 13,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "winnipegfreepress.com",
      "url": "https://www.winnipegfreepress.com/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13",
      "time": "2026-12-26T08:33:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 18,
+     "n": 14,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "wgauradio.com",
      "url": "https://www.wgauradio.com/news/world/russia-hits-kyiv/S3NV223EZQYOVK3T4QKTF5RLUY/",
      "time": "2026-12-26T08:38:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
     },
     {
-     "n": 19,
+     "n": 15,
      "title": "Russia targets Kyiv after truce ends",
      "publisher": "arabnews.com",
      "url": "https://www.arabnews.com/world/russian-missiles-target-kyiv-after-christmas-truce-ends-3017820",
      "time": "2026-12-26T09:01:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "duplicateOf": 7
+    },
+    {
+     "n": 16,
+     "title": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
+     "publisher": "outlookindia.com",
+     "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
+     "time": "2026-12-26T21:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 17,
+     "title": "Russia and Ukraine launch mutual attacks post-ceasefire",
+     "publisher": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+     "time": "2026-12-26T20:54:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 18,
+     "title": "Russia resumes strikes on Ukraine following expiration of Christmas ceasefire",
+     "publisher": "news.az",
+     "url": "https://news.az/news/russia-resumes-strikes-on-ukraine-following-expiration-of-christmas-ceasefire",
+     "time": "2026-12-26T20:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 19,
+     "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
+     "publisher": "abc13.com",
+     "url": "https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
+     "time": "2026-12-26T20:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 20,
@@ -1749,36 +1666,6 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 22,
-     "title": "Ukraine and Russia accuse each other of breaking Christmas ceasefire",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/26/Ukraine_and_Russia_accuse_each_other_of_breaking_Christmas_c/",
-     "time": "2026-12-26T17:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 23,
-     "title": "Russia resumes attacks on Ukraine after two-day Christmas ceasefire, strikes 10 regions",
-     "publisher": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/russia-resumes-attacks-on-ukraine-after-two-day-christmas-ceasefire-strikes-10-regions-article-14111716.html",
-     "time": "2026-12-26T16:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 24,
-     "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
-     "publisher": "koaa.com",
-     "url": "https://www.koaa.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
-     "time": "2026-12-26T16:01:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
@@ -1787,18 +1674,18 @@
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-26T17:45:39.146Z",
+   "generatedAt": "2026-12-26T22:06:53.273Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T17:45:39.146Z",
-    "to": "2026-12-26T17:45:39.146Z"
+    "from": "2026-12-23T22:06:53.273Z",
+    "to": "2026-12-26T22:06:53.273Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-23 18:02 UTC to 2026-12-26 17:30 UTC and come from 8 outlets. Reports with topic keywords (a report can have several): sanctions and trade 4, security 4, diplomacy 2, economic policy 1.",
+    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:00 UTC to 2026-12-26 21:45 UTC and come from 8 outlets. Reports with topic keywords (a report can have several): sanctions and trade 4, security 4, diplomacy 2, economic policy 1.",
     "evidence": [
      1,
      2,
@@ -1919,9 +1806,9 @@
       1,
       2,
       3,
-      10
+      8
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chain, sanction, supply chains, semiconductor) [1][2][3][10]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chain, sanction, supply chains, semiconductor) [1][2][3][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:security",
@@ -1932,16 +1819,16 @@
       6,
       9
      ],
-     "text": "4 of the 12 listed reports use security wording (missile, naval, military) [4][5][6][9]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use security wording (missile, naval, arms deliveries) [4][5][6][9]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
      "kind": "analysis",
      "evidence": [
       7,
-      8
+      10
      ],
-     "text": "2 of the 12 listed reports use diplomacy wording (G20, alliance) [7][8]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use diplomacy wording (alliance, pact) [7][10]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -1952,10 +1839,9 @@
       3,
       4,
       5,
-      6,
-      7
+      6
      ],
-     "text": "7 listed reports with topic keywords also name China and the United States [1][2][3][4][5][6][7]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name China and the United States [1][2][3][4][5][6]. A headline that names two countries does not show how they are connected."
     }
    ],
    "sources": [
@@ -2021,16 +1907,6 @@
     },
     {
      "n": 7,
-     "title": "A leaked G20 note shows China's true position on Taiwan",
-     "publisher": "cedarnews.net",
-     "url": "https://cedarnews.net/newstasks/1328649/leaked-g20-note-shows-chinas-true-position/",
-     "time": "2026-12-23T18:02:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 8,
      "title": "KMT should rethink TPP alliance - Taipei Times",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/25/2003870050",
@@ -2040,21 +1916,31 @@
      "sourceLabel": "established"
     },
     {
+     "n": 8,
+     "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+     "publisher": "aol.com",
+     "url": "https://www.aol.com/articles/taiwan-semiconductor-tsmc-makes-chips-203502000.html",
+     "time": "2026-12-26T20:35:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
      "n": 9,
-     "title": "New military advisers appointed - Taipei Times",
-     "publisher": "taipeitimes.com",
-     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870024",
-     "time": "2026-12-23T18:30:00.000Z",
+     "title": "《TAIPEI TIMES》 Arms deliveries to peak in 2027: sources - 焦點",
+     "publisher": "ltn.com.tw",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684692",
+     "time": "2026-12-26T20:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
     },
     {
      "n": 10,
-     "title": "Taiwan Semiconductor Manufacturing Company (TSM) Controls More Than Half the Foundry Market as AI Demand Grows",
-     "publisher": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-tsm-controls-more-than-half-the-foundry-market-as-ai-demand-grows-1878436/",
-     "time": "2026-12-23T18:15:00.000Z",
+     "title": "《TAIPEI TIMES》 Lu Shiow-yen reiterates support for KMT-TPP pact - 焦點",
+     "publisher": "ltn.com.tw",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684697",
+     "time": "2026-12-26T20:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -2071,10 +1957,10 @@
     },
     {
      "n": 12,
-     "title": "EDITORIAL: Taiwan's Ozymandias - Taipei Times",
+     "title": "EDITORIAL CARTOON - Taipei Times",
      "publisher": "taipeitimes.com",
-     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/27/2003870141",
-     "time": "2026-12-26T17:30:00.000Z",
+     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/27/2003870145",
+     "time": "2026-12-26T21:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "established"
@@ -2082,7 +1968,7 @@
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "7 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "8 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   }
  }
