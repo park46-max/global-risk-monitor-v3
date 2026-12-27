@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-26T22:06:53.273Z",
- "lastSuccessAt": "2026-12-26T22:06:53.273Z",
- "checkedAt": "2026-12-26T22:06:53.273Z",
+ "generatedAt": "2026-12-27T06:04:24.091Z",
+ "lastSuccessAt": "2026-12-27T06:04:24.091Z",
+ "checkedAt": "2026-12-27T06:04:24.091Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 148,
-   "lastSuccessAt": "2026-12-26T22:06:30.515Z",
-   "checkedAt": "2026-12-26T22:06:30.515Z",
+   "items": 150,
+   "lastSuccessAt": "2026-12-27T06:04:02.344Z",
+   "checkedAt": "2026-12-27T06:04:02.344Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 148,
+  "read": 150,
   "noSource": 0,
   "noTime": 0,
   "outsideWindow": 0,
   "noCountry": 0,
-  "routineNotices": 19,
-  "offTopic": 8,
+  "routineNotices": 21,
+  "offTopic": 12,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-26T22:06:53.273Z",
+   "generatedAt": "2026-12-27T06:04:24.091Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T22:06:53.273Z",
-    "to": "2026-12-26T22:06:53.273Z"
+    "from": "2026-12-24T06:04:24.091Z",
+    "to": "2026-12-27T06:04:24.091Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "48 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 21:21 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 8, sanctions and trade 5.",
+    "text": "48 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 09:45 UTC to 2026-12-26 21:21 UTC and come from 21 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 8, sanctions and trade 5.",
     "evidence": [
      1,
      2,
@@ -53,12 +53,12 @@
      4,
      5,
      8,
-     9,
      10,
      11,
      12,
-     16,
-     21
+     13,
+     17,
+     22
     ]
    },
    "developments": [
@@ -178,13 +178,13 @@
       4,
       5,
       8,
-      9,
       10,
       11,
       12,
-      16
+      13,
+      17
      ],
-     "text": "11 of the 12 listed reports use security wording (truce, military, ceasefire) [1][2][3][4][5][8][9][10][11][12][16]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "11 of the 12 listed reports use security wording (truce, military, ceasefire) [1][2][3][4][5][8][10][11][12][13][17]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -193,13 +193,13 @@
       1,
       4,
       8,
-      9,
       10,
       11,
       12,
-      16
+      13,
+      17
      ],
-     "text": "8 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, embassy) [1][4][8][9][10][11][12][16]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "8 of the 12 listed reports use diplomacy wording (bilateral, diplomatic, ambassador, embassy) [1][4][8][10][11][12][13][17]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
@@ -209,9 +209,9 @@
       2,
       3,
       5,
-      21
+      22
      ],
-     "text": "5 of the 12 listed reports use sanctions and trade wording (tariff, embargo, sanction) [1][2][3][5][21]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "5 of the 12 listed reports use sanctions and trade wording (tariff, embargo, sanction) [1][2][3][5][22]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -222,9 +222,9 @@
       3,
       4,
       5,
-      21
+      22
      ],
-     "text": "6 listed reports with topic keywords also name China, Russia, Ukraine and Taiwan [1][2][3][4][5][21]. A headline that names two countries does not show how they are connected."
+     "text": "6 listed reports with topic keywords also name China, Russia, Ukraine and Taiwan [1][2][3][4][5][22]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -233,7 +233,8 @@
       5,
       6,
       7,
-      12,
+      8,
+      9,
       13,
       14,
       15,
@@ -241,9 +242,10 @@
       17,
       18,
       19,
-      20
+      20,
+      21
      ],
-     "text": "3 listed headlines were carried by more than one outlet [5][12][16]. The same headline appearing in several places is not independent verification."
+     "text": "4 listed headlines were carried by more than one outlet [5][8][13][17]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -329,6 +331,16 @@
     },
     {
      "n": 9,
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "publisher": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/27/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/",
+     "time": "2026-12-27T04:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 8
+    },
+    {
+     "n": 10,
      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
      "publisher": "cbsnews.com",
      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
@@ -338,7 +350,7 @@
      "sourceLabel": "established"
     },
     {
-     "n": 10,
+     "n": 11,
      "title": "Iraq raises military alert to highest level following threats against US embassy",
      "publisher": "news.az",
      "url": "https://news.az/news/iraq-raises-military-alert-to-highest-level-following-threats-against-us-embassy",
@@ -348,7 +360,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "Iran not engaged in serious ceasefire negotiations with US: Araghchi",
      "publisher": "newdelhitimes.com",
      "url": "https://www.newdelhitimes.com/iran-not-engaged-in-serious-ceasefire-negotiations-with-us-araghchi/",
@@ -358,7 +370,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 13,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "en.apa.az",
      "url": "https://en.apa.az/asia/no-serious-us-iran-ceasefire-talks-currently-under-way-top-iranian-diplomat-544619",
@@ -368,37 +380,37 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "panorama.am",
      "url": "https://www.panorama.am/en/news/2026/12/26/US-Iran/3176608",
      "time": "2026-12-26T09:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
+     "duplicateOf": 13
     },
     {
-     "n": 14,
+     "n": 15,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "khaama.com",
      "url": "https://www.khaama.com/iran-us-ceasefire-talks-araghchi/",
      "time": "2026-12-26T07:29:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
+     "duplicateOf": 13
     },
     {
-     "n": 15,
+     "n": 16,
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "publisher": "qatar-tribune.com",
      "url": "https://www.qatar-tribune.com/article/271469/latest-news/irans-fm-says-no-serious-ceasefire-talks-under-way-with-us",
      "time": "2026-12-26T07:38:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 12
+     "duplicateOf": 13
     },
     {
-     "n": 16,
+     "n": 17,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "texarkanagazette.com",
      "url": "https://www.texarkanagazette.com/news/2026/dec/25/trinidad-and-tobago-pulls-diplomats-from-cuba/",
@@ -408,47 +420,47 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 18,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "aol.com",
      "url": "https://www.aol.com/articles/trinidad-tobago-pulls-diplomats-cuba-194918000.html",
      "time": "2026-12-25T19:49:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 17
     },
     {
-     "n": 18,
+     "n": 19,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "the-messenger.com",
      "url": "https://www.the-messenger.com/news/world/article_59e09be7-c866-508a-8bd4-b634640937cf.html",
      "time": "2026-12-25T22:02:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 17
     },
     {
-     "n": 19,
+     "n": 20,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "wtop.com",
      "url": "https://wtop.com/national/2026/12/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/",
      "time": "2026-12-25T23:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 17
     },
     {
-     "n": 20,
+     "n": 21,
      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
      "publisher": "stcatharinesstandard.ca",
      "url": "https://www.stcatharinesstandard.ca/news/world/americas/trinidad-and-tobago-pulls-diplomats-from-cuba-amid-fears-of-a-us-military-intervention/article_57a7e1e6-5a3c-5670-b03e-f7c45baecc6b.html",
      "time": "2026-12-25T19:49:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 16
+     "duplicateOf": 17
     },
     {
-     "n": 21,
+     "n": 22,
      "title": "US listing not a sanction: MOEA - Taipei Times",
      "publisher": "taipeitimes.com",
      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870043",
@@ -464,11 +476,11 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-26T22:06:53.273Z",
+   "generatedAt": "2026-12-27T06:04:24.091Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T22:06:53.273Z",
-    "to": "2026-12-26T22:06:53.273Z"
+    "from": "2026-12-24T06:04:24.091Z",
+    "to": "2026-12-27T06:04:24.091Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
@@ -849,18 +861,18 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-26T22:06:53.273Z",
+   "generatedAt": "2026-12-27T06:04:24.091Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T22:06:53.273Z",
-    "to": "2026-12-26T22:06:53.273Z"
+    "from": "2026-12-24T06:04:24.091Z",
+    "to": "2026-12-27T06:04:24.091Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 44,
    "overview": {
     "kind": "fact",
-    "text": "44 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 04:40 UTC to 2026-12-26 21:15 UTC and come from 19 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 2, economic policy 1.",
+    "text": "44 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 07:51 UTC to 2026-12-27 04:30 UTC and come from 20 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 2.",
     "evidence": [
      1,
      2,
@@ -920,11 +932,11 @@
     {
      "kind": "reporting",
      "n": 3,
-     "headline": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
-     "publisher": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
-     "time": "2026-12-24T04:40:00.000Z",
-     "timeBasis": "published",
+     "headline": "Ukraine war briefing: Zelenskyy warns Russia planning 'massive' attacks before next ceasefire | Ukraine",
+     "publisher": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "time": "2026-12-27T04:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -932,8 +944,7 @@
       ]
      },
      "topics": [
-      "Security",
-      "Economic policy"
+      "Security"
      ],
      "alsoReportedBy": []
     },
@@ -968,15 +979,15 @@
     {
      "kind": "reporting",
      "n": 13,
-     "headline": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
-     "publisher": "outlookindia.com",
-     "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
-     "time": "2026-12-26T21:15:00.000Z",
+     "headline": "Russian drone crashes in Poland, raising fears of Ukraine war spilling into Nato",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/27/Russian_drone_crashes_in_Poland_raising_fears_of_Ukraine_war/",
+     "time": "2026-12-27T03:45:00.000Z",
      "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
-       "Russia"
+       "Russian"
       ]
      },
      "topics": [
@@ -1003,7 +1014,7 @@
       19,
       20
      ],
-     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, truce, missiles) [1][2][3][4][13][14][15][16][17][18][19][20]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (ceasefire, NATO, war, truce) [1][2][3][4][13][14][15][16][17][18][19][20]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -1073,13 +1084,13 @@
     },
     {
      "n": 3,
-     "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
-     "publisher": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
-     "time": "2026-12-24T04:40:00.000Z",
-     "timeBasis": "published",
+     "title": "Ukraine war briefing: Zelenskyy warns Russia planning 'massive' attacks before next ceasefire | Ukraine",
+     "publisher": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "time": "2026-12-27T04:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "sourceLabel": "established"
     },
     {
      "n": 4,
@@ -1173,6 +1184,46 @@
     },
     {
      "n": 13,
+     "title": "Russian drone crashes in Poland, raising fears of Ukraine war spilling into Nato",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/27/Russian_drone_crashes_in_Poland_raising_fears_of_Ukraine_war/",
+     "time": "2026-12-27T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 14,
+     "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends – Ghanamma.com",
+     "publisher": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-4/",
+     "time": "2026-12-27T03:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 15,
+     "title": "Russia resumes attacks on Ukraine as Christmas truce expires",
+     "publisher": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1429253-russia-resumes-attacks-on-ukraine-as-christmas-truce-expires",
+     "time": "2026-12-27T02:11:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 16,
+     "title": "Russia strikes Ukraine as Christmas ceasefire ends",
+     "publisher": "abc.net.au",
+     "url": "https://www.abc.net.au/listen/programs/abc-news-audio-on-demand/latest-news-russia-ukraine-ceasefire-ends-deadly/107538942",
+     "time": "2026-12-27T01:07:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 17,
      "title": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
      "publisher": "outlookindia.com",
      "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
@@ -1182,7 +1233,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
+     "n": 18,
      "title": "Russia and Ukraine launch mutual attacks post-ceasefire",
      "publisher": "maitlandmercury.com.au",
      "url": "https://www.maitlandmercury.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
@@ -1192,7 +1243,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 15,
+     "n": 19,
      "title": "Russia resumes strikes on Ukraine following expiration of Christmas ceasefire",
      "publisher": "news.az",
      "url": "https://news.az/news/russia-resumes-strikes-on-ukraine-following-expiration-of-christmas-ceasefire",
@@ -1202,7 +1253,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 16,
+     "n": 20,
      "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
      "publisher": "abc13.com",
      "url": "https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
@@ -1210,66 +1261,26 @@
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 17,
-     "title": "Russia fires 11 ballistic missiles in latest attack, over 3,000 Kyiv buildings without heat – Zelenskyy",
-     "publisher": "interfax.com.ua",
-     "url": "https://en.interfax.com.ua/news/general/1258228.html",
-     "time": "2026-12-26T17:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 18,
-     "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/26/Kyiv_mayor_says_city_was_struck_by_Russia_minutes_after_Chri/",
-     "time": "2026-12-26T17:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 19,
-     "title": "Ukraine and Russia accuse each other of breaking Christmas ceasefire",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/26/Ukraine_and_Russia_accuse_each_other_of_breaking_Christmas_c/",
-     "time": "2026-12-26T17:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 20,
-     "title": "Russia resumes attacks on Ukraine after two-day Christmas ceasefire, strikes 10 regions",
-     "publisher": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/russia-resumes-attacks-on-ukraine-after-two-day-christmas-ceasefire-strikes-10-regions-article-14111716.html",
-     "time": "2026-12-26T16:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-26T22:06:53.273Z",
+   "generatedAt": "2026-12-27T06:04:24.091Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T22:06:53.273Z",
-    "to": "2026-12-26T22:06:53.273Z"
+    "from": "2026-12-24T06:04:24.091Z",
+    "to": "2026-12-27T06:04:24.091Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 47,
    "overview": {
     "kind": "fact",
-    "text": "47 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 04:40 UTC to 2026-12-26 21:15 UTC and come from 21 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 4, economic policy 1.",
+    "text": "47 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-24 07:51 UTC to 2026-12-27 04:30 UTC and come from 21 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 4.",
     "evidence": [
      1,
      2,
@@ -1371,11 +1382,11 @@
     {
      "kind": "reporting",
      "n": 6,
-     "headline": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
-     "publisher": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
-     "time": "2026-12-24T04:40:00.000Z",
-     "timeBasis": "published",
+     "headline": "Ukraine war briefing: Zelenskyy warns Russia planning 'massive' attacks before next ceasefire | Ukraine",
+     "publisher": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "time": "2026-12-27T04:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1383,8 +1394,7 @@
       ]
      },
      "topics": [
-      "Security",
-      "Economic policy"
+      "Security"
      ],
      "alsoReportedBy": []
     }
@@ -1509,13 +1519,13 @@
     },
     {
      "n": 6,
-     "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
-     "publisher": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
-     "time": "2026-12-24T04:40:00.000Z",
-     "timeBasis": "published",
+     "title": "Ukraine war briefing: Zelenskyy warns Russia planning 'massive' attacks before next ceasefire | Ukraine",
+     "publisher": "theguardian.com",
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "time": "2026-12-27T04:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "sourceLabel": "established"
     },
     {
      "n": 7,
@@ -1609,6 +1619,46 @@
     },
     {
      "n": 16,
+     "title": "Russian drone crashes in Poland, raising fears of Ukraine war spilling into Nato",
+     "publisher": "wn.com",
+     "url": "https://article.wn.com/view/2026/12/27/Russian_drone_crashes_in_Poland_raising_fears_of_Ukraine_war/",
+     "time": "2026-12-27T03:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 17,
+     "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends – Ghanamma.com",
+     "publisher": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/27/russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends-4/",
+     "time": "2026-12-27T03:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 18,
+     "title": "Russia resumes attacks on Ukraine as Christmas truce expires",
+     "publisher": "thenews.com.pk",
+     "url": "https://www.thenews.com.pk/latest/1429253-russia-resumes-attacks-on-ukraine-as-christmas-truce-expires",
+     "time": "2026-12-27T02:11:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 19,
+     "title": "Russia strikes Ukraine as Christmas ceasefire ends",
+     "publisher": "abc.net.au",
+     "url": "https://www.abc.net.au/listen/programs/abc-news-audio-on-demand/latest-news-russia-ukraine-ceasefire-ends-deadly/107538942",
+     "time": "2026-12-27T01:07:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 20,
      "title": "Russia Strikes Ukraine Less Than An Hour After Truce Ends",
      "publisher": "outlookindia.com",
      "url": "https://www.outlookindia.com/international/russia-launches-missile-drone-strikes-across-ukraine-less-than-an-hour-after-christmas-ceasefire-ends",
@@ -1618,7 +1668,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 17,
+     "n": 21,
      "title": "Russia and Ukraine launch mutual attacks post-ceasefire",
      "publisher": "maitlandmercury.com.au",
      "url": "https://www.maitlandmercury.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
@@ -1626,59 +1676,19 @@
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
-    },
-    {
-     "n": 18,
-     "title": "Russia resumes strikes on Ukraine following expiration of Christmas ceasefire",
-     "publisher": "news.az",
-     "url": "https://news.az/news/russia-resumes-strikes-on-ukraine-following-expiration-of-christmas-ceasefire",
-     "time": "2026-12-26T20:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 19,
-     "title": "Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires",
-     "publisher": "abc13.com",
-     "url": "https://abc13.com/story/russian-strikes-kill-least-2-injure-20-ukraine-christmas-ceasefire-expires/20197583/",
-     "time": "2026-12-26T20:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 20,
-     "title": "Russia fires 11 ballistic missiles in latest attack, over 3,000 Kyiv buildings without heat – Zelenskyy",
-     "publisher": "interfax.com.ua",
-     "url": "https://en.interfax.com.ua/news/general/1258228.html",
-     "time": "2026-12-26T17:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 21,
-     "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/26/Kyiv_mayor_says_city_was_struck_by_Russia_minutes_after_Chri/",
-     "time": "2026-12-26T17:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
     }
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-26T22:06:53.273Z",
+   "generatedAt": "2026-12-27T06:04:24.091Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-23T22:06:53.273Z",
-    "to": "2026-12-26T22:06:53.273Z"
+    "from": "2026-12-24T06:04:24.091Z",
+    "to": "2026-12-27T06:04:24.091Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
