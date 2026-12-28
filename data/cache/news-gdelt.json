@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T19:53:24.432Z",
- "checkedAt": "2026-12-27T19:53:24.432Z",
- "lastSuccessAt": "2026-12-27T19:53:24.432Z",
+ "generatedAt": "2026-12-28T01:23:01.990Z",
+ "checkedAt": "2026-12-28T01:23:01.990Z",
+ "lastSuccessAt": "2026-12-28T01:23:01.990Z",
  "retentionDays": 3,
  "attribution": {
   "name": "The GDELT Project",
@@ -78,11 +78,11 @@
  },
  "relevance": {
   "droppedNoMatch": 0,
-  "filteredNotices": 18,
-  "filteredOffTopic": 13,
-  "groupedDuplicates": 24,
-  "incidentalMentions": 9,
-  "sensationalStyle": 2,
+  "filteredNotices": 20,
+  "filteredOffTopic": 15,
+  "groupedDuplicates": 35,
+  "incidentalMentions": 15,
+  "sensationalStyle": 1,
   "rulesNote": "See data/relevance-rules.mjs and data/country-terms.mjs"
  },
  "sourcePolicy": {
@@ -101,23 +101,13 @@
    "label": "GKG 2.0 files, every 15 minutes",
    "url": "https://data.gdeltproject.org/gdeltv2/",
    "status": "ok",
-   "checkedAt": "2026-12-27T19:53:24.432Z",
-   "lastSuccessAt": "2026-12-27T19:53:24.432Z",
+   "checkedAt": "2026-12-28T01:23:01.990Z",
+   "lastSuccessAt": "2026-12-28T01:23:01.990Z",
    "error": null,
-   "latestFile": "20261227200000"
+   "latestFile": "20261228013000"
   }
  },
  "files": {
-  "20261223230000": "ok",
-  "20261223231500": "ok",
-  "20261223233000": "ok",
-  "20261223234500": "ok",
-  "20261224000000": "ok",
-  "20261224001500": "ok",
-  "20261224003000": "ok",
-  "20261224004500": "ok",
-  "20261224010000": "ok",
-  "20261224011500": "missing",
   "20261224013000": "missing",
   "20261224014500": "missing",
   "20261224080000": "ok",
@@ -263,7 +253,19 @@
   "20261227191500": "ok",
   "20261227193000": "ok",
   "20261227194500": "ok",
-  "20261227200000": "ok"
+  "20261227200000": "ok",
+  "20261227224500": "ok",
+  "20261227230000": "ok",
+  "20261227231500": "ok",
+  "20261227233000": "ok",
+  "20261227234500": "ok",
+  "20261228000000": "ok",
+  "20261228001500": "ok",
+  "20261228003000": "ok",
+  "20261228004500": "ok",
+  "20261228010000": "ok",
+  "20261228011500": "ok",
+  "20261228013000": "ok"
  },
  "items": [
   {
@@ -469,6 +471,57 @@
       "label": "Diplomacy",
       "terms": [
        "embassy"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "US, China extend their trade truce by six months, suspending rare earth restrictions",
+   "url": "https://www.hellenicshippingnews.com/us-china-extend-their-trade-truce-by-six-months-suspending-rare-earth-restrictions/",
+   "publisher": "hellenicshippingnews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-28T00:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 8,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "truce"
+      ]
+     },
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "rare earth"
       ]
      }
     ]
@@ -1246,48 +1299,47 @@
    }
   },
   {
-   "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/",
-   "publisher": "fool.com",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+   "publisher": "bbc.co.uk",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-24T21:58:00.000Z",
-   "seenByGdelt": "2026-12-24T23:00:00.000Z",
+   "published": "2026-12-27T23:05:00.000Z",
+   "seenByGdelt": "2026-12-28T00:45:00.000Z",
    "matches": {
-    "USA": {
+    "RUS": {
      "level": "country",
      "terms": [
-      "U.S.",
-      "USA"
+      "Russia"
      ],
      "role": "shared"
     },
-    "CHN": {
+    "UKR": {
      "level": "country",
      "terms": [
-      "China"
+      "Ukrainian"
      ],
      "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 4,
     "tier": "high",
     "topics": [
      {
-      "id": "sanctionsTrade",
-      "label": "Sanctions and trade",
+      "id": "security",
+      "label": "Security",
       "terms": [
-       "rare earth"
+       "missiles"
       ]
      }
     ]
    },
    "source": {
-    "tier": "unassessed"
+    "tier": "established"
    }
   },
   {
@@ -1343,50 +1395,6 @@
    "feedId": "gdelt-gkg",
    "published": null,
    "seenByGdelt": "2026-12-24T23:45:00.000Z",
-   "matches": {
-    "USA": {
-     "level": "country",
-     "terms": [
-      "US"
-     ],
-     "role": "shared"
-    },
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-25T01:28:16.293Z",
-   "lastSeenAt": "2026-12-25T01:28:16.293Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "truce"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "US, China in trade truce as AI chip access restricted",
-   "url": "https://www.dailyadvertiser.com.au/story/9414038/us-china-in-trade-truce-as-ai-chip-access-restricted/",
-   "publisher": "dailyadvertiser.com.au",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-25T00:13:00.000Z",
-   "seenByGdelt": "2026-12-25T01:00:00.000Z",
    "matches": {
     "USA": {
      "level": "country",
@@ -2534,139 +2542,6 @@
    }
   },
   {
-   "title": "Russia accuses Ukraine of 5,924 Christmas ceasefire violations",
-   "url": "https://www.azernews.az/region/269955.html",
-   "publisher": "azernews.az",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T15:25:00.000Z",
-   "seenByGdelt": "2026-12-26T17:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-26T17:45:17.918Z",
-   "lastSeenAt": "2026-12-26T17:45:17.918Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia alleges 5,924 ceasefire violations as Germany plans intel sharing with Ukraine",
-   "url": "https://www.bankingnews.gr/diethni/articles/919314/russia-alleges-5-924-ceasefire-violations-as-germany-plans-intel-sharing-with-ukraine",
-   "publisher": "bankingnews.gr",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-26T15:30:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-26T17:45:17.918Z",
-   "lastSeenAt": "2026-12-26T17:45:17.918Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Russia hit Kyiv with missile strikes hours after ceasefire ended",
-   "url": "https://www.lbc.co.uk/article/russia-hits-kyiv-with-missile-strikes-hours-after-ceasefire-ends-5Hjdpwb_2/",
-   "publisher": "lbc.co.uk",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T15:42:00.000Z",
-   "seenByGdelt": "2026-12-26T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "institution",
-     "terms": [
-      "Kyiv"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-26T17:45:17.918Z",
-   "lastSeenAt": "2026-12-26T17:45:17.918Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "ceasefire",
-       "missile"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
    "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
    "url": "https://www.koaa.com/politics/russia/russian-strikes-leave-much-of-kyiv-without-water-power-after-christmas-truce",
    "publisher": "koaa.com",
@@ -2752,7 +2627,18 @@
    },
    "source": {
     "tier": "unassessed"
-   }
+   },
+   "variants": [
+    {
+     "publisher": "columbian.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://www.columbian.com/news/2026/dec/27/russia-resumes-attacks-on-ukraine-after-two-day-truce/",
+     "published": "2026-12-27T19:47:00.000Z",
+     "seenByGdelt": "2026-12-28T00:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
   },
   {
    "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
@@ -3613,7 +3499,7 @@
     }
    },
    "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -3900,6 +3786,61 @@
    }
   },
   {
+   "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - LocalNews8.com",
+   "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
+   "publisher": "localnews8.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-27T17:06:00.000Z",
+   "seenByGdelt": "2026-12-27T23:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missile"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "cyprusnews.eu",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://cyprusnews.eu/cnn-kosmos/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
+     "published": "2026-12-27T17:19:00.000Z",
+     "seenByGdelt": "2026-12-27T17:45:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
    "title": "Kyiv hit by Russian missiles as ceasefire ends",
    "url": "http://www.floridastatesman.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
    "publisher": "floridastatesman.com",
@@ -3980,50 +3921,6 @@
       "label": "Security",
       "terms": [
        "ceasefire"
-      ]
-     }
-    ]
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-   "url": "https://cyprusnews.eu/cnn-kosmos/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
-   "publisher": "cyprusnews.eu",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-27T17:19:00.000Z",
-   "seenByGdelt": "2026-12-27T17:45:00.000Z",
-   "matches": {
-    "RUS": {
-     "level": "country",
-     "terms": [
-      "Russia"
-     ],
-     "role": "shared"
-    },
-    "UKR": {
-     "level": "country",
-     "terms": [
-      "Ukraine"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
-   "relevance": {
-    "score": 4,
-    "tier": "high",
-    "topics": [
-     {
-      "id": "security",
-      "label": "Security",
-      "terms": [
-       "missile"
       ]
      }
     ]
@@ -4190,7 +4087,7 @@
     }
    },
    "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -4410,7 +4307,7 @@
     }
    },
    "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 4,
     "tier": "high",
@@ -4508,6 +4405,285 @@
       "label": "Sanctions and trade",
       "terms": [
        "WTO"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Shock as Don Jr slates his dad's disastrous Iran war, with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
+   "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html",
+   "publisher": "dailymail.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-27T21:47:00.000Z",
+   "seenByGdelt": "2026-12-27T23:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "bombing",
+       "weapons",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+   "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+   "publisher": "yahoo.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-27T22:15:00.000Z",
+   "seenByGdelt": "2026-12-27T23:15:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
+      "terms": [
+       "export control"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "variants": [
+    {
+     "publisher": "econotimes.com",
+     "publisherId": "gdelt",
+     "tier": "unassessed",
+     "url": "https://econotimes.com/Trump-Says-He-Will-Not-Sign-China-Chip-Export-Control-Bill-1790006",
+     "published": "2026-12-27T21:48:00.000Z",
+     "seenByGdelt": "2026-12-28T01:30:00.000Z"
+    }
+   ],
+   "variantsTotal": 1
+  },
+  {
+   "title": "SecretAir Force study foundIran war exposed US military vulnerabilities against China: Report",
+   "url": "https://article.wn.com/view/2026/12/27/Secret_Air_Force_study_found_Iran_war_exposed_US_military_vu/",
+   "publisher": "wn.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-27T22:45:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "shared"
+    },
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "China"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "military",
+       "war"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine strikes Russia using only domestically made missiles for 1st time",
+   "url": "https://bnonews.com/index.php/2026/12/ukraine-strikes-russia-using-only-domestically-made-missiles-for-1st-time/",
+   "publisher": "bnonews.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-28T00:39:00.000Z",
+   "seenByGdelt": "2026-12-28T01:15:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Ukraine conducts first strike on Russia using domestically developed missiles: Zelensky-Xinhua",
+   "url": "https://english.news.cn/20261227/c9238ad0202a46bb8bd3ab9938dd13f3/c.html",
+   "publisher": "english.news.cn",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-28T01:00:00.000Z",
+   "matches": {
+    "RUS": {
+     "level": "country",
+     "terms": [
+      "Russia"
+     ],
+     "role": "shared"
+    },
+    "UKR": {
+     "level": "country",
+     "terms": [
+      "Ukraine"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "missiles"
+      ]
+     }
+    ]
+   },
+   "source": {
+    "tier": "state"
+   }
+  },
+  {
+   "title": "Trump Warns Chinese Invasion of Taiwan 'Inevitable'",
+   "url": "https://politicalwire.com/2026/12/27/trump-warns-chinese-invasion-of-taiwan-inevitable/",
+   "publisher": "politicalwire.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-28T01:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 4,
+    "tier": "high",
+    "topics": [
+     {
+      "id": "security",
+      "label": "Security",
+      "terms": [
+       "invasion"
       ]
      }
     ]
@@ -4628,35 +4804,34 @@
    }
   },
   {
-   "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-   "url": "https://katv.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-   "publisher": "katv.com",
+   "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
+   "url": "https://www.fool.com/investing/2026/12/27/taiwan-semiconductor-stock-has-done-the-same-thing-every-january-since-2021-history-says-what-to-expect-in-2027/",
+   "publisher": "fool.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": "2026-12-27T17:00:00.000Z",
-   "seenByGdelt": "2026-12-27T17:30:00.000Z",
+   "published": "2026-12-27T23:34:00.000Z",
+   "seenByGdelt": "2026-12-28T00:00:00.000Z",
    "matches": {
-    "CHN": {
+    "TWN": {
      "level": "country",
      "terms": [
-      "China"
+      "Taiwan"
      ],
-     "role": "shared"
+     "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 3,
     "tier": "high",
     "topics": [
      {
-      "id": "security",
-      "label": "Security",
+      "id": "sanctionsTrade",
+      "label": "Sanctions and trade",
       "terms": [
-       "air force",
-       "war"
+       "semiconductor"
       ]
      }
     ]
@@ -4933,195 +5108,6 @@
    "source": {
     "tier": "established"
    }
-  },
-  {
-   "title": "Taiwan condemns São Tomé and Príncipe's 'one-China' statement",
-   "url": "https://focustaiwan.tw/politics/202612260010",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T08:06:00.000Z",
-   "seenByGdelt": "2026-12-26T10:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-26T10:21:20.276Z",
-   "lastSeenAt": "2026-12-26T10:21:20.276Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Ex-NPP chair Hsu Yung-ming joins TPP - Focus Taiwan",
-   "url": "https://focustaiwan.tw/politics/202612260011",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T08:22:00.000Z",
-   "seenByGdelt": "2026-12-26T10:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-26T10:21:20.276Z",
-   "lastSeenAt": "2026-12-26T10:21:20.276Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "Taiwan Railways train derails at Tainan's Liuying Station",
-   "url": "https://focustaiwan.tw/society/202612260012",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T08:31:00.000Z",
-   "seenByGdelt": "2026-12-26T10:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-26T10:21:20.276Z",
-   "lastSeenAt": "2026-12-26T10:21:20.276Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   },
-   "variants": [
-    {
-     "publisher": "cedarnews.net",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://cedarnews.net/newstasks/1348570/taiwan-emu3000-train-derails-liuying-station-tainan/",
-     "published": "2026-12-26T21:17:00.000Z",
-     "seenByGdelt": "2026-12-26T21:45:00.000Z"
-    }
-   ],
-   "variantsTotal": 1
-  },
-  {
-   "title": "Taiwan reviews 5 weight-loss drug ingredients over rare eye condition risk",
-   "url": "https://focustaiwan.tw/society/202612260014",
-   "publisher": "focustaiwan.tw",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": "2026-12-26T09:02:00.000Z",
-   "seenByGdelt": "2026-12-26T10:30:00.000Z",
-   "matches": {
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "primary"
-    }
-   },
-   "firstSeenAt": "2026-12-26T10:21:20.276Z",
-   "lastSeenAt": "2026-12-26T10:21:20.276Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "unassessed"
-   }
-  },
-  {
-   "title": "China concludes 2nd maritime traffic enforcement operation in waters east of its Taiwan Island -Xinhua",
-   "url": "https://english.news.cn/20261226/64e546ffe0e24566bd1eedfad20b87fb/c.html",
-   "publisher": "english.news.cn",
-   "publisherId": "gdelt",
-   "via": "GDELT",
-   "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-26T09:30:00.000Z",
-   "matches": {
-    "CHN": {
-     "level": "country",
-     "terms": [
-      "China"
-     ],
-     "role": "shared"
-    },
-    "TWN": {
-     "level": "country",
-     "terms": [
-      "Taiwan"
-     ],
-     "role": "shared"
-    }
-   },
-   "firstSeenAt": "2026-12-26T10:21:20.276Z",
-   "lastSeenAt": "2026-12-26T10:21:20.276Z",
-   "relevance": {
-    "score": 0,
-    "tier": "other",
-    "topics": []
-   },
-   "source": {
-    "tier": "state"
-   },
-   "variants": [
-    {
-     "publisher": "bignewsnetwork.com",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "http://www.bignewsnetwork.com/news/279525824/china-concludes-2nd-maritime-traffic-enforcement-operation-in-waters-east-of-its-taiwan-island",
-     "published": null,
-     "seenByGdelt": "2026-12-26T10:15:00.000Z"
-    },
-    {
-     "publisher": "thestar.com.my",
-     "publisherId": "gdelt",
-     "tier": "unassessed",
-     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/china-concludes-second-maritime-traffic-enforcement-operation-in-waters-east-of-taiwan-island",
-     "published": null,
-     "seenByGdelt": "2026-12-27T13:00:00.000Z"
-    }
-   ],
-   "variantsTotal": 2
   },
   {
    "title": "Taipei, Kaohsiung launch cold-weather aid for homeless amid cold snap",
@@ -5731,25 +5717,25 @@
    }
   },
   {
-   "title": "China Rhyming » Blog Archive » Pekin by Eileen Power (1925)",
-   "url": "https://chinarhyming.com/2026/12/28/pekin-by-eileen-power-1925/",
-   "publisher": "chinarhyming.com",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "publisher": "techcrunch.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
-   "published": null,
-   "seenByGdelt": "2026-12-27T20:00:00.000Z",
+   "published": "2026-12-27T22:15:00.000Z",
+   "seenByGdelt": "2026-12-28T00:00:00.000Z",
    "matches": {
-    "CHN": {
+    "TWN": {
      "level": "country",
      "terms": [
-      "China"
+      "Taiwan"
      ],
      "role": "primary"
     }
    },
-   "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -5760,25 +5746,39 @@
    }
   },
   {
-   "title": "Protest movements in China",
-   "url": "https://internationalviewpoint.org/Protest-movements-in-China",
-   "publisher": "internationalviewpoint.org",
+   "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+   "url": "https://article.wn.com/view/2026/12/27/White_House_warns_chip_export_bill_could_trigger_Chinese_att/",
+   "publisher": "wn.com",
    "publisherId": "gdelt",
    "via": "GDELT",
    "feedId": "gdelt-gkg",
    "published": null,
-   "seenByGdelt": "2026-12-27T20:00:00.000Z",
+   "seenByGdelt": "2026-12-27T22:45:00.000Z",
    "matches": {
+    "USA": {
+     "level": "institution",
+     "terms": [
+      "White House"
+     ],
+     "role": "shared"
+    },
     "CHN": {
      "level": "country",
      "terms": [
-      "China"
+      "Chinese"
      ],
-     "role": "primary"
+     "role": "shared"
+    },
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "shared"
     }
    },
-   "firstSeenAt": "2026-12-27T19:53:24.432Z",
-   "lastSeenAt": "2026-12-27T19:53:24.432Z",
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
    "relevance": {
     "score": 0,
     "tier": "other",
@@ -5786,6 +5786,107 @@
    },
    "source": {
     "tier": "unassessed"
+   }
+  },
+  {
+   "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging · EMSNow",
+   "url": "https://www.emsnow.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/",
+   "publisher": "emsnow.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": null,
+   "seenByGdelt": "2026-12-28T00:30:00.000Z",
+   "matches": {
+    "TWN": {
+     "level": "country",
+     "terms": [
+      "Taiwan"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   }
+  },
+  {
+   "title": "The Monkey Chinese Horoscope For 2027: What To Expect All Year",
+   "url": "https://www.yourtango.com/zodiac/monkey-chinese-horoscope-2027-what-expect-all-year",
+   "publisher": "yourtango.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-28T00:00:00.000Z",
+   "seenByGdelt": "2026-12-28T00:30:00.000Z",
+   "matches": {
+    "CHN": {
+     "level": "country",
+     "terms": [
+      "Chinese"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "entertainment",
+    "terms": [
+     "horoscope"
+    ]
+   }
+  },
+  {
+   "title": "Deadly 2-car crash shuts down US-2 near Bear Lake north of Spokane",
+   "url": "https://www.khq.com/news/deadly-2-car-crash-shuts-down-us-2-near-bear-lake-north-of-spokane/article_78ec3a63-c4db-4345-97eb-d5024d81bb9d.html",
+   "publisher": "khq.com",
+   "publisherId": "gdelt",
+   "via": "GDELT",
+   "feedId": "gdelt-gkg",
+   "published": "2026-12-27T21:28:00.000Z",
+   "seenByGdelt": "2026-12-28T00:00:00.000Z",
+   "matches": {
+    "USA": {
+     "level": "country",
+     "terms": [
+      "US"
+     ],
+     "role": "primary"
+    }
+   },
+   "firstSeenAt": "2026-12-28T01:23:01.990Z",
+   "lastSeenAt": "2026-12-28T01:23:01.990Z",
+   "relevance": {
+    "score": 0,
+    "tier": "other",
+    "topics": []
+   },
+   "source": {
+    "tier": "unassessed"
+   },
+   "filtered": {
+    "kind": "off-topic",
+    "group": "local",
+    "terms": [
+     "car crash"
+    ]
    }
   },
   {
