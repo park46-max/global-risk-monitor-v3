@@ -3,15 +3,15 @@
  "status": "ok",
  "method": "Fixed keyword rules on cached headlines. No AI, no paid service.",
  "rulesVersion": 2,
- "generatedAt": "2026-12-30T06:53:14.135Z",
- "lastSuccessAt": "2026-12-30T06:53:14.135Z",
- "checkedAt": "2026-12-30T06:53:14.135Z",
+ "generatedAt": "2026-12-30T20:54:38.751Z",
+ "lastSuccessAt": "2026-12-30T20:54:38.751Z",
+ "checkedAt": "2026-12-30T20:54:38.751Z",
  "inputs": {
   "gdelt": {
    "status": "ok",
-   "items": 192,
-   "lastSuccessAt": "2026-12-30T06:52:51.563Z",
-   "checkedAt": "2026-12-30T06:52:51.563Z",
+   "items": 183,
+   "lastSuccessAt": "2026-12-30T20:54:16.564Z",
+   "checkedAt": "2026-12-30T20:54:16.564Z",
    "failedFeeds": 0,
    "feeds": 1,
    "stale": false
@@ -22,30 +22,30 @@
   }
  },
  "itemStats": {
-  "read": 192,
+  "read": 183,
   "noSource": 0,
   "noTime": 0,
   "outsideWindow": 0,
   "noCountry": 0,
   "routineNotices": 30,
-  "offTopic": 11,
+  "offTopic": 10,
   "incidentalMentions": 0,
   "grouped": 0
  },
  "countries": {
   "USA": {
-   "generatedAt": "2026-12-30T06:53:14.135Z",
+   "generatedAt": "2026-12-30T20:54:38.751Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-27T06:53:14.135Z",
-    "to": "2026-12-30T06:53:14.135Z"
+    "from": "2026-12-27T20:54:38.751Z",
+    "to": "2026-12-30T20:54:38.751Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 89,
+   "reportsFound": 83,
    "overview": {
     "kind": "fact",
-    "text": "89 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-27 13:30 UTC to 2026-12-30 06:45 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 11, sanctions and trade 1.",
+    "text": "83 distinct reports naming the United States (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-28 00:45 UTC to 2026-12-30 11:51 UTC and come from 14 outlets. Reports with topic keywords (a report can have several): security 12, diplomacy 10, sanctions and trade 2.",
     "evidence": [
      1,
      2,
@@ -184,7 +184,7 @@
       13,
       14
      ],
-     "text": "12 of the 12 listed reports use security wording (military, truce, missile, invasion) [1][2][3][4][7][8][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "12 of the 12 listed reports use security wording (military, truce, invasion, weapons) [1][2][3][4][7][8][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -194,7 +194,6 @@
       2,
       3,
       4,
-      8,
       9,
       10,
       11,
@@ -202,7 +201,16 @@
       13,
       14
      ],
-     "text": "11 of the 12 listed reports use diplomacy wording (ambassador, envoy, diplomatic, embassy) [1][2][3][4][8][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "10 of the 12 listed reports use diplomacy wording (ambassador, envoy, diplomatic, security council) [1][2][3][4][9][10][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:sanctions-and-trade",
+     "kind": "analysis",
+     "evidence": [
+      7,
+      8
+     ],
+     "text": "2 of the 12 listed reports use sanctions and trade wording (rare earth, sanctions) [7][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -212,10 +220,9 @@
       2,
       3,
       4,
-      7,
-      8
+      7
      ],
-     "text": "6 listed reports with topic keywords also name China and Russia [1][2][3][4][7][8]. A headline that names two countries does not show how they are connected."
+     "text": "5 listed reports with topic keywords also name China and Russia [1][2][3][4][7]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -301,11 +308,11 @@
     },
     {
      "n": 8,
-     "title": "US Embassy praises Finland's response to suspected Russian missile violation",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/27/US_Embassy_praises_Finlands_response_to_suspected_Russian_mi/",
-     "time": "2026-12-27T13:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions",
+     "publisher": "southcarolinapublicradio.org",
+     "url": "https://www.southcarolinapublicradio.org/news/2026-12-30/what-is-gaesa-the-shadowy-conglomerate-funding-cubas-military-faces-pressure-from-u-s-sanctions",
+     "time": "2026-12-30T11:51:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
@@ -376,31 +383,31 @@
    ]
   },
   "CHN": {
-   "generatedAt": "2026-12-30T06:53:14.135Z",
+   "generatedAt": "2026-12-30T20:54:38.751Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-27T06:53:14.135Z",
-    "to": "2026-12-30T06:53:14.135Z"
+    "from": "2026-12-27T20:54:38.751Z",
+    "to": "2026-12-30T20:54:38.751Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 57,
+   "reportsFound": 48,
    "overview": {
     "kind": "fact",
-    "text": "57 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-27 10:35 UTC to 2026-12-30 06:45 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 4, sanctions and trade 3, economic policy 1.",
+    "text": "48 distinct reports naming China (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-28 00:45 UTC to 2026-12-30 20:00 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 6, sanctions and trade 1.",
     "evidence": [
      1,
      2,
      3,
      6,
      7,
-     8,
      9,
      10,
      11,
-     12,
      13,
-     14
+     14,
+     15,
+     16
     ]
    },
    "developments": [
@@ -490,22 +497,23 @@
     {
      "kind": "reporting",
      "n": 7,
-     "headline": "China AI cyberattacks hit over 50 payment firms, one company loses millions of yuan in reported breach",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/us-news/china-ai-cyberattacks-hit-over-50-payment-firms-one-company-loses-millions-of-yuan-in-reported-breach-101798366567529.html",
-     "time": "2026-12-27T10:35:00.000Z",
-     "timeBasis": "published",
+     "headline": "Chinese intelligence used lawyer to target U.S. diplomats with sex",
+     "publisher": "inquirer.com",
+     "url": "https://www.inquirer.com/wires/nyt/chinese-intelligence-diplomats-sexual-relationships-20261230.html",
+     "time": "2026-12-30T20:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
-       "China"
+       "Chinese"
       ]
      },
      "topics": [
-      "Security",
-      "Economic policy"
+      "Diplomacy"
      ],
-     "alsoReportedBy": []
+     "alsoReportedBy": [
+      8
+     ]
     }
    ],
    "why": [
@@ -517,13 +525,13 @@
       2,
       3,
       6,
-      7,
-      9,
-      12,
+      10,
       13,
-      14
+      14,
+      15,
+      16
      ],
-     "text": "9 of the 12 listed reports use security wording (military, truce, cyberattacks) [1][2][3][6][7][9][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (military, truce, invasion) [1][2][3][6][10][13][14][15][16]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -532,19 +540,11 @@
       1,
       2,
       3,
-      10
-     ],
-     "text": "4 of the 12 listed reports use diplomacy wording (ambassador, diplomatic, security council) [1][2][3][10]. This shows what the headlines are about, not what happened or what comes next."
-    },
-    {
-     "rule": "topic:sanctions-and-trade",
-     "kind": "analysis",
-     "evidence": [
-      6,
-      8,
+      7,
+      9,
       11
      ],
-     "text": "3 of the 12 listed reports use sanctions and trade wording (rare earth, supply chain) [6][8][11]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "6 of the 12 listed reports use diplomacy wording (ambassador, diplomatic, diplomats) [1][2][3][7][9][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
@@ -554,15 +554,16 @@
       2,
       3,
       6,
-      8,
+      7,
       9,
       10,
       11,
-      12,
       13,
-      14
+      14,
+      15,
+      16
      ],
-     "text": "11 listed reports with topic keywords also name the United States and Taiwan [1][2][3][6][8][9][10][11][12][13][14]. A headline that names two countries does not show how they are connected."
+     "text": "12 listed reports with topic keywords also name the United States and Taiwan [1][2][3][6][7][9][10][11][13][14][15][16]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
@@ -570,9 +571,15 @@
      "evidence": [
       3,
       4,
-      5
+      5,
+      7,
+      8,
+      11,
+      12,
+      16,
+      17
      ],
-     "text": "1 listed headline was carried by more than one outlet [3]. The same headline appearing in several places is not independent verification."
+     "text": "4 listed headlines were carried by more than one outlet [3][7][11][16]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -638,83 +645,113 @@
     },
     {
      "n": 7,
-     "title": "China AI cyberattacks hit over 50 payment firms, one company loses millions of yuan in reported breach",
-     "publisher": "hindustantimes.com",
-     "url": "https://www.hindustantimes.com/world-news/us-news/china-ai-cyberattacks-hit-over-50-payment-firms-one-company-loses-millions-of-yuan-in-reported-breach-101798366567529.html",
-     "time": "2026-12-27T10:35:00.000Z",
-     "timeBasis": "published",
+     "title": "Chinese intelligence used lawyer to target U.S. diplomats with sex",
+     "publisher": "inquirer.com",
+     "url": "https://www.inquirer.com/wires/nyt/chinese-intelligence-diplomats-sexual-relationships-20261230.html",
+     "time": "2026-12-30T20:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 8,
-     "title": "China may use critical minerals to pressure US as controlled rare earth exports to Japan fall 45%",
-     "publisher": "digitimes.com",
-     "url": "https://www.digitimes.com/news/a20261229PD227/exports-2026-asia-equipment-nikkei.html",
-     "time": "2026-12-30T06:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Chinese intelligence used lawyer to target U.S. diplomats with sex",
+     "publisher": "breitbart.com",
+     "url": "https://www.breitbart.com/politics/2026/12/30/chinese-intelligence-used-honeypot-lawyer-to-target-us-diplomats/",
+     "time": "2026-12-30T20:06:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 7
+    },
+    {
+     "n": 9,
+     "title": "DOJ probes alleged Chinese honey trap targeting US diplomats",
+     "publisher": "nbc16.com",
+     "url": "https://nbc16.com/news/nation-world/doj-probes-alleged-chinese-honey-trap-targeting-us-diplomats",
+     "time": "2026-12-30T19:55:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
-     "title": "China strongly condemns US military strikes against Cuba at UNSC meeting",
-     "publisher": "globaltimes.cn",
-     "url": "https://www.globaltimes.cn/page/202612/1377183.shtml",
-     "time": "2026-12-30T06:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "state"
-    },
-    {
      "n": 10,
-     "title": "Guterres regrets final Security Council appearance is about U.S. attacking Cuba--China Economic Net",
-     "publisher": "en.ce.cn",
-     "url": "http://en.ce.cn/main/latest/202612/t20261230_3347232.shtml",
-     "time": "2026-12-30T06:15:00.000Z",
+     "title": "China getting firepower necessary for Taiwan invasion — as US 'decline' emboldens communists: Pentagon",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/30/us-news/china-getting-firepower-necessary-for-taiwan-invasion-as-us-decline-emboldens-communists-pentagon/",
+     "time": "2026-12-30T19:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 11,
-     "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-     "publisher": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
-     "time": "2026-12-30T06:00:00.000Z",
+     "title": "China used lawyer to target US diplomats: NYT",
+     "publisher": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1855527.html",
+     "time": "2026-12-30T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "China likely eyed military bases in India's neighbourhood: Pentagon",
-     "publisher": "orissapost.com",
-     "url": "https://www.orissapost.com/china-likely-eyed-military-bases-in-indias-neighbourhood-pentagon/",
-     "time": "2026-12-30T04:56:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
+     "title": "China used lawyer to target US diplomats: NYT",
+     "publisher": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1855528.html",
+     "time": "2026-12-30T18:15:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 11
     },
     {
      "n": 13,
-     "title": "China Boosts Military Spending as Pentagon Warns of Rising Regional Risks",
-     "publisher": "arabtimesonline.com",
-     "url": "https://www.arabtimesonline.com/news/china-boosts-military-spending-as-pentagon-warns-of-rising-regional-risks/",
-     "time": "2026-12-30T03:36:00.000Z",
+     "title": "White House says China uses sites in Cuba to monitor US military",
+     "publisher": "voanews.com",
+     "url": "https://www.voanews.com/a/white-house-says-china-uses-sites-in-cuba-to-monitor-us-military-20261230/8241862.html",
+     "time": "2026-12-30T18:14:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "state"
+    },
+    {
+     "n": 14,
+     "title": "China made 'progress' on military options for Taiwan reunification",
+     "publisher": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4847712/china-military-taiwan-reunification-2025/",
+     "time": "2026-12-30T17:18:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
-     "n": 14,
-     "title": "Pentagon Releases 2026 China Military Power Report to Congress",
-     "publisher": "newsroomamerica.com",
-     "url": "https://newsroomamerica.com/a/XTYnjoMhdNVMEboq3nLo3x20aw8/pentagon-releases-2026-china-military-power-report-to-congress.html",
-     "time": "2026-12-29T21:10:00.000Z",
+     "n": 15,
+     "title": "Pentagon Flags China's Military Expansion Plans Around India, Names Pakistan, Bangladesh, Myanmar & Sri Lanka",
+     "publisher": "oneindia.com",
+     "url": "https://www.oneindia.com/international/pentagon-flags-chinas-military-expansion-plans-around-india-names-pakistan-bangladesh-myanmar-8304389.html",
+     "time": "2026-12-30T14:40:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
+    },
+    {
+     "n": 16,
+     "title": "Pentagon says China has advanced its military capabilities – NBC 6 South Florida",
+     "publisher": "nbcmiami.com",
+     "url": "https://www.nbcmiami.com/news/national-international/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/3905508/",
+     "time": "2026-12-30T11:58:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 17,
+     "title": "Pentagon says China has advanced its military capabilities – NBC 6 South Florida",
+     "publisher": "breitbart.com",
+     "url": "https://www.breitbart.com/news/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/",
+     "time": "2026-12-30T14:46:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 16
     }
    ],
    "limitations": [
@@ -723,31 +760,31 @@
    ]
   },
   "RUS": {
-   "generatedAt": "2026-12-30T06:53:14.135Z",
+   "generatedAt": "2026-12-30T20:54:38.751Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-27T06:53:14.135Z",
-    "to": "2026-12-30T06:53:14.135Z"
+    "from": "2026-12-27T20:54:38.751Z",
+    "to": "2026-12-30T20:54:38.751Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
-   "reportsFound": 52,
+   "reportsFound": 46,
    "overview": {
     "kind": "fact",
-    "text": "52 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-27 13:30 UTC to 2026-12-30 06:14 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 10, diplomacy 4, economic policy 2.",
+    "text": "46 distinct reports naming Russia (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-29 01:55 UTC to 2026-12-30 20:30 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 4, economic policy 2.",
     "evidence": [
      1,
      2,
      3,
      4,
-     5,
      6,
      7,
      8,
      9,
      10,
      11,
-     12
+     12,
+     13
     ]
    },
    "developments": [
@@ -774,26 +811,6 @@
     {
      "kind": "reporting",
      "n": 2,
-     "headline": "US Embassy praises Finland's response to suspected Russian missile violation",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/27/US_Embassy_praises_Finlands_response_to_suspected_Russian_mi/",
-     "time": "2026-12-27T13:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Russian"
-      ]
-     },
-     "topics": [
-      "Security",
-      "Diplomacy"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 3,
      "headline": "Russia will remain one of the key guarantors of Armenia's energy security – Foreign Ministry",
      "publisher": "arka.am",
      "url": "https://arka.am/en/news/economy/russia-will-remain-one-of-the-key-guarantors-of-armenia-s-energy-security-foreign-ministry/",
@@ -813,7 +830,7 @@
     },
     {
      "kind": "reporting",
-     "n": 4,
+     "n": 3,
      "headline": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War",
      "publisher": "zerohedge.com",
      "url": "https://www.zerohedge.com/geopolitical/unemployment-22-debt-17-gdp-russias-collapse-never-came-and-now-its-cashing-iran-war",
@@ -833,11 +850,32 @@
     },
     {
      "kind": "reporting",
-     "n": 5,
-     "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-     "time": "2026-12-27T23:05:00.000Z",
+     "n": 4,
+     "headline": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
+     "time": "2026-12-30T20:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "institution",
+      "terms": [
+       "Kremlin"
+      ]
+     },
+     "topics": [
+      "Diplomacy"
+     ],
+     "alsoReportedBy": [
+      5
+     ]
+    },
+    {
+     "kind": "reporting",
+     "n": 6,
+     "headline": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
+     "publisher": "sbs.com.au",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y",
+     "time": "2026-12-30T19:29:00.000Z",
      "timeBasis": "published",
      "matched": {
       "level": "country",
@@ -857,17 +895,16 @@
      "kind": "analysis",
      "evidence": [
       1,
-      2,
-      4,
-      5,
+      3,
       6,
+      7,
       8,
       9,
       10,
-      11,
-      12
+      12,
+      13
      ],
-     "text": "10 of the 12 listed reports use security wording (military, missile, war, missiles) [1][2][4][5][6][8][9][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (military, war, ceasefire, truce) [1][3][6][7][8][9][10][12][13]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:diplomacy",
@@ -875,36 +912,45 @@
      "evidence": [
       1,
       2,
-      3,
-      7
+      4,
+      11
      ],
-     "text": "4 of the 12 listed reports use diplomacy wording (envoy, embassy, foreign ministry, diplomacy) [1][2][3][7]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "4 of the 12 listed reports use diplomacy wording (envoy, foreign ministry, peace talks) [1][2][4][11]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:economic-policy",
      "kind": "analysis",
      "evidence": [
-      3,
-      4
+      2,
+      3
      ],
-     "text": "2 of the 12 listed reports use economic policy wording (energy security, GDP) [3][4]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "2 of the 12 listed reports use economic policy wording (energy security, GDP) [2][3]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
       1,
-      2,
-      5,
+      4,
       6,
       7,
       8,
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
-     "text": "10 listed reports with topic keywords also name the United States and Ukraine [1][2][5][6][7][8][9][10][11][12]. A headline that names two countries does not show how they are connected."
+     "text": "10 listed reports with topic keywords also name the United States and Ukraine [1][4][6][7][8][9][10][11][12][13]. A headline that names two countries does not show how they are connected."
+    },
+    {
+     "rule": "several-outlets",
+     "kind": "analysis",
+     "evidence": [
+      4,
+      5
+     ],
+     "text": "1 listed headline was carried by more than one outlet [4]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
@@ -920,16 +966,6 @@
     },
     {
      "n": 2,
-     "title": "US Embassy praises Finland's response to suspected Russian missile violation",
-     "publisher": "wn.com",
-     "url": "https://article.wn.com/view/2026/12/27/US_Embassy_praises_Finlands_response_to_suspected_Russian_mi/",
-     "time": "2026-12-27T13:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 3,
      "title": "Russia will remain one of the key guarantors of Armenia's energy security – Foreign Ministry",
      "publisher": "arka.am",
      "url": "https://arka.am/en/news/economy/russia-will-remain-one-of-the-key-guarantors-of-armenia-s-energy-security-foreign-ministry/",
@@ -939,7 +975,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
+     "n": 3,
      "title": "Unemployment 2.2%, Debt 17% Of GDP: Russia's Collapse Never Came, And Now It's Cashing In On The Iran War",
      "publisher": "zerohedge.com",
      "url": "https://www.zerohedge.com/geopolitical/unemployment-22-debt-17-gdp-russias-collapse-never-came-and-now-its-cashing-iran-war",
@@ -949,81 +985,101 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 5,
-     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-     "time": "2026-12-27T23:05:00.000Z",
-     "timeBasis": "published",
+     "n": 4,
+     "title": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
+     "time": "2026-12-30T20:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 5,
+     "title": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "news.az",
+     "url": "https://news.az/news/putin-and-trump-agree-on-new-ukraine-peace-talks-in-january",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 4
     },
     {
      "n": 6,
-     "title": "Russia fires missiles on Kyiv, hours before New Year truce",
-     "publisher": "timesofmalta.com",
-     "url": "https://timesofmalta.com/article/russia-fires-missiles-kyiv-hours-new-year-truce.1139226",
-     "time": "2026-12-30T06:14:00.000Z",
+     "title": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
+     "publisher": "sbs.com.au",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y",
+     "time": "2026-12-30T19:29:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 7,
-     "title": "Trump Credits US Diplomacy for 1,400-Person Russia-Ukraine POW Exchange Set for 30–31 December",
+     "title": "Trump Called Putin 'My Friend' Just Weeks Before the Russian Leader Condemned US Military Strikes on Cuba",
      "publisher": "ibtimes.co.uk",
-     "url": "https://www.ibtimes.co.uk/russia-ukraine-1400-prisoner-exchange-ceasefire-1841775",
-     "time": "2026-12-30T04:01:00.000Z",
+     "url": "https://www.ibtimes.co.uk/putin-condemns-us-strikes-cuba-trump-friend-1842025",
+     "time": "2026-12-30T19:12:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 8,
-     "title": "Kiev regime 'hunting down' Russian nuclear plant staff",
-     "publisher": "russiaherald.com",
-     "url": "http://www.russiaherald.com/news/279532407/kiev-regime-hunting-down-russian-nuclear-plant-staff-rosatom",
-     "time": "2026-12-29T23:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
+     "publisher": "chelmsfordcitynews.co.uk",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/",
+     "time": "2026-12-30T19:01:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 9,
-     "title": "Russia accuses US of seeking to 'suffocate' Cuba after military strikes",
-     "publisher": "aa.com.tr",
-     "url": "https://aa.com.tr/en/world/russia-accuses-us-of-seeking-to-suffocate-cuba-after-military-strikes/4175061",
-     "time": "2026-12-29T22:45:00.000Z",
+     "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+     "publisher": "naharnet.com",
+     "url": "https://naharnet.com/stories/en/324738-russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire",
+     "time": "2026-12-30T19:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 10,
-     "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire",
-     "publisher": "abcnews.com",
-     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
-     "time": "2026-12-29T22:00:00.000Z",
+     "title": "Fresh strikes cloud hopes for peace as Russia-Ukraine truce begins tonight – Ghanamma.com",
+     "publisher": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/30/fresh-strikes-cloud-hopes-for-peace-as-russia-ukraine-truce-begins-tonight-4/",
+     "time": "2026-12-30T19:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 11,
-     "title": "Arab News | Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-     "publisher": "arabnews.com",
-     "url": "https://www.arabnews.com/world/strikes-significantly-reduced-russian-military-use-of-crimea-ukraines-drone-forces-chief-says-3018226",
-     "time": "2026-12-29T21:36:00.000Z",
-     "timeBasis": "published",
+     "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "publisher": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+     "time": "2026-12-30T18:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
-     "publisher": "breitbart.com",
-     "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
-     "time": "2026-12-29T18:32:00.000Z",
+     "title": "Major Russia-Ukraine POW Exchange Takes Place Ahead of New Year's Ceasefire",
+     "publisher": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/94247",
+     "time": "2026-12-30T18:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 13,
+     "title": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
+     "publisher": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-prisoners-of-war-ceasefire-b3110212.html",
+     "time": "2026-12-30T18:18:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1031,26 +1087,25 @@
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "10 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "UKR": {
-   "generatedAt": "2026-12-30T06:53:14.135Z",
+   "generatedAt": "2026-12-30T20:54:38.751Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-27T06:53:14.135Z",
-    "to": "2026-12-30T06:53:14.135Z"
+    "from": "2026-12-27T20:54:38.751Z",
+    "to": "2026-12-30T20:54:38.751Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-27 23:05 UTC to 2026-12-30 06:14 UTC and come from 13 outlets. Reports with topic keywords (a report can have several): security 11, diplomacy 1.",
+    "text": "40 distinct reports naming Ukraine (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-30 17:16 UTC to 2026-12-30 20:30 UTC and come from 12 outlets. Reports with topic keywords (a report can have several): security 9, diplomacy 3, sanctions and trade 1.",
     "evidence": [
      1,
      2,
-     3,
      4,
      5,
      6,
@@ -1059,56 +1114,39 @@
      9,
      10,
      11,
-     13
+     12,
+     14
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
-     "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-     "time": "2026-12-27T23:05:00.000Z",
+     "headline": "War in Ukraine, Trump hears Putin: new negotiations in January. A building explodes in Kiev",
+     "publisher": "odnako.org",
+     "url": "https://www.odnako.org/war-in-ukraine-trump-hears-putin-new-negotiations-in-january-a-building-explodes-in-kiev/",
+     "time": "2026-12-30T17:16:00.000Z",
      "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
-       "Ukrainian"
+       "Ukraine"
       ]
      },
      "topics": [
-      "Security"
+      "Security",
+      "Diplomacy"
      ],
      "alsoReportedBy": []
     },
     {
      "kind": "reporting",
      "n": 2,
-     "headline": "Russia fires missiles on Kyiv, hours before New Year truce",
-     "publisher": "timesofmalta.com",
-     "url": "https://timesofmalta.com/article/russia-fires-missiles-kyiv-hours-new-year-truce.1139226",
-     "time": "2026-12-30T06:14:00.000Z",
-     "timeBasis": "published",
-     "matched": {
-      "level": "institution",
-      "terms": [
-       "Kyiv"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 3,
-     "headline": "Trump Credits US Diplomacy for 1,400-Person Russia-Ukraine POW Exchange Set for 30–31 December",
-     "publisher": "ibtimes.co.uk",
-     "url": "https://www.ibtimes.co.uk/russia-ukraine-1400-prisoner-exchange-ceasefire-1841775",
-     "time": "2026-12-30T04:01:00.000Z",
-     "timeBasis": "published",
+     "headline": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
+     "time": "2026-12-30T20:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "matched": {
       "level": "country",
       "terms": [
@@ -1118,20 +1156,22 @@
      "topics": [
       "Diplomacy"
      ],
-     "alsoReportedBy": []
+     "alsoReportedBy": [
+      3
+     ]
     },
     {
      "kind": "reporting",
      "n": 4,
-     "headline": "Kiev regime 'hunting down' Russian nuclear plant staff",
-     "publisher": "russiaherald.com",
-     "url": "http://www.russiaherald.com/news/279532407/kiev-regime-hunting-down-russian-nuclear-plant-staff-rosatom",
-     "time": "2026-12-29T23:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
+     "publisher": "sbs.com.au",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y",
+     "time": "2026-12-30T19:29:00.000Z",
+     "timeBasis": "published",
      "matched": {
-      "level": "institution",
+      "level": "country",
       "terms": [
-       "Kiev"
+       "Ukraine"
       ]
      },
      "topics": [
@@ -1142,15 +1182,34 @@
     {
      "kind": "reporting",
      "n": 5,
-     "headline": "Ukraine Responds to Cuba Amidst U.S. Military Strike: A Complex Web of Reactions",
-     "publisher": "cubaheadlines.com",
-     "url": "https://www.cubaheadlines.com/articles/349510",
-     "time": "2026-12-29T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "headline": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
+     "publisher": "chelmsfordcitynews.co.uk",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/",
+     "time": "2026-12-30T19:01:00.000Z",
+     "timeBasis": "published",
      "matched": {
       "level": "country",
       "terms": [
        "Ukraine"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 6,
+     "headline": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+     "publisher": "naharnet.com",
+     "url": "https://naharnet.com/stories/en/324738-russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Ukrainian"
       ]
      },
      "topics": [
@@ -1165,26 +1224,32 @@
      "kind": "analysis",
      "evidence": [
       1,
-      2,
       4,
       5,
       6,
       7,
-      8,
       9,
       10,
       11,
-      13
+      12
      ],
-     "text": "11 of the 12 listed reports use security wording (missiles, truce, nuclear, military) [1][2][4][5][6][7][8][9][10][11][13]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (war, ceasefire, military, truce) [1][4][5][6][7][9][10][11][12]. This shows what the headlines are about, not what happened or what comes next."
+    },
+    {
+     "rule": "topic:diplomacy",
+     "kind": "analysis",
+     "evidence": [
+      1,
+      2,
+      8
+     ],
+     "text": "3 of the 12 listed reports use diplomacy wording (negotiations, peace talks) [1][2][8]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
-      1,
       2,
-      3,
       4,
       5,
       6,
@@ -1193,147 +1258,160 @@
       9,
       10,
       11,
-      13
+      12,
+      14
      ],
-     "text": "12 listed reports with topic keywords also name Russia and the United States [1][2][3][4][5][6][7][8][9][10][11][13]. A headline that names two countries does not show how they are connected."
+     "text": "11 listed reports with topic keywords also name Russia and the United States [2][4][5][6][7][8][9][10][11][12][14]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      11,
-      12
+      2,
+      3,
+      12,
+      13
      ],
-     "text": "1 listed headline was carried by more than one outlet [11]. The same headline appearing in several places is not independent verification."
+     "text": "2 listed headlines were carried by more than one outlet [2][12]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
-     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "publisher": "bbc.co.uk",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-     "time": "2026-12-27T23:05:00.000Z",
+     "title": "War in Ukraine, Trump hears Putin: new negotiations in January. A building explodes in Kiev",
+     "publisher": "odnako.org",
+     "url": "https://www.odnako.org/war-in-ukraine-trump-hears-putin-new-negotiations-in-january-a-building-explodes-in-kiev/",
+     "time": "2026-12-30T17:16:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
-     "sourceLabel": "established"
+     "sourceLabel": "unassessed"
     },
     {
      "n": 2,
-     "title": "Russia fires missiles on Kyiv, hours before New Year truce",
-     "publisher": "timesofmalta.com",
-     "url": "https://timesofmalta.com/article/russia-fires-missiles-kyiv-hours-new-year-truce.1139226",
-     "time": "2026-12-30T06:14:00.000Z",
-     "timeBasis": "published",
+     "title": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "aa.com.tr",
+     "url": "https://aa.com.tr/en/politics/putin-trump-agreed-on-fresh-round-of-ukraine-peace-talks-in-uae-in-january-kremlin-says/4176090",
+     "time": "2026-12-30T20:30:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 3,
-     "title": "Trump Credits US Diplomacy for 1,400-Person Russia-Ukraine POW Exchange Set for 30–31 December",
-     "publisher": "ibtimes.co.uk",
-     "url": "https://www.ibtimes.co.uk/russia-ukraine-1400-prisoner-exchange-ceasefire-1841775",
-     "time": "2026-12-30T04:01:00.000Z",
+     "title": "Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+     "publisher": "news.az",
+     "url": "https://news.az/news/putin-and-trump-agree-on-new-ukraine-peace-talks-in-january",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 2
+    },
+    {
+     "n": 4,
+     "title": "Deadly strikes hit Russia and Ukraine hours before US-brokered ceasefire",
+     "publisher": "sbs.com.au",
+     "url": "https://www.sbs.com.au/news/article/russia-ukraine-strikes-new-years-ceasefire-prisoner-exchange/xwx59bi6y",
+     "time": "2026-12-30T19:29:00.000Z",
      "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
-     "n": 4,
-     "title": "Kiev regime 'hunting down' Russian nuclear plant staff",
-     "publisher": "russiaherald.com",
-     "url": "http://www.russiaherald.com/news/279532407/kiev-regime-hunting-down-russian-nuclear-plant-staff-rosatom",
-     "time": "2026-12-29T23:45:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
      "n": 5,
-     "title": "Ukraine Responds to Cuba Amidst U.S. Military Strike: A Complex Web of Reactions",
-     "publisher": "cubaheadlines.com",
-     "url": "https://www.cubaheadlines.com/articles/349510",
-     "time": "2026-12-29T23:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
+     "publisher": "chelmsfordcitynews.co.uk",
+     "url": "https://www.chelmsfordcitynews.co.uk/news/national/26854870.russia-ukraine-begin-final-stage-largest-prisoner-war-swap/",
+     "time": "2026-12-30T19:01:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 6,
-     "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire",
-     "publisher": "abcnews.com",
-     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
-     "time": "2026-12-29T22:00:00.000Z",
+     "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+     "publisher": "naharnet.com",
+     "url": "https://naharnet.com/stories/en/324738-russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire",
+     "time": "2026-12-30T19:00:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 7,
-     "title": "Arab News | Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
-     "publisher": "arabnews.com",
-     "url": "https://www.arabnews.com/world/strikes-significantly-reduced-russian-military-use-of-crimea-ukraines-drone-forces-chief-says-3018226",
-     "time": "2026-12-29T21:36:00.000Z",
-     "timeBasis": "published",
+     "title": "Fresh strikes cloud hopes for peace as Russia-Ukraine truce begins tonight – Ghanamma.com",
+     "publisher": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/30/fresh-strikes-cloud-hopes-for-peace-as-russia-ukraine-truce-begins-tonight-4/",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 8,
-     "title": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
-     "publisher": "breitbart.com",
-     "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
-     "time": "2026-12-29T18:32:00.000Z",
-     "timeBasis": "published",
+     "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "publisher": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+     "time": "2026-12-30T18:45:00.000Z",
+     "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 9,
-     "title": "MAJOR BREAKTHROUGH: President Trump Announces U.S.-Brokered Russia-Ukraine Ceasefire And Exchange Of 1,400 POWs",
-     "publisher": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/liveblogs/live-blog/2642726/major-breakthrough-president-trump-announces-u-s-brokered-russia-ukraine-ceasefire-and-exchange-of-1400-pows.html",
-     "time": "2026-12-29T17:15:00.000Z",
+     "title": "Major Russia-Ukraine POW Exchange Takes Place Ahead of New Year's Ceasefire",
+     "publisher": "kyivpost.com",
+     "url": "https://www.kyivpost.com/post/94247",
+     "time": "2026-12-30T18:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 10,
-     "title": "Trump Announces Largest POW Exchange Of Russian-Ukraine War",
-     "publisher": "dailycaller.com",
-     "url": "https://dailycaller.com/2026/12/29/donald-trump-pow-exchange-russian-ukraine-war/",
-     "time": "2026-12-29T17:00:00.000Z",
-     "timeBasis": "first seen by GDELT",
+     "title": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
+     "publisher": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-prisoners-of-war-ceasefire-b3110212.html",
+     "time": "2026-12-30T18:18:00.000Z",
+     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 11,
-     "title": "Trump: Russia and Ukraine to exchange 1,400 prisoners of war in Belarus on December 30–31",
-     "publisher": "en.apa.az",
-     "url": "https://en.apa.az/america/trump-russia-and-ukraine-to-exchange-1400-prisoners-of-war-in-belarus-on-december-30-31-545251",
-     "time": "2026-12-29T16:30:00.000Z",
+     "title": "French Air Force chief wants to intercept Russian missiles over Ukraine",
+     "publisher": "russiaherald.com",
+     "url": "http://www.russiaherald.com/news/279533879/french-air-force-chief-wants-to-intercept-russian-missiles-over-ukraine",
+     "time": "2026-12-30T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     },
     {
      "n": 12,
-     "title": "Trump: Russia and Ukraine to exchange 1,400 prisoners of war in Belarus on December 30–31",
-     "publisher": "channelnewsasia.com",
-     "url": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811",
-     "time": "2026-12-29T23:30:00.000Z",
+     "title": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap",
+     "publisher": "russiaherald.com",
+     "url": "http://www.russiaherald.com/news/279534022/trump-says-putin-wants-to-end-russia-ukraine-war-announces-major-prisoner-swap",
+     "time": "2026-12-30T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
-     "sourceLabel": "unassessed",
-     "duplicateOf": 11
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
     },
     {
      "n": 13,
-     "title": "1 killed, 3 injured in Ukrainian drone attack in Russia's Belgorod region",
-     "publisher": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279532082/1-killed-3-injured-in-ukrainian-drone-attack-in-russia-belgorod-region",
-     "time": "2026-12-29T16:15:00.000Z",
+     "title": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap",
+     "publisher": "wmal.com",
+     "url": "https://www.wmal.com/2026/12/30/trump-announces-ukraine-russia-prisoner-swap/",
+     "time": "2026-12-30T13:52:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 12
+    },
+    {
+     "n": 14,
+     "title": "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine",
+     "publisher": "russiaherald.com",
+     "url": "http://www.russiaherald.com/news/279534154/zelenskyy-calls-for-more-air-defence-tougher-sanctions-after-massive-russian-attack-on-ukraine",
+     "time": "2026-12-30T18:15:00.000Z",
      "timeBasis": "first seen by GDELT",
      "via": "GDELT",
      "sourceLabel": "unassessed"
@@ -1341,41 +1419,79 @@
    ],
    "limitations": [
     "The rss cache file is not available (normal while no publisher RSS feed is enabled), so it contributed nothing.",
-    "11 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
+    "12 of the 12 listed reports come from outlets the source policy has not assessed. That is not a finding that they are unreliable. Source labels describe the outlet, not whether a headline was fact-checked."
    ]
   },
   "TWN": {
-   "generatedAt": "2026-12-30T06:53:14.135Z",
+   "generatedAt": "2026-12-30T20:54:38.751Z",
    "window": {
     "hours": 72,
-    "from": "2026-12-27T06:53:14.135Z",
-    "to": "2026-12-30T06:53:14.135Z"
+    "from": "2026-12-27T20:54:38.751Z",
+    "to": "2026-12-30T20:54:38.751Z"
    },
    "notice": "Headlines are reports by publishers (or indexed by GDELT). They are not verified facts, and a country named in a headline does not prove the report is mainly about it. The sentences under \"Why it matters\" come from fixed keyword rules, not from reading the articles. Outlet labels describe the publisher, not whether a headline was fact-checked.",
    "status": "ok",
    "reportsFound": 40,
    "overview": {
     "kind": "fact",
-    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-28 01:30 UTC to 2026-12-30 06:30 UTC and come from 15 outlets. Reports with topic keywords (a report can have several): security 8, sanctions and trade 4.",
+    "text": "40 distinct reports naming Taiwan (or its capital or government) were found in the cached headlines for the last 72 hours; the 12 highest-ranked are used below. They span 2026-12-28 01:30 UTC to 2026-12-30 19:00 UTC and come from 18 outlets. Reports with topic keywords (a report can have several): security 9, sanctions and trade 3.",
     "evidence": [
      1,
-     5,
-     6,
-     7,
-     8,
-     9,
+     2,
+     3,
      10,
      11,
      12,
      13,
      14,
-     15
+     15,
+     16,
+     17,
+     18
     ]
    },
    "developments": [
     {
      "kind": "reporting",
      "n": 1,
+     "headline": "China getting firepower necessary for Taiwan invasion — as US 'decline' emboldens communists: Pentagon",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/30/us-news/china-getting-firepower-necessary-for-taiwan-invasion-as-us-decline-emboldens-communists-pentagon/",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Taiwan"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 2,
+     "headline": "China made 'progress' on military options for Taiwan reunification",
+     "publisher": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4847712/china-military-taiwan-reunification-2025/",
+     "time": "2026-12-30T17:18:00.000Z",
+     "timeBasis": "published",
+     "matched": {
+      "level": "country",
+      "terms": [
+       "Taiwan"
+      ]
+     },
+     "topics": [
+      "Security"
+     ],
+     "alsoReportedBy": []
+    },
+    {
+     "kind": "reporting",
+     "n": 3,
      "headline": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
      "publisher": "tribuneindia.com",
      "url": "https://www.tribuneindia.com/news/usa-news/2-taiwanese-military-jets-catch-fire-after-colliding-at-tucson-international-airport-in-us/",
@@ -1391,14 +1507,17 @@
       "Security"
      ],
      "alsoReportedBy": [
-      2,
-      3,
-      4
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     },
     {
      "kind": "reporting",
-     "n": 5,
+     "n": 10,
      "headline": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
@@ -1417,7 +1536,7 @@
     },
     {
      "kind": "reporting",
-     "n": 6,
+     "n": 11,
      "headline": "Taiwan Says Trump's China Remarks Do Not Help Chip Supply Chain Efforts",
      "publisher": "econotimes.com",
      "url": "https://econotimes.com/Taiwan-Says-Trump-s-China-Remarks-Do-Not-Help-Chip-Supply-Chain-Efforts-1790523",
@@ -1433,44 +1552,6 @@
       "Sanctions and trade"
      ],
      "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 7,
-     "headline": "Is Trump REALLY inviting China to invade Taiwan?",
-     "publisher": "politicaldog101.com",
-     "url": "https://politicaldog101.com/2026/12/is-trump-really-inviting-china-to-invade-taiwan/",
-     "time": "2026-12-29T07:15:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Taiwan"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
-    },
-    {
-     "kind": "reporting",
-     "n": 8,
-     "headline": "Taiwan detects 7 sorties of Chinese military aircraft, 6 naval vessels around island",
-     "publisher": "taiwansun.com",
-     "url": "http://www.taiwansun.com/news/279531110/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island",
-     "time": "2026-12-29T06:30:00.000Z",
-     "timeBasis": "first seen by GDELT",
-     "matched": {
-      "level": "country",
-      "terms": [
-       "Taiwan"
-      ]
-     },
-     "topics": [
-      "Security"
-     ],
-     "alsoReportedBy": []
     }
    ],
    "why": [
@@ -1479,59 +1560,84 @@
      "kind": "analysis",
      "evidence": [
       1,
-      7,
-      8,
-      9,
-      11,
+      2,
+      3,
       12,
       13,
-      14
+      14,
+      16,
+      17,
+      18
      ],
-     "text": "8 of the 12 listed reports use security wording (military, invade, naval, invasion) [1][7][8][9][11][12][13][14]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "9 of the 12 listed reports use security wording (invasion, military, invade, naval) [1][2][3][12][13][14][16][17][18]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "topic:sanctions-and-trade",
      "kind": "analysis",
      "evidence": [
-      5,
-      6,
       10,
+      11,
       15
      ],
-     "text": "4 of the 12 listed reports use sanctions and trade wording (supply chain, semiconductor) [5][6][10][15]. This shows what the headlines are about, not what happened or what comes next."
+     "text": "3 of the 12 listed reports use sanctions and trade wording (supply chain, semiconductor) [10][11][15]. This shows what the headlines are about, not what happened or what comes next."
     },
     {
      "rule": "two-countries",
      "kind": "analysis",
      "evidence": [
       1,
-      5,
-      6,
-      7,
-      8,
-      9,
+      2,
+      3,
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
      ],
-     "text": "10 listed reports with topic keywords also name the United States and China [1][5][6][7][8][9][10][11][12][13]. A headline that names two countries does not show how they are connected."
+     "text": "12 listed reports with topic keywords also name the United States and China [1][2][3][10][11][12][13][14][15][16][17][18]. A headline that names two countries does not show how they are connected."
     },
     {
      "rule": "several-outlets",
      "kind": "analysis",
      "evidence": [
-      1,
-      2,
       3,
-      4
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ],
-     "text": "1 listed headline was carried by more than one outlet [1]. The same headline appearing in several places is not independent verification."
+     "text": "1 listed headline was carried by more than one outlet [3]. The same headline appearing in several places is not independent verification."
     }
    ],
    "sources": [
     {
      "n": 1,
+     "title": "China getting firepower necessary for Taiwan invasion — as US 'decline' emboldens communists: Pentagon",
+     "publisher": "nypost.com",
+     "url": "https://nypost.com/2026/12/30/us-news/china-getting-firepower-necessary-for-taiwan-invasion-as-us-decline-emboldens-communists-pentagon/",
+     "time": "2026-12-30T19:00:00.000Z",
+     "timeBasis": "first seen by GDELT",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 2,
+     "title": "China made 'progress' on military options for Taiwan reunification",
+     "publisher": "washingtonexaminer.com",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4847712/china-military-taiwan-reunification-2025/",
+     "time": "2026-12-30T17:18:00.000Z",
+     "timeBasis": "published",
+     "via": "GDELT",
+     "sourceLabel": "unassessed"
+    },
+    {
+     "n": 3,
      "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
      "publisher": "tribuneindia.com",
      "url": "https://www.tribuneindia.com/news/usa-news/2-taiwanese-military-jets-catch-fire-after-colliding-at-tucson-international-airport-in-us/",
@@ -1541,37 +1647,67 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 2,
+     "n": 4,
      "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
      "publisher": "news4jax.com",
      "url": "https://www.news4jax.com/news/national/2026/12/29/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/",
      "time": "2026-12-29T23:19:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 1
+     "duplicateOf": 3
     },
     {
-     "n": 3,
+     "n": 5,
      "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
      "publisher": "cedarnews.net",
      "url": "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
      "time": "2026-12-30T04:23:00.000Z",
      "timeBasis": "published",
      "sourceLabel": "unassessed",
-     "duplicateOf": 1
+     "duplicateOf": 3
     },
     {
-     "n": 4,
+     "n": 6,
      "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
      "publisher": "newindianexpress.com",
      "url": "https://www.newindianexpress.com/world/2026/Dec/30/two-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport",
      "time": "2026-12-30T05:30:00.000Z",
      "timeBasis": "first seen by GDELT",
      "sourceLabel": "unassessed",
-     "duplicateOf": 1
+     "duplicateOf": 3
     },
     {
-     "n": 5,
+     "n": 7,
+     "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
+     "publisher": "nbcconnecticut.com",
+     "url": "https://www.nbcconnecticut.com/news/national-international/taiwanese-military-jets-collide-tucson/3809747/",
+     "time": "2026-12-30T17:27:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 3
+    },
+    {
+     "n": 8,
+     "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
+     "publisher": "nbcphiladelphia.com",
+     "url": "https://www.nbcphiladelphia.com/news/national-international/taiwanese-military-jets-collide-tucson/4519119/",
+     "time": "2026-12-30T17:27:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 3
+    },
+    {
+     "n": 9,
+     "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US",
+     "publisher": "wlec.com",
+     "url": "https://wlec.com/uncategorized/2-taiwanese-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/",
+     "time": "2026-12-30T18:23:00.000Z",
+     "timeBasis": "published",
+     "sourceLabel": "unassessed",
+     "duplicateOf": 3
+    },
+    {
+     "n": 10,
      "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
      "publisher": "euronews.com",
      "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
@@ -1581,7 +1717,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 6,
+     "n": 11,
      "title": "Taiwan Says Trump's China Remarks Do Not Help Chip Supply Chain Efforts",
      "publisher": "econotimes.com",
      "url": "https://econotimes.com/Taiwan-Says-Trump-s-China-Remarks-Do-Not-Help-Chip-Supply-Chain-Efforts-1790523",
@@ -1591,7 +1727,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 7,
+     "n": 12,
      "title": "Is Trump REALLY inviting China to invade Taiwan?",
      "publisher": "politicaldog101.com",
      "url": "https://politicaldog101.com/2026/12/is-trump-really-inviting-china-to-invade-taiwan/",
@@ -1601,7 +1737,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 8,
+     "n": 13,
      "title": "Taiwan detects 7 sorties of Chinese military aircraft, 6 naval vessels around island",
      "publisher": "taiwansun.com",
      "url": "http://www.taiwansun.com/news/279531110/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island",
@@ -1611,7 +1747,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 9,
+     "n": 14,
      "title": "Taiwan slams Trump's 'remarks' on China invasion",
      "publisher": "manilatimes.net",
      "url": "https://www.manilatimes.net/2026/12/29/world/asia-oceania/taiwan-slams-trumps-remarks-on-china-invasion/2498139",
@@ -1621,7 +1757,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 10,
+     "n": 15,
      "title": "Trump Says China Could Attack Taiwan Over US Semiconductor Curbs: Report",
      "publisher": "cinaradio.com",
      "url": "https://www.cinaradio.com/2026/12/28/trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report/",
@@ -1631,7 +1767,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 11,
+     "n": 16,
      "title": "'World War III': Trump Warns China Chip Bill Could Trigger Taiwan Conflict After Congress Passes It",
      "publisher": "ibtimes.co.uk",
      "url": "https://www.ibtimes.co.uk/trump-china-ai-chip-controls-taiwan-tensions-1841196",
@@ -1641,7 +1777,7 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 12,
+     "n": 17,
      "title": "Taiwan Rejects Reported Trump Remarks on 'Inevitable' Chinese Invasion",
      "publisher": "aawsat.com",
      "url": "https://english.aawsat.com/world/5357610-taiwan-rejects-reported-trump-remarks-inevitable-chinese-invasion",
@@ -1651,32 +1787,12 @@
      "sourceLabel": "unassessed"
     },
     {
-     "n": 13,
+     "n": 18,
      "title": "Trump Warns Chinese Invasion of Taiwan 'Inevitable'",
      "publisher": "politicalwire.com",
      "url": "https://politicalwire.com/2026/12/27/trump-warns-chinese-invasion-of-taiwan-inevitable/",
      "time": "2026-12-28T01:30:00.000Z",
      "timeBasis": "first seen by GDELT",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 14,
-     "title": "2 Taiwanese F-16 fighter jets collide and catch fire at airport in Tucson, Arizona",
-     "publisher": "bnonews.com",
-     "url": "https://bnonews.com/index.php/2026/12/2-taiwanese-f-16-fighter-jets-collide-and-catch-fire-at-airport-in-tucson-arizona/",
-     "time": "2026-12-30T05:02:00.000Z",
-     "timeBasis": "published",
-     "via": "GDELT",
-     "sourceLabel": "unassessed"
-    },
-    {
-     "n": 15,
-     "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
-     "publisher": "aol.com",
-     "url": "https://www.aol.com/articles/buy-taiwan-semiconductor-stock-jan-163502000.html",
-     "time": "2026-12-29T16:35:00.000Z",
-     "timeBasis": "published",
      "via": "GDELT",
      "sourceLabel": "unassessed"
     }
